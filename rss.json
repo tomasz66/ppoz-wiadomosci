@@ -1,6 +1,33 @@
 {
- "aktualizacja": "2026-11-28T05:11+00:00",
+ "aktualizacja": "2026-11-28T13:27+00:00",
  "wpisy": [
+  {
+   "zrodlo": "Firefighter Close Calls",
+   "kraj": "USA",
+   "typ": "akcje",
+   "tytul": "FIVE FIREFIGHTERS KILLED BY FALLING WALLS DURING GENERAL ALARM FIRE IN BUSINESS DISTRICT – THE THANKSGIVING DAY FIRE – BOSTON, MASSACHUSETTS – NOVEMBER 28, 1889",
+   "link": "https://www.firefighterclosecalls.com/five-firefighters-killed-by-falling-walls-during-general-alarm-fire-in-business-district-the-thanksgiving-day-fire-boston-massachusetts-november-28-1889/",
+   "data": "2026-11-28T13:00+00:00",
+   "opis": "Five Firefighters Killed By Falling Walls During General Alarm Fire in Business District – The Thanksgiving Day Fire – Boston, Massachusetts – November 28, 1889 Submitted by Rick DeGroot On Thanksgiving Day, November 28, 1889, Hosemen John Brooks and Michael M"
+  },
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Nowe samochody w podziale bojowym JRG Chodzież",
+   "link": "https://remiza.pl/nowe-samochody-w-podziale-bojowym-jrg-chodziez/",
+   "data": "2026-11-28T11:27+00:00",
+   "opis": "Do podziału bojowego Jednostki Ratowniczo - Gaśniczej w Chodzieży zostały wprowadzone dwa nowe samochody."
+  },
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Awaria map wykorzystywanych przez operatorów 112",
+   "link": "https://remiza.pl/awaria-map-wykorzystywanych-przez-operatorow-112/",
+   "data": "2026-11-28T08:53+00:00",
+   "opis": "W piątek przez ponad dwie godziny operatorzy numeru alarmowego 112 nie widzieli na mapach lokalizacji osób zgłaszających zdarzenia."
+  },
   {
    "zrodlo": "Wildfire Today",
    "kraj": "Świat",
@@ -9,6 +36,15 @@
    "link": "https://wildfiretoday.com/bushfire-on-australian-island-challenges-crews-ahead-of-forecasted-wind-and-rain/",
    "data": "2026-11-27T23:58+00:00",
    "opis": "Fire crews battling a fast-changing bushfire on Flinders Island, part of the Australian state of Tasmania, are bracing for a weekend of wet and wild weather that may complicate their efforts. The early summer fire is an indicator of the season ahead that is li"
+  },
+  {
+   "zrodlo": "Fire Engineering",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "Building Muscle Memory: Firefighter Training for High-Stress Operations",
+   "link": "https://www.fireengineering.com/firefighter-training/building-muscle-memory-firefighter-training-for-high-stress-operations/",
+   "data": "2026-11-27T23:33+00:00",
+   "opis": "What happens when the pressure is on and firefighters have to perform without stopping to think through every movement? On this episode of Hooks &#38; Hoses, host Eric Dreiman talks with D.C. Fire and EMS technician Eric Budd about developing unconscious compe"
   },
   {
    "zrodlo": "Firefighter Close Calls",
@@ -281,15 +317,6 @@
    "opis": "Władze Knurowa zrobiły kolejny ważny krok w kierunku poprawy warunków lokalowych strażaków z Ochotniczej Straży Pożarnej w Szczygłowicach"
   },
   {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Nowa strażnica dla JRG 2 w Kaliszu. Czas na projekt",
-   "link": "https://remiza.pl/nowa-straznica-dla-jrg-2-w-kaliszu-czas-na-projekt/",
-   "data": "2026-11-26T17:13+00:00",
-   "opis": "Komenda Miejska PSP w Kaliszu ogłosiła przetarg na wykonanie projektu nowej strażnicy dla Jednostki Ratowniczo - Gaśniczej nr 2."
-  },
-  {
    "zrodlo": "Firefighter Nation",
    "kraj": "USA",
    "typ": "taktyka",
@@ -315,15 +342,6 @@
    "link": "https://www.fireengineering.com/firefighting/mo-house-fire-kills-one-person/",
    "data": "2026-11-26T15:58+00:00",
    "opis": "A Joplin house fire killed one person; the fire started in a multi-family dwelling, displacing others. The cause is under investigation by Joplin Fire Marshal and police."
-  },
-  {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Ponad 1200 próbek do analizy. Podsumowano pierwszy etap badań strażaków w projekcie FIREGEN",
-   "link": "https://remiza.pl/ponad-1200-probek-do-analizy-podsumowano-pierwszy-etap-badan-strazakow-w-projekcie-firegen/",
-   "data": "2026-11-26T15:28+00:00",
-   "opis": "W Komendzie Wojewódzkiej PSP w Gdańsku odbyło się oficjalne podsumowanie pierwszego etapu pionierskiego projektu badawczo-edukacyjnego FIREGEN. Jego celem jest ocena wpływu szkodliwych czynników środowiska pracy na organizm strażaków oraz wypracowanie skuteczn"
   },
   {
    "zrodlo": "Fire Engineering",
@@ -360,15 +378,6 @@
    "link": "https://www.fireengineering.com/fire-safety/podcast-rethinking-lithium-ion-battery-fires-on-the-fireground/",
    "data": "2026-11-26T13:00+00:00",
    "opis": "Adam Barowy and Nicole Sanders share how ULRI’s work is tackling this evolving fire risk."
-  },
-  {
-   "zrodlo": "Firefighter Close Calls",
-   "kraj": "USA",
-   "typ": "akcje",
-   "tytul": "FOUR FIREFIGHTERS KILLED IN BUILDING COLLAPSE DURING GROCERY WAREHOUSE FIRE – ALLEM BROTHERS WAREHOUSE FIRE – OMAHA, NEBRASKA – NOVEMBER 26, 1903",
-   "link": "https://www.firefighterclosecalls.com/four-firefighters-killed-in-building-collapse-during-grocery-warehouse-fire-allem-brothers-warehouse-fire-omaha-nebraska-november-26-1903/",
-   "data": "2026-11-26T13:00+00:00",
-   "opis": "Four Firefighters Killed in Building Collapse During Grocery Warehouse Fire – Allen Brothers Warehouse Fire – Omaha, Nebraska – November 26, 1903 Submitted by Rick DeGroot On Thanksgiving Day, November 26, 1903, Omaha, Nebraska Fire Lieutenant William Burmeste"
   },
   {
    "zrodlo": "Feuerwehr-Magazin",
@@ -461,15 +470,6 @@
    "opis": "Spokane’s move to separate its fire dispatch from the regional 911 system faces a delay due to computer system and staffing issues, causing disputes over costs and responsibilities."
   },
   {
-   "zrodlo": "Fire Engineering",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "Plane Crash Off MS Coast Kills Six",
-   "link": "https://www.fireengineering.com/technical-rescue/aircraft-fire-rescue/plane-crash-off-ms-coast-kills-six/",
-   "data": "2026-11-25T23:59+00:00",
-   "opis": "Authorities are investigating the crash of a small plane carrying six Florida family members off the Mississippi coast. The plane lost contact during flight, with unclear causes amid adverse weather."
-  },
-  {
    "zrodlo": "Fire Law Blog",
    "kraj": "USA",
    "typ": "prawo",
@@ -531,105 +531,6 @@
    "link": "https://www.firefighternation.com/health-wellness/firefighter-mental-health/beyond-ptsd-spirituality-existential-distress-and-firefighter-mental-health/",
    "data": "2026-11-25T13:57+00:00",
    "opis": "A VCU counselor discusses firefighters’ mental health, focusing on existential distress, spirituality, meaning and purpose, and how trusted relationships and community can help."
-  },
-  {
-   "zrodlo": "Fire Apparatus Magazine",
-   "kraj": "USA",
-   "typ": "sprzet",
-   "tytul": "Indian River Shores (FL) Gets E-ONE Low Hosebed Pumper",
-   "link": "https://www.fireapparatusmagazine.com/fire-apparatus/indian-river-shores-fl-gets-e-one-low-hosebed-pumper/",
-   "data": "2026-11-25T13:18+00:00",
-   "opis": "With many homes in its response area set well back from roadways, the Indian River Shores (FL) Public Safety Department's Fire Rescue Division wanted a low hosebed pumper with a small, short wheelbase."
-  },
-  {
-   "zrodlo": "Fire Apparatus Magazine",
-   "kraj": "USA",
-   "typ": "sprzet",
-   "tytul": "Mooresville (NC) Fire Department Adds Blue Lights, Driver Alerts to Apparatus",
-   "link": "https://www.fireapparatusmagazine.com/equipment/mooresville-nc-fire-department-adds-blue-lights-driver-alerts-to-apparatus/",
-   "data": "2026-11-25T12:01+00:00",
-   "opis": "Mooresville Fire-Rescue is adding vehicle alerts and rear blue lights to help drivers spot emergency trucks responding to calls."
-  },
-  {
-   "zrodlo": "Fire Apparatus Magazine",
-   "kraj": "USA",
-   "typ": "sprzet",
-   "tytul": "South Thomaston (ME) Says Crew Discharged ‘Residual’ Firefighting Foam in Neighboring Town",
-   "link": "https://www.fireapparatusmagazine.com/equipment/south-thomaston-me-says-crew-discharged-residual-firefighting-foam-in-neighboring-town/",
-   "data": "2026-11-25T11:48+00:00",
-   "opis": "South Thomaston said a small residual amount of firefighting foam was discharged in Owls Head after the foam was accidentally introduced into a fire truck's tank during an inspection."
-  },
-  {
-   "zrodlo": "Fire & Safety Journal Americas",
-   "kraj": "Świat",
-   "typ": "technologie",
-   "tytul": "CTIF shares wildfire expertise at Stanford and Red Sky Summit",
-   "link": "https://fireandsafetyjournalamericas.com/ctif-wildfire-red-sky-summit/",
-   "data": "2026-11-25T11:02+00:00",
-   "opis": "CTIF Vice President Zisoula Ntasiou shared European and Greek firefighting experience at two California wildfire events, highlighting the need to connect research and technology with frontline operational needs. Ntasiou attended the Stanford International Wild"
-  },
-  {
-   "zrodlo": "Firefighter Nation",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "The Responsibility of the Mentor: Passing the Standard",
-   "link": "https://www.firefighternation.com/fire-leadership/the-responsibility-of-the-mentor-passing-the-standard/",
-   "data": "2026-11-25T10:58+00:00",
-   "opis": "How can firefighters and fire officers pass down the standard to the next generation? Trey Hart on the importance of setting the example."
-  },
-  {
-   "zrodlo": "Fire Apparatus Magazine",
-   "kraj": "USA",
-   "typ": "sprzet",
-   "tytul": "Bay City (MI) Moves Toward One New Fire Station, Weighs Costs for Another",
-   "link": "https://www.fireapparatusmagazine.com/the-fire-station/the-station-news/bay-city-mi-moves-toward-one-new-fire-station-weighs-costs-for-another/",
-   "data": "2026-11-25T10:43+00:00",
-   "opis": "Bay City is seeking proposals to replace its PFAS-contaminated Fire Station 2 and is weighing costs to renovate and staff Fire Station 5, a closed station with major repair needs."
-  },
-  {
-   "zrodlo": "Fire Apparatus Magazine",
-   "kraj": "USA",
-   "typ": "sprzet",
-   "tytul": "Driver Injured When PA Fire Truck Rolls Over",
-   "link": "https://www.fireapparatusmagazine.com/fire-apparatus/pic-to-come-driver-injured-when-fire-truck-rolls-in-northumberland-county/",
-   "data": "2026-11-25T10:36+00:00",
-   "opis": "Pillow Fire Company says the driver of a water truck that overturned on Hatchery Road in Lower Mahanoy Township has been released and is recovering at home."
-  },
-  {
-   "zrodlo": "Feuerwehr-Magazin",
-   "kraj": "DE",
-   "typ": "akcje",
-   "tytul": "Zu wenige Lehrgangsplätze: Kreisverband schult Jugendwarte selbst",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/zu-wenige-lehrgangsplaetze-kreisverband-schult-jugendwarte-selbst-146040",
-   "data": "2026-11-25T10:33+00:00",
-   "opis": "Seeon/Waging am See (BY) – Lehrgangsplätze an den Feuerwehrschulen sind knapp, und längst nicht jeder Jugendwart weiß, wo er Unterlagen, Informationen und Hilfe für sein Amt bekommt. Beides zählt der Kreisfeuerwehrverband (KFV) Traunstein zu den ..."
-  },
-  {
-   "zrodlo": "Fire & Safety Journal Americas",
-   "kraj": "Świat",
-   "typ": "technologie",
-   "tytul": "SFPE announces new members joining Subcommittee on Standards Oversight",
-   "link": "https://fireandsafetyjournalamericas.com/sfpe-subcommittee-standards/",
-   "data": "2026-11-25T10:04+00:00",
-   "opis": "The Society of Fire Protection Engineers (SFPE) announces six new board-appointed members to its Subcommittee on Standards Oversight (SCSO). Morgan Hurley, PE, PMSFPE, Vice President of U.S. Operations at Senez Consulting and a Fellow of SFPE, will serve as Ch"
-  },
-  {
-   "zrodlo": "International Fire & Safety Journal",
-   "kraj": "Świat",
-   "typ": "technologie",
-   "tytul": "LAFD extinguishes mixed-use building fire in 57 minutes",
-   "link": "https://internationalfireandsafetyjournal.com/lafd-fire-in-57-minutes/",
-   "data": "2026-11-25T10:02+00:00",
-   "opis": "77 firefighters from Los Angeles Fire Department (LAFD) have extinguished a fire at a three-storey mixed-use building, preventing flames from spreading to the residential apartments above The Los Angeles Fire Department (LAFD) has extinguished a fire at a thre"
-  },
-  {
-   "zrodlo": "CNBOP-PIB",
-   "kraj": "PL",
-   "typ": "badania",
-   "tytul": "Laboratorium Bezpieczeństwa #12: Bezpieczeństwo zaczyna się lokalnie. O roli strażaków i odporności społecznej",
-   "link": "https://cnbop.pl/laboratorium-bezpieczenstwa-12-bezpieczenstwo-zaczyna-sie-lokalnie-o-roli-strazakow-i-odpornosci-spolecznej/",
-   "data": "2026-11-25T09:56+00:00",
-   "opis": ""
   },
   {
    "zrodlo": "Przegląd Pożarniczy (KG PSP)",
