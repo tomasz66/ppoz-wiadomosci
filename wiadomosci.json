@@ -1,6 +1,93 @@
 {
- "aktualizacja": "2026-11-28",
+ "aktualizacja": "2026-11-29",
  "wydarzenia": [
+  {
+   "id": "2026-11-29-london-zepa01-elektryczny-woz",
+   "data": "2026-11-28",
+   "kraj": "Wielka Brytania",
+   "etykieta": "MEDIA",
+   "naglowek": "LONDYN - WÓZ BEZ SPALIN",
+   "tytul": "Rok testów elektryczno-hybrydowego wozu gaśniczego: 1500 wyjazdów bez uruchomienia silnika",
+   "zajawka": "London Fire Brigade zakończyła 12-miesięczną próbę wozu ZEPA01. Wyjeżdżał do pożarów i miejscowych zagrożeń, w tym do dużej akcji w magazynie.",
+   "tresc": [
+    "ZEPA01 (Zero Emission Pumping Appliance) trafił do jednostki Hammersmith w październiku 2025 roku. Przez rok pojechał do ponad 1500 zdarzeń, w tym do 141 pożarów i 393 miejscowych zagrożeń. Brał udział w pożarze magazynu w dzielnicy Brent, gdzie pracowało 25 zastępów. Według LFB każdy wyjazd obsłużono wyłącznie z akumulatorów, bez uruchamiania silnika spalinowego. Zasięg to około 320 km, a ciągłe podawanie wody może trwać do 4 godzin.",
+    "Wóz zbudowano z firmami Emergency One i Babcock Critical Services. Kolejny krok to pojazd ZEPAV2V, który ma doładowywać wóz pracujący na miejscu z innego pojazdu (vehicle-to-vehicle), bo problemem są wielogodzinne akcje. Źródło podaje oszczędność około 17 ton CO2 względem wozu z dieslem."
+   ],
+   "wniosek": "Napęd elektryczny sprawdził się w mieście, ale otwarte pytanie to zasilanie przy długich akcjach - dlatego Londyn robi doładowanie między pojazdami.",
+   "praktyka": "Przy planowaniu zaopatrzenia wodnego i ćwiczeń pamiętaj, że to nowy typ sprzętu: pytaj, jak długo wóz pracuje na pompie i jak go bezpiecznie zasilić. Dane z jednego miasta nie przenoszą się 1:1 na nasze warunki.",
+   "tematy": [
+    "technika",
+    "wozy"
+   ],
+   "powiazane": [
+    "Woda do gaszenia",
+    "Akumulatory i baterie"
+   ],
+   "zrodla": [
+    [
+     "Remiza.pl",
+     "https://remiza.pl/elektryczno-hybrydowy-woz-strazacki-po-rocznych-testach-w-londynie/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-11-29-karlsruhe-chili-migdaly",
+   "data": "2026-11-26",
+   "kraj": "Niemcy",
+   "etykieta": "MEDIA",
+   "naglowek": "KARLSRUHE - DRAŻNIĄCY ZAPACH",
+   "tytul": "Jarmark świąteczny: akcja straży po skargach na drażnienie dróg oddechowych. Winne były migdały z chili",
+   "zajawka": "Kilku gości jarmarku w Karlsruhe skarżyło się na podrażnione drogi oddechowe. Na miejsce pojechały straż, pogotowie i policja.",
+   "tresc": [
+    "W czwartek rano ok. godz. 10 do policji zaczęły spływać zgłoszenia z odcinka między piramidą na rynku a Kaiserstraße. Przyczyna była nieznana, a początkowo podejrzewano użycie gazu pieprzowego, dlatego zadysponowano większe siły.",
+    "Na miejscu okazało się, że źródłem był wyciąg powietrza przy stoisku, gdzie robi się również ostrą odmianę prażonych migdałów z chili. Po wyjaśnieniu siły jeszcze raz sprawdziły powietrze. Nikt nie został ranny, nikt nie wymagał pomocy medycznej."
+   ],
+   "wniosek": "Przy niejasnych zgłoszeniach o drażnieniu dróg oddechowych w tłumie źródłem bywa banalna rzecz, ale na początku trzeba traktować je jak potencjalne zagrożenie.",
+   "praktyka": "Na szkoleniach pokaż schemat: najpierw ocena zagrożenia i pomiary, potem wnioski. Przy imprezach plenerowych sprawdzaj, gdzie wyciągi stoisk wypuszczają powietrze (frytki, smażalnie, chili).",
+   "tematy": [
+    "rozpoznanie",
+    "imprezy masowe"
+   ],
+   "powiazane": [
+    "Ewakuacja",
+    "Szkolenia"
+   ],
+   "zrodla": [
+    [
+     "Feuerwehr-Magazin",
+     "https://www.feuerwehrmagazin.de/nachrichten/feuerwehr-grosseinsatz-wegen-chili-mandeln-146087"
+    ]
+   ]
+  },
+  {
+   "id": "2026-11-29-polska-awaria-map-112",
+   "data": "2026-11-27",
+   "kraj": "Polska",
+   "etykieta": "MEDIA",
+   "naglowek": "112 - AWARIA MAP",
+   "tytul": "Przez ponad dwie godziny operatorzy 112 nie widzieli na mapie, skąd dzwoni zgłaszający",
+   "zajawka": "W piątek 27 listopada od ok. godz. 17 do kilku minut po 19 nie działały mapy z lokalizacją dzwoniących. MSWiA zapewnia, że zgłoszenia przyjmowano bez opóźnień.",
+   "tresc": [
+    "Według informacji Wirtualnej Polski, przytoczonych przez Remiza.pl, usterka trwała ponad dwie godziny. Operatorzy nie widzieli na ekranach punktu, z którego dzwoni osoba potrzebująca pomocy.",
+    "Rzeczniczka MSWiA Karolina Gałecka wyjaśniła, że dyspozytorzy mają alternatywne narzędzie: platforma lokalizacyjno-informacyjna cały czas podawała dokładne współrzędne. Według resortu nie odnotowano żadnych opóźnień. To stanowisko ministerstwa - niezależnie nie zostało zweryfikowane."
+   ],
+   "wniosek": "Mapa to wygoda, ale system musi mieć zapasową drogę ustalenia miejsca zdarzenia. Warto o tym pamiętać, ucząc zgłaszania pożaru.",
+   "praktyka": "Na szkoleniach uczul ludzi, by przy zgłoszeniu 112 podawali dokładny adres i punkt orientacyjny, nie tylko liczyli na lokalizację telefonu. Sprawdź też, czy procedury alarmowe w obiekcie zawierają dokładny adres do podania.",
+   "tematy": [
+    "112",
+    "zgłoszenie pożaru"
+   ],
+   "powiazane": [
+    "Ewakuacja",
+    "Szkolenia"
+   ],
+   "zrodla": [
+    [
+     "Remiza.pl",
+     "https://remiza.pl/awaria-map-wykorzystywanych-przez-operatorow-112/"
+    ]
+   ]
+  },
   {
    "id": "2026-11-28-hofkirchen-balkony",
    "data": "2026-11-26",
@@ -1530,6 +1617,16 @@
   }
  ],
  "pytania": [
+  {
+   "p": "Co zrobić, gdy dzwonisz na 112, a nie wiesz dokładnie, gdzie jesteś?",
+   "o": "Podaj adres lub punkt orientacyjny (skrzyżowanie, nazwa obiektu, numer słupa). Nie polegaj wyłącznie na lokalizacji telefonu - 27 listopada 2026 przez ponad 2 godziny operatorzy nie widzieli mapy z pozycją dzwoniących.",
+   "data": "2026-11-29"
+  },
+  {
+   "p": "Czy elektryczny wóz gaśniczy da radę w prawdziwych akcjach?",
+   "o": "W Londynie ZEPA01 przez rok pojechał do ponad 1500 zdarzeń, w tym 141 pożarów, wyłącznie na akumulatorach. Wyzwanie to długie akcje - pracują nad doładowaniem wozu z drugiego pojazdu.",
+   "data": "2026-11-29"
+  },
   {
    "p": "Czemu balkony z drewna są groźne w domu wielorodzinnym?",
    "o": "Ogień z jednego balkonu przechodzi po konstrukcji na sąsiednie lokale i pod dach. W Hofkirchen (Austria) w ten sposób stanęło 29 mieszkań, ewakuowano około 60 osób.",
