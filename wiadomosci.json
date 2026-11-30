@@ -1,6 +1,129 @@
 {
- "aktualizacja": "2026-11-29",
+ "aktualizacja": "2026-11-30",
  "wydarzenia": [
+  {
+   "id": "2026-11-30-radom-hala-rolety",
+   "data": "2026-11-29",
+   "kraj": "Polska",
+   "etykieta": "MEDIA",
+   "naglowek": "RADOM - HALA Z MATERIAŁAMI DO ROLET",
+   "tytul": "Radom: 26 zastępów w szczycie, dach hali zapadł się do środka",
+   "zajawka": "Pożar hali magazynowej z materiałami do produkcji rolet i żaluzji. Gdy dojechały pierwsze zastępy, ogień obejmował już konstrukcję dachu.",
+   "tresc": [
+    "Zgłoszenie wpłynęło do radomskiej straży po północy z soboty na niedzielę (28/29 listopada 2026). W hali składowano materiały do produkcji rolet i żaluzji. Według relacji Remiza.pl ogień był już mocno rozwinięty, gdy dojechały pierwsze jednostki, a konstrukcja dachu, uszkodzona wysoką temperaturą, zapadła się do wnętrza budynku.",
+    "W szczytowym momencie pracowało 26 zastępów PSP i OSP. Rzecznik KM PSP w Radomiu mówił o długiej akcji polegającej na sukcesywnym opanowywaniu ognia i dogaszaniu pogorzeliska. Na miejsce skierowano też grupę ratownictwa chemicznego z Warszawy, która monitorowała jakość powietrza. Przyczyny i wysokość strat są ustalane."
+   ],
+   "wniosek": "Zawalony dach i rozwinięty pożar od pierwszej minuty to akcja w trybie obronnym - skupiamy się na ochronie sąsiednich obiektów i dogaszaniu, nie na wchodzeniu do środka.",
+   "praktyka": "Inspektorze: przy magazynach pytaj o ilość i rodzaj składowanych materiałów (tworzywa, tkaniny) oraz o to, jak długo konstrukcja dachu wytrzyma pożar. Strażaku: przy hali z rozwiniętym pożarem dachu zaplanuj strefę zawalenia i monitoring dymu.",
+   "tematy": [
+    "magazyn",
+    "zawalenie dachu",
+    "dym"
+   ],
+   "powiazane": [
+    "Obciążenie ogniowe",
+    "Klasy odporności pożarowej",
+    "ZL i kategorie"
+   ],
+   "zrodla": [
+    [
+     "Remiza.pl",
+     "https://remiza.pl/duzy-pozar-hali-magazynowej-w-radomiu-w-akcji-blisko-30-zastepow/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-11-30-namur-ratusz",
+   "data": "2026-11-29",
+   "kraj": "Belgia",
+   "etykieta": "MEDIA",
+   "naglowek": "NAMUR - POŻAR RATUSZA W REMONCIE",
+   "tytul": "Namur: ratusz w remoncie spłonął, belka spadła strażakowi na kark",
+   "zajawka": "Pożar ratusza w belgijskim Namur zniszczył dwa z trzech skrzydeł. Strażak z poważnym urazem szyi, ale jego stan opisano jako uspokajający.",
+   "tresc": [
+    "Strażacy ze strefy NAGE dostali zgłoszenie około 23:55 (noc z soboty na niedzielę, 28/29 listopada 2026). Gdy dojechali, ogień był już mocno rozwinięty w skrzydle frontowym. Użyto ok. 60 strażaków i ok. 20 pojazdów, w tym sprzętu z drabinami, z sąsiednich stref.",
+    "Podczas akcji metalowa belka spadła strażakowi na kark. Dowódca strefy opisał złamania lub mikropęknięcia kręgów szyjnych i uraz pleców, a najnowsze informacje nazwał uspokajającymi. Dwa z trzech skrzydeł zostały całkowicie zniszczone, ocalała najstarsza część. Miejsce powstania pożaru trudno ustalić, bo ogień był już rozwinięty. Śledztwo nie wyklucza związku z trwającym od 2024 roku remontem termomodernizacyjnym - nie ma jednak wniosków."
+   ],
+   "wniosek": "Obiekty w remoncie palą się inaczej: rusztowania, otwarte przestrzenie i zdemontowane zabezpieczenia ułatwiają rozwój pożaru, a elementy konstrukcji spadają bez ostrzeżenia.",
+   "praktyka": "Inspektorze: na czas prac budowlanych w obiekcie użyteczności publicznej sprawdź, czy działa dozór, czy są prace gorące z zezwoleniem i czy SSP nie wyłączono na czas remontu. Strażaku: podczas akcji w obiekcie zabytkowym pamiętaj o spadających elementach stropów i dachu.",
+   "tematy": [
+    "remont",
+    "zabytek",
+    "uraz strażaka"
+   ],
+   "powiazane": [
+    "Prace niebezpieczne",
+    "Czujki i SSP",
+    "Przyczyny pożarów"
+   ],
+   "zrodla": [
+    [
+     "Firefighter Close Calls",
+     "https://www.firefighterclosecalls.com/firefighter-seriously-injured-at-town-hall-fire-brussels-belgium/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-11-30-lawrence-szpital-noworodki",
+   "data": "2026-11-28",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "LAWRENCE (MASSACHUSETTS) - SZPITAL",
+   "tytul": "Dym na oddziale położniczym: ewakuacja 15 matek i 15 niemowląt",
+   "zajawka": "Pożar w pokoju na drugim piętrze szpitala w Lawrence. Wyprowadzono 30 osób, wśród nich pięcioro noworodków z oddziału neonatologii. Nikt nie został ranny.",
+   "tresc": [
+    "W sobotę 28 listopada 2026 około 11:53 straż w Lawrence dostała zgłoszenie o silnym zadymieniu w budynku Russell w szpitalu Lawrence General Hospital. Zadziałał też alarm pożarowy szpitala. Na miejscu strażacy znaleźli zadymiony pokój na drugim piętrze i przy pomocy kamery termowizyjnej odnaleźli źródło pożaru.",
+    "Ze względu na jego położenie ewakuowano 15 matek i 15 niemowląt, w tym pięcioro z oddziału noworodkowego. Ewakuację prowadzili pracownicy szpitala wspólnie ze strażakami. Pożar ugaszono z pomocą jednostek z trzech sąsiednich miejscowości. Według szefa straży nikt nie odniósł obrażeń, a część budynku pozostanie wyłączona co najmniej 24 godziny na czyszczenie po zadymieniu."
+   ],
+   "wniosek": "W szpitalu nie ewakuuje się wszystkich naraz - ewakuacja pacjentów niesamodzielnych to zadanie personelu wraz ze strażą i trzeba to wcześniej przećwiczyć.",
+   "praktyka": "Inspektorze: sprawdź, czy instrukcja bezpieczeństwa pożarowego szpitala opisuje ewakuację noworodków i pacjentów leżących oraz czy personel ćwiczył to z jednostką PSP. Dym rozchodzi się szybciej niż ogień, więc liczy się wczesne wykrycie i podział na strefy.",
+   "tematy": [
+    "szpital",
+    "ewakuacja",
+    "noworodki"
+   ],
+   "powiazane": [
+    "Ewakuacja",
+    "Czujki i SSP",
+    "Strefy pożarowe"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (za masslive.com)",
+     "https://www.fireengineering.com/firefighting/30-infants-and-mothers-evacuated-after-fire-at-ma-hospital/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-11-30-forney-ratunek-przez-okno",
+   "data": "2026-11-28",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "FORNEY (TEKSAS) - RATUNEK Z ŁAZIENKI",
+   "tytul": "Wyciągnęli mieszkańca przez okno łazienki, strażak stracił przytomność po akcji",
+   "zajawka": "Dom w ogniu, lokator zamknięty w łazience. Ratownicy wyprowadzili go przez okno, a jeden ze strażaków po ewakuacji ofiary zasłabł i trafił do szpitala.",
+   "tresc": [
+    "W sobotę 28 listopada 2026 około 14:01 straż w Forney (Teksas) dojechała do parterowego domu, który był w gęstym dymie i ogniu. Po informacji, że w środku jest mieszkaniec, rozpoczęto poszukiwanie i gaszenie jednocześnie.",
+    "Ratownicy znaleźli mężczyznę zamkniętego w łazience i wyciągnęli go przez okno. Dostał natychmiastową pomoc i trafił do szpitala. Jeden ze strażaków uczestniczących w ratunku stracił przytomność krótko po akcji i został przewieziony śmigłowcem do szpitala. Według straży został już wypisany i odpoczywa w domu. Przyczynę pożaru bada Fire Marshal's Office."
+   ],
+   "wniosek": "Po wyczerpującej akcji ratunkowej strażak też jest poszkodowanym - przegrzanie, dym i wysiłek mogą dać skutek po kilku minutach.",
+   "praktyka": "Po akcji w ogniu zadbaj o szybką rotację, odpoczynek i obserwację zespołu. Zalecenie ogólne - przy objawach zasłabnięcia, zawrotów głowy czy bólu głowy traktuj to jak podejrzenie zatrucia dymem i wezwij ZRM.",
+   "tematy": [
+    "ratowanie",
+    "strażak poszkodowany",
+    "dym"
+   ],
+   "powiazane": [
+    "Spalanie i pożar",
+    "Tlenek węgla (czad)"
+   ],
+   "zrodla": [
+    [
+     "Firefighter Close Calls",
+     "https://www.firefighterclosecalls.com/firefighter-goes-unconscious-after-making-rescue-texas/"
+    ]
+   ]
+  },
   {
    "id": "2026-11-29-london-zepa01-elektryczny-woz",
    "data": "2026-11-28",
@@ -1432,6 +1555,10 @@
  ],
  "czywiesz": [
   {
+   "tekst": "W Namur (Belgia) strażakowi na kark spadła metalowa belka - pożar ratusza w remoncie, noc z 28 na 29 listopada 2026. Hełm nie chroni przed wszystkim: przy akcjach w obiektach w remoncie i konstrukcjach częściowo zdemontowanych liczy się też ocena stropów i dachu przed wejściem.",
+   "zrodlo": "https://www.firefighterclosecalls.com/firefighter-seriously-injured-at-town-hall-fire-brussels-belgium/"
+  },
+  {
    "tekst": "Osobisty detektor CO strażaka potrafi zadziałać już przy otwarciu drzwi. W listopadzie 2026 w Kehl (Niemcy) alarmy zawyły od razu po otwarciu mieszkania, w którym zginęło pięć osób. Nosimy je także na „drobnych” zgłoszeniach.",
    "zrodlo": "https://www.feuerwehrmagazin.de/nachrichten/fuenf-tote-in-wohnung-co-warnmelder-loesen-bereits-bei-tueroeffnung-aus-146034"
   },
@@ -1617,6 +1744,16 @@
   }
  ],
  "pytania": [
+  {
+   "p": "Dlaczego w szpitalu ewakuacja noworodków wymaga osobnego planu?",
+   "o": "Noworodki nie wyjdą same i nie można ich ewakuować jak dorosłych. W Lawrence (USA) 28 listopada 2026 wyprowadzono 15 matek i 15 niemowląt, także z oddziału neonatologii - w instrukcji bezpieczeństwa pożarowego warto opisać, kto, którędy i czym.",
+   "data": "2026-11-30"
+  },
+  {
+   "p": "Co zwykle oznacza zapadnięcie się dachu hali w pożarze?",
+   "o": "Że w środku nie ma już bezpiecznego miejsca dla ratowników. Przy rozwiniętym pożarze, jak w Radomiu 29 listopada 2026, akcja przechodzi w tryb obronny: chronimy sąsiednie obiekty i dogaszamy z zewnątrz.",
+   "data": "2026-11-30"
+  },
   {
    "p": "Co zrobić, gdy dzwonisz na 112, a nie wiesz dokładnie, gdzie jesteś?",
    "o": "Podaj adres lub punkt orientacyjny (skrzyżowanie, nazwa obiektu, numer słupa). Nie polegaj wyłącznie na lokalizacji telefonu - 27 listopada 2026 przez ponad 2 godziny operatorzy nie widzieli mapy z pozycją dzwoniących.",
