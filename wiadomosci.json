@@ -1,6 +1,132 @@
 {
- "aktualizacja": "2026-11-30",
+ "aktualizacja": "2026-12-01",
  "wydarzenia": [
+  {
+   "id": "2026-12-01-pl-auta-elektryczne-statystyka",
+   "data": "2026-11-30",
+   "kraj": "Polska",
+   "etykieta": "RAPORT",
+   "naglowek": "POŻARY AUT ELEKTRYCZNYCH - DANE PSP",
+   "tytul": "44 pożary aut elektrycznych w 9 miesięcy. Flota urosła o 47 proc., a wskaźnik pożarów spadł",
+   "zajawka": "Strażacy gasili w tym czasie ponad 7400 pożarów aut spalinowych. Elektryki palą się rzadziej w przeliczeniu na liczbę aut, ale takie akcje trwają dłużej.",
+   "tresc": [
+    "W pierwszych dziewięciu miesiącach 2026 roku straż pożarna odnotowała 44 pożary samochodów całkowicie elektrycznych (BEV). Rok wcześniej w tym samym okresie było ich 40. Liczba aut objętych pożarem wzrosła więc o 10 proc., a flota osobowych i dostawczych BEV - o 47 proc. Wskaźnik spadł z 0,356 do 0,264 pożaru na tysiąc zarejestrowanych aut (-25,8 proc.). Do tego 93 pożary hybryd i dwa pożary pojazdów wodorowych. Aut spalinowych paliło się ponad 7400.",
+    "Według st. bryg. Tomasza Jonio z KG PSP średni czas działań przy pożarze BEV to 3 godziny 5 minut. Najkrótsze interwencje (14 i 30 minut) dotyczyły awarii układu hamulcowego, najdłuższa - przy elektrycznym pickupie - trwała 15 godzin 34 minuty. Wstępne przyczyny: awarie lub usterki 40,9 proc., przyczyny nieznane lub inne 36,4 proc., podpalenia i przeniesienie ognia 18,2 proc., wypadki drogowe 4,5 proc. W większości przypadków akumulator nie zajął się ogniem. Dane pochodzą z „Raportu Bezpieczeństwa Pożarowego EV” firmy F5A (współpraca z PSP i PSNM), publikowanego co kwartał."
+   ],
+   "wniosek": "Elektryki nie palą się częściej niż spalinówki, ale gdy już płonie bateria, akcja jest długa i angażuje zastępy na wiele godzin.",
+   "praktyka": "Na szkoleniu: używaj liczb zamiast strachu - 44 pożary BEV wobec ponad 7400 spalinowych. Inspektorze: przy garażach i parkingach z ładowarkami pytaj o plan działania dla długiej akcji i o miejsce na odstawienie auta po gaszeniu. Strażaku: planuj zmiany załóg i zaopatrzenie w wodę na wielogodzinną akcję.",
+   "tematy": [
+    "auta elektryczne",
+    "baterie",
+    "statystyki"
+   ],
+   "powiazane": [
+    "Akumulatory i baterie",
+    "Garaże",
+    "Przyczyny pożarów"
+   ],
+   "zrodla": [
+    [
+     "Remiza.pl",
+     "https://remiza.pl/pozary-aut-elektrycznych-w-polsce-wskaznik-spadl-o-blisko-26-procent/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-01-staten-island-schody",
+   "data": "2026-11-29",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "STATEN ISLAND - ZAWALENIE SCHODÓW",
+   "tytul": "Staten Island: w płonącym domu zawaliła się klatka schodowa, siedmiu strażaków rannych",
+   "zajawka": "Pożar domu drewnianego rozwijał się w ścianach i pustkach. Przy gaszeniu zawaliły się schody - sześć lekkich urazów i jeden średni.",
+   "tresc": [
+    "W niedzielę 29 listopada 2026 ok. 15:15 FDNY został wezwany do pożaru dwupiętrowego domu w konstrukcji drewnianej przy Post Ave. na Staten Island. Ogień zajął pierwszą kondygnację, drugą i poddasze. Trzeci alarm ogłoszono o 15:40 z powodu dużego obciążenia ogniowego - według dowódcy pożar był uparty i rozchodził się w ścianach i pustkach.",
+    "W akcji uczestniczyło co najmniej 63 jednostek i 192 osoby z FDNY. Podczas gaszenia zawaliła się klatka schodowa, ranni zostali siedmiu strażaków: sześciu lekko, jeden umiarkowanie. Wszyscy trafili do szpitali. Nikt z cywilów nie ucierpiał. Ogień opanowano ok. 17:09. Przyczyna jest badana - wstępnie pożar mógł zacząć się na zewnątrz budynku."
+   ],
+   "wniosek": "Pożar w ścianach i pustkach drewnianego domu osłabia konstrukcję tam, gdzie jej nie widać - także schody, którymi się wchodzi i wychodzi.",
+   "praktyka": "Strażaku: przy pożarach w pustkach i ścianach sprawdzaj stan schodów, zanim obciążysz je całym zespołem, i miej drugą drogę odwrotu. Inspektorze: pustki i przestrzenie ukryte w budynkach drewnianych to miejsce, gdzie pożar rozwija się niezauważony - pytaj o przegrody w pustkach.",
+   "tematy": [
+    "zawalenie",
+    "schody",
+    "konstrukcja drewniana",
+    "ranni strażacy"
+   ],
+   "powiazane": [
+    "Strefy pożarowe",
+    "Materiały budowlane",
+    "Klasy odporności pożarowej"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (Staten Island Advance)",
+     "https://www.fireengineering.com/firefighting/fdny-seven-firefighters-injured-in-three-alarm-house-fire/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-01-dortmund-flexifoam",
+   "data": "2026-11-27",
+   "kraj": "Niemcy",
+   "etykieta": "MEDIA",
+   "naglowek": "DORTMUND - PIANA ZAMIAST WEJŚCIA DO ŚRODKA",
+   "tytul": "Dortmund: dom szkieletowy zalany pianą z podnośnika, bez wchodzenia do budynku",
+   "zajawka": "Po zawaleniu dachu strażacy użyli systemu Flexifoam z drabiny mechanicznej, żeby dogasić ukryte gniazda żaru.",
+   "tresc": [
+    "27 listopada 2026 o 13:05 straż w Dortmundzie pojechała do pożaru przy Asselner Hellweg. Ogień objął więźbę dachową i kondygnację poniżej, więc od razu dosłano siły. Budynek przeszukano - nikogo w środku nie było. Gaszono prądami z ręki i z dwóch drabin mechanicznych; w trakcie akcji dach się zawalił. Do dwóch sąsiednich domów zbudowano linię obrony przed przeniesieniem ognia.",
+    "Później dojechała specjalna jednostka Sonderlöschtechnik z systemem Flexifoam: pianę podano do wnętrza przez wąż poprowadzony po drabinie mechanicznej, by dobić gniazda żaru i zapobiec ponownemu rozgorzeniu - bez wchodzenia do budynku. Silnie osłabione kominy trzeba było częściowo rozebrać, a stan konstrukcji oceniali doradcy budowlani z THW i straży. Akcja mocno obciążyła ochotników, bo część stałych posterunków zabezpieczali strażacy ochotnicy. Przyczynę bada policja kryminalna."
+   ],
+   "wniosek": "Gdy konstrukcja jest osłabiona, a pod stropem tlą się gniazda żaru, lepiej zalać ją pianą z zewnątrz, niż wysyłać ludzi do środka.",
+   "praktyka": "Strażaku: przy starych budynkach szkieletowych i poddaszach planuj gaszenie z drabiny mechanicznej i wczesną ocenę konstrukcji. Pytaj, kto w regionie ma piankę o dużej ekspansji lub podobny system. Inspektorze: przy zabytkowych, drewnianych budynkach pamiętaj o ukrytych pustkach w stropach i dachu.",
+   "tematy": [
+    "piana",
+    "dach",
+    "zawalenie",
+    "drabina mechaniczna"
+   ],
+   "powiazane": [
+    "Materiały budowlane",
+    "Obciążenie ogniowe",
+    "Strefy pożarowe"
+   ],
+   "zrodla": [
+    [
+     "Feuerwehr-Magazin",
+     "https://www.feuerwehrmagazin.de/nachrichten/feuerwehr-flutet-fachwerkhaus-ueber-drehleiter-mit-schaum-146119"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-01-coventry-propan-rv",
+   "data": "2026-11-28",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "COVENTRY - PROPAN W POŻARZE KAMPERA",
+   "tytul": "Pożar kampera: dwie butle z propanem odpuszczały przez zawory, strażacy chłodzili z dystansu",
+   "zajawka": "Dojazd, chłodzenie wodą z bezpiecznej odległości i dopiero potem gaszenie - akcja zakończona w ok. 20 minut.",
+   "tresc": [
+    "W sobotę 28 listopada 2026 ok. 18:30 straż w Coventry (Connecticut) została wezwana do pożaru kampera. Po przyjeździe dwie butle z propanem odpuszczały gaz przez zawory bezpieczeństwa. Dowódca opisał, że strażacy zastosowali podejście powolne i metodyczne: najpierw chłodzili kampera wodą z bezpiecznej odległości, żeby zmniejszyć zagrożenie, a dopiero potem przystąpili do gaszenia.",
+    "Pożar ugaszono ok. 20 minut po przybyciu pierwszego zastępu, dogaszanie skończono ok. 19:40. W środku nikogo nie znaleziono, kamper uznano za całkowicie zniszczony. Według oficjalnych informacji pożar wygląda na przypadkowy, ale miejsce jego powstania nadal badano."
+   ],
+   "wniosek": "Butla z propanem w ogniu to zagrożenie, które daje się opanować spokojnym chłodzeniem z dystansu - bez pośpiechu.",
+   "praktyka": "Strażaku: przy pożarze z butlami LPG najpierw ustal, ile ich jest i czy zawory odpuszczają, chłodź wodą z osłony i trzymaj ludzi poza osią zaworu. Inspektorze: przy kamperach, przyczepach i wiatach z butlami pytaj o miejsce ich składowania i odległość od źródeł ognia.",
+   "tematy": [
+    "propan",
+    "butle LPG",
+    "kamper"
+   ],
+   "powiazane": [
+    "Butle LPG",
+    "Propan-butan",
+    "Spalanie i pożar"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (CT Insider)",
+     "https://www.fireengineering.com/firefighting/rv-destroyed-in-ct-fire-after-propane-tanks-begin-venting/"
+    ]
+   ]
+  },
   {
    "id": "2026-11-30-radom-hala-rolety",
    "data": "2026-11-29",
@@ -1555,6 +1681,10 @@
  ],
  "czywiesz": [
   {
+   "tekst": "Elektryki palą się w Polsce rzadziej, niż się wydaje: w 9 miesięcy 2026 r. było 44 pożary aut elektrycznych przy ponad 7400 pożarów spalinowych. W większości przypadków nie paliła się nawet bateria.",
+   "zrodlo": "https://remiza.pl/pozary-aut-elektrycznych-w-polsce-wskaznik-spadl-o-blisko-26-procent/"
+  },
+  {
    "tekst": "W Namur (Belgia) strażakowi na kark spadła metalowa belka - pożar ratusza w remoncie, noc z 28 na 29 listopada 2026. Hełm nie chroni przed wszystkim: przy akcjach w obiektach w remoncie i konstrukcjach częściowo zdemontowanych liczy się też ocena stropów i dachu przed wejściem.",
    "zrodlo": "https://www.firefighterclosecalls.com/firefighter-seriously-injured-at-town-hall-fire-brussels-belgium/"
   },
@@ -1655,6 +1785,17 @@
  ],
  "obserwuje": [
   {
+   "tytul": "Staten Island (FDNY) - zawalenie schodów",
+   "stan": "Siedmiu strażaków rannych (6 lekko, 1 umiarkowanie). Przyczyna pożaru w trakcie badania.",
+   "ostatnio": "2026-12-01",
+   "zrodla": [
+    [
+     "Fire Engineering",
+     "https://www.fireengineering.com/firefighting/fdny-seven-firefighters-injured-in-three-alarm-house-fire/"
+    ]
+   ]
+  },
+  {
    "tytul": "Kehl - pięć ofiar w mieszkaniu (CO)",
    "stan": "Pięć osób nie żyje, dwoje dzieci w stanie krytycznym. Źródło czadu nieustalone - badają policja, LKA i biegły.",
    "ostatnio": "2026-11-26",
@@ -1730,20 +1871,19 @@
      "https://thaipbsworld.com/around-thailand/572806"
     ]
    ]
-  },
-  {
-   "tytul": "Zawalenie budynku w Brooklynie (Flatbush Ave.)",
-   "stan": "Zginęło osiem osób, 17 rannych. Przyczyna zawalenia w trakcie badania, wytoczono pozwy, miasto rozbiera sąsiedni budynek.",
-   "ostatnio": "2026-11-23",
-   "zrodla": [
-    [
-     "Firefighter Nation (NY Daily News)",
-     "https://www.firefighternation.com/fire-leadership/fdny-brothers-who-led-rescue-at-brooklyn-ny-building-collapse-used-their-fathers-playbook/"
-    ]
-   ]
   }
  ],
  "pytania": [
+  {
+   "p": "Czy auta elektryczne palą się częściej niż spalinowe?",
+   "o": "Wg danych straży za 9 miesięcy 2026: 44 pożary BEV (0,264 na tys. aut, -25,8 proc. r/r) wobec ponad 7400 pożarów aut spalinowych. Ale pożar BEV trwa średnio 3 h 5 min.",
+   "data": "2026-12-01"
+  },
+  {
+   "p": "Co robić, gdy w pożarze butle z propanem odpuszczają przez zawory?",
+   "o": "Chłodzić wodą z bezpiecznej odległości i trzymać ludzi poza osią zaworów. Dopiero potem gasić - jak w Coventry (CT).",
+   "data": "2026-12-01"
+  },
   {
    "p": "Dlaczego w szpitalu ewakuacja noworodków wymaga osobnego planu?",
    "o": "Noworodki nie wyjdą same i nie można ich ewakuować jak dorosłych. W Lawrence (USA) 28 listopada 2026 wyprowadzono 15 matek i 15 niemowląt, także z oddziału neonatologii - w instrukcji bezpieczeństwa pożarowego warto opisać, kto, którędy i czym.",
@@ -2317,6 +2457,18 @@
  ],
  "baterie": [
   {
+   "tytul": "Pożary BEV w Polsce: 44 w 9 miesięcy, akcje do 15 godzin",
+   "tresc": "Średnio 3 h 5 min na pożar BEV, najdłuższa akcja (elektryczny pickup) trwała 15 h 34 min. Wstępne przyczyny: usterki 40,9 proc.",
+   "etykieta": "RAPORT",
+   "link": "#/wiadomosci/w/2026-12-01-pl-auta-elektryczne-statystyka",
+   "zrodla": [
+    [
+     "Remiza.pl",
+     "https://remiza.pl/pozary-aut-elektrycznych-w-polsce-wskaznik-spadl-o-blisko-26-procent/"
+    ]
+   ]
+  },
+  {
    "tytul": "Gaszenie baterii ciężarówki „od środka” (Holandia)",
    "tresc": "System UHD przecina obudowę i gasi samą baterię - pierwsze takie badanie na świecie według autorów. Działa słabiej, gdy bateria jest pod kabiną.",
    "etykieta": "BADANIE",
@@ -2386,6 +2538,39 @@
   }
  ],
  "liczby": [
+  {
+   "tytul": "Pożary aut elektrycznych w Polsce, I-IX 2026",
+   "okres": "styczeń-wrzesień 2026",
+   "liczby": [
+    [
+     "44",
+     "pożary aut elektrycznych (BEV)"
+    ],
+    [
+     "0,264",
+     "pożaru na 1000 zarejestrowanych BEV (rok wcześniej 0,356)"
+    ],
+    [
+     "93",
+     "pożary hybryd"
+    ],
+    [
+     "ponad 7400",
+     "pożarów aut spalinowych"
+    ],
+    [
+     "3 h 5 min",
+     "średni czas działań przy pożarze BEV"
+    ]
+   ],
+   "komentarz": "Wskaźnik pożarów BEV spadł o 25,8 proc., choć flota urosła o 47 proc. Dane z raportu F5A we współpracy z PSP.",
+   "zrodla": [
+    [
+     "Remiza.pl",
+     "https://remiza.pl/pozary-aut-elektrycznych-w-polsce-wskaznik-spadl-o-blisko-26-procent/"
+    ]
+   ]
+  },
   {
    "tytul": "Pierwsze 7 tygodni sezonu grzewczego 2025/2026",
    "okres": "1.10-21.11.2025",
@@ -2500,26 +2685,22 @@
   }
  ],
  "akcja_miesiaca": {
-  "id": "2026-11-18-bielsko-czad",
-  "miesiac": "Listopad 2026",
+  "id": "2026-11-22-trzcianka-pozar-domu",
+  "miesiac": "Grudzień 2026",
   "analiza": [
-   "To zdarzenie dobrze pokazuje mechanizm, który powtarza się co sezon. Wieczorem lub w nocy ktoś korzysta z łazienki ogrzewanej piecykiem, pomieszczenie jest małe, a powietrza dopływa za mało. Tlenek węgla nie ma zapachu, a pierwsze objawy - ból i zawroty głowy, senność, osłabienie - łatwo pomylić ze zmęczeniem.",
-   "Ważny szczegół z komunikatu: 100 ppm zmierzono już po przewietrzeniu. To znaczy, że przed wietrzeniem stężenie było wyższe, a samo otwarcie okien nie rozwiązuje problemu, jeśli urządzenie dalej działa źle.",
-   "Skala w kraju: według KG PSP w pierwszych 7 tygodniach poprzedniego sezonu grzewczego było 546 interwencji z czadem, 201 osób podtrutych i 13 ofiar śmiertelnych."
+   "Najcięższa polska akcja listopada pod względem ofiar: w nocy z 21 na 22 listopada 2026 w Trzciance ogień objął dom w zabudowie szeregowej. Zgłoszenie wpłynęło po godzinie 1. Zagrożone były sąsiednie domy, a w kulminacji gasiło 13 zastępów.",
+   "Strażacy mieli informację, że w środku mogą być trzy osoby, ale intensywność pożaru nie pozwoliła dotrzeć do wnętrza. Po opanowaniu ognia znaleziono ciała trzech osób - 59-letniej kobiety, 63-letniego mężczyzny i 12-letniego chłopca. Według mediów to dziadkowie i wnuk.",
+   "Przyczyna nie została podana w źródle - to informacja prasowa, nie ustalenia śledztwa, więc nie wyciągamy wniosków o przyczynie. Wnioski dotyczą tego, co się powtarza w takich zdarzeniach: nocny pożar, rozwinięty ogień i bardzo mało czasu na reakcję."
   ],
   "wnioski": [
-   "Czujka czadu: 1-3 m od źródła spalania, na wysokości wzroku, test co miesiąc (zalecenie KG PSP).",
-   "Przy wezwaniu do osoby nieprzytomnej w łazience - pomiar od progu, zanim zespół zdejmie ochronę dróg oddechowych.",
-   "Na szkoleniu i u klienta: kratka wentylacyjna nigdy zaklejona, przegląd pieca i komina co roku."
+   "Czujki dymu na każdej kondygnacji i w drodze ewakuacji dają czas, którego w nocy nie ma.",
+   "Każdy domownik, także dziecko, powinien znać plan wyjścia i wiedzieć, że drzwi zamknięte do pokoju z pożarem spowalniają ogień i dym.",
+   "W zabudowie szeregowej pożar szybko zagraża sąsiadom - przy ocenie ryzyka liczy się przenoszenie ognia przez dach i ściany działowe."
   ],
   "zrodla": [
    [
     "Strazacki.pl",
-    "https://strazacki.pl/akcje/martwa-kobieta-w-lazience-strazacy-apeluja/"
-   ],
-   [
-    "KG PSP - sezon grzewczy 2025/2026",
-    "https://www.gov.pl/web/kgpsp/sezon-grzewczy-20252026-sprawdz-jak-chronic-siebie-i-swoich-bliskich"
+    "https://strazacki.pl/akcje/tragiczny-pozar-w-trzciance-zginely-trzy-osoby/"
    ]
   ]
  },
