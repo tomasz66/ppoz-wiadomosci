@@ -1,6 +1,129 @@
 {
- "aktualizacja": "2026-12-01",
+ "aktualizacja": "2026-12-02",
  "wydarzenia": [
+  {
+   "id": "2026-12-02-folsom-ebike-garaz",
+   "data": "2026-11-30",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "FOLSOM - E-ROWER W GARAŻU",
+   "tytul": "Akumulator e-roweru ładował się całą noc. Garaż spłonął, dom uratowały tryskacze",
+   "zajawka": "Pożar garażu w Kalifornii wywołał akumulator litowo-jonowy ładowany bez nadzoru. Dom ocalał dzięki tryskaczom, nikt nie ucierpiał.",
+   "tresc": [
+    "W poniedziałek 30 listopada 2026 o 4:58 straż w Folsom (Kalifornia) dostała zgłoszenie o pożarze domu. Zastępy dotarły w niecałe pięć minut i szybko ugasiły ogień, który ograniczył się do garażu. Śledczy ustalili, że przyczyną był akumulator litowo-jonowy e-roweru, zostawiony na noc na ładowaniu bez nadzoru.",
+    "Dowódca zmiany powiedział, że dom mógłby spłonąć, gdyby nie automatyczne tryskacze. Nikt nie został ranny - strażacy zawdzięczają to szybkiemu dojazdowi, sprawnym czujkom dymu i tryskaczom. Dodał, że większość domów w Folsom tryskaczy nie ma, a w regionie rośnie liczba pożarów akumulatorów litowo-jonowych. Latem strażak z Folsom doznał zatrucia dymem przy takim pożarze."
+   ],
+   "wniosek": "Ładowanie akumulatora bez nadzoru, w garażu, na noc - to klasyczny przepis na pożar. Czujka i tryskacz decydują, czy skończy się na garażu, czy na całym domu.",
+   "praktyka": "Inspektorze i strażaku: w rozmowach z mieszkańcami powtarzaj trzy zasady ze straży z Folsom - sprzęt z certyfikatem (UL), oryginalna ładowarka, odłączenie po naładowaniu i żadnego ładowania bez nadzoru, zwłaszcza w nocy.",
+   "tematy": [
+    "akumulatory",
+    "e-rower",
+    "garaż"
+   ],
+   "powiazane": [
+    "Akumulatory i baterie",
+    "Garaże",
+    "Czujki i SSP",
+    "Tryskacze"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (Sacramento Bee)",
+     "https://www.fireengineering.com/firefighting/e-bike-charging-overnight-sparks-ca-garage-fire/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-02-bad-salzuflen-kosciol",
+   "data": "2026-11-29",
+   "kraj": "Niemcy",
+   "etykieta": "MEDIA",
+   "naglowek": "BAD SALZUFLEN - POŻAR KOŚCIOŁA",
+   "tytul": "Kościół w pełnym pożarze: dach runął, strażacy wycofali się z wnętrza i gasili z drabin",
+   "zajawka": "W Bad Salzuflen paliła się nawa kościoła. Po zawaleniu dachu atak z wnętrza przerwano, a wodę doprowadzano z dużej odległości.",
+   "tresc": [
+    "W niedzielę 29 listopada 2026 ok. 18:00 w ewangelickim kościele w dzielnicy Wüsten stała w ogniu nawa. Straż podniosła stopień alarmu z „Feuer 3” do „Feuer 4” i zebrała ok. 160 osób. Rannych nie było. Pierwszy atak prowadził zespół w aparatach powietrznych, ale dach nawy się zawalił i strażacy musieli się wycofać - wewnątrz, zwłaszcza z tyłu kościoła, panowały ekstremalne temperatury.",
+    "Dalej gaszono z zewnątrz, z dwóch drabin. Zajął się też dzwonnik, aż po szczyt. Wodę podano po długiej linii, by nie obciążać lokalnej sieci. Po 22:00 dołączył podnośnik teleskopowy z Herford, a do oceny stanu konstrukcji wezwano doradców z THW. W poniedziałek rano pożar był opanowany, a dogaszanie trwało. Przyczyna i wysokość strat nie są znane."
+   ],
+   "wniosek": "Duże, otwarte przestrzenie pod wysokim dachem są bardzo niebezpieczne dla wchodzących. Dach może runąć bez ostrzeżenia, więc plan B (gaszenie z zewnątrz) musi być gotowy od początku.",
+   "praktyka": "Strażaku: przy kościołach i halach o dużej kubaturze oceniaj stan konstrukcji dachu przed wejściem i wyznacz strefę zawalenia. Inspektorze: przy obiektach zabytkowych sprawdź dojazdy i źródła wody - tu trzeba było ciągnąć wodę z daleka.",
+   "tematy": [
+    "konstrukcja",
+    "zawalenie",
+    "obiekt sakralny"
+   ],
+   "powiazane": [
+    "Woda do gaszenia",
+    "Drogi pożarowe",
+    "Spalanie i pożar"
+   ],
+   "zrodla": [
+    [
+     "Feuerwehr-Magazin",
+     "https://www.feuerwehrmagazin.de/nachrichten/kirchenschiff-brennt-vollstaendig-aus-146126"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-02-detroit-wybuch-gazu",
+   "data": "2026-11-30",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "DETROIT - WYBUCH W PUSTOSTANIE",
+   "tytul": "Detroit: wybuch i pożar w pustym bliźniaku. Wyrwało tylną część budynku",
+   "zajawka": "Wybuch wyrwał tylny lokal dwulokalowego budynku. Straż bada możliwy wybuch gazu ziemnego, nikogo w środku nie było.",
+   "tresc": [
+    "W poniedziałek 30 listopada 2026 ok. 8:49 straż w Detroit dostała zgłoszenie o pożarze przy Maiden Street. Zastępy były na miejscu po 5 min 41 s. Potwierdzono, że w budynku doszło do wybuchu - tylny lokal dwulokalowego domu został wyrwany. Strażacy ugasili ogień i przeszukali budynek, nikogo nie znaleźli. Sąsiedzi mówili, że budynek był pusty.",
+    "Straż bada zdarzenie jako możliwy wybuch gazu ziemnego, ale przyczyna nie jest ustalona. Na miejscu pracowali także przedstawiciele dostawcy gazu i prądu. Straż przypomina, by przy zapachu gazu od razu dzwonić pod numer alarmowy."
+   ],
+   "wniosek": "Pustostan z podłączonym gazem to ukryte zagrożenie wybuchem. Gaz zbiera się w zamkniętym pomieszczeniu, aż wystarczy iskra.",
+   "praktyka": "Strażaku: przy zapachu gazu nie włączaj światła ani dzwonka, mierz stężenie z progu i odcinaj dopływ. Inspektorze: przy obiektach nieużytkowanych sprawdź, czy instalacja gazowa jest odcięta.",
+   "tematy": [
+    "gaz ziemny",
+    "wybuch",
+    "pustostan"
+   ],
+   "powiazane": [
+    "Gaz ziemny (metan)",
+    "Strefy Ex i wybuch"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (Detroit News)",
+     "https://www.fireengineering.com/firefighting/officials-probe-explosion-fire-at-detroit-building/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-02-ulster-gimnazjum-bess",
+   "data": "2026-11-29",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "ULSTER (NY) - DUŻY OBIEKT, PLAN AKCJI",
+   "tytul": "Pożar w opuszczonej szkole, gdzie ma powstać magazyn energii: szybko ugaszony, ale potrzebna była pomoc sąsiadów",
+   "zajawka": "Ogień w sali gimnastycznej dawnego liceum ugaszono szybko, ale ze względu na wielkość obiektu wezwano drugi alarm i wsparcie wielu jednostek.",
+   "tresc": [
+    "W niedzielę 29 listopada 2026 o 15:58 straż z Spring Lake i Hurley została wezwana do pożaru w sali gimnastycznej dawnego liceum, zamkniętego w 2019 r. Zespół poszukiwawczy znalazł ogień na podłodze sali i szybko go ugasił. Dla wsparcia przy poszukiwaniach i wentylacji, a także dostępu na dach, ogłoszono drugi alarm i ściągnięto sprzęt specjalistyczny z sąsiednich straży. Teren opuszczono po ok. 1 godz. 52 min.",
+    "Przyczyna i skala strat nie zostały podane. Budynek ma być rozebrany pod projekt magazynu energii litowo-jonowego o mocy 250 MW, a obawa o pożary jest jednym z głównych argumentów przeciwników. Straż podkreśliła znaczenie planowania przedakcyjnego i współpracy między jednostkami przy dużych, złożonych obiektach. Pożar nie miał związku z magazynem - ten jeszcze nie powstał."
+   ],
+   "wniosek": "Nawet szybko ugaszony pożar dużego, pustego obiektu pochłania mnóstwo sił. Bez planu przedakcyjnego i pomocy sąsiadów byłby chaos.",
+   "praktyka": "Strażaku: dla dużych i opuszczonych obiektów miej plan akcji i znaj dojście na dach. Inspektorze: opuszczone budynki to ryzyko podpaleń - zabezpiecz wejścia i pilnuj dostępu.",
+   "tematy": [
+    "pustostan",
+    "plan przedakcyjny",
+    "magazyn energii"
+   ],
+   "powiazane": [
+    "Obowiązki właściciela",
+    "Akumulatory i baterie"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (Daily Freeman)",
+     "https://www.fireengineering.com/fire-safety/fire-occurs-at-vacant-ny-high-school-site-of-proposed-battery-storage-project/"
+    ]
+   ]
+  },
   {
    "id": "2026-12-01-pl-auta-elektryczne-statystyka",
    "data": "2026-11-30",
@@ -1875,6 +1998,16 @@
  ],
  "pytania": [
   {
+   "p": "Jak powinno wyglądać bezpieczne ładowanie akumulatora e-roweru?",
+   "o": "Sprzęt z certyfikatem, oryginalna ładowarka, odłączenie po naładowaniu i żadnego ładowania bez nadzoru - zwłaszcza w nocy i w garażu.",
+   "data": "2026-12-02"
+  },
+  {
+   "p": "Co zrobić po usłyszeniu zapachu gazu w budynku?",
+   "o": "Nie włączać światła ani urządzeń elektrycznych, otworzyć okna, wyjść i zadzwonić pod 112 z bezpiecznego miejsca.",
+   "data": "2026-12-02"
+  },
+  {
    "p": "Czy auta elektryczne palą się częściej niż spalinowe?",
    "o": "Wg danych straży za 9 miesięcy 2026: 44 pożary BEV (0,264 na tys. aut, -25,8 proc. r/r) wobec ponad 7400 pożarów aut spalinowych. Ale pożar BEV trwa średnio 3 h 5 min.",
    "data": "2026-12-01"
@@ -2363,12 +2496,6 @@
  },
  "tipy": [
   {
-   "tytul": "Gaśnica proszkowa - kiedy nie",
-   "tresc": "Proszek ABC nie nadaje się do płonącego tłuszczu na patelni (rozpryskuje ogień - tu klasa F lub koc gaśniczy), do metali (klasa D) ani do drogiej elektroniki (osad niszczy sprzęt - lepsza CO2). Przy urządzeniach pod napięciem sprawdź na etykiecie dopuszczalne napięcie i minimalną odległość gaszenia.",
-   "przepis": "",
-   "dla": "inspektor"
-  },
-  {
    "tytul": "Silos z pyłem - najpierw ocena ryzyka, potem woda",
    "tresc": "Pył drzewny, zbożowy czy mączny w zamkniętym zbiorniku może wybuchnąć, gdy go wzbić. Strumień wody do silosu potrafi to zrobić - tak ustaliło śledztwo federalne po wybuchu w Robbins Lumber (Maine, 2026). Przed akcją porozmawiaj z obsługą zakładu i ustal strefę bezpieczną.",
    "przepis": "",
@@ -2453,6 +2580,13 @@
    "przepis": "",
    "dla": "strażak",
    "zrodlo": "Bielsko-Biała, 18.11.2026"
+  },
+  {
+   "tytul": "Ładowarka e-roweru - tylko oryginalna i pod okiem",
+   "tresc": "Przy kontroli garażu lub pomieszczenia gospodarczego zapytaj, gdzie ładują się e-rowery i hulajnogi. Powinny być ładowane oryginalną ładowarką, przy sprawnej czujce dymu, nie w nocy i nie bez nadzoru.",
+   "przepis": "",
+   "dla": "inspektor",
+   "zrodlo": "Folsom, 30.11.2026"
   }
  ],
  "baterie": [
@@ -2747,6 +2881,41 @@
   }
  ],
  "przeglad_pigulka": [
+  {
+   "numer": "11/2026",
+   "data": "2026-12-02",
+   "link": "https://www.ppoz.pl/aktualne-wydanie",
+   "artykuly": [
+    {
+     "tytul": "Od sygnału alarmowego do świadomego działania",
+     "autor": "Marta Wawiórko",
+     "link": "https://www.ppoz.pl/aktualne-wydanie/index/Od-sygnalu-alarmowego-do-swiadomego-dzialania/idn:3488",
+     "streszczenie": "Tekst opisuje udział PSP w Akademii Ochrony Ludności i Obrony Cywilnej: pięć stref (pożar i czad, pierwsza pomoc, CBRN, plan rodzinny, plecak ewakuacyjny). Krajowy Trening Reagowania z 29-30 sierpnia 2026 r. objął ponad 112 tys. osób w blisko 1500 miejscach. Uczono rozróżniać sygnał alarmu, odwołania i syrenę OSP oraz czterech kroków: zatrzymaj się, sprawdź komunikat, wykonaj zalecenia, pomóż innym.",
+     "wniosek": "Sama syrena nie mówi, co robić - trzeba sprawdzić komunikat i warto to umieć wytłumaczyć na szkoleniach."
+    },
+    {
+     "tytul": "Odnaleźć schronienie",
+     "autor": "Marek Oficjalski",
+     "link": "https://www.ppoz.pl/czytelnia/ratownictwo-i-ochrona-ludnosci/Odnalezc-schronienie/idn:3489",
+     "streszczenie": "Autor wyjaśnia, czym są punkty schronienia wprowadzone w kwietniu 2026 r. Nie są schronami ani ukryciami, dają tylko podstawową ochronę przed zjawiskami pogodowymi i odłamkami. Identyfikuje je komendant powiatowy lub miejski PSP, a właściciel lub zarządca oznakowuje budynek. Dla punktów zidentyfikowanych przed 30 września 2026 r. oznakowanie ma być gotowe niezwłocznie, najpóźniej do 31 grudnia 2026 r.",
+     "wniosek": "Inspektor powinien wiedzieć, czy obiekt klienta jest zidentyfikowanym punktem i pilnować terminu oznakowania."
+    },
+    {
+     "tytul": "Edukacja, która ratuje",
+     "autor": "rozmowa z mł. bryg. Emilią Pałubicką-Florczak",
+     "link": "https://www.ppoz.pl/czytelnia/w-ogniu-pytan/Edukacja-ktora-ratuje/idn:3487",
+     "streszczenie": "Rozmowa o prewencji społecznej w PSP po wejściu w życie ustawy o ochronie ludności. Strażacy uczą, jak zrobić domowy plan ewakuacji, przetrwać 72 godziny bez pomocy i spakować plecak ewakuacyjny. Kadeci Szkoły Aspirantów w Poznaniu prowadzą zajęcia dla dzieci i materiały w mediach społecznościowych.",
+     "wniosek": "Dobra edukacja uczy działania w pierwszych minutach - to można wykorzystać na własnych szkoleniach."
+    },
+    {
+     "tytul": "Polski Iceman. Zimno do walki ze stresem",
+     "autor": "Marta Giziewicz",
+     "link": "https://www.ppoz.pl/aktualne-wydanie/index/Polski-Iceman-Zimno-do-walki-ze-stresem/idn:3490",
+     "streszczenie": "Strażak z JRG Lubsko tłumaczy, jak kontrolowana ekspozycja na zimno i wysiłek mogą uczyć kontroli nad ciałem i stresem. Opisuje dreszcze jako naturalny mechanizm ogrzewania. Przedłużające się drżenie z zaburzeniami ruchu, mowy lub dezorientacją to według tekstu sygnał alarmowy wymagający pomocy medycznej.",
+     "wniosek": "Zimno uczy rozpoznawać reakcje organizmu, ale zaburzenia mowy i ruchu to już sprawa dla ratowników."
+    }
+   ]
+  },
   {
    "numer": "10/2026",
    "data": "2026-11-02",
