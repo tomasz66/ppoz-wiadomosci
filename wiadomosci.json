@@ -1,6 +1,126 @@
 {
- "aktualizacja": "2026-12-02",
+ "aktualizacja": "2026-12-03",
  "wydarzenia": [
+  {
+   "id": "2026-12-03-hamburg-baugrube-gaz",
+   "data": "2026-12-02",
+   "kraj": "Niemcy",
+   "etykieta": "MEDIA",
+   "naglowek": "HAMBURG - GAZ I PRĄD W WYKOPIE",
+   "tytul": "Uszkodzony gazociąg i kabel w wykopie: 3-metrowe płomienie przy domu, bez prądu 4000 gospodarstw",
+   "zajawka": "Przy robotach ziemnych w Hamburgu ktoś uszkodził gazociąg i linię energetyczną. Iskry zapaliły gaz. Strażacy nie mogli gasić od razu.",
+   "tresc": [
+    "W środę rano w hamburskiej dzielnicy Alsterdorf robotnicy uszkodzili w wykopie gazociąg i kabel elektryczny. Iskry i ulatniający się gaz dały stożkowe płomienie do 3 metrów wysokości. Do najbliższego budynku mieszkalnego było około 3 metrów.",
+    "Bezpośrednie gaszenie na początku nie wchodziło w grę - przy płonącym gazie i uszkodzonym kablu. Strażacy zabezpieczyli otoczenie prądem wody, chronili budynek wodą, a policja ewakuowała sąsiedni dom. Kluczowe było odcięcie gazu: odkopali rurę z dwóch stron, a gazownicy zamknęli ją uszczelką. Gdy gaz przestał wypływać, ogień zgasł.",
+    "Efekt uboczny: bez prądu zostało ok. 4000 gospodarstw i 346 firm, na zasilanie awaryjne przeszły m.in. komenda policji i hamburska jednostka ratowniczo-gaśnicza. Akcja trwała ok. 4 godziny, zaangażowano ok. 45 osób. Przyczyna uszkodzenia nie jest jeszcze ustalona, policja prowadzi dochodzenie."
+   ],
+   "wniosek": "Płonącego gazu z uszkodzonej sieci zwykle się nie gasi - odcina się dopływ. Najpierw zabezpieczenie otoczenia i ochrona sąsiednich obiektów.",
+   "praktyka": "Przy robotach ziemnych sprawdź, czy wykonawca ma aktualne mapy uzbrojenia i wytyczone sieci. Dla zdarzeń z gazem miej w planie kontakt do dyspozytora gazowniczego i miejsce zaworów odcinających.",
+   "tematy": [
+    "gaz",
+    "roboty ziemne",
+    "prąd"
+   ],
+   "powiazane": [
+    "Gaz ziemny (metan)",
+    "Prace niebezpieczne",
+    "Elektryka i PWP"
+   ],
+   "zrodla": [
+    [
+     "Feuerwehr-Magazin",
+     "https://www.feuerwehrmagazin.de/nachrichten/baugrubenbrand-feuerwache-muss-auf-notstrom-umstellen-146164"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-03-ford-czad-katalizator",
+   "data": "2026-12-02",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "CZAD W SAMOCHODZIE",
+   "tytul": "Ford wzywa 704 tys. aut: pęknięty katalizator może wpuszczać czad do kabiny",
+   "zajawka": "Spaliny z tlenkiem węgla mogą dostawać się do wnętrza, zwłaszcza na biegu jałowym. Producent zna dwa możliwe zgony.",
+   "tresc": [
+    "Ford wycofuje w USA ponad 704 tys. samochodów: Escape z lat 2020-2022 i Bronco Sport z lat 2021-2024 z silnikami 1.5 l. Według amerykańskiego urzędu NHTSA część katalizatora może pęknąć, a spaliny zawierające tlenek węgla mogą wtedy przedostawać się do kabiny - szczególnie na biegu jałowym.",
+    "Ford zna dwa przypadki zgonów, które mogą mieć związek z usterką, oraz pojedyncze zgłoszenia bólu głowy, zawrotów, mdłości i omdleń. Firma radzi nie pozwalać silnikowi pracować w zamkniętym garażu i od razu jechać do serwisu, gdy w aucie czuć spaliny, rośnie hałas wydechu albo świeci kontrolka silnika.",
+    "Listy do właścicieli mają wyjść 11 grudnia, a naprawa ma być dostępna w sierpniu 2027. To akcja serwisowa w USA - dotyczy konkretnych modeli."
+   ],
+   "wniosek": "Czad to nie tylko piecyk i kominek. Silnik pracujący w garażu albo uszkodzony wydech to też źródło.",
+   "praktyka": "W szkoleniach dodaj punkt o garażach i parkingach: nie rozgrzewamy silnika przy zamkniętej bramie. Przy pierwszych objawach (ból głowy, senność) - na świeże powietrze i wezwanie pomocy.",
+   "tematy": [
+    "czad",
+    "pojazdy"
+   ],
+   "powiazane": [
+    "Tlenek węgla (czad)",
+    "Garaże"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (AP)",
+     "https://www.fireengineering.com/news/ford-recalling-more-than-704k-vehicles-carbon-monoxide-leak/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-03-wichita-dzwig-linia",
+   "data": "2026-12-01",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "LINIE ENERGETYCZNE - ZGON",
+   "tytul": "Dwa podnośniki dotknęły linii energetycznej: jeden zgon, pożar pojazdu",
+   "zajawka": "Wichita (Kansas): wezwanie do płonącego pojazdu z uwięzionymi ludźmi okazało się zdarzeniem z przewodami pod napięciem.",
+   "tresc": [
+    "We wtorek wieczorem straż w Wichita dostała zgłoszenie o płonącym pojeździe z uwięzionymi ludźmi. Pierwsze siły dotarły w minutę od przyjęcia zgłoszenia. Na miejscu okazało się, że dwa podnośniki mogły dotknąć linii energetycznej.",
+    "Jeden mężczyzna wypadł z podnośnika i trafił do szpitala, drugi zginął na miejscu. Bez prądu zostało prawie 2000 osób, światła uliczne nie działały do ok. 21:40. Według szefa straży żaden strażak nie ucierpiał."
+   ],
+   "wniosek": "Zgłoszenie „pożar pojazdu” może ukrywać zdarzenie elektryczne. Przewody mogą być pod napięciem mimo ciemnej okolicy.",
+   "praktyka": "Do czasu potwierdzenia od zakładu energetycznego traktuj linie jako czynne i zachowaj bezpieczną odległość. Przy pracach przy liniach - wyłączenie napięcia i nadzór, nie tylko „ostrożność”.",
+   "tematy": [
+    "elektryka",
+    "prace niebezpieczne"
+   ],
+   "powiazane": [
+    "Elektryka i PWP",
+    "Prace niebezpieczne"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering",
+     "https://www.fireengineering.com/firefighting/fire-ems/one-dead-one-injured-in-ks-electrical-accident/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-03-oakland-drzewo-dom",
+   "data": "2026-12-01",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "OAKLAND - Z DRZEWA NA DOM",
+   "tytul": "Zgłoszenie „płonie drzewo”: ogień przeszedł na dom, kobieta znaleziona przy drugim przeszukaniu",
+   "zajawka": "Pożar zaczął się od drzewa, a skończył tragicznie w domu jednorodzinnym. Pierwsze przeszukanie nikogo nie wykryło.",
+   "tresc": [
+    "W poniedziałek ok. 17:20 służby z Oakland dostały zgłoszenie o płonącym drzewie. Gdy strażacy dojechali, ogień przeszedł już na dwupiętrowy dom jednorodzinny. Opanowanie pożaru zajęło ok. 20 minut.",
+    "Sąsiedzi mówili, że w domu mieszka kobieta, ale na początku jej nie znaleziono. Dopiero przy drugim przeszukaniu po ugaszeniu pożaru ratownicy znaleźli zwłoki 70-letniej kobiety. Jeden strażak doznał lekkich oparzeń."
+   ],
+   "wniosek": "Mała informacja w zgłoszeniu nie oznacza małego zagrożenia: drzewo przy domu może być drogą pożaru do budynku. Informacje od sąsiadów o lokatorach są kluczowe.",
+   "praktyka": "Przy zgłoszeniu zewnętrznym zawsze zapytaj, czy ktoś jest w budynku, i potwierdź to na miejscu. Jako inspektor dbaj o strefę wolną od roślin palnych przy budynkach.",
+   "tematy": [
+    "przyczyny pożarów",
+    "poszukiwanie"
+   ],
+   "powiazane": [
+    "Przyczyny pożarów",
+    "Odległości"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering",
+     "https://www.fireengineering.com/firefighting/woman-dies-after-burning-tree-set-ca-house-on-fire/"
+    ]
+   ]
+  },
   {
    "id": "2026-12-02-folsom-ebike-garaz",
    "data": "2026-11-30",
@@ -1804,6 +1924,10 @@
  ],
  "czywiesz": [
   {
+   "tekst": "W Hamburgu uszkodzony w wykopie gazociąg został zamknięty uszczelką po odkopaniu rury z dwóch stron. Dopiero wtedy ogień zgasł - płonący gaz gasi się przez odcięcie dopływu.",
+   "zrodlo": "https://www.feuerwehrmagazin.de/nachrichten/baugrubenbrand-feuerwache-muss-auf-notstrom-umstellen-146164"
+  },
+  {
    "tekst": "Elektryki palą się w Polsce rzadziej, niż się wydaje: w 9 miesięcy 2026 r. było 44 pożary aut elektrycznych przy ponad 7400 pożarów spalinowych. W większości przypadków nie paliła się nawet bateria.",
    "zrodlo": "https://remiza.pl/pozary-aut-elektrycznych-w-polsce-wskaznik-spadl-o-blisko-26-procent/"
   },
@@ -1997,6 +2121,16 @@
   }
  ],
  "pytania": [
+  {
+   "p": "Co robić, gdy w wykopie płonie gaz z uszkodzonego przewodu?",
+   "o": "Nie gasić na siłę - odciąć dopływ gazu. Zabezpieczyć okolicę wodą, ewakuować sąsiednie budynki i wezwać gazownię.",
+   "data": "2026-12-03"
+  },
+  {
+   "p": "Czy czad może pochodzić z samochodu stojącego w garażu?",
+   "o": "Tak. Silnik na biegu jałowym lub uszkodzony wydech wytwarza tlenek węgla. Nie rozgrzewaj silnika w zamkniętym garażu.",
+   "data": "2026-12-03"
+  },
   {
    "p": "Jak powinno wyglądać bezpieczne ładowanie akumulatora e-roweru?",
    "o": "Sprzęt z certyfikatem, oryginalna ładowarka, odłączenie po naładowaniu i żadnego ładowania bez nadzoru - zwłaszcza w nocy i w garażu.",
