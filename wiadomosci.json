@@ -1,6 +1,103 @@
 {
- "aktualizacja": "2026-12-03",
+ "aktualizacja": "2026-12-04",
  "wydarzenia": [
+  {
+   "id": "2026-12-04-oakland-ghost-ship-10lat",
+   "data": "2026-12-02",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "OAKLAND - GHOST SHIP 10 LAT PÓŹNIEJ",
+   "tytul": "10 lat po Ghost Ship: miasto nadal szuka zagrożonych magazynów głównie po zgłoszeniach",
+   "zajawka": "2 grudnia 2016 w przerobionym magazynie w Oakland zginęło 36 osób. Dziesięć lat później pytanie brzmi: czy takie miejsca są już bezpieczne?",
+   "tresc": [
+    "Pożar Ghost Ship wybuchł 2 grudnia 2016 r. w przerobionym magazynie w Oakland w Kalifornii. Zginęło 36 osób, w tym uczestnicy imprezy na drugim piętrze.",
+    "Z artykułu wynika, że miasto po tragedii obiecało uczynić takie lokale bezpieczniejszymi i pozwolić ludziom w nich mieszkać, gdy da się to robić bezpiecznie. Według urzędników straż i nadzór budowlany wciąż w dużej mierze polegają na zgłoszeniach, a dane z inspekcji wymieniają i spotykają się co dwa tygodnie. Straż wskazała 33 obiekty o wysokim priorytecie.",
+    "Przykład: dawna fabryka Shadetree, w której mieszka 30 osób. Przez dwa lata mieszkańcy sami robili obchody co pół godziny: sprawdzali wyjścia i wodą z mydłem szukali nieszczelności na zaworach butli z propanem. Architekt szacuje, że do wymiany jest 24 z 28 klatek schodowych, a remont może kosztować ok. 10 mln dolarów."
+   ],
+   "wniosek": "Obiekty przerobione na mieszkania lub lokale bez zmiany sposobu użytkowania to klasyczna pułapka. Same zgłoszenia nie wystarczą - potrzebny jest aktywny rejestr takich miejsc.",
+   "praktyka": "Przy kontroli sprawdź, czy rzeczywisty sposób użytkowania zgadza się z dokumentacją. Pytaj o drugą drogę ewakuacji i o ludzi, którzy tam faktycznie nocują lub bywają.",
+   "tematy": [
+    "Ghost Ship",
+    "ewakuacja",
+    "zmiana sposobu użytkowania"
+   ],
+   "powiazane": [
+    "Ewakuacja",
+    "Kontrole i mandaty",
+    "Obowiązki właściciela"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (TNS)",
+     "https://www.fireengineering.com/firefighting/after-the-ghost-ship-fire-oakland-ca-promised-safer-buildings-what-changed-in-10-years/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-04-southington-dym-sypialnia",
+   "data": "2026-12-02",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "SOUTHINGTON (CT) - OFIARA W SYPIALNI",
+   "tytul": "Słychać go, ale nie da się wejść: śmierć w zadymionej sypialni i spór o czas dojazdu",
+   "zajawka": "Mężczyzna zginął w pożarze domu w Connecticut. Nagrania łączności pokazują walkę z gęstym dymem. Związkowcy krytykują czas reakcji.",
+   "tresc": [
+    "W nocy z 1 na 2 grudnia, ok. 0:41, straż w Southington dostała zgłoszenie o osobie uwięzionej w parterowym domu. Pierwsi na miejscu byli policjanci, ale gęsty dym i ogień zmusiły ich do odwrotu.",
+    "Z nagrań łączności: słychać było mężczyznę, ale nie dało się dostać do pokoju z powodu dymu. Ratownicy weszli przez okno i próbowali nakłonić go do wyczołgania się. Pierwszy zastęp zameldował się ok. 8 minut po zadysponowaniu, co zgadza się z informacją straży. Dwie inne osoby uciekły z domu.",
+    "Według biegłego lekarza mężczyzna (60+) zmarł od wdychania dymu i oparzeń, a śmierć uznano za wypadek. Szef związku zawodowego strażaków krytykuje czas oczekiwania. Okoliczności i przyczyna nie są jeszcze znane, trwa dochodzenie."
+   ],
+   "wniosek": "Gdy w domu jest osoba z ograniczoną sprawnością, o życiu decydują minuty i to, czy ktoś ją wyprowadzi przed dymem.",
+   "praktyka": "W szkoleniach podkreślaj: zamknięte drzwi do pokoju spowalniają dym, czujki ostrzegają wcześnie, a osoby niesamodzielne potrzebują planu wyjścia.",
+   "tematy": [
+    "dym",
+    "osoby niesamodzielne",
+    "czujki"
+   ],
+   "powiazane": [
+    "Czujki i SSP",
+    "Ewakuacja",
+    "Przyczyny pożarów"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (CT Insider)",
+     "https://www.fireengineering.com/firefighting/dispatch-recordings-capture-attempts-to-save-man-killed-in-ct-fire/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-04-lacey-stodola-propan",
+   "data": "2026-11-30",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "WASHINGTON - STODOŁA I BUTLE PROPANU",
+   "tytul": "Wiatr przewrócił nagrzewnicę na propan - stodoła spłonęła, butle wybuchały",
+   "zajawka": "W stanie Waszyngton foliowa płachta przewróciła nagrzewnicę gazową w stodole. Pożar zniszczył budynek, a straż musiała dowozić wodę cysternami.",
+   "tresc": [
+    "W poniedziałek około 14:00 straż w Lacey (stan Waszyngton) została wezwana do pożaru stodoły na farmie. Według oficera straży pożar zaczął się, gdy wiatr poderwał plastikową płachtę i przewrócił nagrzewnicę na propan. Próba użycia gaśnicy przyszła za późno - ogień już się rozprzestrzenił.",
+    "W pożarze wybuchały butle z propanem. Strażacy gasili defensywnie, by uratować sąsiednie obiekty. Większy budynek, oddalony o ok. 17 stóp (ok. 5 m), skończył z wybitymi szybami i spęcherzoną farbą.",
+    "Na tym terenie nie ma hydrantów, więc zadysponowano m.in. siedem cystern. Nikt nie został ranny."
+   ],
+   "wniosek": "Mobilne nagrzewnice gazowe w pomieszczeniach z palnymi materiałami i przeciągiem to ryzyko, a butle w pożarze zmieniają taktykę na defensywną.",
+   "praktyka": "Nagrzewnice stawiaj stabilnie, z dala od materiałów palnych i płacht. Na terenach bez hydrantów zaplanuj zaopatrzenie wodne.",
+   "tematy": [
+    "propan",
+    "nagrzewnica",
+    "brak hydrantów"
+   ],
+   "powiazane": [
+    "Butle LPG",
+    "Propan-butan",
+    "Hydranty",
+    "Woda do gaszenia"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (The Olympian)",
+     "https://www.fireengineering.com/firefighting/propane-tanks-explode-in-major-wa-barn-fire/"
+    ]
+   ]
+  },
   {
    "id": "2026-12-03-hamburg-baugrube-gaz",
    "data": "2026-12-02",
@@ -1788,6 +1885,17 @@
  ],
  "nowosci": [
   {
+   "tytul": "NIPV: zaktualizowany dokument o chorobach cieplnych u strażaków",
+   "tresc": "Holenderski instytut NIPV opublikował 2 grudnia 2026 zaktualizowany dokument o chorobach związanych z gorącem u strażaków. Opisuje, co dzieje się w ciele przy pracy w wysokiej temperaturze, jak to rozpoznać, zapobiegać i udzielać pierwszej pomocy. Adresaci: strażacy, dowódcy i personel medyczny. Przydatne przy planowaniu ćwiczeń z ogniem.",
+   "etykieta": "RAPORT",
+   "zrodla": [
+    [
+     "NIPV",
+     "https://nipv.nl/nieuws/kennisdocument-over-hittegerelateerde-aandoeningen-bij-de-brandweer-geactualiseerd"
+    ]
+   ]
+  },
+  {
    "tytul": "Londyn: bezpłatny „Business Safety Checker” dla małych firm",
    "tresc": "London Fire Brigade uruchomiła 24 listopada 2026 darmowe narzędzie online dla małych i średnich firm. Do 20 pytań o lokal, liczbę osób i branżę, na koniec porady dopasowane do obiektu. Na start gastronomia, handel i biura. Pomysł dla naszych szkoleń: prosta lista kontrolna dla właściciela obiektu. To rozwiązanie brytyjskie, w Polsce nie ma odpowiednika.",
    "etykieta": "MEDIA",
@@ -1923,6 +2031,10 @@
   }
  ],
  "czywiesz": [
+  {
+   "tekst": "W pożarze w Southington (USA) strażacy słyszeli uwięzionego mężczyznę, ale gęsty dym nie pozwolił wejść do jego pokoju. Zamknięte drzwi i czujki dają cenne minuty - to dobry przykład na szkolenia.",
+   "zrodlo": "https://www.fireengineering.com/firefighting/dispatch-recordings-capture-attempts-to-save-man-killed-in-ct-fire/"
+  },
   {
    "tekst": "W Hamburgu uszkodzony w wykopie gazociąg został zamknięty uszczelką po odkopaniu rury z dwóch stron. Dopiero wtedy ogień zgasł - płonący gaz gasi się przez odcięcie dopływu.",
    "zrodlo": "https://www.feuerwehrmagazin.de/nachrichten/baugrubenbrand-feuerwache-muss-auf-notstrom-umstellen-146164"
@@ -2121,6 +2233,16 @@
   }
  ],
  "pytania": [
+  {
+   "p": "Dlaczego nagrzewnica gazowa w stodole czy hali może zapoczątkować pożar?",
+   "o": "Wystarczy, że się przewróci lub dotknie palnego materiału, np. płachty. Stawiaj stabilnie, z dala od palnych rzeczy.",
+   "data": "2026-12-04"
+  },
+  {
+   "p": "Co po Ghost Ship powinno zwrócić uwagę inspektora w przerobionych obiektach?",
+   "o": "Zgodność użytkowania z dokumentacją, drogi ewakuacji i fakt, czy ktoś tam nocuje lub bywa na imprezach.",
+   "data": "2026-12-04"
+  },
   {
    "p": "Co robić, gdy w wykopie płonie gaz z uszkodzonego przewodu?",
    "o": "Nie gasić na siłę - odciąć dopływ gazu. Zabezpieczyć okolicę wodą, ewakuować sąsiednie budynki i wezwać gazownię.",
