@@ -1,6 +1,24 @@
 {
- "aktualizacja": "2026-12-04T05:11+00:00",
+ "aktualizacja": "2026-12-04T05:28+00:00",
  "wpisy": [
+  {
+   "zrodlo": "Feuerwehr-Magazin",
+   "kraj": "DE",
+   "typ": "akcje",
+   "tytul": "Feuerwehr deckt Schädlingsbekämpfungsmittel mit Sand ab",
+   "link": "https://www.feuerwehrmagazin.de/nachrichten/feuerwehr-deckt-schaedlingsbekaempfungsmittel-mit-sand-ab-146192",
+   "data": "2026-12-04T05:27+00:00",
+   "opis": "Markdorf (BW) – Ein in einem privaten Garten ausgebrachtes Schädlingsbekämpfungsmittel hat am Mittwochabend im Bodenseekreis einen Gefahrguteinsatz ausgelöst. Die Feuerwehr veranlasste eine Bevölkerungswarnung über die App Nina und forderte ..."
+  },
+  {
+   "zrodlo": "Firefighter Close Calls",
+   "kraj": "USA",
+   "typ": "akcje",
+   "tytul": "TWO FIREFIGHTERS INJURED IN FATAL MOBILE HOME FIRE – CALIFORNIA",
+   "link": "https://www.firefighterclosecalls.com/two-firefighters-injured-in-fatal-mobile-home-fire-california/",
+   "data": "2026-12-04T05:02+00:00",
+   "opis": "SANTA ROSA, Calif. &#8211; A woman is dead and two firefighters suffered burn injuries at a two-alarm fire in East Santa Rosa on Thursday afternoon. What we know: The Santa Rosa Fire Department said the firefighters were responding to a fire that broke out at "
+  },
   {
    "zrodlo": "Firefighter Close Calls",
    "kraj": "USA",
@@ -443,15 +461,6 @@
    "opis": "A federal court in Nevada has ruled that Clark County did not discriminate against a probationary firefighter who was terminated while out on workers’ compensation. FF Matthew Vannozzi alleged that the county the violated ADA, failed to reasonably accommodate "
   },
   {
-   "zrodlo": "Firefighter Close Calls",
-   "kraj": "USA",
-   "typ": "akcje",
-   "tytul": "MAN ACCUSED OF ENTERING FIRE ENGINE AFTER CRASH – VIRGINIA",
-   "link": "https://www.firefighterclosecalls.com/man-accused-of-entering-fire-engine-affter-crash-virginia/",
-   "data": "2026-12-02T21:08+00:00",
-   "opis": "VIRGINIA BEACH, Va. — A man is facing multiple charges after allegedly attempting to enter a fire engine after a vehicle crash. Officials say that on Tuesday at approximately 9:45 p.m., Emergency Communications and Citizen Services (ECCS) received a report of "
-  },
-  {
    "zrodlo": "Remiza.pl",
    "kraj": "PL",
    "typ": "akcje",
@@ -693,15 +702,6 @@
    "link": "https://fireandsafetyjournalamericas.com/fire-safety-webinar/",
    "data": "2026-12-01T11:24+00:00",
    "opis": "Fire Rover’s Ryan Fogelman will lead a webinar examining how fire safety professionals can respond to detected fires and protect high-risk environments Fire Rover has announced an upcoming webinar exploring the challenges of protecting high-risk hazards and th"
-  },
-  {
-   "zrodlo": "Feuerwehr-Magazin",
-   "kraj": "DE",
-   "typ": "akcje",
-   "tytul": "BMAS sucht Projekte für inklusiven Katastrophenschutz",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/bmas-sucht-projekte-fuer-inklusiven-katastrophenschutz-146132",
-   "data": "2026-12-01T09:03+00:00",
-   "opis": "Berlin – Feuerwehren können sich ab sofort um den Bundesteilhabepreis 2027 bewerben. Unter dem Titel „Katastrophenschutz inklusiv“ schreibt das Bundesministerium für Arbeit und Soziales (BMAS) Projekte aus, die Menschen mit Behinderungen in ..."
   },
   {
    "zrodlo": "Przegląd Pożarniczy (KG PSP)",
