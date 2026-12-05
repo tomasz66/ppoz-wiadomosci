@@ -1,6 +1,100 @@
 {
- "aktualizacja": "2026-12-04",
+ "aktualizacja": "2026-12-05",
  "wydarzenia": [
+  {
+   "id": "2026-12-05-ohio-raport-seven-hills",
+   "data": "2026-12-04",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "OHIO - ZAMĘT PRZY MAYDAY",
+   "tytul": "Mayday, a nikt nie wraca po drugiego: raporty z Ohio opisują chaos na akcji, w której zginął strażak",
+   "zajawka": "Raporty strażaków z Seven Hills pokazują brak jasnego dowodzenia i ratowników bez pełnego sprzętu. Ich wersja różni się od relacji szefa straży z Broadview Heights.",
+   "tresc": [
+    "Chodzi o pożar z 2 listopada w Ohio, w którym zginął strażak z North Royalton Ryan Milligan, a Andrew Protsman został ciężko ranny. Miasto Seven Hills przekazało gazetom cleveland.com i Plain Dealer raporty swoich ludzi. Seven Hills nie było dysponowane od początku - pojechało później, w odpowiedzi na prośbę o karetkę.",
+    "Według raportów nie było jasnego dowodzenia ani na radiu, ani na miejscu. Nikt nie potrafił powiedzieć, czy mayday zostało odwołane. Jeden ze strażaków napisał, że ludzie z innej jednostki szli podjazdem „normalnym krokiem, bez poczucia pilności”. Trzej ratownicy z Seven Hills nie mieli hełmów, aparatów ani rękawic - jechali jako paramedycy. Weszli do domu razem z porucznikiem z North Royalton, wyciągnęli Protsmana, a potem jeden z nich wrócił po Milligana i w pewnym momencie zorientował się, że jest sam.",
+    "Szef straży z Broadview Heights Jeff Hajek opowiada to inaczej: według niego dostęp do piwnicy blokowała zerwana linia energetyczna, a Protsmana i Milligana wyniosła potem załoga z Brecksville. Stanowy Urząd Marszałka Pożarowego uznał pożar za wypadek. Pełny raport z NIOSH jeszcze nie został opublikowany. To na razie relacje uczestników - ocenę przyniosą oficjalne ustalenia."
+   ],
+   "wniosek": "Mayday wymaga jednego dowodzącego, odwołania lub potwierdzenia przez radio i kogoś, kto liczy ludzi. Bez tego ratownicy zostają bez wsparcia.",
+   "praktyka": "Na szkoleniu przećwicz: kto przejmuje dowodzenie przy mayday, kto prowadzi RIT i jak sprawdzić, czy wszyscy wyszli. Ratownik medyczny jadący na pożar niech ma przy sobie podstawowy ŚOI.",
+   "tematy": [
+    "MAYDAY",
+    "dowodzenie",
+    "RIT",
+    "Ohio"
+   ],
+   "powiazane": [
+    "Szkolenia"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (cleveland.com)",
+     "https://www.fireengineering.com/news/report-details-confusion-lack-of-urgency-at-fire-that-killed-oh-firefighter/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-05-ferndale-bp-wodor",
+   "data": "2026-12-04",
+   "kraj": "USA",
+   "etykieta": "RAPORT",
+   "naglowek": "RAFINERIA BP - WODÓR W RURZE",
+   "tytul": "Rura „opróżniona”, a w środku wodór: raport stanu Waszyngton o wybuchu w rafinerii BP",
+   "zajawka": "Podczas postoju remontowego w rafinerii BP Cherry Point wodór uwięziony w instalacji zapalił się po otwarciu zaworów. Siedem osób rannych.",
+   "tresc": [
+    "18 kwietnia 2026 w rafinerii BP Cherry Point koło Ferndale (stan Waszyngton) doszło do wybuchu i pożaru błyskowego w instalacji hydrokrakingu. Pracował wtedy tzw. turnaround, czyli postój, w którym część zakładu wyłącza się do czyszczenia i remontów. Rannych zostało siedem osób, trzy trafiły do szpitala i tego samego dnia wyszły.",
+    "Raport urzędu Labor and Industries z 6 października ustala, że zapaliło się 47 funt. (ok. 21 kg) wodoru. Był uwięziony w rurociągu, który uznano za opróżniony. Gdy otwarto zawory, gaz się uwolnił i zapalił. Urząd nałożył dwie kary po 6742 dol. (razem 13 484 dol.) za „poważne” uchybienia. Zarzuca firmie, że nie egzekwowała własnych procedur i nie zadbała o oczyszczenie rur z resztek wodoru oraz o odłączenie energii.",
+    "BP odwołuje się od kar i informuje, że analizuje raport. Straż pożarna z okolicy podała, że nie uczestniczyła w działaniach gaśniczych, a zagrożenia dla mieszkańców nie było."
+   ],
+   "wniosek": "„Opróżnione” nie znaczy „wolne od gazu”. Przy remontach instalacji z wodorem liczy się potwierdzone oczyszczenie i odcięcie, a nie założenie.",
+   "praktyka": "Przed pracami na instalacji z gazem palnym wymagaj pomiaru stężenia, blind/zaślepek i pisemnego potwierdzenia opróżnienia. W instrukcji prac niebezpiecznych wpisz, kto i jak to sprawdza.",
+   "tematy": [
+    "wodór",
+    "prace niebezpieczne",
+    "turnaround",
+    "rafineria"
+   ],
+   "powiazane": [
+    "Wodór",
+    "Prace niebezpieczne",
+    "Strefy Ex i wybuch"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (Bellingham Herald)",
+     "https://www.fireengineering.com/fire-safety/wa-refinery-fined-for-serious-lapses-after-explosion-injured-seven/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-05-pocahontas-maska-zdjeta",
+   "data": "2026-11-13",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "IOWA - STRAŻAK BEZ MASKI",
+   "tytul": "Zdjął maskę, żeby dać dziecku powietrze. Strażak z Iowa walczy o płuca",
+   "zajawka": "Po pożarze domu w Pocahontas zginęły dwie osoby, a jeden z pierwszych strażaków trafił do szpitala z oparzeniami, uszkodzonymi płucami i zawałem.",
+   "tresc": [
+    "13 listopada w Pocahontas w stanie Iowa w pożarze domu zginęły 65-letnia kobieta i jej 3-letni wnuk. Strażak Eric Bruckner był wśród pierwszych, którzy weszli do środka. Według jego siostry zdjął maskę, żeby pomóc chłopcu i dać mu świeże powietrze.",
+    "Nawdychał się dymu, doznał oparzeń drugiego stopnia ucha i szyi. Potem jego stan się pogorszył: funkcja płuc spadła do ok. 30%, doszedł zawał typu 2. Przewieziono go do specjalistycznego szpitala w Omaha. Hełm wycofano z użytku po tym, jak wytrzymał ekstremalne ciepło.",
+    "To relacja rodziny przekazana lokalnej telewizji. Brak oficjalnej oceny akcji - nie ma więc wniosków o przebiegu działań, a tylko o ryzyku, które ta historia pokazuje."
+   ],
+   "wniosek": "Odruch ratowania jest silny, ale zdjęcie maski w dymie odbiera strażakowi to, co daje mu przeżyć. Dym i temperatura potrafią zaszkodzić płucom i sercu w kilka chwil.",
+   "praktyka": "Na ćwiczeniach utrwalaj zasadę: maska zostaje na twarzy. Poszkodowanemu podaj tlen lub wynieś go na zewnątrz. Po akcji z dużym narażeniem na dym - badanie lekarskie, nawet gdy czujesz się dobrze.",
+   "tematy": [
+    "aparat powietrzny",
+    "wdychanie dymu",
+    "zdrowie strażaka"
+   ],
+   "powiazane": [
+    "Spalanie i pożar"
+   ],
+   "zrodla": [
+    [
+     "Firefighter Close Calls (KCCI)",
+     "https://www.firefighterclosecalls.com/iowa-firefighter-suffers-lung-damage-heart-attack-after-smoke-inhalation-at-fire/"
+    ]
+   ]
+  },
   {
    "id": "2026-12-04-oakland-ghost-ship-10lat",
    "data": "2026-12-02",
@@ -2178,12 +2272,16 @@
   },
   {
    "tytul": "North Royalton (Ohio) - śmierć strażaka Ryana Milligana",
-   "stan": "Pożar 2.11.2026, MAYDAY w piwnicy. Czekamy na raporty NIOSH i stanowego Urzędu Marszałka Pożarowego. Zakres akcji ratowników z Seven Hills opisany, przyczyny śmierci jeszcze nie ogłoszono.",
-   "ostatnio": "2026-11-22",
+   "stan": "Pożar 2.11.2026, MAYDAY w piwnicy. Raporty strażaków z Seven Hills (4.12) opisują brak jasnego dowodzenia; szef Broadview Heights wskazuje na zerwaną linię energetyczną. Pożar uznano za wypadek, czekamy na raport NIOSH i stanowego marszałka pożarowego.",
+   "ostatnio": "2026-12-04",
    "zrodla": [
     [
      "Fire Engineering",
      "https://www.fireengineering.com/firefighting/north-royalton-oh-firefighter-from-fire-that-claimed-his-life-chief-says/"
+    ],
+    [
+     "Fire Engineering (cleveland.com)",
+     "https://www.fireengineering.com/news/report-details-confusion-lack-of-urgency-at-fire-that-killed-oh-firefighter/"
     ]
    ]
   },
@@ -2233,6 +2331,16 @@
   }
  ],
  "pytania": [
+  {
+   "p": "Czy „opróżniona” rura na pewno nie ma w środku gazu?",
+   "o": "Nie. W rafinerii BP w stanie Waszyngton w rurze uznanej za opróżnioną został wodór i zapalił się po otwarciu zaworów. Trzeba potwierdzić oczyszczenie pomiarem.",
+   "data": "2026-12-05"
+  },
+  {
+   "p": "Dlaczego strażak nie powinien zdejmować maski aparatu w dymie, nawet by pomóc ofierze?",
+   "o": "Bo kilka wdechów dymu może uszkodzić płuca i serce - tak było w Pocahontas (Iowa). Poszkodowanemu podaj tlen lub wynieś go na zewnątrz.",
+   "data": "2026-12-05"
+  },
   {
    "p": "Dlaczego nagrzewnica gazowa w stodole czy hali może zapoczątkować pożar?",
    "o": "Wystarczy, że się przewróci lub dotknie palnego materiału, np. płachty. Stawiaj stabilnie, z dala od palnych rzeczy.",
@@ -2752,6 +2860,12 @@
  },
  "tipy": [
   {
+   "tytul": "Maska zostaje na twarzy - także gdy ratujesz dziecko",
+   "tresc": "W Pocahontas (Iowa) strażak zdjął maskę, by dać dziecku powietrze. Skończył z oparzeniami, uszkodzonymi płucami i zawałem. Poszkodowanego wynieś lub podaj mu tlen, ale własnego aparatu nie zdejmuj.",
+   "przepis": "",
+   "dla": "strażak"
+  },
+  {
    "tytul": "Silos z pyłem - najpierw ocena ryzyka, potem woda",
    "tresc": "Pył drzewny, zbożowy czy mączny w zamkniętym zbiorniku może wybuchnąć, gdy go wzbić. Strumień wody do silosu potrafi to zrobić - tak ustaliło śledztwo federalne po wybuchu w Robbins Lumber (Maine, 2026). Przed akcją porozmawiaj z obsługą zakładu i ustal strefę bezpieczną.",
    "przepis": "",
@@ -2836,13 +2950,6 @@
    "przepis": "",
    "dla": "strażak",
    "zrodlo": "Bielsko-Biała, 18.11.2026"
-  },
-  {
-   "tytul": "Ładowarka e-roweru - tylko oryginalna i pod okiem",
-   "tresc": "Przy kontroli garażu lub pomieszczenia gospodarczego zapytaj, gdzie ładują się e-rowery i hulajnogi. Powinny być ładowane oryginalną ładowarką, przy sprawnej czujce dymu, nie w nocy i nie bez nadzoru.",
-   "przepis": "",
-   "dla": "inspektor",
-   "zrodlo": "Folsom, 30.11.2026"
   }
  ],
  "baterie": [
