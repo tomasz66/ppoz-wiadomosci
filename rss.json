@@ -1,6 +1,33 @@
 {
- "aktualizacja": "2026-12-05T05:11+00:00",
+ "aktualizacja": "2026-12-05T13:38+00:00",
  "wpisy": [
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Bartłomiej Stefański na czele Samorządu Studenckiego Akademii Pożarniczej",
+   "link": "https://remiza.pl/bartlomiej-stefanski-na-czele-samorzadu-studenckiego-akademii-pozarniczej/",
+   "data": "2026-12-05T11:58+00:00",
+   "opis": "Podchorąży Bartłomiej Stefański został przewodniczącym Samorządu Studenckiego Akademii Pożarniczej na kadencję 2027. Władze wybrano podczas zebrania sprawozdawczo-wyborczego, które odbyło się 2 grudnia."
+  },
+  {
+   "zrodlo": "Feuerwehr-Magazin",
+   "kraj": "DE",
+   "typ": "akcje",
+   "tytul": "DFV und DJF danken den Ehrenamtlichen in den Feuerwehren",
+   "link": "https://www.feuerwehrmagazin.de/nachrichten/dfv-und-djf-danken-den-ehrenamtlichen-in-den-feuerwehren-146226",
+   "data": "2026-12-05T07:13+00:00",
+   "opis": "Berlin – Zum Internationalen Tag des Ehrenamtes am 5. Dezember würdigen der Deutsche Feuerwehrverband (DFV) und die Deutsche Jugendfeuerwehr (DJF) das Engagement der mehr als eine Million Menschen, die sich in Deutschland ehrenamtlich in den ..."
+  },
+  {
+   "zrodlo": "Firefighter Close Calls",
+   "kraj": "USA",
+   "typ": "akcje",
+   "tytul": "FATAL SOUTHINGTON HOUSE FIRE REIGNITES DEBATE OVER FIREFIGHTER STAFFING",
+   "link": "https://www.firefighterclosecalls.com/fatal-southington-house-fire-reignites-debate-over-firefighter-staffing/",
+   "data": "2026-12-05T04:32+00:00",
+   "opis": "SOUTHINGTON, CT — A fatal house fire earlier this week has reignited an intense political debate in Southington over firefighter staffing, with national and state firefighter union leaders weighing in and local Democrats proposing a new plan to address staffin"
+  },
   {
    "zrodlo": "Firefighter Close Calls",
    "kraj": "USA",
@@ -18,6 +45,15 @@
    "link": "https://www.firefighterclosecalls.com/iowa-firefighter-suffers-lung-damage-heart-attack-after-smoke-inhalation-at-fire/",
    "data": "2026-12-04T23:53+00:00",
    "opis": "POCAHONTAS, Iowa — A Pocahontas firefighter who removed his mask to help someone inside a burning home was badly burned and suffered lung damage and a Type 2 heart attack, his sister said. Eric Bruckner was among the first firefighters to enter the home at 406"
+  },
+  {
+   "zrodlo": "Akademia Pożarnicza",
+   "kraj": "PL",
+   "typ": "badania",
+   "tytul": "Gala Wolontariatu",
+   "link": "https://apoz.edu.pl/gala-wolontariatu/",
+   "data": "2026-12-04T22:47+00:00",
+   "opis": "4 grudnia w Akademii Pożarniczej odbyła się Gala Wolontariatu, zorganizowana przez Ośrodek Pomocy Społecznej dzielnicy Żoliborz m.st. Warszawy i Akademią Pożarniczą. Gości powitali Dyrektor OPS Żoliborz Bożena Golon, Prorektor-Zastępca Komendanta ds. Operacyjn"
   },
   {
    "zrodlo": "Fire Engineering",
@@ -389,15 +425,6 @@
    "opis": "Papież Leon XIV pobłogosławił ikony, które trafią do komend straży pożarnej i policji w Gnieźnie."
   },
   {
-   "zrodlo": "Firefighter Close Calls",
-   "kraj": "USA",
-   "typ": "akcje",
-   "tytul": "Florida Forest Service, Community Mourning the Loss of Senior Forest Ranger Anthony “AJ” Coogle",
-   "link": "https://www.firefighterclosecalls.com/florida-forest-service-community-mourning-the-loss-of-senior-forest-ranger-anthony-aj-coogle/",
-   "data": "2026-12-03T17:44+00:00",
-   "opis": "The Florida Forest Service and the Northwest Florida community are mourning the sudden loss of Senior Forest Ranger Anthony “AJ” Coogle, 35, who passed away following a medical emergency. Florida Commissioner of Agriculture Wilton Simpson announced the passing"
-  },
-  {
    "zrodlo": "Fire Apparatus Magazine",
    "kraj": "USA",
    "typ": "sprzet",
@@ -407,13 +434,13 @@
    "opis": "A fire apparatus and school bus sustained minor damage with no injuries after a minor accident in Worcester, Massachusetts."
   },
   {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Nowy pierwszowyjazdowy MAN w JRG Augustów",
-   "link": "https://remiza.pl/nowy-pierwszowyjazdowy-man-w-jrg-augustow/",
-   "data": "2026-12-03T16:30+00:00",
-   "opis": "Jednostka Ratowniczo - Gaśnicza w Augustowie została doposażona w fabrycznie nowy średni samochód ratowniczo - gaśniczy."
+   "zrodlo": "Fire & Safety Journal Americas",
+   "kraj": "Świat",
+   "typ": "technologie",
+   "tytul": "Two new fire tenders strengthen Virgin Islands Fire and Rescue",
+   "link": "https://fireandsafetyjournalamericas.com/fire-virgin-islands-fire-rescue/",
+   "data": "2026-12-03T15:23+00:00",
+   "opis": "The Government of the Virgin Islands officially handed over two state-of-the-art fire tenders to the Virgin Islands Fire and Rescue Service (VIFRS). According to the organisation, this marks a significant milestone in its commitment to public safety and emerge"
   },
   {
    "zrodlo": "Feuerwehr-Magazin",
@@ -423,6 +450,15 @@
    "link": "https://www.feuerwehrmagazin.de/nachrichten/rtw-mit-einem-patienten-an-bord-geraet-in-brand-146187",
    "data": "2026-12-03T14:53+00:00",
    "opis": "Bruchsal (BW) – Während eines Patiententransports gerät am Mittwoch auf der A5 im Kreis Karlsruhe ein Rettungswagen (RTW) in Brand. Die Besatzung bringt den Patienten in Sicherheit und leitet selbst erste Löschmaßnahmen ein. Die Feuerwehr ..."
+  },
+  {
+   "zrodlo": "Fire & Safety Journal Americas",
+   "kraj": "Świat",
+   "typ": "technologie",
+   "tytul": "Tersus Solutions partners with Miele Professional",
+   "link": "https://fireandsafetyjournalamericas.com/tersus-solutions-partners-miele/",
+   "data": "2026-12-03T14:19+00:00",
+   "opis": "Tersus Solutions has announced its partnership with Miele Professional. The companies said that together, they will innovate, test and validate advanced cleaning processes using both CO2 and water, delivering verified programs and settings to fire departments "
   },
   {
    "zrodlo": "NIPV - holenderski instytut bezpieczeństwa",
@@ -515,6 +551,15 @@
    "opis": "A federal court in Nevada has ruled that Clark County did not discriminate against a probationary firefighter who was terminated while out on workers’ compensation. FF Matthew Vannozzi alleged that the county the violated ADA, failed to reasonably accommodate "
   },
   {
+   "zrodlo": "Akademia Pożarnicza",
+   "kraj": "PL",
+   "typ": "badania",
+   "tytul": "Drugi dzień warsztatów strategicznych „Budowanie odporności państwa na kryzysy” w Akademii Pożarniczej za nami!",
+   "link": "https://apoz.edu.pl/drugi-dzien-warsztatow-strategicznych-budowanie-odpornosci-panstwa-na-kryzysy-w-akademii-pozarniczej-za-nami/",
+   "data": "2026-12-02T17:00+00:00",
+   "opis": "Drugi dzień warsztatów strategicznych „Budowanie odporności państwa na kryzysy&#8221; w Akademii Pożarniczej za nami! Dzień rozpoczął Michał Braun, Dyrektor Narodowego Instytutu Wolności. Wykład otwierający o koncepcji Comprehensive Security ppłk Annukka Yliva"
+  },
+  {
    "zrodlo": "Feuerwehr-Magazin",
    "kraj": "DE",
    "typ": "akcje",
@@ -524,22 +569,13 @@
    "opis": "Hamburg – Bei einem Brand in einer Baugrube im Stadtteil Alsterdorf sind am Mittwoch die Feuer- und Rettungswache Alsterdorf sowie das Polizeipräsidium zeitweise ohne Strom. Notstromaggregate übernehmen die Versorgung. Rund 4.000 Haushalte sind ..."
   },
   {
-   "zrodlo": "CNBOP-PIB",
+   "zrodlo": "Akademia Pożarnicza",
    "kraj": "PL",
    "typ": "badania",
-   "tytul": "Laboratorium Bezpieczeństwa #13: Pożar pod lupą naukowca. Jak badania ogniowe pomagają zwiększać bezpieczeństwo?",
-   "link": "https://cnbop.pl/laboratorium-bezpieczenstwa-13-pozar-pod-lupa-naukowca-jak-badania-ogniowe-pomagaja-zwiekszac-bezpieczenstwo/",
-   "data": "2026-12-02T12:53+00:00",
-   "opis": ""
-  },
-  {
-   "zrodlo": "Feuerwehr-Magazin",
-   "kraj": "DE",
-   "typ": "akcje",
-   "tytul": "Gelenkbus stürzt in Hamburger Kanal – Berufstaucher und Kräne bergen ihn",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/gelenkbus-stuerzt-in-hamburger-kanal-berufstaucher-und-kraene-bergen-ihn-146158",
-   "data": "2026-12-02T12:23+00:00",
-   "opis": "Hamburg – In einem gemeinsamen Kraftakt von Bergungsunternehmen, Feuerwehr, Tauchern und Technischem Hilfswerk (THW) wurde in der Nacht zum Mittwoch ein am Sonntag in Hamburg verunglückter Gelenkbus aus einem Kanal im Stadtteil Hammerbrook ..."
+   "tytul": "Ponad 20 lat współpracy Akademii Pożarniczej z VILNIUS TECH!",
+   "link": "https://apoz.edu.pl/ponad-20-lat-wspolpracy-akademii-pozarniczej-z-vilnius-tech/",
+   "data": "2026-12-02T14:00+00:00",
+   "opis": "23 listopada 2026 r. Akademia Pożarnicza gościła delegację Wileńskiego Uniwersytetu Technicznego im. Giedymina (VILNIUS TECH), jednej z naszych wieloletnich uczelni partnerskich. W skład delegacji weszli prof. Remigijus Šalna – dziekan Wydziału Budownictwa, pr"
   },
   {
    "zrodlo": "Przegląd Pożarniczy (KG PSP)",
@@ -549,42 +585,6 @@
    "link": "https://www.ppoz.pl/aktualne-wydanie/slowo-wstepne/Slowo-wstepne-112026/idn:3486",
    "data": "2026-12-02T09:43+00:00",
    "opis": "Prewencja społeczna w Państwowej Straży Pożarnej to pojęcie obejmujące szereg działań edukacyjnych, informacyjnych i profilaktycznych, prowadzonych przez strażaków – i skierowanych do społeczeństwa – od najmłodszych po seniorów."
-  },
-  {
-   "zrodlo": "International Fire & Safety Journal",
-   "kraj": "Świat",
-   "typ": "technologie",
-   "tytul": "Martyn’s Law: strengthening emergency communications",
-   "link": "https://internationalfireandsafetyjournal.com/cst-emergency-communications/",
-   "data": "2026-12-02T08:45+00:00",
-   "opis": "Bruce McNair, Commercial Director at Call Systems Technology (CST), explores how organisations can improve emergency communications, connect frontline staff with control rooms and prepare for incidents ahead of Martyn’s Law. As organisations prepare for Martyn"
-  },
-  {
-   "zrodlo": "International Fire & Safety Journal",
-   "kraj": "Świat",
-   "typ": "technologie",
-   "tytul": "Complii expands fire division with Pacific acquisition",
-   "link": "https://internationalfireandsafetyjournal.com/complii-pacific-acquisition/",
-   "data": "2026-12-02T08:40+00:00",
-   "opis": "Complii has acquired Kent-based Pacific Fire and Security Systems to strengthen its fire and life safety capabilities across London and the South East. Complii has welcomed Pacific Fire and Security Systems to its group, expanding its fire protection and life "
-  },
-  {
-   "zrodlo": "International Fire & Safety Journal",
-   "kraj": "Świat",
-   "typ": "technologie",
-   "tytul": "Solberg introduces UL-approved 1% fluorine-free foam",
-   "link": "https://internationalfireandsafetyjournal.com/solberg-fluorine-free-foam/",
-   "data": "2026-12-02T08:30+00:00",
-   "opis": "Solberg Fire has launched SOLBERG EVOLUTION 1% SFFF, which it says is the first one per cent synthetic fluorine-free foam to achieve UL Type II and Type III approvals using both fresh and salt water. Solberg Fire has introduced SOLBERG EVOLUTION 1% Synthetic F"
-  },
-  {
-   "zrodlo": "NIPV - holenderski instytut bezpieczeństwa",
-   "kraj": "NL",
-   "typ": "badania",
-   "tytul": "Kennisdocument over hittegerelateerde aandoeningen bij de brandweer geactualiseerd",
-   "link": "https://nipv.nl/nieuws/kennisdocument-over-hittegerelateerde-aandoeningen-bij-de-brandweer-geactualiseerd",
-   "data": "2026-12-02T06:54+00:00",
-   "opis": "Het kennisdocument bundelt de huidige stand van zaken op het gebied van blootstelling aan warmte en hitte binnen de brandweer. Het bericht Kennisdocument over hittegerelateerde aandoeningen bij de brandweer geactualiseerd verscheen eerst op Nederlands Instituu"
   },
   {
    "zrodlo": "Przegląd Pożarniczy (KG PSP)",
@@ -651,8 +651,6 @@
   }
  ],
  "bledy": [
-  "Strazacki.pl: HTTPError",
-  "Akademia Pożarnicza: URLError",
-  "Fire & Safety Journal Americas: ParseError"
+  "Strazacki.pl: HTTPError"
  ]
 }
