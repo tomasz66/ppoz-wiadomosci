@@ -1,6 +1,96 @@
 {
- "aktualizacja": "2026-12-05T13:38+00:00",
+ "aktualizacja": "2026-12-06T05:11+00:00",
  "wpisy": [
+  {
+   "zrodlo": "Fire Apparatus Magazine",
+   "kraj": "USA",
+   "typ": "sprzet",
+   "tytul": "‘Microbial Growth’ Prompts Closure of NC Fire Station",
+   "link": "https://www.fireapparatusmagazine.com/news/microbial-growth-prompts-closure-of-nc-fire-station/",
+   "data": "2026-12-05T18:34+00:00",
+   "opis": "Mooresville Fire-Rescue Station 5 has temporarily closed and firefighters were relocated after multiple HVAC failures caused water leakage and microbial growth, officials said."
+  },
+  {
+   "zrodlo": "Firefighter Nation",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "Fire Truck on the Way to Call in FL Struck a Pedestrian, Officials Say",
+   "link": "https://www.firefighternation.com/fire-leadership/fire-truck-on-the-way-to-call-in-fl-struck-a-pedestrian-officials-say/",
+   "data": "2026-12-05T17:49+00:00",
+   "opis": "A Miami-Dade Fire Rescue truck struck a pedestrian in Aventura while responding to a reported high-rise fire. The adult was hospitalized, and no injuries were reported in the building fire."
+  },
+  {
+   "zrodlo": "Firefighter Nation",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "Mike Amormino Named Sterling Heights (MI) Fire Chief After National Search",
+   "link": "https://www.firefighternation.com/fire-leadership/mike-amormino-named-sterling-heights-mi-fire-chief-after-national-search/",
+   "data": "2026-12-05T17:27+00:00",
+   "opis": "Mike Amormino has been appointed Sterling Heights fire chief, effective Dec. 2, 2026, after serving as interim chief since July 2026 and more than two decades with the department."
+  },
+  {
+   "zrodlo": "Fire Apparatus Magazine",
+   "kraj": "USA",
+   "typ": "sprzet",
+   "tytul": "New $10M Dexter (MI) Fire Station Improves Safety, Living Space and Response Times",
+   "link": "https://www.fireapparatusmagazine.com/the-fire-station/new-10m-dexter-mi-fire-station-improves-safety-living-space-and-response-times/",
+   "data": "2026-12-05T17:04+00:00",
+   "opis": "Dexter, MI’s Fire Station No. 1 reopened after a $10 million rebuild funded by a 2022 bond, adding better living space, decontamination areas and larger bays for faster response."
+  },
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "IFRE-EXPO 2027. Udział potwierdziło już 65 firm",
+   "link": "https://remiza.pl/ifre-expo-2027-udzial-potwierdzilo-juz-65-firm/",
+   "data": "2026-12-05T17:01+00:00",
+   "opis": "Już 65 przedsiębiorstw potwierdziło swój udział w przyszłorocznych tragach KIELCE IFRE-EXPO."
+  },
+  {
+   "zrodlo": "Fire Engineering",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "Worker Hospitalized After Gas Explosion at MA House",
+   "link": "https://www.fireengineering.com/firefighting/worker-hospitalized-after-gas-explosion-at-ma-house/",
+   "data": "2026-12-05T16:32+00:00",
+   "opis": "A gas line ruptured during solar maintenance caused a Methuen house explosion and fire, injuring one person and displacing two families; officials called it an isolated incident."
+  },
+  {
+   "zrodlo": "Fire Engineering",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "Firefighter Injured in CT House Fire",
+   "link": "https://www.fireengineering.com/firefighting/firefighter-injured-in-ct-house-fire/",
+   "data": "2026-12-05T16:18+00:00",
+   "opis": "A fire in a Hartford multifamily home injured one firefighter, displaced residents, and is under investigation, with the fire controlled by 7:41 a.m. and no other injuries reported."
+  },
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Utknąłeś? Wyłam rogatkę! Nowe oznakowanie na przejazdach kolejowo-drogowych",
+   "link": "https://remiza.pl/utknales-wylam-rogatke-nowe-oznakowanie-na-przejazdach-kolejowo-drogowych/",
+   "data": "2026-12-05T15:05+00:00",
+   "opis": "Od 1 grudnia Polskie Linie Kolejowe rozpoczynają pilotażowy program na wybranych przejazdach kolejowo-drogowych."
+  },
+  {
+   "zrodlo": "Fire Engineering",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "A Year End Reflection: Leadership, Growth, and Preparing for 2027",
+   "link": "https://www.fireengineering.com/firefighting/fire-leadership/a-year-end-reflection-leadership-growth-and-preparing-for-2027/",
+   "data": "2026-12-05T14:31+00:00",
+   "opis": "Dave McGlynn takes an honest look back at the challenges, setbacks, and accomplishments that shaped the past 12 months. Sponsored by IFSTA."
+  },
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Volkswagen z ITD dla Grupy Dronowej OSP Frydrychowice",
+   "link": "https://remiza.pl/volkswagen-z-itd-dla-grupy-dronowej-osp-frydrychowice/",
+   "data": "2026-12-05T13:39+00:00",
+   "opis": "Ochotnicza Straż Pożarna we Frydrychowicach pozyskała Volkswagena T6 Transportera z Wojewódzkiego Inspektoratu Transportu Drogowego."
+  },
   {
    "zrodlo": "Remiza.pl",
    "kraj": "PL",
@@ -245,15 +335,6 @@
    "opis": "BP Cherry Point refinery in Ferndale was fined $13,484 for serious negligence after a hydrogen explosion injured seven workers."
   },
   {
-   "zrodlo": "Fire Engineering",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "Resident Found Dead in CA Mobile Home Fire, Two Firefighters Injured",
-   "link": "https://www.fireengineering.com/firefighting/resident-found-dead-in-ca-mobile-home-fire-two-firefighters-injured/",
-   "data": "2026-12-04T12:13+00:00",
-   "opis": "A Santa Rosa mobile home fire killed one resident and injured two firefighters."
-  },
-  {
    "zrodlo": "Feuerwehr-Magazin",
    "kraj": "DE",
    "typ": "akcje",
@@ -272,15 +353,6 @@
    "opis": "Ministerstwo Spraw Wewnętrznych Słowacji podpisało umowę ramową dotyczącą trzech śmigłowców Airbus H215. Maszyny mają wspierać działania ratownicze i ochronę ludności."
   },
   {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Opozycja chciała miliony dla OSP. Poprawki wylądowały w koszu",
-   "link": "https://remiza.pl/opozycja-chciala-miliony-dla-osp-poprawki-wyladowaly-w-koszu/",
-   "data": "2026-12-04T10:08+00:00",
-   "opis": "Koalicja rządowa odrzuciła dzisiaj poprawki opozycji do budżetu państwa, które zakładały dodatkowe środki dla jednostek OSP."
-  },
-  {
    "zrodlo": "Fire Apparatus Magazine",
    "kraj": "USA",
    "typ": "sprzet",
@@ -290,42 +362,6 @@
    "opis": "Rock Hill (MO) runs fire and EMS calls, and provides health-related services to the community. Its multipurpose rescue-engine uniquely serves those needs."
   },
   {
-   "zrodlo": "Fire Engineering",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "OR First Responders Pull Woman from Willamette River",
-   "link": "https://www.fireengineering.com/technical-rescue/water-rescue/or-first-responders-pull-woman-from-willamette-river/",
-   "data": "2026-12-04T09:48+00:00",
-   "opis": "Corvallis police and firefighters rescued a woman from the Willamette River in dark, dangerous conditions.."
-  },
-  {
-   "zrodlo": "Fire Engineering",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "Fresh From Crash-Rescue Training, CT Firefighters Find Burning SUV on Highway",
-   "link": "https://www.fireengineering.com/firefighting/fresh-from-crash-rescue-training-ct-firefighters-find-burning-suv-on-highway/",
-   "data": "2026-12-04T09:44+00:00",
-   "opis": "Connecticut firefighters trained in crash victim extrication helped rescue two people trapped in a Jeep that hit a school bus and caught fire on I-95 in New Haven."
-  },
-  {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Ciężarówka uderzyła w wóz OSP Lipówki. Jednostka bez sprawnego samochodu",
-   "link": "https://remiza.pl/ciezarowka-uderzyla-w-woz-osp-lipowki-jednostka-bez-sprawnego-samochodu/",
-   "data": "2026-12-04T09:12+00:00",
-   "opis": "Podczas zabezpieczania zdarzenia drogowego ciężarówka uderzyła w samochód OSP Lipówki i dwa auta osobowe."
-  },
-  {
-   "zrodlo": "Firefighter Nation",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "Fire Research Corp. Introduces Radiant Brow Mount Option",
-   "link": "https://www.firefighternation.com/industry-news/fire-research-corp-introduces-radiant-brow-mount-option/",
-   "data": "2026-12-04T06:49+00:00",
-   "opis": "Fire Research Corp. introduced the Radiant Brow, a new mount for the Radiant Lux LED scene light, offering 22,000 raw lumens, 12/24 VDC operation, and IP68 protection."
-  },
-  {
    "zrodlo": "Fire Apparatus Magazine",
    "kraj": "USA",
    "typ": "sprzet",
@@ -333,24 +369,6 @@
    "link": "https://www.fireapparatusmagazine.com/industry-news/fire-research-corp-introduces-radiant-brow-mount-option/",
    "data": "2026-12-04T06:37+00:00",
    "opis": "Fire Research Corp. introduced the Radiant Brow, a new mount for the Radiant Lux LED scene light, offering 22,000 raw lumens, 12/24 VDC operation, and IP68 protection."
-  },
-  {
-   "zrodlo": "Firefighter Nation",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "AMKUS National Trainer Ugly Kidd Extrication Places First in the U.S. and Third Overall at 2026 World Rescue Challenge",
-   "link": "https://www.firefighternation.com/industry-news/amkus-national-trainer-ugly-kidd-extrication-places-first-in-the-u-s-and-third-overall-at-2026-world-rescue-challenge/",
-   "data": "2026-12-04T05:47+00:00",
-   "opis": "AMKUS Rescue Systems' national trainer, Ugly Kidd, earned first place among U.S. teams and third place overall in the Extrication Challenge at the 2026 World Rescue Challenge in Rio de Janeiro, Brazil."
-  },
-  {
-   "zrodlo": "Fire Apparatus Magazine",
-   "kraj": "USA",
-   "typ": "sprzet",
-   "tytul": "AMKUS National Trainer Ugly Kidd Extrication Places First in the U.S. and Third Overall at 2026 World Rescue Challenge",
-   "link": "https://www.fireapparatusmagazine.com/industry-news/amkus-national-trainer-ugly-kidd-extrication-places-first-in-the-u-s-and-third-overall-at-2026-world-rescue-challenge/",
-   "data": "2026-12-04T05:43+00:00",
-   "opis": "AMKUS Rescue Systems' national trainer, Ugly Kidd, earned first place among U.S. teams and third place overall in the Extrication Challenge at the 2026 World Rescue Challenge in Rio de Janeiro, Brazil."
   },
   {
    "zrodlo": "Feuerwehr-Magazin",
@@ -414,24 +432,6 @@
    "link": "https://iafss.org/2026/12/sr-research-scientist-fire-explosion-protection-at-fm/",
    "data": "2026-12-03T20:00+00:00",
    "opis": "Location: Norwood, MassachusettsJob ID: 5547Position type: Full-time; office-basedSalary range: USD $121,000–$173,000 per year Established nearly two centuries ago, FM is a leading mutual insurance company whose capital, scientific research capability and engi"
-  },
-  {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Papież pobłogosławił ikony dla strażaków i policjantów z Gniezna",
-   "link": "https://remiza.pl/papiez-poblogoslawil-ikony-dla-strazakow-i-policjantow-z-gniezna/",
-   "data": "2026-12-03T18:41+00:00",
-   "opis": "Papież Leon XIV pobłogosławił ikony, które trafią do komend straży pożarnej i policji w Gnieźnie."
-  },
-  {
-   "zrodlo": "Fire Apparatus Magazine",
-   "kraj": "USA",
-   "typ": "sprzet",
-   "tytul": "Minor Damage from School Bus, Apparatus Crash in Worcester MA",
-   "link": "https://www.fireapparatusmagazine.com/fire-apparatus/minor-damage-from-school-bus-apparatus-crash-in-worcester-ma/",
-   "data": "2026-12-03T16:36+00:00",
-   "opis": "A fire apparatus and school bus sustained minor damage with no injuries after a minor accident in Worcester, Massachusetts."
   },
   {
    "zrodlo": "Fire & Safety Journal Americas",
@@ -540,42 +540,6 @@
    "link": "https://www.feuerwehrmagazin.de/ausdenwehren/frankfurt-beschafft-zwei-rtw-mit-neuer-desinfektionstechnik-146171",
    "data": "2026-12-03T05:57+00:00",
    "opis": "Frankfurt am Main (HE) – Nach dem Transport hochinfektiöser Patienten sollen Einsatzkräfte der Feuerwehr Frankfurt künftig bei der Desinfektion der Rettungswagen weniger mit potenziell kontaminierten Bereichen in Kontakt kommen. Dazu hat die ..."
-  },
-  {
-   "zrodlo": "Fire Law Blog",
-   "kraj": "USA",
-   "typ": "prawo",
-   "tytul": "Nevada Firefighter Terminated While Out on Workers’ Comp Loses Disability Discrimination Suit",
-   "link": "https://firelawblog.com/2026/12/02/nevada-firefighter-terminated-while-out-on-workers-comp-loses-disability-discrimination-suit/",
-   "data": "2026-12-03T03:04+00:00",
-   "opis": "A federal court in Nevada has ruled that Clark County did not discriminate against a probationary firefighter who was terminated while out on workers’ compensation. FF Matthew Vannozzi alleged that the county the violated ADA, failed to reasonably accommodate "
-  },
-  {
-   "zrodlo": "Akademia Pożarnicza",
-   "kraj": "PL",
-   "typ": "badania",
-   "tytul": "Drugi dzień warsztatów strategicznych „Budowanie odporności państwa na kryzysy” w Akademii Pożarniczej za nami!",
-   "link": "https://apoz.edu.pl/drugi-dzien-warsztatow-strategicznych-budowanie-odpornosci-panstwa-na-kryzysy-w-akademii-pozarniczej-za-nami/",
-   "data": "2026-12-02T17:00+00:00",
-   "opis": "Drugi dzień warsztatów strategicznych „Budowanie odporności państwa na kryzysy&#8221; w Akademii Pożarniczej za nami! Dzień rozpoczął Michał Braun, Dyrektor Narodowego Instytutu Wolności. Wykład otwierający o koncepcji Comprehensive Security ppłk Annukka Yliva"
-  },
-  {
-   "zrodlo": "Feuerwehr-Magazin",
-   "kraj": "DE",
-   "typ": "akcje",
-   "tytul": "Baugrubenbrand: Feuerwache muss auf Notstrom umstellen",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/baugrubenbrand-feuerwache-muss-auf-notstrom-umstellen-146164",
-   "data": "2026-12-02T16:09+00:00",
-   "opis": "Hamburg – Bei einem Brand in einer Baugrube im Stadtteil Alsterdorf sind am Mittwoch die Feuer- und Rettungswache Alsterdorf sowie das Polizeipräsidium zeitweise ohne Strom. Notstromaggregate übernehmen die Versorgung. Rund 4.000 Haushalte sind ..."
-  },
-  {
-   "zrodlo": "Akademia Pożarnicza",
-   "kraj": "PL",
-   "typ": "badania",
-   "tytul": "Ponad 20 lat współpracy Akademii Pożarniczej z VILNIUS TECH!",
-   "link": "https://apoz.edu.pl/ponad-20-lat-wspolpracy-akademii-pozarniczej-z-vilnius-tech/",
-   "data": "2026-12-02T14:00+00:00",
-   "opis": "23 listopada 2026 r. Akademia Pożarnicza gościła delegację Wileńskiego Uniwersytetu Technicznego im. Giedymina (VILNIUS TECH), jednej z naszych wieloletnich uczelni partnerskich. W skład delegacji weszli prof. Remigijus Šalna – dziekan Wydziału Budownictwa, pr"
   },
   {
    "zrodlo": "Przegląd Pożarniczy (KG PSP)",

@@ -1,6 +1,102 @@
 {
- "aktualizacja": "2026-12-05",
+ "aktualizacja": "2026-12-06",
  "wydarzenia": [
+  {
+   "id": "2026-12-06-plk-wylam-rogatke",
+   "data": "2026-12-05",
+   "kraj": "Polska",
+   "etykieta": "RAPORT",
+   "naglowek": "PRZEJAZDY KOLEJOWE - „WYŁAM ROGATKĘ”",
+   "tytul": "Utknąłeś między rogatkami? Wyłam je - PLK klei nowe naklejki na 179 przejazdach",
+   "zajawka": "Od 1 grudnia na rogatkach pojawia się żółta naklejka z poleceniem: jeśli utkniesz, wyłam rogatkę. Dzień przed publikacją pod pociąg wjechał kierowca na przejeździe w Węszelówce.",
+   "tresc": [
+    "Polskie Linie Kolejowe ruszyły z pilotażem: na 179 przejazdach (w tym 157 na Mazowszu i w łódzkim) rogatki dostały żółte odblaskowe naklejki „Utknąłeś? Wyłam rogatkę!”. To 57 przejazdów kat. A z 215 rogatkami, 100 przejazdów kat. B z 251 rogatkami w rejonie Warszawy i Kutna oraz 22 przejazdy kat. B w reszcie kraju (82 rogatki).",
+    "Dane PLK: od stycznia do końca października 2026 r. doszło do 143 zdarzeń z udziałem kierowców, zginęły 34 osoby, 27 zostało ciężko rannych. Według PLK 99 proc. wypadków wynika z nieprzestrzegania przepisów przez użytkowników dróg. Drąg rogatki ma bezpiecznik, który pozwala go wyłamać niewielką siłą. Po wyjechaniu trzeba stanąć w bezpiecznym miejscu, założyć kamizelkę, położyć drąg wzdłuż jezdni i zgłosić uszkodzenie. Na żółtej naklejce PLK jest numer identyfikacyjny przejazdu i numer 112 - operator może szybko wstrzymać pociągi. W październiku odnotowano 933 zgłoszenia 112 z użyciem tej naklejki, w 26 przypadkach wstrzymano ruch pociągów.",
+    "4 grudnia w Węszelówce (pow. grójecki) kierowca renault wjechał przy opuszczonych rogatkach pod pociąg Intercity Olsztyn - Kraków i zginął. W pociągu było ponad 400 osób, nikomu nic się nie stało (relacja Remiza.pl, na miejscu policja, prokurator i PKBWK)."
+   ],
+   "wniosek": "Strażak na przejeździe często działa w tle: to on dostaje zgłoszenie z identyfikatorem i musi szybko ustalić, czy pociągi są wstrzymane.",
+   "praktyka": "Naucz na szkoleniu: auto utknęło między rogatkami - jedź do przodu i wyłam drąg, potem dzwoń 112 i podaj numer z żółtej naklejki. Przy własnym wyjeździe do zdarzenia na torach żądaj potwierdzenia wstrzymania ruchu.",
+   "tematy": [
+    "przejazd kolejowy",
+    "112",
+    "bezpieczeństwo"
+   ],
+   "powiazane": [
+    "Drogi pożarowe",
+    "Szkolenia"
+   ],
+   "zrodla": [
+    [
+     "Remiza.pl - Utknąłeś? Wyłam rogatkę!",
+     "https://remiza.pl/utknales-wylam-rogatke-nowe-oznakowanie-na-przejazdach-kolejowo-drogowych/"
+    ],
+    [
+     "Remiza.pl - wypadek w Węszelówce",
+     "https://remiza.pl/tragiczny-wypadek-na-przejezdzie-w-weszelowce/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-06-methuen-gaz-pv",
+   "data": "2026-12-04",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "MASSACHUSETTS - WYBUCH GAZU PRZY PRACACH",
+   "tytul": "Przerwał gazociąg, odciął prąd i... wybuch: dom w Methuen wyleciał w powietrze",
+   "zajawka": "Pracownik firmy solarnej uszkodził rurę gazową przy dachu. Gdy odcięto zasilanie, gaz znalazł źródło zapłonu.",
+   "tresc": [
+    "W czwartek około 11:30 w Methuen w stanie Massachusetts straż dostała zgłoszenie dużego pożaru domu wielorodzinnego przy Oakland Avenue. Na miejsce jechały też zastępy z Lawrence i Salem w New Hampshire. Według lokalnych mediów przyczyną wybuchu i pożaru było rozerwanie przewodu gazowego.",
+    "Pracownik firmy solarnej wykonywał przy budynku prace i przypadkiem uszkodził rurę gazową. Gdy odcięto zasilanie, doszło do eksplozji. Komendant Dave Toto powiedział, że gaz znalazł źródło zapłonu i dom „niemal wysadziło”. Pracownik trafił do szpitala z obrażeniami niezagrażającymi życiu, dwie rodziny straciły dom. Informacje pochodzą z relacji prasowej, szczegółów śledztwa nie ma."
+   ],
+   "wniosek": "Odcięcie prądu przy wycieku gazu to iskra: wyłącznik, stycznik czy zanikające zasilanie mogą zapalić mieszaninę.",
+   "praktyka": "Przy wycieku gazu najpierw zakręć dopływ gazu, wietrz i ewakuuj ludzi, a urządzeń elektrycznych nie przełączaj. Na budowach i przy montażu PV wymagaj rozpoznania instalacji gazowej przed pracami.",
+   "tematy": [
+    "gaz",
+    "wybuch",
+    "fotowoltaika"
+   ],
+   "powiazane": [
+    "Gaz ziemny (metan)",
+    "Strefy Ex i wybuch",
+    "Fotowoltaika",
+    "Prace niebezpieczne"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (za masslive.com/TNS)",
+     "https://www.fireengineering.com/firefighting/worker-hospitalized-after-gas-explosion-at-ma-house/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-06-nipv-kerncijfers",
+   "data": "2026-12-03",
+   "kraj": "Holandia",
+   "etykieta": "RAPORT",
+   "naglowek": "HOLANDIA - LICZBY STRAŻY I POJAZDÓW ALTERNATYWNYCH",
+   "tytul": "Holenderski instytut odświeżył dane o straży - jest też dashboard pożarów aut z napędem alternatywnym",
+   "zajawka": "NIPV zaktualizował kerncijfers: ilu jest strażaków, ile remiz, a od października działa dashboard zdarzeń z pojazdami elektrycznymi i innymi.",
+   "tresc": [
+    "Holenderski Instytut Bezpieczeństwa Publicznego (NIPV) opublikował 3 grudnia odświeżone dashboardy. Wg wstępnych danych na 31 grudnia 2025 r. w Holandii było 24 975 osób z etatem w działaniach ratowniczych. Liczba wzrosła głównie dlatego, że rok wcześniej brakowało danych z dwóch regionów - teraz dane przekazało wszystkie 25 regionów bezpieczeństwa. Remiz jest 960, prawie tyle samo co w 2024.",
+    "W październiku 2026 r. ruszył dashboard o incydentach z pojazdami o alternatywnym napędzie. NIPV łączy dane z systemu dyspozytorskiego (GMS) z danymi pojazdów z RDW i aktualizuje je codziennie. 1 stycznia 2027 r. instytut opublikuje też liczby z nocy sylwestrowej (od 31 grudnia 00:00 do 1 stycznia 08:00)."
+   ],
+   "wniosek": "Dane o zdarzeniach z pojazdami elektrycznymi zbierane automatycznie to dobre źródło do porównań z polskimi statystykami.",
+   "praktyka": "Do szkoleń o pojazdach elektrycznych sięgaj po liczby z oficjalnych dashboardów (NIPV, PSP), a nie po pojedyncze nagłówki.",
+   "tematy": [
+    "pojazdy elektryczne",
+    "statystyki"
+   ],
+   "powiazane": [
+    "Akumulatory i baterie",
+    "Przyczyny pożarów"
+   ],
+   "zrodla": [
+    [
+     "NIPV - Kerncijfers 2025",
+     "https://nipv.nl/nieuws/kerncijfers-2025-trends-en-ontwikkelingen-in-brandweerzorg-en-crisisbeheersing-geactualiseerd"
+    ]
+   ]
+  },
   {
    "id": "2026-12-05-ohio-raport-seven-hills",
    "data": "2026-12-04",
@@ -2331,6 +2427,16 @@
   }
  ],
  "pytania": [
+  {
+   "p": "Czy można wyłamać rogatkę, gdy auto utknęło na przejeździe?",
+   "o": "Tak. Drąg ma bezpiecznik i przy niewielkiej sile się wyłamuje. Jedź do przodu, potem zadzwoń na 112 i podaj numer z żółtej naklejki PLK.",
+   "data": "2026-12-06"
+  },
+  {
+   "p": "Czy przy wycieku gazu można wyłączyć prąd w budynku?",
+   "o": "Nie przełączaj urządzeń elektrycznych - to może dać iskrę. W Methuen odcięcie zasilania przy rozszczelnionej rurze skończyło się wybuchem. Zakręć gaz, wietrz, ewakuuj.",
+   "data": "2026-12-06"
+  },
   {
    "p": "Czy „opróżniona” rura na pewno nie ma w środku gazu?",
    "o": "Nie. W rafinerii BP w stanie Waszyngton w rurze uznanej za opróżnioną został wodór i zapalił się po otwarciu zaworów. Trzeba potwierdzić oczyszczenie pomiarem.",
