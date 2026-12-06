@@ -1,6 +1,42 @@
 {
- "aktualizacja": "2026-12-06T05:11+00:00",
+ "aktualizacja": "2026-12-06T13:51+00:00",
  "wpisy": [
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "’Generalskie’ wężyki na czapkach OSP? Wyjaśniamy, o co chodzi",
+   "link": "https://remiza.pl/generalskie-wezyki-na-czapkach-osp-wyjasniamy-o-co-chodzi/",
+   "data": "2026-12-06T12:50+00:00",
+   "opis": "Charakterystyczne srebrne wężyki są jednym z elementów oznakowania rogatywek strażaków ochotników. Ich wygląd i zasady noszenia określa regulamin umundurowania Związku OSP RP."
+  },
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Zabytkowy FSO 125p przeszedł kompleksową renowację",
+   "link": "https://remiza.pl/zabytkowy-fso-125p-przeszedl-kompleksowa-renowacje/",
+   "data": "2026-12-06T11:33+00:00",
+   "opis": "Zakończyła się kompleksowa renowacja samochodu operacyjnego FSO 125p ze zbiorów Centralnego Muzeum Pożarnictwa w Mysłowicach."
+  },
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Nowy dron DJI Matrice 4TD zasilił wyposażenie OSP Kotlin",
+   "link": "https://remiza.pl/nowy-dron-dji-matrice-4td-zasilil-wyposazenie-osp-kotlin/",
+   "data": "2026-12-06T10:05+00:00",
+   "opis": "Ochotnicza Straż Pożarna w Kotlinie w województwie wielkopolskim wzbogaciła się o bezzałogowy statek powietrzny DJI Matrice 4TD."
+  },
+  {
+   "zrodlo": "Fire Engineering",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "Crews Battle Fire at Abandoned St. Louis Warehouse",
+   "link": "https://www.fireengineering.com/firefighting/crews-battle-vacant-st-louis-warehouse-fire/",
+   "data": "2026-12-06T01:54+00:00",
+   "opis": "St. Louis firefighters battled a heavy fire in an abandoned five-story warehouse near downtown, marking another incident in a series of riverfront fires in recent years."
+  },
   {
    "zrodlo": "Fire Apparatus Magazine",
    "kraj": "USA",
@@ -182,24 +218,6 @@
    "opis": "Jedna osoba zginęła w wypadku, do którego doszło dzisiaj na przejeździe kolejowym w miejscowości Węszelówka w powiecie grójeckim."
   },
   {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Scania od Szczęśniaka trafiła do strażaków z Barcina",
-   "link": "https://remiza.pl/scania-od-szczesniaka-trafila-do-strazakow-z-barcina/",
-   "data": "2026-12-04T17:03+00:00",
-   "opis": "Kilka dni temu do Ochotniczej Straży Pożarnej w Barcinie w województwie kujawsko-pomorskim trafił nowy ciężki samochód ratowniczo-gaśniczy."
-  },
-  {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Tohatsu zmieniło zasady sprzedaży motopomp. Komisja Europejska zamknęła postępowanie",
-   "link": "https://remiza.pl/tohatsu-zmienilo-zasady-sprzedazy-motopomp-komisja-europejska-zamknela-postepowanie/",
-   "data": "2026-12-04T15:55+00:00",
-   "opis": "Komisja Europejska zakończyła wstępne postępowanie antymonopolowe dotyczące sprzedaży przenośnych motopomp pożarniczych Tohatsu."
-  },
-  {
    "zrodlo": "Firefighter Nation",
    "kraj": "USA",
    "typ": "taktyka",
@@ -326,15 +344,6 @@
    "opis": "Two people, an 83-year-old woman and a 59-year-old man, died after a house fire in Wilmot Township."
   },
   {
-   "zrodlo": "Fire Engineering",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "WA Refinery Fined for ‘Serious’ Lapses After Explosion Injured Seven",
-   "link": "https://www.fireengineering.com/fire-safety/wa-refinery-fined-for-serious-lapses-after-explosion-injured-seven/",
-   "data": "2026-12-04T12:16+00:00",
-   "opis": "BP Cherry Point refinery in Ferndale was fined $13,484 for serious negligence after a hydrogen explosion injured seven workers."
-  },
-  {
    "zrodlo": "Feuerwehr-Magazin",
    "kraj": "DE",
    "typ": "akcje",
@@ -342,15 +351,6 @@
    "link": "https://www.feuerwehrmagazin.de/nachrichten/land-erhoeht-fahrzeugfoerderung-und-unterstuetzt-leitstellenverbuende-146203",
    "data": "2026-12-04T11:50+00:00",
    "opis": "Stuttgart (BW) – Das Innenministerium hat die Feuerwehrförderung des Landes angepasst: Die ab 1. Januar 2027 geltende Verwaltungsvorschrift unterstützt auch Stadt- und Landkreise, die sich zu leistungsfähigen Leitstellenverbünden ..."
-  },
-  {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Słowacja z umową ramową na trzy śmigłowce Airbus H215",
-   "link": "https://remiza.pl/slowacja-z-umowa-ramowa-na-trzy-smiglowce-airbus-h215/",
-   "data": "2026-12-04T11:34+00:00",
-   "opis": "Ministerstwo Spraw Wewnętrznych Słowacji podpisało umowę ramową dotyczącą trzech śmigłowców Airbus H215. Maszyny mają wspierać działania ratownicze i ochronę ludności."
   },
   {
    "zrodlo": "Fire Apparatus Magazine",
@@ -459,87 +459,6 @@
    "link": "https://fireandsafetyjournalamericas.com/tersus-solutions-partners-miele/",
    "data": "2026-12-03T14:19+00:00",
    "opis": "Tersus Solutions has announced its partnership with Miele Professional. The companies said that together, they will innovate, test and validate advanced cleaning processes using both CO2 and water, delivering verified programs and settings to fire departments "
-  },
-  {
-   "zrodlo": "NIPV - holenderski instytut bezpieczeństwa",
-   "kraj": "NL",
-   "typ": "badania",
-   "tytul": "Kerncijfers 2025: trends en ontwikkelingen in brandweerzorg en crisisbeheersing geactualiseerd",
-   "link": "https://nipv.nl/nieuws/kerncijfers-2025-trends-en-ontwikkelingen-in-brandweerzorg-en-crisisbeheersing-geactualiseerd",
-   "data": "2026-12-03T13:32+00:00",
-   "opis": "Hoe ontwikkelt de brandweerzorg zich in Nederland? Hoeveel repressieve brandweermedewerkers zijn er en hoeveel kazernes telt Nederland? En welke trends zijn zichtbaar bij incidenten met alternatief aangedreven voertuigen? Dit jaar zijn door het NIPV weer meerd"
-  },
-  {
-   "zrodlo": "NIPV - holenderski instytut bezpieczeństwa",
-   "kraj": "NL",
-   "typ": "badania",
-   "tytul": "15 jaar LCMS: ervaringsverhaal van Systeemmanager Ronald Sanders",
-   "link": "https://nipv.nl/nieuws/15-jaar-lcms-ervaringsverhaal-van-systeemmanager-ronald-sanders",
-   "data": "2026-12-03T12:24+00:00",
-   "opis": "Samen met de Netcentrische werkwijze en een stevig netwerk van crisispartners, ontwikkelde het LCMS zich in 2021 tot Landelijke Voorziening Crisisbeheersing (LVCb). In een tijd waarin de samenwerking tussen crisispartners belangrijker is dan ooit, blikken de c"
-  },
-  {
-   "zrodlo": "Feuerwehr-Magazin",
-   "kraj": "DE",
-   "typ": "akcje",
-   "tytul": "Diebe stehlen zwei Motoren von Feuerwehrboot",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/diebe-stehlen-zwei-motoren-von-feuerwehrboot-146179",
-   "data": "2026-12-03T11:30+00:00",
-   "opis": "Leverkusen (NW) – Unbekannte haben zwei hochwertige Außenbordmotoren eines Bootes der Feuerwehr Leverkusen gestohlen. Aufgrund des Gewichts der Motoren vermutet die Polizei, dass mehrere Personen an der Tat beteiligt waren. Die ..."
-  },
-  {
-   "zrodlo": "International Fire & Safety Journal",
-   "kraj": "Świat",
-   "typ": "technologie",
-   "tytul": "US House passes bill including prescribed fire reforms",
-   "link": "https://internationalfireandsafetyjournal.com/us-passes-bill-fire-reforms/",
-   "data": "2026-12-03T10:18+00:00",
-   "opis": "The US House of Representatives has passed legislation including significant prescribed fire reforms, with the Bipartisan American Affordability and Jobs Act of 2026 incorporating measures to make prescribed burning more accessible as part of wider wildfire pr"
-  },
-  {
-   "zrodlo": "International Fire & Safety Journal",
-   "kraj": "Świat",
-   "typ": "technologie",
-   "tytul": "Fire-Dex fire suit launch a ‘first’ for international markets",
-   "link": "https://internationalfireandsafetyjournal.com/fire-dex-fire-suit-launch/",
-   "data": "2026-12-03T09:28+00:00",
-   "opis": "The Explorer EN 469 Fire Suit meets EN 469:2020 Level 2 requirements, combining ergonomic design, lightweight construction and enhanced mobility for firefighters Fire-Dex has introduced the Explorer EN 469 Fire Suit, its first protective apparel product develo"
-  },
-  {
-   "zrodlo": "International Fire & Safety Journal",
-   "kraj": "Świat",
-   "typ": "technologie",
-   "tytul": "Fire and health partners renew national prevention commitment",
-   "link": "https://internationalfireandsafetyjournal.com/fire-and-health-partners/",
-   "data": "2026-12-03T09:23+00:00",
-   "opis": "The refreshed Fire and Health National Consensus Statement 2026 brings fire and rescue, health, public health and local government organisations together to strengthen early intervention, tackle inequalities and improve community wellbeing across England Natio"
-  },
-  {
-   "zrodlo": "International Fire & Safety Journal",
-   "kraj": "Świat",
-   "typ": "technologie",
-   "tytul": "Thermal imaging: beyond detection",
-   "link": "https://internationalfireandsafetyjournal.com/thermal-imaging-detection/",
-   "data": "2026-12-03T09:17+00:00",
-   "opis": "Raytron OEM explores how thermal imaging cores are combining infrared detection, image processing and AI-enabled intelligence In fire and security environments, reliable detection cannot always depend on visible light. Darkness, low illumination, glare, smoke "
-  },
-  {
-   "zrodlo": "Fire Geezer (blog pasjonata)",
-   "kraj": "USA",
-   "typ": "wiedza",
-   "tytul": "The tech that turned phones into sportsbooks",
-   "link": "https://firegeezer.com/the-tech-that-turned-phones-into-sportsbooks/",
-   "data": "2026-12-03T09:06+00:00",
-   "opis": "A look at the live data, odds engines, payments and smartphone design that turned sports betting into a tap-on-the-screen experience."
-  },
-  {
-   "zrodlo": "Feuerwehr-Magazin",
-   "kraj": "DE",
-   "typ": "akcje",
-   "tytul": "Frankfurt beschafft zwei RTW mit neuer Desinfektionstechnik",
-   "link": "https://www.feuerwehrmagazin.de/ausdenwehren/frankfurt-beschafft-zwei-rtw-mit-neuer-desinfektionstechnik-146171",
-   "data": "2026-12-03T05:57+00:00",
-   "opis": "Frankfurt am Main (HE) – Nach dem Transport hochinfektiöser Patienten sollen Einsatzkräfte der Feuerwehr Frankfurt künftig bei der Desinfektion der Rettungswagen weniger mit potenziell kontaminierten Bereichen in Kontakt kommen. Dazu hat die ..."
   },
   {
    "zrodlo": "Przegląd Pożarniczy (KG PSP)",
