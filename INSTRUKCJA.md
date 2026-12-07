@@ -24,6 +24,17 @@ Jeśli wartościowych wpisów jest mniej niż 6 - poszerz okno do 72 godzin.
 - Pomijaj: budżety, kadry, sprawy sądowe bez lekcji, reklamy, nagrody, wydarzenia już opisane w `wiadomosci.json` (sprawdź tytuły i linki).
 - Gdy w kanałach jest coś do sekcji pobocznych (przepisy, wyroki, nowości, badania, baterie, statystyki PSP) - dodaj tam.
 
+## Krok 2a - zlecenia do wzięcia (zapytania ofertowe)
+Tomek szuka pierwszych zleceń jako inspektor ochrony ppoż. Codziennie poszukaj OTWARTYCH zapytań ofertowych i przetargów (cała Polska, najpierw woj. śląskie) na:
+instrukcję bezpieczeństwa pożarowego (opracowanie lub aktualizacja), plany ewakuacji, próbną ewakuację, szkolenia ppoż., obsługę ppoż. obiektu.
+- Szukaj 3-4 zapytaniami WebSearch, np. „zapytanie ofertowe instrukcja bezpieczeństwa pożarowego”, „aktualizacja instrukcji bezpieczeństwa pożarowego zapytanie”, „szkolenie ppoż zapytanie ofertowe”. Dobre miejsca: platformazakupowa.pl, ezamowienia.gov.pl, bazakonkurencyjnosci.funduszeeuropejskie.gov.pl, BIP-y gmin i szkół, gov.pl, i-przetargi.com.pl, biznes-polska.pl, portalzp.pl.
+- Dodaj TYLKO ogłoszenie, które sam otworzyłeś i w którym termin składania ofert jest dziś albo później. Bez pewnego terminu - pomiń. Pomijaj zamówienia na przeglądy gaśnic i instalacji, które wymagają koncesji serwisowej, oraz projekty budowlane.
+- Bez duplikatów (porównaj `link` i `tytul` z listą `zlecenia` w `wiadomosci.json` i `archiwum.json`).
+- Nowe na POCZĄTEK listy `zlecenia` w `wiadomosci.json` (utwórz ją, jeśli jej nie ma):
+  `{"id":"zl-RRRR-MM-DD-krotka-nazwa","data":"RRRR-MM-DD","termin":"RRRR-MM-DD","tytul":"Co zamawiają - krótko","tresc":"Zakres po ludzku: ile obiektów, jakie, co trzeba dostarczyć, wymagania wobec wykonawcy (uprawnienia, firma, doświadczenie), wartość jeśli podana.","zrodlo":"Zamawiający · miejscowość (województwo) · oferty do DD.MM.RRRR","link":"https://..."}`
+- Pozycje z minionym `termin` PRZENIEŚ na początek listy `zlecenia` w `archiwum.json` (baza: co i za ile zamawiają). W `wiadomosci.json` najwyżej 15 pozycji.
+- Brak nowych otwartych zapytań - nic nie dodawaj (aplikacja pokaże „brak”).
+
 ## Krok 3 - zaktualizuj `wiadomosci.json`
 Zachowaj strukturę pliku. Zmieniaj tylko to, co opisane niżej. Nie usuwaj kluczy.
 1. `aktualizacja` = dzisiejsza data (RRRR-MM-DD, strefa Europe/Warsaw).
@@ -50,4 +61,4 @@ Zachowaj strukturę pliku. Zmieniaj tylko to, co opisane niżej. Nie usuwaj kluc
 Nie wysyłaj nic na Telegram ani nigdzie indziej. Tomek czyta wszystko w aplikacji.
 
 ## Na koniec
-Krótkie podsumowanie: ile wpisów RSS, co dodano do których sekcji, czy push się udał.
+Krótkie podsumowanie: ile wpisów RSS, ile nowych zleceń, co dodano do których sekcji, czy push się udał.
