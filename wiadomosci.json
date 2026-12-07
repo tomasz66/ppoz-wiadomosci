@@ -3516,5 +3516,24 @@
    ]
   }
  ],
- "zlecenia": []
+ "zlecenia": [],
+ "post_tygodnia": [
+  {
+   "id": "post-2026-12-07",
+   "data": "2026-12-07",
+   "tytul": "Czad zimą. 5 rzeczy do sprawdzenia w domu",
+   "tresc": "Od początku poprzedniego sezonu grzewczego do pierwszych dni stycznia czad zabił w Polsce 27 osób. Takie dane podał rzecznik Komendanta Głównego PSP.\nTlenku węgla nie widać i nie czuć. Najpierw boli głowa i jest niedobrze, potem człowiek robi się senny. Wiele osób myśli wtedy, że to przeziębienie, i idzie się położyć.\nCo sprawdzić w domu w tym tygodniu:\n1. Czujnik czadu w pomieszczeniu z piecem, kominkiem albo junkersem. Drugi dobrze mieć przy sypialni. Kosztuje kilkadziesiąt złotych.\n2. Przycisk TEST na czujniku. Naciśnij go raz w miesiącu.\n3. Kratki wentylacyjne. Nie zaklejaj ich na zimę, nawet gdy ciągnie zimnem.\n4. Komin. Przy piecu na węgiel albo drewno przewód trzeba czyścić co najmniej raz na 3 miesiące.\n5. Plan na alarm. Gdy czujnik zapiszczy, otwórz okna, wyprowadź wszystkich z domu i zadzwoń na 112. Nie szukaj przyczyny w środku.\nJeśli macie pytanie o piec, komin albo czujnik, napiszcie w komentarzu. Odpowiem.",
+   "krotki": "Od początku poprzedniego sezonu grzewczego do stycznia czad zabił w Polsce 27 osób (dane KG PSP).\nCzujnik czadu przy piecu i przy sypialni. Test raz w miesiącu. Kratki wentylacyjne otwarte. Komin przy piecu na węgiel czyszczony co 3 miesiące. Gdy czujnik piszczy: okna, wszyscy na zewnątrz, 112.\n#czad #tlenekwęgla #bezpiecznydom #sezongrzewczy #Jura",
+   "zrodla": [
+    [
+     "Remiza.pl - dane rzecznika KG PSP, 8.01.2026",
+     "https://remiza.pl/zatrucia-tlenkiem-wegla-prawie-200-interwencji-strazakow/"
+    ],
+    [
+     "Rozporządzenie MSWiA z 7.06.2010, § 34 (czyszczenie przewodów)",
+     "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20101090719"
+    ]
+   ]
+  }
+ ]
 }

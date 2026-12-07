@@ -35,6 +35,16 @@ instrukcję bezpieczeństwa pożarowego (opracowanie lub aktualizacja), plany ew
 - Pozycje z minionym `termin` PRZENIEŚ na początek listy `zlecenia` w `archiwum.json` (baza: co i za ile zamawiają). W `wiadomosci.json` najwyżej 15 pozycji.
 - Brak nowych otwartych zapytań - nic nie dodawaj (aplikacja pokaże „brak”).
 
+## Krok 2b - post tygodnia (tylko w PONIEDZIAŁEK, strefa Europe/Warsaw)
+Tomek publikuje raz w tygodniu post w lokalnych grupach na Facebooku (Jura, Zawiercie, Myszków, gospodarze domków). Cel: ludzie kojarzą go jako inspektora, który pomaga, a nie sprzedaje. Gdy w liście `post_tygodnia` jest już post z bieżącego tygodnia - pomiń ten krok.
+- Temat: z wydarzeń w `wiadomosci.json` z ostatnich 7 dni albo sezonowy (XII czad i choinki, I ferie i pensjonaty, II-III wypalanie traw, IV-V otwarcie sezonu domków, VI-VIII grill, burze, żniwa, baterie rowerów, IX-X komin i piec, XI znicze, XII czad). Raz w miesiącu temat o bateriach litowych.
+- Jedna liczba lub fakt z pewnym źródłem (PSP, gov.pl, Dz.U., portal branżowy), które sam otworzyłeś. Przepis tylko pewny.
+- Pole `tresc` (Facebook, 600-1100 znaków): pierwsze zdanie od razu konkret (liczba albo zdarzenie). Potem krótko, dlaczego to groźne. Potem 3-5 rzeczy do sprawdzenia w domu lub w obiekcie, ponumerowane, każda w osobnej linii. Na końcu jedno zdanie zachęty do pytań w komentarzu. Bez podpisu.
+- Pole `krotki` (Instagram, do 400 znaków): ta sama treść w skrócie, na końcu 3-5 hasztagów po polsku.
+- Akapity i punkty rozdzielaj znakiem nowej linii (\n).
+- ZASADY STYLU (bezwzględne, Tomek od razu widzi tekst pisany przez AI): po polsku, poprawnie (jak u Miodka i Bralczyka), zdania różnej długości, ŻADNEGO myślnika w środku zdania (zamiast niego kropka, przecinek, dwukropek), bez porównań i metafor, bez puent na końcu zdań, bez „to nie X, to Y”, bez pytań retorycznych na start, bez wykrzykników, bez emotek, bez zwrotów „warto pamiętać”, „kluczowe”, „w dzisiejszych czasach”, bez podsumowania. Pisz jak strażak do sąsiada: rzeczowo i prosto. Nie strasz, nie sprzedawaj, nie podawaj cen.
+- Nowy na POCZĄTEK listy `post_tygodnia`: `{"id":"post-RRRR-MM-DD","data":"RRRR-MM-DD","tytul":"temat w kilku słowach","tresc":"...","krotki":"...","zrodla":[["Nazwa","https://..."]]}`. W `wiadomosci.json` zostaw 8 najnowszych, starsze PRZENIEŚ do `archiwum.json` (lista `post_tygodnia`).
+
 ## Krok 3 - zaktualizuj `wiadomosci.json`
 Zachowaj strukturę pliku. Zmieniaj tylko to, co opisane niżej. Nie usuwaj kluczy.
 1. `aktualizacja` = dzisiejsza data (RRRR-MM-DD, strefa Europe/Warsaw).
@@ -61,4 +71,4 @@ Zachowaj strukturę pliku. Zmieniaj tylko to, co opisane niżej. Nie usuwaj kluc
 Nie wysyłaj nic na Telegram ani nigdzie indziej. Tomek czyta wszystko w aplikacji.
 
 ## Na koniec
-Krótkie podsumowanie: ile wpisów RSS, ile nowych zleceń, co dodano do których sekcji, czy push się udał.
+Krótkie podsumowanie: ile wpisów RSS, ile nowych zleceń, czy dodano post tygodnia, co dodano do których sekcji, czy push się udał.
