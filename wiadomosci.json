@@ -1,6 +1,94 @@
 {
- "aktualizacja": "2026-12-06",
+ "aktualizacja": "2026-12-07",
  "wydarzenia": [
+  {
+   "id": "2026-12-07-lynn-skladowisko-drabina",
+   "data": "2026-12-06",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "POŻAR DOMU Z ZGROMADZONYMI RZECZAMI - LYNN (MASSACHUSETTS)",
+   "tytul": "Skoczyła z okna na drabinę sąsiada i trafiła w strażaka. Dom miał na froncie znak ostrzegawczy",
+   "zajawka": "Trzy osoby w szpitalu, w tym strażak - wszyscy mają wyjść z tego bez poważnych obrażeń. Dom był zagracony, a znak na elewacji już wcześniej ostrzegał ekipy.",
+   "tresc": [
+    "W niedzielę rano (6 grudnia) strażacy z Lynn jechali na Flint Street do zgłoszenia o osobach, które mogą być uwięzione w środku. Na miejscu zastali mężczyznę i kobietę w oknie na piętrze. Sąsiad wziął już drabinę z podjazdu i przystawił ją do okna.",
+    "Mężczyzna zszedł po drabinie sam. Kobieta wyskoczyła z okna i zjechała po drabinie, uderzając strażaka, który wchodził jej na pomoc. Obie osoby i strażak trafili do szpitala, zgodnie z relacją - z lekkimi obrażeniami. Trzeci mężczyzna wyszedł z parteru sam, zanim przyjechali strażacy.",
+    "Ekipy walczyły z tym, że w domu było dużo rzeczy zgromadzonych w wielu pomieszczeniach - trzeba było przedzierać się przez gruz i przedmioty. Na froncie wisiał znak z przekreśleniem (czerwona kreska). Rzecznik straży wyjaśnił, że pojedyncza kreska oznacza budynek zamieszkany, w którym strażacy mają zachować szczególną ostrożność przy działaniach wewnątrz. Przyczyna pożaru jest badana."
+   ],
+   "wniosek": "Zagracone mieszkanie to ryzyko podwójne: mieszkańcy mają utrudnioną ucieczkę, a strażacy trudną drogę do nich. Ostrzeżenie na budynku skraca czas na decyzję tylko wtedy, gdy ktoś je zna i zrozumie.",
+   "praktyka": "Na kontrolach zwracaj uwagę na zagracone drogi ewakuacji i klatki schodowe - to najprostszy sposób, żeby ludzie mogli wyjść bez skakania z okna. Na szkoleniach pokazuj, jak wygląda lokalny system znaków ostrzegawczych dla strażaków (u nas to raczej informacja w planie operacyjnym i w głowie dowódcy) i co zrobić, gdy ktoś już ratuje się drabiną z zewnątrz - strażacy muszą go widzieć i uwzględnić w ustawieniu ludzi.",
+   "tematy": [
+    "ewakuacja",
+    "zagracone drogi",
+    "ratownictwo"
+   ],
+   "powiazane": [
+    "Ewakuacja",
+    "Obciążenie ogniowe"
+   ],
+   "zrodla": [
+    [
+     "Firefighter Close Calls (relacja Boston 25 News)",
+     "https://www.firefighterclosecalls.com/hoarder-house-fire-injures-firefighter-two-occupants-lynn-ma/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-07-pl-syreny-osp-mswia",
+   "data": "2026-12-06",
+   "kraj": "Polska",
+   "etykieta": "MEDIA",
+   "naglowek": "SYRENY NA REMIZACH - STANOWISKO MSWiA",
+   "tytul": "Czy syrena z remizy zagłusza prawdziwe ostrzeżenie? MSWiA odpowiada na interpelację",
+   "zajawka": "Posłanka pytała, czy mieszkańcy nie przyzwyczaili się do syren OSP tak, że ignorują alarmy dla ludności. Resort: nie ma sygnałów o problemie i nie widzi podstaw do ograniczeń.",
+   "tresc": [
+    "W interpelacji do MSWiA posłanka Dorota Marek zwróciła uwagę, że na wsiach i w małych miejscowościach syrena kojarzy się z wezwaniem strażaków do remizy, więc ludzie mogą nie reagować na prawdziwe ostrzeżenie przed zagrożeniem. Zapytała o ograniczenie rutynowego zwoływania OSP syrenami i o rozdzielenie tej funkcji od ostrzegania ludności.",
+    "Podsekretarz stanu Wiesław Leśniakiewicz odpowiedział, że MSWiA nie dostało sygnałów o problemach z nakładaniem się obu rodzajów alarmu. Komenda Główna PSP nie znalazła przesłanek, że syreny OSP obniżają skuteczność ostrzegania. Przepisy przewidują odrębne, rozróżnialne sygnały dla różnych celów. KG PSP podkreśla też wartość syren, gdy padają sieci telekomunikacyjne i systemy informatyczne.",
+    "Resort zauważa, że wiele jednostek już korzysta z aplikacji i SMS-ów, co pozwala nie uruchamiać syren w nocy. Trwa też modernizacja systemu ostrzegania, w tym wymiana syren na cyfrowe, które mają przekazywać komunikaty głosowe o ewakuacji lub schronieniu oraz być sterowane zdalnie."
+   ],
+   "wniosek": "Sygnał alarmowy działa tylko wtedy, gdy ludzie go znają i potrafią odróżnić. Syrena jako ostatnia deska ratunku, gdy nie ma prądu i sieci, ma sens - ale trzeba o niej uczyć.",
+   "praktyka": "Na szkoleniach z ewakuacji i ochrony ludności sprawdź, czy pracownicy wiedzą, co znaczą sygnały syren i co zrobić po usłyszeniu alarmu dla ludności. Dołóż to do planu ewakuacji i ćwiczeń - wiedza z papieru nie wystarczy.",
+   "tematy": [
+    "ochrona ludności",
+    "syreny",
+    "OSP"
+   ],
+   "powiazane": [
+    "Ewakuacja",
+    "Szkolenia"
+   ],
+   "zrodla": [
+    [
+     "Remiza.pl",
+     "https://remiza.pl/ograniczyc-uzywanie-syren-w-osp-resort-przedstawil-stanowisko/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-07-memphis-mandaty-wozy",
+   "data": "2026-12-06",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "WOZY W DRODZE DO AKCJI - MEMPHIS (TENNESSEE)",
+   "tytul": "Mandaty dla strażaków za przejazd na sygnałach. Prawnik: to część ich pracy, ale „due regard” nadal obowiązuje",
+   "zajawka": "W Memphis policja wystawia strażakom mandaty za jazdę na czerwonym świetle z sygnałami. Prawnik związku mówi, że część spraw sądy już oddaliły.",
+   "tresc": [
+    "Według relacji lokalnej telewizji prawnik związku Memphis Fire Fighters Association, Kevin Snider, mówi, że strażacy od ponad roku bronią się w sądach przed mandatami. Chodzi o prawie trzydzieści cytowań wystawionych im przez policjantów, m.in. za przejazd na czerwonym świetle na sygnałach. Część spraw prokuratorzy wycofali, część została umorzona po rozprawie.",
+    "Prawnik zaznacza, że kontrole są uzasadnione, gdy strażak nie zachował należytej ostrożności („due regard”). Prawo stanu Tennessee pozwala kierowcy pojazdu uprzywilejowanego minąć czerwone światło po zwolnieniu, tyle że koniecznym i bezpiecznym, oraz przekroczyć prędkość, o ile nie zagraża to życiu ani mieniu. Prawnik twierdzi, że policjanci są do tego zobowiązani rozkazem, ale nie wie, kto go wydał. Policja nie odpowiedziała jeszcze na pytania stacji w sprawie swojej polityki."
+   ],
+   "wniosek": "Uprawnienia pojazdu uprzywilejowanego mają warunki - bezpieczeństwo i ostrożność. Spór dotyczy tego, gdzie leży granica, a odpowiedzialność za jej przekroczenie spada na kierowcę.",
+   "praktyka": "Na szkoleniach kierowców-konserwatorów przypomnij zasady z art. 53 ustawy Prawo o ruchu drogowym: pojazd uprzywilejowany może odstąpić od przepisów tylko tak, by nie narazić nikogo na niebezpieczeństwo, a jazda na sygnałach nie zwalnia z oceny sytuacji na skrzyżowaniu. Dobrze dokumentuj trasę i warunki przejazdu.",
+   "tematy": [
+    "pojazdy uprzywilejowane",
+    "prawo"
+   ],
+   "powiazane": [],
+   "zrodla": [
+    [
+     "Firefighter Close Calls (relacja FOX13)",
+     "https://www.firefighterclosecalls.com/memphis-fire-battling-tickets-from-police-while-responding-to-emergencies/"
+    ]
+   ]
+  },
   {
    "id": "2026-12-06-plk-wylam-rogatke",
    "data": "2026-12-05",
@@ -2222,6 +2310,10 @@
  ],
  "czywiesz": [
   {
+   "tekst": "W Lynn (USA) kobieta ratowała się z piętra, skacząc z okna na drabinę przystawioną przez sąsiada, i uderzyła strażaka, który po nią szedł. Na elewacji domu wisiał znak ostrzegawczy dla ekip. Warto pokazać na szkoleniu, że ratownik musi widzieć także samodzielną ewakuację z zewnątrz.",
+   "zrodlo": "https://www.firefighterclosecalls.com/hoarder-house-fire-injures-firefighter-two-occupants-lynn-ma/"
+  },
+  {
    "tekst": "W pożarze w Southington (USA) strażacy słyszeli uwięzionego mężczyznę, ale gęsty dym nie pozwolił wejść do jego pokoju. Zamknięte drzwi i czujki dają cenne minuty - to dobry przykład na szkolenia.",
    "zrodlo": "https://www.fireengineering.com/firefighting/dispatch-recordings-capture-attempts-to-save-man-killed-in-ct-fire/"
   },
@@ -2427,6 +2519,16 @@
   }
  ],
  "pytania": [
+  {
+   "p": "Co oznacza przekreślony znak na froncie zagraconego budynku, którego używa straż w Lynn?",
+   "o": "W relacji strażaka z Lynn: pojedyncza czerwona kreska oznacza budynek zamieszkany, w którym trzeba zachować szczególną ostrożność przy działaniach wewnątrz. To lokalny system ostrzegawczy, nie polski.",
+   "data": "2026-12-07"
+  },
+  {
+   "p": "Czy syreny OSP mogą zagłuszać ostrzeżenie dla ludności?",
+   "o": "MSWiA i KG PSP nie widzą takiego problemu: przepisy przewidują odrębne, rozróżnialne sygnały dla alarmu OSP i dla ostrzegania ludności. Syreny mają też działać, gdy padną sieci telekomunikacyjne.",
+   "data": "2026-12-07"
+  },
   {
    "p": "Czy można wyłamać rogatkę, gdy auto utknęło na przejeździe?",
    "o": "Tak. Drąg ma bezpiecznik i przy niewielkiej sile się wyłamuje. Jedź do przodu, potem zadzwoń na 112 i podaj numer z żółtej naklejki PLK.",
