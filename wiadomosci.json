@@ -1,6 +1,95 @@
 {
- "aktualizacja": "2026-12-07",
+ "aktualizacja": "2026-12-08",
  "wydarzenia": [
+  {
+   "id": "2026-12-05-cn-tunel-fujian",
+   "data": "2026-12-05",
+   "kraj": "Chiny",
+   "etykieta": "MEDIA",
+   "naglowek": "POŻAR W TUNELU - 26 OFIAR",
+   "tytul": "Palące się naczepy nie da się zostawić w tunelu. W Fujianie zginęło 26 pasażerów autokaru",
+   "zajawka": "Ciężarówka zapaliła się w tunelu na autostradzie. Kierowca odczepił kabinę i wyjechał, a płonąca naczepa zablokowała autokar. Dym zabił 26 osób.",
+   "tresc": [
+    "Do pożaru doszło około północy z 4 na 5 grudnia 2026 w tunelu w mieście Ningde w prowincji Fujian. Według chińskiej telewizji CCTV zapaliły się opony ciężarówki, około 600 metrów przed wyjazdem z tunelu. Kierowca odczepił kabinę od naczepy i wyjechał z tunelu, zostawiając płonący ładunek.",
+    "Płomienie z kół zapaliły plastikowe towary w naczepie, w tym woreczki tkane, co dało bardzo dużo dymu. Za ciężarówką utknął autokar dalekobieżny. Zginęło 26 pasażerów autokaru, 22 na miejscu i czworo w szpitalu. Dziesięć osób leczono głównie z powodu zatrucia dymem. Ocalały pasażer mówił o całkowicie zadymionym, ciemnym tunelu i ludziach biegnących po omacku. Według relacji pasażerów kierowcy autokaru początkowo nie otworzyli drzwi.",
+    "Kierowcę ciężarówki zatrzymano, zatrzymano też cztery inne osoby, w tym kierowcę autokaru. Przyczynę ustala powołany przez władze prowincji zespół. Są to dane wstępne z mediów państwowych."
+   ],
+   "wniosek": "W tunelu zabija dym, nie płomień. Najwięcej zależy od pierwszych minut i od tego, czy ludzie wiedzą, że trzeba natychmiast opuścić pojazd.",
+   "praktyka": "Na szkoleniach z ewakuacji podkreślaj, że przy zadymieniu nie czeka się w pojeździe. Przy planowaniu działań w tunelach zakładaj, że za płonącym pojazdem mogą stać pełne autokary.",
+   "tematy": [
+    "tunel",
+    "dym",
+    "ewakuacja"
+   ],
+   "powiazane": [
+    "Ewakuacja",
+    "Spalanie i pożar"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (AP)",
+     "https://www.fireengineering.com/fire-safety/tunnel-fire-leaves-26-dead-in-china/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-07-us-fdny-baterie-litowe",
+   "data": "2026-12-07",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "BATERIE LITOWE - KAMPANIA FDNY",
+   "tytul": "92 ofiary pożarów w Nowym Jorku w tym roku. FDNY startuje z kampanią o bateriach litowych",
+   "zajawka": "Straż z Nowego Jorku ruszyła z kampanią o sygnałach ostrzegawczych pożarów baterii litowo-jonowych. Cztery takie pożary na Staten Island zaczęły się w śmieciarkach.",
+   "tresc": [
+    "Według FDNY do 6 grudnia 2026 w pożarach w Nowym Jorku zginęło 92 osoby. Trzy główne przyczyny to podpalenia, instalacje elektryczne i baterie litowo-jonowe. Kampania obejmuje plakaty w remizach i stacjach pogotowia oraz komunikaty w taksówkach na Manhattanie.",
+    "Na Staten Island w 2026 roku odnotowano co najmniej cztery pożary baterii litowo-jonowych w śmieciarkach, między innymi 9 kwietnia (zabawka z baterią), 20 lipca, a potem dwa w ostatnim tygodniu października i na początku listopada (1 listopada). Nikt nie został ranny. Służby przypominają, że baterii nie wolno wyrzucać do zwykłych śmieci ani do odpadów do recyklingu."
+   ],
+   "wniosek": "Bateria wyrzucona do kosza potrafi zapalić się dopiero w śmieciarce albo na sortowni. Ryzyko dotyczy też pracowników odpadów.",
+   "praktyka": "W obiektach, które obsługujesz, ustal miejsce odbioru zużytych baterii i sprzętu z akumulatorami. Powiedz pracownikom, że takie rzeczy nie trafiają do zmieszanych odpadów.",
+   "tematy": [
+    "baterie",
+    "akumulatory"
+   ],
+   "powiazane": [
+    "Akumulatory i baterie",
+    "Przyczyny pożarów"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (TNS)",
+     "https://www.fireengineering.com/fire-safety/after-92-died-in-nyc-fires-this-year-fdny-to-launch-warning-signs-campaign-for-winter/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-06-us-croton-komin-fotowoltaika",
+   "data": "2026-12-06",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "POŻAR KOMINA - PANELE NA DACHU",
+   "tytul": "Pożar komina, stromy dach i panele fotowoltaiczne. Straż w Croton-on-Hudson miała pod górkę",
+   "zajawka": "Pożar komina przeszedł na poddasze. Dojście utrudniały panele na dachu, stroma działka i długie linie wężowe.",
+   "tresc": [
+    "Pożar wybuchł około 17:50 w niedzielę 6 grudnia 2026 przy Arrowcrest Drive w Croton-on-Hudson w stanie Nowy Jork. Pierwszy na miejscu dowódca potwierdził płonący komin. Po ocenie domu okazało się, że ogień wchodzi na poddasze, więc wezwano więcej sił.",
+    "Straż wskazała trzy utrudnienia: panele fotowoltaiczne na całym dachu, odległość domu od drogi (długie linie wężowe) i stromy stok. Strażacy weszli na dach drabinami nasadkowymi i przenośnymi, podając wodę na dach i poddasze. Pożar ograniczono głównie do komina, a na poddaszu spłonęła tylko izolacja. Opanowano go około 18:45, na miejscu było blisko 65 strażaków i ratowników. Jednego strażaka zbadano z powodu lekkich obrażeń. Przyczyny pożaru komina nie podano."
+   ],
+   "wniosek": "Panele zajmujące cały dach ograniczają miejsca do rozpoznania i wejścia na dach. Pożar komina bywa pożarem poddasza, zanim ktoś to zauważy.",
+   "praktyka": "Przy przeglądach kominiarskich i w instrukcjach dla domków sprawdzaj, czy komin jest dostępny i czy dach nie jest w całości zabudowany. Oznacz wyłączniki instalacji PV.",
+   "tematy": [
+    "komin",
+    "fotowoltaika"
+   ],
+   "powiazane": [
+    "Kominy i kotłownie",
+    "Fotowoltaika"
+   ],
+   "zrodla": [
+    [
+     "Firefighter Close Calls",
+     "https://www.firefighterclosecalls.com/steep-roof-solar-panels-lead-to-close-call-at-new-york-fire/"
+    ]
+   ]
+  },
   {
    "id": "2026-12-07-lynn-skladowisko-drabina",
    "data": "2026-12-06",
@@ -2163,6 +2252,17 @@
  ],
  "nowosci": [
   {
+   "tytul": "Pensylwania zakazuje pian gaśniczych z PFAS",
+   "tresc": "Gubernator Pensylwanii podpisał w październiku 2026 ustawę SB 804. Zakazuje sprzedaży pian z celowo dodanym PFAS od 1 czerwca, a ich używania od 1 stycznia 2028. Wyjątek: tam, gdzie prawo federalne wymaga takiej piany, np. przy pożarach statków powietrznych. Producenci ubrań ochronnych mają oznaczać je ostrzeżeniem o zawartości PFAS. Prawo dotyczy tylko jednego stanu USA.",
+   "etykieta": "MEDIA",
+   "zrodla": [
+    [
+     "Fire Apparatus Magazine (The Morning Call)",
+     "https://www.fireapparatusmagazine.com/equipment/pa-bans-pfas-from-firefighting-foam/"
+    ]
+   ]
+  },
+  {
    "tytul": "NIPV: zaktualizowany dokument o chorobach cieplnych u strażaków",
    "tresc": "Holenderski instytut NIPV opublikował 2 grudnia 2026 zaktualizowany dokument o chorobach związanych z gorącem u strażaków. Opisuje, co dzieje się w ciele przy pracy w wysokiej temperaturze, jak to rozpoznać, zapobiegać i udzielać pierwszej pomocy. Adresaci: strażacy, dowódcy i personel medyczny. Przydatne przy planowaniu ćwiczeń z ogniem.",
    "etykieta": "RAPORT",
@@ -2519,6 +2619,16 @@
   }
  ],
  "pytania": [
+  {
+   "p": "Co robić, gdy w tunelu zapali się pojazd przed nami?",
+   "o": "Zatrzymać się, wyłączyć silnik i od razu opuścić pojazd. Dym jest groźniejszy niż ogień. Iść do wyjścia ewakuacyjnego, nie czekać w aucie ani autokarze.",
+   "data": "2026-12-08"
+  },
+  {
+   "p": "Dlaczego baterii litowych nie wolno wyrzucać do zwykłych śmieci?",
+   "o": "Zgniecenie w śmieciarce lub na sortowni może spowodować zwarcie i zapłon. Zużyte baterie oddaje się do punktu zbiórki.",
+   "data": "2026-12-08"
+  },
   {
    "p": "Co oznacza przekreślony znak na froncie zagraconego budynku, którego używa straż w Lynn?",
    "o": "W relacji strażaka z Lynn: pojedyncza czerwona kreska oznacza budynek zamieszkany, w którym trzeba zachować szczególną ostrożność przy działaniach wewnątrz. To lokalny system ostrzegawczy, nie polski.",
