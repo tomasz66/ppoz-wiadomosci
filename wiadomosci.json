@@ -1,6 +1,68 @@
 {
- "aktualizacja": "2026-12-08",
+ "aktualizacja": "2026-12-09",
  "wydarzenia": [
+  {
+   "id": "2026-12-08-abington-walka-magazyn",
+   "data": "2026-12-08",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "IMPREZA W MAGAZYNIE BEZ ZGODY",
+   "tytul": "250-300 osób na nielegalnej gali walk w magazynie. Strażacy: mogło być jak w Station Nightclub",
+   "zajawka": "W Abington (Massachusetts) w hali firmy od izolacji natryskowej zorganizowano bez zezwoleń turniej kickboxingu. Straż mówi o ryzyku powtórki tragedii z 2003 roku.",
+   "tresc": [
+    "W sobotę wieczorem w magazynie firmy z Bedford Street w Abington zebrało się według raportu policji 250-300 osób. Był ring, sędziowie, szatnie i bufet. Za wstęp pobierano opłatę. Jeden z zawodników trafił do szpitala, ale jego życiu nic nie zagrażało.",
+    "Pierwszy wóz straży nie mógł podjechać, bo parking był zapchany. Musiał stanąć 200 jardów dalej. Komendant Jack Glynn zwrócił uwagę, że hala jest od środka pokryta pianką izolacyjną i nie ma tryskaczy. Organizator nie okazał żadnych zezwoleń na imprezę masową w tym obiekcie. Straż przygotowuje pismo nakazujące zaprzestania użytkowania tej części budynku, dochodzenie trwa. Policja rozważa zarzuty."
+   ],
+   "wniosek": "Zwykły magazyn z palną izolacją i bez tryskaczy nie jest salą widowiskową. Samo zgromadzenie kilkuset osób zmienia całą ocenę ryzyka.",
+   "praktyka": "Przy każdym wynajmie hali lub magazynu na imprezę sprawdź przeznaczenie obiektu, liczbę wyjść ewakuacyjnych, dojazd dla straży i materiały wykończeniowe. Właściciel powinien wiedzieć, na co udostępnia budynek.",
+   "tematy": [
+    "ewakuacja",
+    "impreza",
+    "tryskacze"
+   ],
+   "powiazane": [
+    "Ewakuacja",
+    "Obowiązki właściciela",
+    "Tryskacze",
+    "Drogi pożarowe"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering",
+     "https://www.fireengineering.com/fire-safety/ma-fight-club-could-have-become-replay-of-station-night-club-fire/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-08-bad-wildbad-camping-butle",
+   "data": "2026-12-08",
+   "kraj": "Niemcy",
+   "etykieta": "MEDIA",
+   "naglowek": "POŻAR NA CAMPINGU - BUTLE Z GAZEM",
+   "tytul": "Płonąca przyczepa kempingowa i siedem butli z gazem. Strażacy wynosili je ze strefy ognia",
+   "zajawka": "W nocy na campingu w Bad Wildbad spłonął wóz kempingowy, ogień przeszedł na sąsiednie przyczepy. Z siedmiu butli część już wypuszczała gaz.",
+   "tresc": [
+    "Pożar wybuchł w nocy na wtorek 8 grudnia 2026 na campingu Kleinenzhof w dzielnicy Calmbach. Alarm około 2:43 podał mieszkaniec, który obudził się od głośnego dźwięku. Na miejsce przyjechało 60 strażaków, zastali przyczepę w pełnym ogniu, a płomienie przeszły na sąsiednie obiekty stałych kamperów. Początkowe podejrzenie, że w środku są dwie osoby, nie potwierdziło się.",
+    "Ponieważ przyczyną mogła być eksplozja butli, strażacy działali z dużą ostrożnością. Ze strefy zagrożenia wynieśli siedem butli, z których część już się odgazowywała. Dodatkowo utrudniał akcję mróz minus 7 stopni, woda zamarzała na drogach i trzeba było je posypywać. Straty to około 30 tys. euro według kreisfeuerwehrverband Calw. Przyczynę bada policja."
+   ],
+   "wniosek": "Butle w przyczepach i altanach to ukryty ładunek wybuchowy. Strażak musi je zlokalizować i wynieść lub schłodzić zanim zrobi cokolwiek innego.",
+   "praktyka": "Na campingach i w domkach letniskowych trzymaj butle na zewnątrz, w wentylowanym miejscu, z dala od źródeł ognia. Informuj ratowników o liczbie butli już przy zgłoszeniu.",
+   "tematy": [
+    "butle",
+    "LPG",
+    "camping"
+   ],
+   "powiazane": [
+    "Butle LPG",
+    "Propan-butan"
+   ],
+   "zrodla": [
+    [
+     "Feuerwehr-Magazin",
+     "https://www.feuerwehrmagazin.de/nachrichten/feuerwehr-birgt-sieben-gasflaschen-bei-campingplatzbrand-146253"
+    ]
+   ]
+  },
   {
    "id": "2026-12-05-cn-tunel-fujian",
    "data": "2026-12-05",
@@ -2252,6 +2314,17 @@
  ],
  "nowosci": [
   {
+   "tytul": "Wielka Brytania zapowiada obowiązkową certyfikację oceniających ryzyko pożarowe",
+   "tresc": "Rząd brytyjski potwierdził w odpowiedzi na konsultację, że chce wprowadzić obowiązkowe standardy kompetencji i certyfikację dla osób wykonujących oceny ryzyka pożarowego, z centralnym rejestrem i regulatorem. To odpowiedź na zalecenie komisji badającej pożar Grenfell Tower. Zmiany wymagają jeszcze ustawy. Dotyczy to tylko Anglii i nie jest to prawo polskie.",
+   "etykieta": "MEDIA",
+   "zrodla": [
+    [
+     "International Fire & Safety Journal",
+     "https://internationalfireandsafetyjournal.com/fire-risk-assessors-uk/"
+    ]
+   ]
+  },
+  {
    "tytul": "Pensylwania zakazuje pian gaśniczych z PFAS",
    "tresc": "Gubernator Pensylwanii podpisał w październiku 2026 ustawę SB 804. Zakazuje sprzedaży pian z celowo dodanym PFAS od 1 czerwca, a ich używania od 1 stycznia 2028. Wyjątek: tam, gdzie prawo federalne wymaga takiej piany, np. przy pożarach statków powietrznych. Producenci ubrań ochronnych mają oznaczać je ostrzeżeniem o zawartości PFAS. Prawo dotyczy tylko jednego stanu USA.",
    "etykieta": "MEDIA",
@@ -2409,6 +2482,10 @@
   }
  ],
  "czywiesz": [
+  {
+   "tekst": "W Bad Wildbad strażacy wynieśli z palącego się campingu siedem butli z gazem, z których część już się odgazowywała. Mróz minus 7 stopni zamieniał wodę w lód na drogach.",
+   "zrodlo": "https://www.feuerwehrmagazin.de/nachrichten/feuerwehr-birgt-sieben-gasflaschen-bei-campingplatzbrand-146253"
+  },
   {
    "tekst": "W Lynn (USA) kobieta ratowała się z piętra, skacząc z okna na drabinę przystawioną przez sąsiada, i uderzyła strażaka, który po nią szedł. Na elewacji domu wisiał znak ostrzegawczy dla ekip. Warto pokazać na szkoleniu, że ratownik musi widzieć także samodzielną ewakuację z zewnątrz.",
    "zrodlo": "https://www.firefighterclosecalls.com/hoarder-house-fire-injures-firefighter-two-occupants-lynn-ma/"
@@ -2619,6 +2696,16 @@
   }
  ],
  "pytania": [
+  {
+   "p": "Czy magazyn można wynająć na imprezę dla kilkuset osób?",
+   "o": "Tylko po sprawdzeniu przeznaczenia obiektu, wyjść ewakuacyjnych, dojazdu dla straży i wymaganych zgód. Zwykła hala magazynowa zwykle nie spełnia wymagań dla zgromadzeń.",
+   "data": "2026-12-09"
+  },
+  {
+   "p": "Jak trzymać butle z gazem na campingu lub w domku?",
+   "o": "Na zewnątrz, w miejscu wentylowanym, z dala od ognia i źródeł ciepła. Straż musi wiedzieć, ile butli jest na miejscu.",
+   "data": "2026-12-09"
+  },
   {
    "p": "Co robić, gdy w tunelu zapali się pojazd przed nami?",
    "o": "Zatrzymać się, wyłączyć silnik i od razu opuścić pojazd. Dym jest groźniejszy niż ogień. Iść do wyjścia ewakuacyjnego, nie czekać w aucie ani autokarze.",
