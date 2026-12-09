@@ -1,6 +1,402 @@
 {
- "aktualizacja": "2026-12-09T05:11+00:00",
+ "aktualizacja": "2026-12-09T18:17+00:00",
  "wpisy": [
+  {
+   "zrodlo": "Firefighter Nation",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "MA Man Becomes Trapped After Running from Police, Rescued by Firefighters",
+   "link": "https://www.firefighternation.com/news/ma-man-becomes-trapped-after-running-from-police-rescued-by-firefighters/",
+   "data": "2026-12-09T18:04+00:00",
+   "opis": "A Springfield man was rescued by firefighters after fleeing a traffic stop and jumping into the Mill River. He was charged with multiple offenses."
+  },
+  {
+   "zrodlo": "Firefighter Nation",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "Haverhill (MA) Fire Department Gives Boys and Girls Club a Warm Embrace",
+   "link": "https://www.firefighternation.com/lifestyle/firefighter-life/haverhill-ma-fire-department-gives-boys-and-girls-club-a-warm-embrace/",
+   "data": "2026-12-09T17:43+00:00",
+   "opis": "Haverhill Fire Department, with local and state partners, gave away 200 winter coats at the Boys and Girls Club of Greater Haverhill in a new community event."
+  },
+  {
+   "zrodlo": "Firefighter Nation",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "Some Pulaski (KY) Volunteer Fire Departments Under Criminal Investigation",
+   "link": "https://www.firefighternation.com/finance/some-pulaski-ky-volunteer-fire-departments-under-criminal-investigation/",
+   "data": "2026-12-09T17:40+00:00",
+   "opis": "Pulaski County officials said an ongoing criminal investigation is looking into misappropriated taxpayer dollars at some volunteer fire departments."
+  },
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Stracili wóz podczas pożaru lasu. OSP Jadów otrzymała Stara z Prac Małych",
+   "link": "https://remiza.pl/stracili-woz-podczas-pozaru-lasu-osp-jadow-otrzymala-stara-z-prac-malych/",
+   "data": "2026-12-09T17:22+00:00",
+   "opis": "Po utracie samochodu podczas akcji gaśniczej strażacy z OSP Jadów otrzymali wsparcie z gminy Tarczyn. Do jednostki trafił sprawny Star 244, który przez ponad dwie dekady służył druhom z Prac Małych."
+  },
+  {
+   "zrodlo": "Fire Apparatus Magazine",
+   "kraj": "USA",
+   "typ": "sprzet",
+   "tytul": "Jersey City (NJ) Commits to Buy Three New Fire Apparatus",
+   "link": "https://www.fireapparatusmagazine.com/fire-apparatus/jersey-city-nj-commits-to-buy-three-new-fire-apparatus/",
+   "data": "2026-12-09T16:25+00:00",
+   "opis": "Jersey City (NJ) plans to buy three new fire apparatus as part of investments in its fire service, and has reiterated its commitment to complete a new fire training facility."
+  },
+  {
+   "zrodlo": "Fire Law Blog",
+   "kraj": "USA",
+   "typ": "prawo",
+   "tytul": "City and Fire District Sue Volunteer Fire Company To Preserve Assets",
+   "link": "https://firelawblog.com/2026/12/09/city-and-fire-district-sue-volunteer-fire-company-over-ownership-of-assets/",
+   "data": "2026-12-09T16:18+00:00",
+   "opis": "The City of Eldridge and Scott County Benefited Fire District No. 3 filed suit against the Eldridge Volunteer Fire Company seeking to preserve its assets and ensure their continued availability for fire protection as the city prepares to transition to a munici"
+  },
+  {
+   "zrodlo": "Feuerwehr-Magazin",
+   "kraj": "DE",
+   "typ": "akcje",
+   "tytul": "Hochhausbrand: Polizei ermittelt wegen Brandstiftung",
+   "link": "https://www.feuerwehrmagazin.de/nachrichten/hochhausbrand-polizei-ermittelt-wegen-brandstiftung-146282",
+   "data": "2026-12-09T16:12+00:00",
+   "opis": "Ratingen (NW) – Nach einem Brand in einem Kellerraum hat sich am Dienstagabend Rauch im gesamten 13-geschossigen Hochhaus am Berliner Platz in Ratingen-West ausgebreitet. Mehr als 160 Einsatzkräfte, unterstützt von Feuerwehren aus dem Kreis ..."
+  },
+  {
+   "zrodlo": "Firefighter Nation",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "Bodycam Shows Officers’ Desperate Attempts to Rescue Man From Fatal CT Fire",
+   "link": "https://www.firefighternation.com/news/bodycam-shows-officers-desperate-attempts-to-rescue-man-from-fatal-ct-fire/",
+   "data": "2026-12-09T15:35+00:00",
+   "opis": "A Connecticut man died in a fire in Southington. Firefighters say the incident highlighted ongoing staffing issues at the Southington Fire Department."
+  },
+  {
+   "zrodlo": "Firefighter Nation",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "MA Firefighters Honor 6-Year-Old Boy Fighting Genetic Disease",
+   "link": "https://www.firefighternation.com/lifestyle/firefighter-life/ma-firefighters-honor-6-year-old-boy-fighting-genetic-disease/",
+   "data": "2026-12-09T15:32+00:00",
+   "opis": "Peabody honored 6-year-old Cam Cummings with a Youth Spirit Award and police and fire ride to City Hall as he battles alpha-1-antitrypsin deficiency and awaits possible liver surgery."
+  },
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Kolejne średnie i ciężkie wozy dla podkarpackich jednostek PSP",
+   "link": "https://remiza.pl/kolejne-srednie-i-ciezkie-wozow-dla-podkarpackich-jednostek-psp/",
+   "data": "2026-12-09T15:14+00:00",
+   "opis": "Komenda Wojewódzka PSP w Rzeszowie ogłosiła kolejny przetarg na samochody ratowniczo - gaśnicze. Zakup jest realizowany w ramach Programu Ochrony Ludności i Obrony Cywilnej"
+  },
+  {
+   "zrodlo": "Akademia Pożarnicza",
+   "kraj": "PL",
+   "typ": "badania",
+   "tytul": "VI edycja szkolenia „Aktualne problemy bezpieczeństwa pożarowego” w Akademii Pożarniczej",
+   "link": "https://apoz.edu.pl/vi-edycja-szkolenia-aktualne-problemy-bezpieczenstwa-pozarowego-w-akademii-pozarniczej/",
+   "data": "2026-12-09T14:30+00:00",
+   "opis": "9 grudnia 2026 r. w Akademii Pożarniczej odbyła się szósta edycja szkolenia „Aktualne problemy bezpieczeństwa pożarowego”. W wydarzeniu wzięli udział rzeczoznawcy do spraw zabezpieczeń przeciwpożarowych, funkcjonariusze Państwowej Straży Pożarnej, projektanci,"
+  },
+  {
+   "zrodlo": "Akademia Pożarnicza",
+   "kraj": "PL",
+   "typ": "badania",
+   "tytul": "Zagrożenia biologiczne podczas stanów nadzwyczajnych",
+   "link": "https://apoz.edu.pl/zagrozenia-biologiczne-podczas-stanow-nadzwyczajnych/",
+   "data": "2026-12-09T13:40+00:00",
+   "opis": "Na początku grudnia 2026 r. w Akademii Pożarniczej odbyła się międzynarodowa konferencja naukowo-praktyczna pt. „Zagrożenia biologiczne podczas stanów nadzwyczajnych. Zintegrowane podejścia do biobezpieczeństwa i obrony biologicznej” stanowiąca podsumowujący e"
+  },
+  {
+   "zrodlo": "Firefighter Close Calls",
+   "kraj": "USA",
+   "typ": "akcje",
+   "tytul": "FIREFIGHTER HISTORY – FIRE LIEUTENANT DIES IN FLOOR COLLAPSE WHILE OPERATING DURING RESIDENTIAL FIRE – BURR RIDGE, ILLINOIS – DECEMBER 6, 1989",
+   "link": "https://www.firefighterclosecalls.com/firefighter-history-fire-lieutenant-dies-in-floor-collapse-while-operating-during-residential-fire-burr-ridge-illinois-december-6-1989/",
+   "data": "2026-12-09T13:30+00:00",
+   "opis": "Fire Lieutenant Dies in Floor Collapse While Operating During Residential Fire – Burr Ridge, Illinois – December 6, 1989 Submitted by Rick DeGroot On December 6, 1989, Lieutenant Joseph Samec of the Pleasantview Fire Protection District died in the line of dut"
+  },
+  {
+   "zrodlo": "Firefighter Close Calls",
+   "kraj": "USA",
+   "typ": "akcje",
+   "tytul": "FIREFIGHTER HISTORY – FIREFIGHTER DIES AFTER BECOMING DISORIENTED AND RUNNING OUT OF AIR DURING RESIDENTIAL STRUCTURE FIRE – PHILADELPHIA, PENNSYLVANIA – NIOSH FIREFIGHTER FATALITY REPORT F2014-25",
+   "link": "https://www.firefighterclosecalls.com/firefighter-history-firfefighter-dies-after-becoming-disoriented-and-running-out-of-air-during-residential-structure-fire-philadelphia-pennsylvania-niosh-firefighter-fatality-report-f2014-25/",
+   "data": "2026-12-09T13:15+00:00",
+   "opis": "Firefighter Dies After Becoming Disoriented and Running Out of Air During Residential Structure Fire &#8211; Philadelphia, Pennsylvania &#8211; December 9, 2014 &#8211; NIOSH Firefighter Fatality Report F2014-25 Submitted by Rick DeGroot On December 9, 2014, P"
+  },
+  {
+   "zrodlo": "Firefighter Close Calls",
+   "kraj": "USA",
+   "typ": "akcje",
+   "tytul": "FIREFIGHTER HISTORY – FIREFIGHTER DIES AFTER BECOMING DISORIENTED DURING FOUR ALARM FIRE IN THREE STORY APARTMENT BUILDING – WORCESTER, MASSACHUSETTS – DECEMBER 9, 2018 – NIOSH FF FATALITY REPORT F2018-18",
+   "link": "https://www.firefighterclosecalls.com/firefighter-history-firefighter-dies-after-becoming-disoriented-during-four-alarm-fire-in-three-story-apartment-building-worcester-massachusetts-december-9-2018-niosh-ff-fatality-report-f201/",
+   "data": "2026-12-09T13:00+00:00",
+   "opis": "Firefighter Dies After Becoming Disoriented During Four Alarm Fire in Three-Story Apartment Building &#8211; Worcester, Massachusetts &#8211; December 9, 2018 – NIOSH Firefighter Fatality Report F2018-18 Submitted by Rick DeGroot On December 9, 2018, Worcester"
+  },
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Nowa drabina gdańskich strażaków. Przyjrzeliśmy się jej z bliska",
+   "link": "https://remiza.pl/nowa-drabina-gdanskich-strazakow-przyjrzelismy-sie-jej-z-bliska/",
+   "data": "2026-12-09T12:21+00:00",
+   "opis": "Do Jednostki Ratowniczo-Gaśniczej nr 1 w Gdańsku trafił nowy samochód specjalny wyposażony w drabinę mechaniczną Magirus M42L-AS. Dzięki uprzejmości firmy Fire-Max, która zrealizowała zamówienie, miałem okazję przyjrzeć się z bliska zarówno samemu pojazdowi i "
+  },
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Pożary szpitala, komisariatu i autobusów. Ćwiczenia sztabowe w Krakowie",
+   "link": "https://remiza.pl/pozary-szpitala-komisariatu-i-autobusow-cwiczenia-sztabowe-w-krakowie/",
+   "data": "2026-12-09T12:08+00:00",
+   "opis": "Krakowscy strażacy sprawdzili, jak sztab poradzi sobie z kilkoma dużymi zdarzeniami jednocześnie. Podczas ćwiczeń „SZTABEX-5” trzeba było zaplanować działania ratownicze i utrzymać zabezpieczenie pozostałej części miasta."
+  },
+  {
+   "zrodlo": "Firefighter Close Calls",
+   "kraj": "USA",
+   "typ": "akcje",
+   "tytul": "FIREFIGHTER INJURED IN APPARATUS CRASH – LOUISIANA",
+   "link": "https://www.firefighterclosecalls.com/firefighter-injured-in-apparatus-crash-louisiana/",
+   "data": "2026-12-09T11:59+00:00",
+   "opis": "WATSON — A firefighter was taken to the hospital after a crash involving a fire truck in Watson, Livingston Parish District 4 Fire Chief James Wascom said. The crash happened Monday evening at the intersection of La. 16 and Springfield Road, Wascom told WBRZ. "
+  },
+  {
+   "zrodlo": "Fire & Safety Journal Americas",
+   "kraj": "Świat",
+   "typ": "technologie",
+   "tytul": "California Park Fire arsonist sentenced to 34 years to life",
+   "link": "https://fireandsafetyjournalamericas.com/california-park-fire-arsonist/",
+   "data": "2026-12-09T11:58+00:00",
+   "opis": "A Butte County judge sentenced Ronnie Dean Stout II to 34 years to life in prison for starting the 2024 Park Fire, a Northern California wildfire that destroyed more than 700 structures, including more than 200 homes. Judge Kristen Lucena found Stout, 44, guil"
+  },
+  {
+   "zrodlo": "Firefighter Close Calls",
+   "kraj": "USA",
+   "typ": "akcje",
+   "tytul": "TWO FIREFIGHTERS SUFFER ELECTRICAL SHOCKS AT HOUSE FIRE – ARIZONA",
+   "link": "https://www.firefighterclosecalls.com/two-firefighters-suffer-electrical-shocks-at-house-fire-arizona/",
+   "data": "2026-12-09T11:57+00:00",
+   "opis": "Two Tempe firefighters were injured after sustaining electrical shocks while battling a house fire near Rural Road and Alameda Drive on Monday. Both were transported to area hospitals for treatment. One firefighter was treated and released from HonorHealth Tem"
+  },
+  {
+   "zrodlo": "Fire Apparatus Magazine",
+   "kraj": "USA",
+   "typ": "sprzet",
+   "tytul": "Cincinnati (OH) Fire Department Testing Technology to Avoid Blocked Railroad Crossings",
+   "link": "https://www.fireapparatusmagazine.com/equipment/radio-communication-tools/cincinnati-oh-fire-department-testing-technology-to-avoid-blocked-railroad-crossings/",
+   "data": "2026-12-09T11:54+00:00",
+   "opis": "The Cincinnati Fire Department is testing technology that shows train crossing status on maps to address delays from blocked crossings, with CSX supporting the pilot program."
+  },
+  {
+   "zrodlo": "Firefighter Close Calls",
+   "kraj": "USA",
+   "typ": "akcje",
+   "tytul": "TWO FIREFIGHTERS INJURED AT COMMERCIAL BUILDING FIRE – UNITED KINGDOM",
+   "link": "https://www.firefighterclosecalls.com/two-firefighters-injured-at-commercial-building-fire-united-kingdom/",
+   "data": "2026-12-09T11:52+00:00",
+   "opis": "Two firefighters were injured while tackling a fire in Eccles, one of them potentially suffering life-changing injuries, Greater Manchester Fire and Rescue Service (GMFRS) has said. Emergency services were called to reports of a fire on Liverpool Road in the E"
+  },
+  {
+   "zrodlo": "Firefighter Close Calls",
+   "kraj": "USA",
+   "typ": "akcje",
+   "tytul": "FIREFIGHTER INJURED FIGHTING CHIMNEY FIRE – NEW YORK",
+   "link": "https://www.firefighterclosecalls.com/firefighter-injured-fighting-chimney-fire-new-york/",
+   "data": "2026-12-09T11:50+00:00",
+   "opis": "CROTON-ON-HUDSON, NY — Fighting a house fire was complicated by unique circumstances, according to firefighters. On Sunday, at 5:50 p.m., the Croton-on-Hudson Fire Department, along with a tower ladder from the Montrose Fire Department, was dispatched to a rep"
+  },
+  {
+   "zrodlo": "Fire & Safety Journal Americas",
+   "kraj": "Świat",
+   "typ": "technologie",
+   "tytul": "Crews tackle deep-seated hot spots after Georgia scrap fire",
+   "link": "https://fireandsafetyjournalamericas.com/fcl-x-georgia-scrap-fire/",
+   "data": "2026-12-09T11:41+00:00",
+   "opis": "Firefighters used an aerial ladder truck to reach hot spots in a 40-foot pile of scrap metal and debris after containing a fire at Universal Scrap &#38; Recyclers in East Dublin, Georgia, on November 19, 2026. FCL-X Fire &#38; Safety said its field team helped"
+  },
+  {
+   "zrodlo": "Feuerwehr-Magazin",
+   "kraj": "DE",
+   "typ": "akcje",
+   "tytul": "WLF statt TLF und Logistikfahrzeug: Ostrach sucht Partner",
+   "link": "https://www.feuerwehrmagazin.de/nachrichten/wlf-statt-tlf-und-logistikfahrzeug-ostrach-sucht-partner-146267",
+   "data": "2026-12-09T11:08+00:00",
+   "opis": "Ostrach (BW) – Die Gemeinde Ostrach (Kreis Sigmaringen) will zwei geplante Feuerwehrfahrzeuge durch ein Wechselladerkonzept ersetzen. Anstelle eines Tanklöschfahrzeugs (TLF) und eines Logistikfahrzeugs plant sie die Beschaffung eines ..."
+  },
+  {
+   "zrodlo": "Fire & Safety Journal Americas",
+   "kraj": "Świat",
+   "typ": "technologie",
+   "tytul": "Seneca launches AX-1 autonomous aircraft for wildfire response",
+   "link": "https://fireandsafetyjournalamericas.com/ax-1-autonomous-aircraft-wildfire/",
+   "data": "2026-12-09T10:56+00:00",
+   "opis": "Seneca has launched the AX-1, an autonomous aircraft designed for wildfire suppression and other firefighting missions. The company says its five-aircraft teams are entering service in Colorado and California and will be operational before the 2027 fire season"
+  },
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Ponad 700 zł miesięcznie za gotowość. ZOSP RP przedstawił projekt zmian",
+   "link": "https://remiza.pl/ponad-700-zl-miesiecznie-za-gotowosc-zosp-rp-przedstawil-projekt-zmian/",
+   "data": "2026-12-09T10:31+00:00",
+   "opis": "Strażacy ratownicy OSP mieliby otrzymywać miesięczne świadczenie za gotowość, a jednostki – stałe finansowanie z budżetu państwa. Związek OSP RP opublikował projekt nowelizacji ustawy, który ma być podstawą obywatelskiej inicjatywy ustawodawczej."
+  },
+  {
+   "zrodlo": "Fire Engineering",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "Fire Destroys 130-Year-Old Landmark MA Church",
+   "link": "https://www.fireengineering.com/firefighting/fire-destroys-130-year-old-landmark-ma-church/",
+   "data": "2026-12-09T10:09+00:00",
+   "opis": "A fire destroyed the historic House of Grace and Restoration church in Fitchburg."
+  },
+  {
+   "zrodlo": "Fire Engineering",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "Bodycam Shows Officers’ Desperate Attempts to Rescue Man from Fatal CT Fire",
+   "link": "https://www.fireengineering.com/firefighting/bodycam-shows-officers-desperate-attempts-to-rescue-man-from-fatal-ct-fire/",
+   "data": "2026-12-09T10:04+00:00",
+   "opis": "A Connecticut man died in a fire in Southington. Firefighters say the incident highlighted ongoing staffing issues at the Southington Fire Department."
+  },
+  {
+   "zrodlo": "Fire Engineering",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "CA Woman Dies After Firefighters Pull Her from Burning Home",
+   "link": "https://www.fireengineering.com/firefighting/ca-woman-dies-after-firefighters-pull-her-from-burning-home/",
+   "data": "2026-12-09T09:59+00:00",
+   "opis": "Firefighters responded to a house fire in Glendale early Tuesday and rescued an unconscious woman, but she was pronounced dead from smoke inhalation."
+  },
+  {
+   "zrodlo": "Fire Engineering",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "Cigarette Left Burning Starts Bedroom Fire at Louisiana House",
+   "link": "https://www.fireengineering.com/firefighting/cigarette-left-burning-starts-bedroom-fire-at-la-house/",
+   "data": "2026-12-09T09:53+00:00",
+   "opis": "A Lafayette home fire caused by a burning cigarette displaced two adults."
+  },
+  {
+   "zrodlo": "International Fire & Safety Journal",
+   "kraj": "Świat",
+   "typ": "technologie",
+   "tytul": "FBU calls for more funding for London Fire Brigade",
+   "link": "https://internationalfireandsafetyjournal.com/fbu-fund-london-fire-brigade/",
+   "data": "2026-12-09T09:43+00:00",
+   "opis": "The London branch of the Fire Brigades Union (FBU) has urged Mayor of London Sadiq Khan to press the government for more funding for London Fire Brigade (LFB). The call comes after the brigade told the London Assembly that its funding deficit had risen to £17."
+  },
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Zachodniopomorska PSP kupuje 90 zestawów balistycznych",
+   "link": "https://remiza.pl/zachodniopomorska-psp-kupuje-90-zestawow-balistycznych/",
+   "data": "2026-12-09T09:35+00:00",
+   "opis": "Komenda Wojewódzka Państwowej Straży Pożarnej w Szczecinie ogłosiła przetarg na wyposażenie balistyczne dla strażaków."
+  },
+  {
+   "zrodlo": "Fire Engineering",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "CT Waste Facility Fire Took 12 Hours to Extinguish",
+   "link": "https://www.fireengineering.com/firefighting/ct-waste-facility-fire-took-12-hours-to-extinguish/",
+   "data": "2026-12-09T09:21+00:00",
+   "opis": "Firefighters from six departments battled a fire at the Casella Waste transfer station in Norwich for over 12 hours."
+  },
+  {
+   "zrodlo": "International Fire & Safety Journal",
+   "kraj": "Świat",
+   "typ": "technologie",
+   "tytul": "Latin American defence force orders 11 Cloudburst Fire Buckets",
+   "link": "https://internationalfireandsafetyjournal.com/ims-new-zealand-fire-buckets/",
+   "data": "2026-12-09T09:21+00:00",
+   "opis": "IMS New Zealand has won a contract to supply a Latin American defence force with 11 Cloudburst Fire Buckets and supporting aerial firefighting equipment for wildfire response. IMS will work with Chile-based TKOF Aviation to deliver the equipment. Each of the 1"
+  },
+  {
+   "zrodlo": "Fire & Safety Journal Americas",
+   "kraj": "Świat",
+   "typ": "technologie",
+   "tytul": "Latin American defence force orders 11 Cloudburst Fire Buckets",
+   "link": "https://fireandsafetyjournalamericas.com/ims-new-zealand-fire-buckets/",
+   "data": "2026-12-09T09:21+00:00",
+   "opis": "IMS New Zealand has won a contract to supply a Latin American defence force with 11 Cloudburst Fire Buckets and supporting aerial firefighting equipment for wildfire response. IMS will work with Chile-based TKOF Aviation to deliver the equipment. Each of the 1"
+  },
+  {
+   "zrodlo": "NIPV - holenderski instytut bezpieczeństwa",
+   "kraj": "NL",
+   "typ": "badania",
+   "tytul": "15 jaar LCMS: ervaringsverhaal van oud-projectleider Leo Kooijman",
+   "link": "https://nipv.nl/nieuws/15-jaar-lcms-ervaringsverhaal-van-oud-projectleider-leo-kooijman",
+   "data": "2026-12-09T09:19+00:00",
+   "opis": "Samen met de Netcentrische werkwijze en een stevig netwerk van crisispartners, ontwikkelde het LCMS zich in 2021 tot Landelijke Voorziening Crisisbeheersing (LVCb). In een tijd waarin de samenwerking tussen crisispartners belangrijker is dan ooit, blikken de c"
+  },
+  {
+   "zrodlo": "Fire Apparatus Magazine",
+   "kraj": "USA",
+   "typ": "sprzet",
+   "tytul": "Veterans Hospitals Outsource Fleet Management to the General Services Administration",
+   "link": "https://www.fireapparatusmagazine.com/fire-apparatus/ambulances/veterans-hospitals-outsource-fleet-management-to-the-general-services-administration/",
+   "data": "2026-12-09T09:13+00:00",
+   "opis": "The VA is transferring management of 4,600 vehicles to the GSA to improve efficiency and save millions annually."
+  },
+  {
+   "zrodlo": "Fire Engineering",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "Singer James Taylor’s MA Home Is Destroyed by Fire: ‘Devastating Loss’",
+   "link": "https://www.fireengineering.com/firefighting/singer-james-taylors-ma-home-is-destroyed-by-fire-devastating-loss/",
+   "data": "2026-12-09T09:10+00:00",
+   "opis": "James Taylor’s home in Lenox was destroyed by fire."
+  },
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Cały świat pisze o polskiej akcji ratowania żubrów!",
+   "link": "https://remiza.pl/caly-swiat-pisze-o-polskiej-akcji-ratowania-zubrow/",
+   "data": "2026-12-09T08:39+00:00",
+   "opis": "W poniedziałek ratowali dziewięć żubrów uwięzionych w grzęzawisku, dzisiaj o ich działaniach mówi się na sześciu kontynentach. CNN, The Washington Post, The Guardian czy Al Jazeera to tylko niektóre z zagranicznych mediów, które pokazują niezwykłą akcję polski"
+  },
+  {
+   "zrodlo": "Akademia Pożarnicza",
+   "kraj": "PL",
+   "typ": "badania",
+   "tytul": "Nowości wydawnicze APoż",
+   "link": "https://apoz.edu.pl/nowosci-wydawnicze-apoz-2/",
+   "data": "2026-12-09T07:48+00:00",
+   "opis": "Zapraszamy do zapoznania się z nowościami wydawniczymi Akademii Pożarniczej. Ostatnio wydane zostały: monografie: „Blackout. Przyczyny, konsekwencje, wyzwania dla straży pożarnej” (red. nauk. Szymon Ptak), „Crowd evacuation from enclosed spaces” (Mariusz Pecio"
+  },
+  {
+   "zrodlo": "Fire Engineering",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "You Can Count On Holmatro, For Life.",
+   "link": "https://www.fireengineering.com/technical-rescue/vehicle-extrication/you-can-count-on-holmatro-for-life/",
+   "data": "2026-12-09T05:54+00:00",
+   "opis": "Learn about Holmatro rescue solutions, the equipment they manufacture, and how their latest product innovations, the PPV fan and OmniShore, can help your responses."
+  },
+  {
+   "zrodlo": "Feuerwehr-Magazin",
+   "kraj": "DE",
+   "typ": "akcje",
+   "tytul": "Vier Einsatzfahrzeuge für die Krisenkommunikation",
+   "link": "https://www.feuerwehrmagazin.de/nachrichten/vier-einsatzfahrzeuge-fuer-die-krisenkommunikation-146271",
+   "data": "2026-12-09T05:46+00:00",
+   "opis": "Koblenz (RP) – Rheinland-Pfalz stattet alle vier Standorte seiner Landesfacheinheit Presse- und Medienarbeit (LFE PuMA) mit eigenen Einsatzfahrzeugen aus. Dafür investiert das Land rund 125.000 Euro und nutzt Fahrzeuge aus dem Bestand des ..."
+  },
+  {
+   "zrodlo": "Fire Engineering",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "Live Fire Training: Safety, NFPA 1403 and Realistic Fireground Experience",
+   "link": "https://www.fireengineering.com/firefighter-training/key-hangout-live-fire-training-safety-nfpa-1403-and-realistic-fireground-experience/",
+   "data": "2026-12-09T05:01+00:00",
+   "opis": "How much live fire training do firefighters really need, and are departments doing enough to prepare them for the realities of the fireground? Sponsored by Key Hose."
+  },
   {
    "zrodlo": "Remiza.pl",
    "kraj": "PL",
@@ -38,15 +434,6 @@
    "opis": "Gov. Maura Healey is expected to sign a bill providing injured Chelmsford firefighter Nicholas Spinale full pay and benefits after his April fall at the Massachusetts Fire Academy."
   },
   {
-   "zrodlo": "Firefighter Nation",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "CT Firefighters Union Urges Southington Democrats to Drop Staffing Plan Following Fatal Fire",
-   "link": "https://www.firefighternation.com/fire-leadership/management/ct-firefighters-union-urges-southington-democrats-to-drop-staffing-plan-following-fatal-fire/",
-   "data": "2026-12-08T17:35+00:00",
-   "opis": "The Connecticut firefighters union is urging Southington Democrats to drop a part-time, nonunion staffing plan, saying it won't fix Fire Department shortages."
-  },
-  {
    "zrodlo": "Fire Apparatus Magazine",
    "kraj": "USA",
    "typ": "sprzet",
@@ -54,15 +441,6 @@
    "link": "https://www.fireapparatusmagazine.com/the-fire-station/microsoft-to-fund-another-fire-station-in-west-des-moines-ia/",
    "data": "2026-12-08T16:48+00:00",
    "opis": "West Des Moines (IA) city officials have amended an agreement for Microsoft's latest data center in the area to include fully funding another new fire station."
-  },
-  {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Wojskowy Star w rowie. Interweniowała SGRT",
-   "link": "https://remiza.pl/wojskowy-star-w-rowie-interweniowala-sgrt/",
-   "data": "2026-12-08T16:30+00:00",
-   "opis": "Dzisiaj rano w powiecie raciborskim w województwie śląskim doszło do zdarzenia drogowego z wojskową ciężarówką."
   },
   {
    "zrodlo": "Fire Law Blog",
@@ -92,42 +470,6 @@
    "opis": "A chief gets a quote for a foam labeled \"compliant.\" What does that really mean?"
   },
   {
-   "zrodlo": "Fire Engineering",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "Firefighter Injured as Crews Battle Fire in Downtown L.A. Fashion District Building",
-   "link": "https://www.fireengineering.com/firefighting/firefighter-injured-as-crews-battle-fire-in-downtown-l-a-fashion-district-building/",
-   "data": "2026-12-08T15:36+00:00",
-   "opis": "A firefighter was injured while the Los Angeles Fire Department fought a warehouse fire on December 7, 2026, at 736 S. Ceres Ave. in the downtown Fashion District."
-  },
-  {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Dwóch wójtów walczyło o fotel prezesa ZOSP RP w Łomży",
-   "link": "https://remiza.pl/dwoch-wojtow-walczylo-o-fotel-prezesa-zosp-rp-w-lomzy/",
-   "data": "2026-12-08T14:56+00:00",
-   "opis": "Dwóch wójtów stanęło dzisiaj do rywalizacji o kierowanie strukturami Związku OSP RP w powiecie łomżyńskim."
-  },
-  {
-   "zrodlo": "Firefighter Nation",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "Realistic Fireground Training: Engine Operations, Victim Rescue and Firefighter Culture",
-   "link": "https://www.firefighternation.com/podcasts/realistic-fireground-training-engine-operations-victim-rescue-and-firefighter-culture/",
-   "data": "2026-12-08T14:47+00:00",
-   "opis": "Host Mike Goldstein sits down with Todd Edwards to discuss the nuances of engine work, the importance of training, and the evolving landscape of firefighting tactics."
-  },
-  {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Wypadek na trasie między Mężeninem a Łomżą. Trzy osoby trafiły do szpitala",
-   "link": "https://remiza.pl/wypadek-na-trasie-miedzy-mezeninem-a-lomza-trzy-osoby-trafily-do-szpitala/",
-   "data": "2026-12-08T13:22+00:00",
-   "opis": "Trzy osoby trafiły do szpitala po wypadku, do którego doszło dzisiaj rano na wysokości miejscowości Walochy Mońki w powiecie zambrowskim."
-  },
-  {
    "zrodlo": "Firefighter Close Calls",
    "kraj": "USA",
    "typ": "akcje",
@@ -144,15 +486,6 @@
    "link": "https://www.feuerwehrmagazin.de/nachrichten/feuerwehr-birgt-sieben-gasflaschen-bei-campingplatzbrand-146253",
    "data": "2026-12-08T12:39+00:00",
    "opis": "Bad Wildbad (BW) – Auf dem Campingplatz Kleinenzhof im Kreis Calw hat ein Feuer in der Nacht zu Dienstag (8. Dezember 2026) einen Wohnwagen zerstört und auf benachbarte Anlagen übergegriffen. Die Feuerwehr holte sieben Gasflaschen aus dem ..."
-  },
-  {
-   "zrodlo": "Fire Engineering",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "MA ‘Fight Club’ Could Have Become ‘Replay of Station Nightclub Fire’",
-   "link": "https://www.fireengineering.com/fire-safety/ma-fight-club-could-have-become-replay-of-station-night-club-fire/",
-   "data": "2026-12-08T11:49+00:00",
-   "opis": "An unpermitted kickboxing event in Abington drew 250-300 people without proper permits or safety measures, raising fire and legal concerns after a participant was injured."
   },
   {
    "zrodlo": "Fire & Safety Journal Americas",
@@ -191,15 +524,6 @@
    "opis": "Boston has filed a federal antitrust lawsuit against major fire truck manufacturers and a private equity firm, alleging that anticompetitive practices have increased prices and delayed deliveries of fire engines and ladder trucks. The International Association"
   },
   {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Tragiczny wypadek na drodze krajowej nr 53. Jedna osoba nie żyje",
-   "link": "https://remiza.pl/tragiczny-wypadek-na-drodze-krajowej-nr-53-jedna-osoba-nie-zyje/",
-   "data": "2026-12-08T10:44+00:00",
-   "opis": "Policjanci ze Szczytna wyjaśniają okoliczności tragicznego wypadku, do którego doszło w poniedziałek na drodze krajowej nr 53."
-  },
-  {
    "zrodlo": "Akademia Pożarnicza",
    "kraj": "PL",
    "typ": "badania",
@@ -227,15 +551,6 @@
    "opis": "Concord Township is purchasing a $1.3 million fire engine to replace a 20-year-old apparatus."
   },
   {
-   "zrodlo": "Fire Engineering",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "The Truck Chauffeur: If I Could Do It All Over Again",
-   "link": "https://www.fireengineering.com/fire-apparatus/aerial-apparatus/the-truck-chauffeur-if-i-could-do-it-all-over-again/",
-   "data": "2026-12-08T10:14+00:00",
-   "opis": "Have you had floor designations cause confusion on your fireground? Brandon Maurer recounts a specific instance he dealt with and offers some points to consider."
-  },
-  {
    "zrodlo": "Fire Apparatus Magazine",
    "kraj": "USA",
    "typ": "sprzet",
@@ -243,42 +558,6 @@
    "link": "https://www.fireapparatusmagazine.com/fire-apparatus/tx-fire-district-funds-new-rescue-boat-with-grant/",
    "data": "2026-12-08T10:09+00:00",
    "opis": "Parker County’s ESD No. 6 received a nearly $40,000 grant from Firehouse Subs Public Safety Foundation to purchase a specialized Zodiac rescue boat."
-  },
-  {
-   "zrodlo": "Fire Apparatus Magazine",
-   "kraj": "USA",
-   "typ": "sprzet",
-   "tytul": "CA Firehouse Conflict-of-Interest Complaint Fails",
-   "link": "https://www.fireapparatusmagazine.com/the-fire-station/the-station-news/ca-firehouse-conflict-of-interest-complaint-fails/",
-   "data": "2026-12-08T10:05+00:00",
-   "opis": "The California Fair Political Practices Commission declined to investigate a conflict-of-interest complaint against Ross councilmember-elect Robert Herbst regarding a fire station project near his property."
-  },
-  {
-   "zrodlo": "Fire Engineering",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "AL House Fire Kills 25-Year-Old Man",
-   "link": "https://www.fireengineering.com/firefighting/al-house-fire-kills-25-year-old-man/",
-   "data": "2026-12-08T10:01+00:00",
-   "opis": "A 25-year-old man died in a Birmingham house fire."
-  },
-  {
-   "zrodlo": "Fire Engineering",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "Fallen Tree Triggers Transformer Explosions, School Closure in Kalamazoo (MI)",
-   "link": "https://www.fireengineering.com/firefighting/fallen-tree-triggers-transformer-explosions-school-closure-in-kalamazoo-mi/",
-   "data": "2026-12-08T09:57+00:00",
-   "opis": "A fallen tree in Kalamazoo’s Winchell neighborhood caused multiple transformers to explode, leaving 406 customers without power and closing Winchell Elementary School."
-  },
-  {
-   "zrodlo": "Fire Engineering",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "Several Horses Killed After KY Barn Catches Fire. Four Horses Rescued",
-   "link": "https://www.fireengineering.com/firefighting/several-horses-killed-after-a-ky-barn-catches-fire-four-horses-rescued/",
-   "data": "2026-12-08T09:54+00:00",
-   "opis": "About a dozen horses died in a barn fire in Northern Kentucky. Four horses were saved."
   },
   {
    "zrodlo": "International Fire & Safety Journal",
@@ -290,33 +569,6 @@
    "opis": "The UK government has confirmed plans to introduce mandatory competency standards and certification for professional fire risk assessors, with a regulator to oversee the profession and maintain a central register. The Ministry of Housing, Communities and Local"
   },
   {
-   "zrodlo": "Fire Engineering",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "Two Killed in VA House Fire",
-   "link": "https://www.fireengineering.com/firefighting/two-killed-in-va-house-fire/",
-   "data": "2026-12-08T09:14+00:00",
-   "opis": "A house fire in Gloucester killed a man and a woman."
-  },
-  {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Nowy zarząd Koła Naukowego DeteCtor Akademii Pożarniczej. Podchorążowie przejmują stery",
-   "link": "https://remiza.pl/nowy-zarzad-kola-naukowego-detector-akademii-pozarniczej-podchorazowie-przejmuja-stery/",
-   "data": "2026-12-08T09:12+00:00",
-   "opis": "Podchorąży Dominik Kozak został nowym prezesem Koła Naukowego DeteCTor Akademii Pożarniczej. Zarząd wybrano podczas zebrania sprawozdawczo-wyborczego."
-  },
-  {
-   "zrodlo": "Fire Apparatus Magazine",
-   "kraj": "USA",
-   "typ": "sprzet",
-   "tytul": "Pridestar Trinity EMS Opens New MA Station",
-   "link": "https://www.fireapparatusmagazine.com/the-fire-station/the-station-news/pridestar-trinity-ems-opens-new-ma-station/",
-   "data": "2026-12-08T09:08+00:00",
-   "opis": "Pridestar Trinity EMS opened a new base in Haverhill."
-  },
-  {
    "zrodlo": "NIPV - holenderski instytut bezpieczeństwa",
    "kraj": "NL",
    "typ": "badania",
@@ -324,24 +576,6 @@
    "link": "https://nipv.nl/nieuws/ontwikkelfonds-veiligheidsregios-en-nipv-ontwikkelen-samen-lesmateriaal-voor-onderdeel-thv",
    "data": "2026-12-08T07:53+00:00",
    "opis": "Vier veiligheidsregio’s en het NIPV ontwikkelden met steun van het Ontwikkelfonds nieuwe les- en leerstof voor het horizontaal en verticaal verplaatsen van lasten. Dit is onderdeel van technische hulpverlening (THV) en omvat technieken zoals heffen, hijsen en "
-  },
-  {
-   "zrodlo": "Firefighter Nation",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "San Bernardino County (CA) Fire Becomes First U.S. Fire Department to Acquire Pivotal Electric Aircraft",
-   "link": "https://www.firefighternation.com/industry-news/san-bernardino-county-ca-fire-becomes-first-u-s-fire-department-to-acquire-pivotal-electric-aircraft/",
-   "data": "2026-12-08T05:46+00:00",
-   "opis": "San Bernardino (CA) paramedics will pilot Pivotal eVTOLs for emergency medical response, while trained personnel deliver whole blood and critical supplies across the largest county in the contiguous U.S."
-  },
-  {
-   "zrodlo": "Fire Engineering",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "San Bernardino County (CA) Fire Becomes First U.S. Fire Department to Acquire Pivotal Electric Aircraft",
-   "link": "https://www.fireengineering.com/industry-news/san-bernardino-county-ca-fire-becomes-first-u-s-fire-department-to-acquire-pivotal-electric-aircraft/",
-   "data": "2026-12-08T05:44+00:00",
-   "opis": "San Bernardino (CA) paramedics will pilot Pivotal eVTOLs for emergency medical response, while trained personnel deliver whole blood and critical supplies across the largest county in the contiguous U.S."
   },
   {
    "zrodlo": "Feuerwehr-Magazin",
@@ -353,24 +587,6 @@
    "opis": "Salzgitter (NI) – Ein Flügelrad auf einem Paket, ein plötzlich piependes Dosiswarngerät: Begegnungen mit radioaktiven Stoffen sind für Einsatzkräfte selten und lösen gerade deshalb Unsicherheit aus. Zwei Experten des Bundesamtes für ..."
   },
   {
-   "zrodlo": "Fire Apparatus Magazine",
-   "kraj": "USA",
-   "typ": "sprzet",
-   "tytul": "San Bernardino County (CA) Fire Becomes First U.S. Fire Department to Acquire Pivotal Electric Aircraft",
-   "link": "https://www.fireapparatusmagazine.com/industry-news/san-bernardino-county-ca-fire-becomes-first-u-s-fire-department-to-acquire-pivotal-electric-aircraft/",
-   "data": "2026-12-08T05:25+00:00",
-   "opis": "San Bernardino (CA) paramedics will pilot Pivotal eVTOLs for emergency medical response, while trained personnel deliver whole blood and critical supplies across the largest county in the contiguous U.S."
-  },
-  {
-   "zrodlo": "Firefighter Close Calls",
-   "kraj": "USA",
-   "typ": "akcje",
-   "tytul": "FIREFIGHTER, TWO OCCUPANTS INJURED IN HOUSE FIRE – MASSACHUSETTS",
-   "link": "https://www.firefighterclosecalls.com/firefighter-two-occupants-injured-in-house-fire-massachusetts/",
-   "data": "2026-12-08T04:29+00:00",
-   "opis": "LYNN, Mass. — A firefighter and two people were injured after a two-alarm fire broke out at a home in Lynn, Massachusetts, the city&#8217;s fire department said. The fire broke out at a home on 16 Flint St. Sunday morning. According to Lynn Fire, multiple peop"
-  },
-  {
    "zrodlo": "Wildfire Today",
    "kraj": "Świat",
    "typ": "akcje",
@@ -378,42 +594,6 @@
    "link": "https://wildfiretoday.com/for-fire-volunteers-trust-is-the-glue-binds-it-all-together/",
    "data": "2026-12-08T04:11+00:00",
    "opis": "By John Stalker Over the years many researchers have explored the factors that influence motivation and retention of volunteer firefighters. However, there is one factor upon which every volunteer fire organisation depends that receives remarkably little atten"
-  },
-  {
-   "zrodlo": "Firefighter Close Calls",
-   "kraj": "USA",
-   "typ": "akcje",
-   "tytul": "TWO FIREFIGHTERS INJURED AT HOUSE FIRE – OHIO",
-   "link": "https://www.firefighterclosecalls.com/two-firefighters-injured-at-house-fire-ohio/",
-   "data": "2026-12-07T23:07+00:00",
-   "opis": "Two firefighters were transported to Mary Rutan Hospital following a house fire in Bellefontaine Sunday afternoon that left a local family without the use of their home. According to family members, Katie and Zack Sheeley lost the use of their home following t"
-  },
-  {
-   "zrodlo": "Firefighter Close Calls",
-   "kraj": "USA",
-   "typ": "akcje",
-   "tytul": "STEEP ROOF, SOLAR PANELS LEAD TO CLOSE CALL AT NEW YORK FIRE",
-   "link": "https://www.firefighterclosecalls.com/steep-roof-solar-panels-lead-to-close-call-at-new-york-fire/",
-   "data": "2026-12-07T23:05+00:00",
-   "opis": "The blaze broke out at around 5:50 p.m. on Sunday, Dec. 6, at a residence on Arrowcrest Drive in Croton-on-Hudson, the Croton-on-Hudson Fire Department said on Monday, Dec. 7. A Montrose Fire Chief was the first to arrive and confirmed an active chimney fire v"
-  },
-  {
-   "zrodlo": "Firefighter Close Calls",
-   "kraj": "USA",
-   "typ": "akcje",
-   "tytul": "CHICAGO’S $33 MILLION DOLLAR REPLICA FIREFIGHTER TRAINING NEIGHBORHOOD RARELY USED – WATER ISSUES",
-   "link": "https://www.firefighterclosecalls.com/chicagos-33-million-dollar-replica-firefighter-training-neighborhood-rarely-used-water-issues/",
-   "data": "2026-12-07T21:16+00:00",
-   "opis": "Chicago’s nearly four-year-old, $170 million police and fire training academy has a design flaw that has prevented a critical training component, a replica neighborhood that was used to sell the politically controversial project, from being put to use. Water p"
-  },
-  {
-   "zrodlo": "Firefighter Nation",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "Why Firefighters Are Walking Away: Leadership, Well-Being, and the Firehouse Reality",
-   "link": "https://www.firefighternation.com/fire-leadership/retention/why-firefighters-are-walking-away-leadership-well-being-and-the-firehouse-reality/",
-   "data": "2026-12-07T20:27+00:00",
-   "opis": "When firefighters stop believing the job still stands for something, loyalty dies, even if they still show up for work. A new survey aims to capture more information on the fire service leadership crisis."
   },
   {
    "zrodlo": "NIPV - holenderski instytut bezpieczeństwa",
@@ -425,15 +605,6 @@
    "opis": "De elektrificatie van de chemische industrie leidt naar verwachting tot minder grote fysische effecten van mogelijke incidenten en minder vaak tot een noodzaak voor een bedrijfsbrandweer. Tegelijkertijd neemt het belang van de adviserende rol van veiligheidsre"
   },
   {
-   "zrodlo": "Firefighter Nation",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "He Wasn’t Even Born on 9/11. Now This NY College Athlete Is Carrying on a Powerful Family Legacy",
-   "link": "https://www.firefighternation.com/health-wellness/physical-health/he-wasnt-even-born-on-9-11-now-this-ny-college-athlete-is-carrying-on-a-powerful-family-legacy/",
-   "data": "2026-12-07T18:56+00:00",
-   "opis": "Moravian linebacker Gerard Sheehan was named to Tunnel to Towers’ Student-Athlete Advocate Program to promote the foundation’s mission honoring first responders, veterans, and their families."
-  },
-  {
    "zrodlo": "Akademia Pożarnicza",
    "kraj": "PL",
    "typ": "badania",
@@ -443,15 +614,6 @@
    "opis": "7 grudnia odwiedziła nas mobilna stacja krwiodawstwa i po raz kolejny poczuliśmy, jak ogromną moc ma pomaganie. Studenci, wykładowcy, pracownicy cywilni i mundurowi — wszyscy razem oddaliśmy prawie 14 litrów krwi! To realne wsparcie dla kilkudziesięciu osób, k"
   },
   {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Stado żubrów utknęło w grzęzawisku. Akcja zakończona sukcesem",
-   "link": "https://remiza.pl/stado-zubrow-utknelo-w-grzezawisku-akcja-zakonczona-sukcesem/",
-   "data": "2026-12-07T17:19+00:00",
-   "opis": "Dziewięć żubrów utknęło na podmokłym terenie leśnym w okolicach Mirosławca Górnego. Do ich uwolnienia strażacy wykorzystali liny, podręczny sprzęt i ładowarkę teleskopową."
-  },
-  {
    "zrodlo": "Feuerwehr-Magazin",
    "kraj": "DE",
    "typ": "akcje",
@@ -459,15 +621,6 @@
    "link": "https://www.feuerwehrmagazin.de/nachrichten/feuerwehr-hamburg-macht-aus-tmf-70-einen-rentierschlitten-146243",
    "data": "2026-12-07T15:40+00:00",
    "opis": "Hamburg – Spezialauftrag für die Besatzung des Teleskopmastfahrzeugs (TMF) 70 der Feuerwehr Hamburg: Sie rückten am Sonntag aus, um den Nikolaus vom Dach der Kinderkrebsklinik des Universitätskrankenhauses Hamburg-Eppendorf (UKE) zu retten und ..."
-  },
-  {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Ponad 425 litrów daru życia. Finał III edycji ogólnopolskiego konkursu „Strażacka Kropla Krwi”",
-   "link": "https://remiza.pl/ponad-425-litrow-daru-zycia-final-iii-edycji-ogolnopolskiego-konkursu-strazacka-kropla-krwi/",
-   "data": "2026-12-07T15:10+00:00",
-   "opis": "Strażacka służba to nieustanna gotowość do ratowania życia i zdrowia – zarówno podczas działań ratowniczo-gaśniczych, jak i poza podziałem bojowym."
   },
   {
    "zrodlo": "Fire Law Blog",
@@ -495,33 +648,6 @@
    "link": "https://apoz.edu.pl/strazacka-pomoc-ma-dzis-wyjatkowy-swiateczny-wymiar/",
    "data": "2026-12-07T14:12+00:00",
    "opis": "Dziś nasi strażacy z Akademia Pożarnicza towarzyszyli Świętemu Mikołajowi podczas niezwykłej wizyty na Oddziale Pediatrycznym Szpitala Bielańskiego! We współpracy ze Szkołą Podstawową Specjalną nr 346 mieszczącą się na terenie placówki, zadbaliśmy o to, aby na"
-  },
-  {
-   "zrodlo": "Firefighter Close Calls",
-   "kraj": "USA",
-   "typ": "akcje",
-   "tytul": "FIREFIGHTER HISTORY – FIREFIGHTER-EMT DIES AFTER FALLING FROM ROOF OF FIVE-STORY COMMERCIAL AND RESIDENTIAL CONDOMINIUM COMPLEX – COPPER MOUNTAIN, COLORADO – DECEMBER 7, 2020 – NIOSH FIREFIGHTER FATALITY REPORT F2020-01",
-   "link": "https://www.firefighterclosecalls.com/firefighter-history-firefighter-emt-dies-after-falling-from-roof-of-five-story-commercial-and-residential-condominium-complex-copper-mountain-colorado-december-7-2020-niosh-firefighter-fatal/",
-   "data": "2026-12-07T13:45+00:00",
-   "opis": "Firefighter-EMT Dies After Falling from Roof of Five-Story Commercial and Residential Condominium Complex – Copper Mountain, Colorado – December 7, 2020 – NIOSH Firefighter Fatality Investigation Report F2020-01 Submitted by Rick DeGroot On December 7, 2020, S"
-  },
-  {
-   "zrodlo": "Firefighter Close Calls",
-   "kraj": "USA",
-   "typ": "akcje",
-   "tytul": "FIREFIGHTER HISTORY – FIREFIGHTER KILLED IN FALL DOWN ELEVATOR SHAFT DURING ARSON FIRE IN APARTMENT BUILDING – MANHATTAN, NEW YORK – DECEMBER 7, 1970",
-   "link": "https://www.firefighterclosecalls.com/firefighter-history-firefighter-killed-in-fall-down-elevator-shaft-during-arson-fire-in-apartment-building-manhattan-new-york-december-7-1970/",
-   "data": "2026-12-07T13:30+00:00",
-   "opis": "Firefighter Killed in Fall Down Elevator Shaft During Arson Fire in Apartment Building – Manhattan, New York – December 7, 1970 Submitted by Rick DeGroot On December 7, 1970, FDNY Fireman Timothy J. Gray was killed in the line of duty while conducted roof vent"
-  },
-  {
-   "zrodlo": "Firefighter Close Calls",
-   "kraj": "USA",
-   "typ": "akcje",
-   "tytul": "FIREFIGHTER HISTORY – FIREFIGHTER FATALLY INJURED IN COLLAPSE OF TIMBER TRUSS ROOF DURING FIVE-ALARM FIRE IN BOWLING ALLEY – LOCAL BOWL BOWLING ALLEY FIRE – CHICAGO, ILLINOIS – DECEMBER 7, 1968",
-   "link": "https://www.firefighterclosecalls.com/firefighter-history-firefighter-fatally-injured-in-collapse-o-timber-trus-roof-during-fire-alarm-fire-in-bowling-alley-local-bowl-bowling-alley-fire-chicago-illinois-december-7-1968/",
-   "data": "2026-12-07T13:15+00:00",
-   "opis": "Firefighter Fatally Injured in Collapse of Timber Truss Roof During Five-Alarm Fire in Bowling Alley – Local Bowl Bowling Alley Fire &#8211; Chicago, Illinois – December 7, 1968 Submitted by Rick DeGroot On December 7, 1968, Chicago Fireman Gary Descher of Tru"
   },
   {
    "zrodlo": "International Fire & Safety Journal",
@@ -587,24 +713,6 @@
    "opis": "The global fire extinguisher market is projected to grow from an estimated $6.14 billion in 2026 to $9.14 billion by 2034, according to Maximize Market Research. The firm forecasts a compound annual growth rate of 5.1% from 2027 through 2034. Building and work"
   },
   {
-   "zrodlo": "Fire & Safety Journal Americas",
-   "kraj": "Świat",
-   "typ": "technologie",
-   "tytul": "Amazon wildfires: El Niño hampers firefighting in Brazil",
-   "link": "https://fireandsafetyjournalamericas.com/amazon-wildfires-el-nino/",
-   "data": "2026-12-07T10:07+00:00",
-   "opis": "Firefighters in Brazil’s Amazon are battling blazes deep inside intact rainforest as El Niño adds to the heat and drought brought on by climate change. Brazilian officials and researchers say that people clearing land illegally are increasingly using fire in p"
-  },
-  {
-   "zrodlo": "Feuerwehr-Magazin",
-   "kraj": "DE",
-   "typ": "akcje",
-   "tytul": "Geplatzter Schaummitteltank sorgt für aufwendige Reinigung",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/geplatzter-schaummitteltank-sorgt-fuer-aufwendige-reinigung-146214",
-   "data": "2026-12-07T05:42+00:00",
-   "opis": "Baiersdorf (BY) – Auf der Rückfahrt von einem Verkehrsunfalleinsatz auf der A73 ist bei einem Tanklöschfahrzeug (TLF) der Feuerwehr Baiersdorf (Kreis Erlangen-Höchstadt) unbemerkt der Schaummitteltank geplatzt und hat sich über die Fahrstrecke ..."
-  },
-  {
    "zrodlo": "Fire Law Blog",
    "kraj": "USA",
    "typ": "prawo",
@@ -612,78 +720,6 @@
    "link": "https://firelawblog.com/2026/12/06/fire-law-roundup-for-december-7-2026/",
    "data": "2026-12-06T23:12+00:00",
    "opis": "In this episode of Fire Law Roundup for December 7, 2026, Brad and Curt discuss the reinstatement of three Florida firefighters who were terminated over a hazing incident involving a bug zapper; a defamation suit filed by a former South Carolina battalion chie"
-  },
-  {
-   "zrodlo": "Wildfire Today",
-   "kraj": "Świat",
-   "typ": "akcje",
-   "tytul": "Neptune Aviation lands in Western Australia",
-   "link": "https://wildfiretoday.com/neptune-aviation-lands-in-western-australia/",
-   "data": "2026-12-06T22:41+00:00",
-   "opis": "Missoula, Montana based Neptune Aviation Services has taken a leap across the Pacific with the announcement that it has sent one of its airtankers to Western Australia for the fire season. The Western Australia Department of Fire and Emergency Services (DFES) "
-  },
-  {
-   "zrodlo": "Akademia Pożarnicza",
-   "kraj": "PL",
-   "typ": "badania",
-   "tytul": "Podchorążowie na Śnieżce dla Jasia",
-   "link": "https://apoz.edu.pl/podchorazowie-na-sniezce-dla-jasia/",
-   "data": "2026-12-06T17:00+00:00",
-   "opis": "W sobotę 5 grudnia podchorążowie kompanii K-23 oraz K-25 weszli na Śnieżkę, aby wesprzeć akcję charytatywną „Strażacy na szczyt dla sprawności Jasia&#8221;. Cel akcji to zebranie środków na leczenie i rehabilitację Jasia, który od pierwszych chwil życia walczy"
-  },
-  {
-   "zrodlo": "Fire Law Blog",
-   "kraj": "USA",
-   "typ": "prawo",
-   "tytul": "Three Florida Firefighters Fired Over Alleged Hazing Reinstated With Back Pay",
-   "link": "https://firelawblog.com/2026/12/06/three-florida-firefighters-fired-over-alleged-hazing-reinstated-with-back-pay/",
-   "data": "2026-12-06T16:14+00:00",
-   "opis": "Three St. Lucie County, Florida firefighter-paramedics who were terminated in July over allegations of hazing probationary firefighters have been reinstated with back pay following a settlement between the St. Lucie County Fire District and IAFF Local 1377. Th"
-  },
-  {
-   "zrodlo": "Przegląd Pożarniczy (KG PSP)",
-   "kraj": "PL",
-   "typ": "wiedza",
-   "tytul": "Słowo wstępne 11/2026",
-   "link": "https://www.ppoz.pl/aktualne-wydanie/slowo-wstepne/Slowo-wstepne-112026/idn:3486",
-   "data": "2026-12-02T09:43+00:00",
-   "opis": "Prewencja społeczna w Państwowej Straży Pożarnej to pojęcie obejmujące szereg działań edukacyjnych, informacyjnych i profilaktycznych, prowadzonych przez strażaków – i skierowanych do społeczeństwa – od najmłodszych po seniorów."
-  },
-  {
-   "zrodlo": "Przegląd Pożarniczy (KG PSP)",
-   "kraj": "PL",
-   "typ": "wiedza",
-   "tytul": "Polski Iceman. Zimno do walki ze stresem",
-   "link": "https://www.ppoz.pl/aktualne-wydanie/index/Polski-Iceman-Zimno-do-walki-ze-stresem/idn:3490",
-   "data": "2026-11-30T10:22+00:00",
-   "opis": "W świecie pełnym rozpraszaczy oraz nieprzewidywalnych zagrożeń kontrola nad własnym ciałem i emocjami staje się jedną z najcenniejszych umiejętności. Dowodem na to jest funkcjonariusz Państwowej Straży Pożarnej, który traktuje"
-  },
-  {
-   "zrodlo": "Przegląd Pożarniczy (KG PSP)",
-   "kraj": "PL",
-   "typ": "wiedza",
-   "tytul": "Odnaleźć schronienie",
-   "link": "https://www.ppoz.pl/czytelnia/ratownictwo-i-ochrona-ludnosci/Odnalezc-schronienie/idn:3489",
-   "data": "2026-11-30T10:15+00:00",
-   "opis": "Współczesne zagrożenia dla ludności nie ograniczają się do klęsk żywiołowych i gwałtownych zjawisk pogodowych. Obejmują również zdarzenia o charakterze terrorystycznym oraz zagrożenia związane z działaniami wojennymi i użyciem"
-  },
-  {
-   "zrodlo": "Przegląd Pożarniczy (KG PSP)",
-   "kraj": "PL",
-   "typ": "wiedza",
-   "tytul": "Od sygnału alarmowego do świadomego działania",
-   "link": "https://www.ppoz.pl/aktualne-wydanie/index/Od-sygnalu-alarmowego-do-swiadomego-dzialania/idn:3488",
-   "data": "2026-11-30T10:04+00:00",
-   "opis": "Bezpieczeństwo zaczyna się od świadomości człowieka, ale sprawdzianem tej świadomości jest właściwe działanie w razie niebezpieczeństwa. Rozpoznawanie sygnałów alarmowych, umiejętność odczytywania komunikatów ostrzegawczych,"
-  },
-  {
-   "zrodlo": "Przegląd Pożarniczy (KG PSP)",
-   "kraj": "PL",
-   "typ": "wiedza",
-   "tytul": "Edukacja, która ratuje",
-   "link": "https://www.ppoz.pl/czytelnia/w-ogniu-pytan/Edukacja-ktora-ratuje/idn:3487",
-   "data": "2026-11-30T09:48+00:00",
-   "opis": "Ochrona ludności i obrona cywilna to obecnie priorytet. Ich elementem jest budowa odporności społeczeństwa na zagrożenia militarne i paramilitarne, a to odbywa się m.in. na drodze edukacji prowadzonej na różne sposoby. W tej sytuacji"
   }
  ],
  "bledy": [
