@@ -1,6 +1,100 @@
 {
- "aktualizacja": "2026-12-09",
+ "aktualizacja": "2026-12-10",
  "wydarzenia": [
+  {
+   "id": "2026-12-09-ratingen-wiezowiec-piwnica",
+   "data": "2026-12-09",
+   "kraj": "Niemcy",
+   "etykieta": "MEDIA",
+   "naglowek": "DYM Z PIWNICY W CAŁYM WIEŻOWCU",
+   "tytul": "Pożar w piwnicy 13-piętrowca. Dym przez wentylację dotarł do wszystkich mieszkań, ewakuowano cały blok",
+   "zajawka": "W Ratingen (Nadrenia Północna-Westfalia) płonęło w piwnicy wieżowca, a dym rozszedł się po wszystkich kondygnacjach. Policja podejrzewa podpalenie. Akcja trwała do nocy.",
+   "tresc": [
+    "We wtorek 8 grudnia o 19:07 straż w Ratingen dostała zgłoszenie o pożarze w piwnicy 13-kondygnacyjnego wieżowca przy Berliner Platz. Pierwsze załogi zobaczyły tylko lekki dym. Chwilę później dym się nasilił i podniesiono alarm. Przez różne drogi dotarł do wszystkich części budynku.",
+    "Według wstępnych ustaleń policji wadliwa instalacja wywiewna rozprowadziła spaliny do kondygnacji mieszkalnych, więc trzeba było opróżnić wszystkie mieszkania. Zaangażowano ponad 160 ratowników, opieką objęto 102 osoby (część w autobusach i pobliskich kawiarniach), a mieszkańców ostrzeżono przez aplikację Nina. Pięć osób trafiło do szpitala, trzy miały lekkie podrażnienia dróg oddechowych. Po ugaszeniu strażacy sprawdzili wszystkie mieszkania. Miasto zakazało użytkowania budynku, a policja po oględzinach biegłych zakłada umyślne podpalenie i prowadzi śledztwo."
+   ],
+   "wniosek": "Piwnica to nie jest odizolowany świat. Jeśli instalacja wentylacyjna łączy ją z klatkami lub mieszkaniami, dym z jednego pomieszczenia zatruje cały budynek.",
+   "praktyka": "Podczas kontroli wysokiego budynku sprawdź, czy kanały wentylacyjne i instalacje przechodzące przez piwnicę mają przegrody odporne ogniowo, czy drzwi do piwnic są zamknięte i czy komórki lokatorskie nie służą za magazyn palnych rzeczy. Dobrze mieć też plan ewakuacji uwzględniający zadymienie z dołu.",
+   "tematy": [
+    "wysokie budynki",
+    "dym",
+    "podpalenie",
+    "ewakuacja"
+   ],
+   "powiazane": [
+    "Ewakuacja",
+    "Strefy pożarowe",
+    "Oddymianie i drzwi ppoż.",
+    "Wysokość budynku"
+   ],
+   "zrodla": [
+    [
+     "Feuerwehr-Magazin",
+     "https://www.feuerwehrmagazin.de/nachrichten/hochhausbrand-polizei-ermittelt-wegen-brandstiftung-146282"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-08-krakow-sztabex-5",
+   "data": "2026-12-08",
+   "kraj": "Polska",
+   "etykieta": "MEDIA",
+   "naglowek": "ĆWICZENIA SZTABOWE W KRAKOWIE",
+   "tytul": "Szpital, komisariat i autobusy elektryczne w ogniu. Krakowski sztab przećwiczył trzy duże pożary naraz",
+   "zajawka": "Na ćwiczeniach SZTABEX-5 w Komendzie Miejskiej PSP w Krakowie sprawdzono, jak sztab poradzi sobie z kilkoma dużymi zdarzeniami i jednocześnie zabezpieczy resztę miasta.",
+   "tresc": [
+    "Ćwiczenia odbyły się 8 grudnia w siedzibie KM PSP w Krakowie. Celem było sprawdzenie pracy sztabu wspierającego kierującego działaniem ratowniczym przy zdarzeniach wymagających dużych sił i środków.",
+    "Scenariusz miał trzy epizody: pożar szpitala z ewakuacją pacjentów, pożar na terenie komisariatu policji i pożar autobusów elektrycznych w zajezdni MPK. Uczestnicy planowali działania, koordynowali siły i środki oraz zabezpieczenie pozostałego obszaru miasta. W założeniach uwzględniono drony, organizację łączności, komunikację kryzysową i kontakt z mediami. Sprawdzano też współpracę stanowisk kierowania PSP ze służbami i miejskim zarządzaniem kryzysowym."
+   ],
+   "wniosek": "Poważne zdarzenia rzadko przychodzą pojedynczo. Dobrze mieć przećwiczone, kto prowadzi sztab, kto trzyma rezerwę dla reszty miasta i jak wygląda komunikacja.",
+   "praktyka": "Inspektor może wykorzystać te scenariusze do własnych szkoleń: ewakuacja pacjentów, pożar autobusu elektrycznego w zajezdni i zabezpieczenie rezerwy sił to tematy, które warto omawiać z zarządcami takich obiektów.",
+   "tematy": [
+    "ćwiczenia",
+    "ewakuacja",
+    "pojazdy elektryczne"
+   ],
+   "powiazane": [
+    "Ewakuacja",
+    "Akumulatory i baterie",
+    "Szkolenia"
+   ],
+   "zrodla": [
+    [
+     "Remiza.pl",
+     "https://remiza.pl/pozary-szpitala-komisariatu-i-autobusow-cwiczenia-sztabowe-w-krakowie/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-09-park-fire-wyrok",
+   "data": "2026-12-09",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "PARK FIRE - WYROK ZA PODPALENIE",
+   "tytul": "Park Fire: 34 lata do dożywocia za pożar, który zniszczył ponad 700 budynków. Zaczęło się od płonącego auta",
+   "zajawka": "Sąd w Butte County w Kalifornii skazał Ronniego Deana Stouta II za wzniecenie Park Fire z 2024 roku. Obrona zapowiada apelację.",
+   "tresc": [
+    "Sędzia skazała 44-letniego Stouta na 34 lata do dożywocia na podstawie kalifornijskiego prawa trzech uderzeń. W lipcu uznano go winnym umyślnego podpalenia. Prokuratura twierdzi, że pożar zaczął się w lipcu 2024 roku w Chico, gdy mężczyzna zepchnął płonący samochód do wąwozu.",
+    "Ogień przeszedł do sąsiedniego hrabstwa, przez trudny teren z gęstą roślinnością. Zniszczył ponad 700 budynków, w tym ponad 200 domów, a objął obszar większy niż Los Angeles. Poszkodowani zgłosili roszczenia na ponad 1,5 mln dolarów, a sąd odroczył decyzję. Obrońca mówi, że oskarżony twierdzi, iż to był wypadek, i zapowiada odwołanie."
+   ],
+   "wniosek": "Jedno źródło ognia w suchej roślinności potrafi dać skutki na skalę stanu. Ogień zaczęty przy drodze lub w wąwozie trudno złapać w pierwszych minutach.",
+   "praktyka": "Na terenach leśnych i przy uprawach nie zostawiaj ognia, nie parkuj gorących pojazdów w suchej trawie i zgłaszaj pierwszy dym od razu pod 112. Właściciele domów przy lesie powinni utrzymywać strefę wolną od suchej roślinności wokół budynku.",
+   "tematy": [
+    "pożar lasu",
+    "podpalenie"
+   ],
+   "powiazane": [
+    "Lasy i żniwa",
+    "Przyczyny pożarów",
+    "Odległości"
+   ],
+   "zrodla": [
+    [
+     "Fire & Safety Journal Americas",
+     "https://fireandsafetyjournalamericas.com/california-park-fire-arsonist/"
+    ]
+   ]
+  },
   {
    "id": "2026-12-08-abington-walka-magazyn",
    "data": "2026-12-08",
@@ -2697,6 +2791,16 @@
  ],
  "pytania": [
   {
+   "p": "Czy dym z piwnicy może trafić do mieszkań przez wentylację?",
+   "o": "Tak, jeśli instalacja wentylacyjna łączy piwnicę z kondygnacjami mieszkalnymi bez przegród ogniowych. W Ratingen dym rozszedł się tak po całym 13-piętrowym wieżowcu i trzeba było ewakuować wszystkich.",
+   "data": "2026-12-10"
+  },
+  {
+   "p": "Co sprawdza się na ćwiczeniach sztabowych straży?",
+   "o": "Pracę sztabu przy kilku jednoczesnych zdarzeniach, utrzymanie sił dla reszty miasta, łączność, komunikację kryzysową i współpracę z zarządzaniem kryzysowym. Tak wyglądał scenariusz SZTABEX-5 w Krakowie.",
+   "data": "2026-12-10"
+  },
+  {
    "p": "Czy magazyn można wynająć na imprezę dla kilkuset osób?",
    "o": "Tylko po sprawdzeniu przeznaczenia obiektu, wyjść ewakuacyjnych, dojazdu dla straży i wymaganych zgód. Zwykła hala magazynowa zwykle nie spełnia wymagań dla zgromadzeń.",
    "data": "2026-12-09"
@@ -3265,6 +3369,13 @@
  },
  "tipy": [
   {
+   "tytul": "Przy rozpoznaniu źródeł promieniowania: odległość, czas, osłona",
+   "tresc": "Na przesyłce z żółtym znakiem klasy 7 lub przy piszczącym dozymetrze kieruj się trzema zasadami: trzymaj dystans, skracaj czas przebywania, używaj osłony. Przy dwukrotnie mniejszej odległości dawka rośnie czterokrotnie. Maska z filtrem FFP3 chroni przed pyłem z cząstkami alfa.",
+   "przepis": "",
+   "dla": "strażak",
+   "zrodlo": "Feuerwehr-Magazin / BfS, 08.12.2026"
+  },
+  {
    "tytul": "Maska zostaje na twarzy - także gdy ratujesz dziecko",
    "tresc": "W Pocahontas (Iowa) strażak zdjął maskę, by dać dziecku powietrze. Skończył z oparzeniami, uszkodzonymi płucami i zawałem. Poszkodowanego wynieś lub podaj mu tlen, ale własnego aparatu nie zdejmuj.",
    "przepis": "",
@@ -3348,13 +3459,6 @@
    "przepis": "",
    "dla": "strażak",
    "zrodlo": "Buffalo, 16.11.2026"
-  },
-  {
-   "tytul": "Czad - mierz od wejścia",
-   "tresc": "Przy wezwaniu do osoby nieprzytomnej w łazience - detektor wielogazowy od progu, zanim zdejmiecie maski.",
-   "przepis": "",
-   "dla": "strażak",
-   "zrodlo": "Bielsko-Biała, 18.11.2026"
   }
  ],
  "baterie": [

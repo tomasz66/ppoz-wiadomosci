@@ -1,6 +1,24 @@
 {
- "aktualizacja": "2026-12-09T18:17+00:00",
+ "aktualizacja": "2026-12-10T05:11+00:00",
  "wpisy": [
+  {
+   "zrodlo": "Wildfire Today",
+   "kraj": "Świat",
+   "typ": "akcje",
+   "tytul": "Nearly all US nursing homes at high wildfire health risk as some staff leave residents behind, research finds",
+   "link": "https://wildfiretoday.com/nearly-all-us-nursing-homes-at-high-wildfire-health-risk-as-some-staff-leave-residents-behind-research-finds/",
+   "data": "2026-12-10T01:28+00:00",
+   "opis": "The vast majority of the United States&#8217; most vulnerable residents are exposed to high wildfire related risk, including nearby fires, high risk of fires, and harmful fire-derived smoke, new research finds. Researchers from across the US partnered to break"
+  },
+  {
+   "zrodlo": "Firefighter Nation",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "The Officer’s Guide to Mental Health: Building a Resilient Crew Before Crisis Hits",
+   "link": "https://www.firefighternation.com/health-wellness/firefighter-mental-health/the-officers-guide-to-mental-health-building-a-resilient-crew-before-crisis-hits/",
+   "data": "2026-12-09T19:19+00:00",
+   "opis": "As fire service leaders, we have an obligation to recognize that people struggle in silence and to create a culture where firefighters don't feel like they have to hide their feelings."
+  },
   {
    "zrodlo": "Firefighter Nation",
    "kraj": "USA",
@@ -9,6 +27,15 @@
    "link": "https://www.firefighternation.com/news/ma-man-becomes-trapped-after-running-from-police-rescued-by-firefighters/",
    "data": "2026-12-09T18:04+00:00",
    "opis": "A Springfield man was rescued by firefighters after fleeing a traffic stop and jumping into the Mill River. He was charged with multiple offenses."
+  },
+  {
+   "zrodlo": "Fire Engineering",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "Live Fire Training: Safety, NFPA 1403 and Realistic Fireground Experience",
+   "link": "https://www.fireengineering.com/firefighter-training/key-hangout-live-fire-training-safety-nfpa-1403-and-realistic-fireground-experience/",
+   "data": "2026-12-09T18:03+00:00",
+   "opis": "How much live fire training do firefighters really need, and are departments doing enough to prepare them for the realities of the fireground? Sponsored by Key Hose."
   },
   {
    "zrodlo": "Firefighter Nation",
@@ -36,6 +63,15 @@
    "link": "https://remiza.pl/stracili-woz-podczas-pozaru-lasu-osp-jadow-otrzymala-stara-z-prac-malych/",
    "data": "2026-12-09T17:22+00:00",
    "opis": "Po utracie samochodu podczas akcji gaśniczej strażacy z OSP Jadów otrzymali wsparcie z gminy Tarczyn. Do jednostki trafił sprawny Star 244, który przez ponad dwie dekady służył druhom z Prac Małych."
+  },
+  {
+   "zrodlo": "Fire Engineering",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "Using a 2½-Gallon Water Can for Fire Suppression",
+   "link": "https://www.fireengineering.com/firefighter-training/training-minutes/using-a-2-and-a-half-gallon-water-can-for-fire-suppression/",
+   "data": "2026-12-09T17:00+00:00",
+   "opis": "Jimmy Berry shows how firefighters can use a water can to attack a room and contents fire, manage fire conditions, and protect themselves during interior operations. Sponsored by Fire-Dex."
   },
   {
    "zrodlo": "Fire Apparatus Magazine",
@@ -371,15 +407,6 @@
    "opis": "Zapraszamy do zapoznania się z nowościami wydawniczymi Akademii Pożarniczej. Ostatnio wydane zostały: monografie: „Blackout. Przyczyny, konsekwencje, wyzwania dla straży pożarnej” (red. nauk. Szymon Ptak), „Crowd evacuation from enclosed spaces” (Mariusz Pecio"
   },
   {
-   "zrodlo": "Fire Engineering",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "You Can Count On Holmatro, For Life.",
-   "link": "https://www.fireengineering.com/technical-rescue/vehicle-extrication/you-can-count-on-holmatro-for-life/",
-   "data": "2026-12-09T05:54+00:00",
-   "opis": "Learn about Holmatro rescue solutions, the equipment they manufacture, and how their latest product innovations, the PPV fan and OmniShore, can help your responses."
-  },
-  {
    "zrodlo": "Feuerwehr-Magazin",
    "kraj": "DE",
    "typ": "akcje",
@@ -387,15 +414,6 @@
    "link": "https://www.feuerwehrmagazin.de/nachrichten/vier-einsatzfahrzeuge-fuer-die-krisenkommunikation-146271",
    "data": "2026-12-09T05:46+00:00",
    "opis": "Koblenz (RP) – Rheinland-Pfalz stattet alle vier Standorte seiner Landesfacheinheit Presse- und Medienarbeit (LFE PuMA) mit eigenen Einsatzfahrzeugen aus. Dafür investiert das Land rund 125.000 Euro und nutzt Fahrzeuge aus dem Bestand des ..."
-  },
-  {
-   "zrodlo": "Fire Engineering",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "Live Fire Training: Safety, NFPA 1403 and Realistic Fireground Experience",
-   "link": "https://www.fireengineering.com/firefighter-training/key-hangout-live-fire-training-safety-nfpa-1403-and-realistic-fireground-experience/",
-   "data": "2026-12-09T05:01+00:00",
-   "opis": "How much live fire training do firefighters really need, and are departments doing enough to prepare them for the realities of the fireground? Sponsored by Key Hose."
   },
   {
    "zrodlo": "Remiza.pl",
@@ -423,15 +441,6 @@
    "link": "https://www.firefighternation.com/health-wellness/physical-health/magnesium-supplements-promise-better-sleep-and-less-anxiety-but-the-evidence-doesnt-match-the-hype/",
    "data": "2026-12-08T17:47+00:00",
    "opis": "Doctors say magnesium supplements are widely touted for sleep and other benefits, but most people get enough from food and evidence for routine use is thin."
-  },
-  {
-   "zrodlo": "Firefighter Nation",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "MA Governor OKs Bill to Cover Costs for Firefighter Injured at Fire Academy",
-   "link": "https://www.firefighternation.com/health-wellness/physical-health/ma-governor-oks-bill-to-cover-costs-for-firefighter-injured-at-fire-academy/",
-   "data": "2026-12-08T17:40+00:00",
-   "opis": "Gov. Maura Healey is expected to sign a bill providing injured Chelmsford firefighter Nicholas Spinale full pay and benefits after his April fall at the Massachusetts Fire Academy."
   },
   {
    "zrodlo": "Fire Apparatus Magazine",
@@ -711,15 +720,6 @@
    "link": "https://fireandsafetyjournalamericas.com/fire-extinguisher-market-9-14-bn/",
    "data": "2026-12-07T10:28+00:00",
    "opis": "The global fire extinguisher market is projected to grow from an estimated $6.14 billion in 2026 to $9.14 billion by 2034, according to Maximize Market Research. The firm forecasts a compound annual growth rate of 5.1% from 2027 through 2034. Building and work"
-  },
-  {
-   "zrodlo": "Fire Law Blog",
-   "kraj": "USA",
-   "typ": "prawo",
-   "tytul": "Fire Law Roundup for December 7, 2026",
-   "link": "https://firelawblog.com/2026/12/06/fire-law-roundup-for-december-7-2026/",
-   "data": "2026-12-06T23:12+00:00",
-   "opis": "In this episode of Fire Law Roundup for December 7, 2026, Brad and Curt discuss the reinstatement of three Florida firefighters who were terminated over a hazing incident involving a bug zapper; a defamation suit filed by a former South Carolina battalion chie"
   }
  ],
  "bledy": [
