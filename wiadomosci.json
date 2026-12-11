@@ -1,6 +1,127 @@
 {
- "aktualizacja": "2026-12-10",
+ "aktualizacja": "2026-12-11",
  "wydarzenia": [
+  {
+   "id": "2026-12-10-olecko-hala-stocznia",
+   "data": "2026-12-10",
+   "kraj": "Polska",
+   "etykieta": "MEDIA",
+   "naglowek": "OLECKO - PŁONIE HALA STOCZNI",
+   "tytul": "Prawie dwadzieścia zastępów przy hali stoczni jachtowej w Olecku. Do pomocy ściągnięto siły z dwóch województw",
+   "zajawka": "W czwartek po 17:00 zapaliła się hala produkcyjna stoczni jachtowej przy ul. Przemysłowej. Powietrze badała grupa chemiczna z Białegostoku.",
+   "tresc": [
+    "Pierwsze zgłoszenie straż dostała w czwartek 10 grudnia po godzinie 17:00. Paliła się hala produkcyjna stoczni jachtowej przy ulicy Przemysłowej w Olecku (woj. warmińsko-mazurskie).",
+    "Na miejscu pracowało blisko 20 zastępów z powiatu oleckiego, sąsiednich komend i z województwa podlaskiego. Do monitorowania jakości powietrza w rejonie pożaru zadysponowano grupę chemiczną z Białegostoku. Przyczyny ani rozmiaru strat w chwili publikacji nie podano."
+   ],
+   "wniosek": "Hale, w których produkuje się łodzie, to zwykle duże ilości żywic, laminatów i rozpuszczalników. Pożar takiej hali wymaga sił z kilku powiatów i pomiarów powietrza.",
+   "praktyka": "Inspektor: przy halach produkcyjnych sprawdź, jak magazynowane są żywice, rozpuszczalniki i materiały palne oraz czy zakład ma wodę do gaszenia o wydajności odpowiedniej do obciążenia ogniowego.",
+   "tematy": [
+    "hala produkcyjna",
+    "pożar hali"
+   ],
+   "powiazane": [
+    "Obciążenie ogniowe",
+    "Woda do gaszenia"
+   ],
+   "zrodla": [
+    [
+     "Remiza.pl",
+     "https://remiza.pl/w-olecku-plonie-hala-stoczni-jachtowej-w-akcji-sily-z-dwoch-wojewodztw/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-09-san-jose-stolarnia-magazyn",
+   "data": "2026-12-09",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "TRZY RODZAJE PALIWA W JEDNYM BUDYNKU",
+   "tytul": "Pożar w San Jose zaczął się w stolarni. Trociny, lakier i farba rozniosły ogień po całym magazynie",
+   "zajawka": "Czteroalarmowy pożar magazynu w San Jose (Kalifornia) wybuchł w warsztacie stolarskim, a stamtąd przeszedł na sąsiadów, w tym zakład obróbki marmuru. Nikt nie został ranny.",
+   "tresc": [
+    "W środę 9 grudnia o 11:49 straż w San Jose dostała zgłoszenie o pożarze magazynu przy S. 10th Street. Pierwsze zgłoszenie mówiło o wybuchu. Według zastępcy komendanta Jamesa Dobsona ogień zaczął się w warsztacie stolarskim w części budynku, a stamtąd przeszedł na inne firmy w tym samym obiekcie. Paliwem były trociny, lakier i farba. Nikt nie został ranny.",
+    "Magazyn stał w głębi zabudowy, z dala od głównej drogi. Strażacy mieli problem z dostarczeniem wody, więc ułożono długą linię wężową alejką. Około godz. 13 na miejscu było co najmniej 22 strażaków, 7 wozów z wężami i 4 drabiny. Gaszono m.in. z góry, strumieniami z drabin. Przyczynę badano. Świadek mówił, że mogła to być iskra z przewodu elektrycznego, ale to jego przypuszczenie."
+   ],
+   "wniosek": "Kilka firm w jednym budynku to wspólne ryzyko. Ogień z jednego warsztatu rozchodzi się na wszystkich sąsiadów, a stolarnia to trociny, lakiery i farby w jednym miejscu.",
+   "praktyka": "Inspektor: w budynkach z kilkoma najemcami sprawdź podział na strefy pożarowe i porównaj obciążenie ogniowe warsztatów. Wymagaj odsysania i regularnego sprzątania pyłu drzewnego oraz osobnego magazynowania lakierów.",
+   "tematy": [
+    "pożar magazynu",
+    "pyły",
+    "lakiery"
+   ],
+   "powiazane": [
+    "Pyły",
+    "Strefy pożarowe",
+    "Obciążenie ogniowe",
+    "Woda do gaszenia"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (Bay Area News Group)",
+     "https://www.fireengineering.com/firefighting/huge-san-jose-ca-warehouse-fire-began-in-cabinet-store/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-10-detroit-podloga-dom",
+   "data": "2026-12-10",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "STRAŻAK W DZIURZE W PODŁODZE",
+   "tytul": "Detroit: strażak przebił podłogę w płonącym domu. Dwie osoby w szpitalu",
+   "zajawka": "W czwartek rano w Detroit strażak spadł przez podłogę podczas gaszenia domu. Wyszedł z urazem kolana. Mieszkaniec został poparzony.",
+   "tresc": [
+    "W czwartek 10 grudnia nad ranem zapalił się dom na wschodzie Detroit (500 block of Philadelphia). Według rodziny kobieta poczuła dym około 1:30 i wyprowadziła brata poruszającego się na wózku. Oboje mają po 70 lat. Straż ugasiła ogień po godz. 5, ale ogień wcześniej zdążył się rozwinąć.",
+    "Do szpitala trafili poparzony i zatruty dymem mieszkaniec oraz strażak, który spadł przez podłogę. Strażak ma uraz kolana, obaj mają wrócić do zdrowia. Szef straży Brian Cross przypomniał o sprawdzaniu baterii w czujkach i odsuwaniu grzejników od materiałów palnych. Przyczyna jest badana."
+   ],
+   "wniosek": "Podłoga w płonącym domu bywa słabsza, niż wygląda. Zbyt późne wykrycie pożaru daje ogniowi czas na zniszczenie konstrukcji.",
+   "praktyka": "Strażak: w płonącym budynku sprawdzaj podłogę przed przeniesieniem ciężaru (opukanie, wysuwanie sondy). Inspektor: w zimie przypominaj o sprawnych czujkach dymu i bezpiecznym ustawianiu grzejników.",
+   "tematy": [
+    "zawalenie podłogi",
+    "czujki",
+    "ogrzewanie"
+   ],
+   "powiazane": [
+    "Czujki i SSP",
+    "Przyczyny pożarów"
+   ],
+   "zrodla": [
+    [
+     "Firefighter Close Calls (FOX 2)",
+     "https://www.firefighterclosecalls.com/detroit-fire-falls-through-floor-at-house-fire-michigan/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-10-maasvlakte-rurociag-wodor",
+   "data": "2026-12-10",
+   "kraj": "Holandia",
+   "etykieta": "MEDIA",
+   "naglowek": "WODÓR - RUROCIĄG W PŁOMIENIACH",
+   "tytul": "Pożar rurociągu wodorowego w porcie Maasvlakte. Policja wykryła ślady możliwego celowego działania",
+   "zajawka": "Pożar wysokociśnieniowego rurociągu w holenderskim porcie na Maasvlakte odciął na wiele godzin część terenów przemysłowych. W środę policja poinformowała o śladach możliwego podpalenia.",
+   "tresc": [
+    "W poniedziałek 7 grudnia zapalił się wysokociśnieniowy rurociąg z wodorem w rejonie portu i przemysłu Maasvlakte (Rotterdam). Strażacy odcięli rurociąg i pozwolili wodorowi stopniowo wypalić się w kontrolowanym procesie (flaring). Część rejonu była wyłączona z ruchu na wiele godzin.",
+    "W środę policja uznała, że można wejść na miejsce zespołowi kryminalistycznemu. Znaleziono ślady wskazujące na możliwe celowe działanie. Na początku operator Gasunie podawał, że rurociąg mógł zostać uszkodzony podczas prac ziemnych, ale przyczyna była niejasna. Minister sprawiedliwości David van Weel powiedział, że ewentualne podpalenie jest niepokojące, a bezpieczeństwo infrastruktury krytycznej jest ważne. Śledztwo trwa."
+   ],
+   "wniosek": "Przy pożarze rurociągu z wodorem nie gasi się płomienia, tylko odcina dopływ i pozwala wypalić gaz. Przyczyna może się okazać inna, niż podano na początku.",
+   "praktyka": "Strażak: przy pożarze gazu pod ciśnieniem priorytetem jest odcięcie zasilania, a nie gaszenie. Inspektor: przy instalacjach gazowych i wodorowych sprawdzaj dostępność zaworów odcinających i oznakowanie tras rurociągów.",
+   "tematy": [
+    "wodór",
+    "rurociąg",
+    "infrastruktura krytyczna"
+   ],
+   "powiazane": [
+    "Wodór",
+    "Strefy Ex i wybuch"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (AP)",
+     "https://www.fireengineering.com/fire-safety/report-netherlands-hydrogen-pipeline-fire-may-have-been-started-deliberately/"
+    ]
+   ]
+  },
   {
    "id": "2026-12-09-ratingen-wiezowiec-piwnica",
    "data": "2026-12-09",
@@ -2577,6 +2698,10 @@
  ],
  "czywiesz": [
   {
+   "tekst": "W pożarze magazynu w San Jose paliwem były trociny, lakier i farba ze stolarni. Pierwsze zgłoszenie mówiło o wybuchu, a ogień przeszedł na sąsiedni zakład w tym samym budynku.",
+   "zrodlo": "https://www.fireengineering.com/firefighting/huge-san-jose-ca-warehouse-fire-began-in-cabinet-store/"
+  },
+  {
    "tekst": "W Bad Wildbad strażacy wynieśli z palącego się campingu siedem butli z gazem, z których część już się odgazowywała. Mróz minus 7 stopni zamieniał wodę w lód na drogach.",
    "zrodlo": "https://www.feuerwehrmagazin.de/nachrichten/feuerwehr-birgt-sieben-gasflaschen-bei-campingplatzbrand-146253"
   },
@@ -2697,6 +2822,17 @@
  ],
  "obserwuje": [
   {
+   "tytul": "Maasvlakte (Holandia) - pożar rurociągu wodorowego",
+   "stan": "Policja znalazła ślady możliwego celowego działania. Gasunie mówi, że nie może wyprzedzać ustaleń śledczych. Początkowo mówiono o uszkodzeniu przy pracach ziemnych.",
+   "ostatnio": "2026-12-10",
+   "zrodla": [
+    [
+     "Fire Engineering (AP)",
+     "https://www.fireengineering.com/fire-safety/report-netherlands-hydrogen-pipeline-fire-may-have-been-started-deliberately/"
+    ]
+   ]
+  },
+  {
    "tytul": "Staten Island (FDNY) - zawalenie schodów",
    "stan": "Siedmiu strażaków rannych (6 lekko, 1 umiarkowanie). Przyczyna pożaru w trakcie badania.",
    "ostatnio": "2026-12-01",
@@ -2776,20 +2912,19 @@
      "https://www.anpi.be/en/news/new-fire-class-l"
     ]
    ]
-  },
-  {
-   "tytul": "Phuket - oficjalna przyczyna pożaru",
-   "stan": "Wstępnie: wybuch transformatora przy magazynie paliwa. Czekamy na ustalenia śledczych.",
-   "ostatnio": "2026-11-16",
-   "zrodla": [
-    [
-     "Thai PBS World",
-     "https://thaipbsworld.com/around-thailand/572806"
-    ]
-   ]
   }
  ],
  "pytania": [
+  {
+   "p": "Dlaczego pożar rurociągu z wodorem czy gazem często się nie gasi, tylko pozwala się wypalić?",
+   "o": "Gdy gaz wypływa pod ciśnieniem, samo ugaszenie płomienia groziłoby chmurą wybuchowej mieszaniny. Dlatego odcina się dopływ, a resztę gazu wypala. Tak było w porcie Maasvlakte.",
+   "data": "2026-12-11"
+  },
+  {
+   "p": "Czemu w budynku z kilkoma firmami pożar z jednego warsztatu tak łatwo rozchodzi się dalej?",
+   "o": "Gdy brakuje dobrego podziału na strefy pożarowe, ogień przechodzi na sąsiadów. W San Jose pożar zaczął się w stolarni, a spłonął też zakład obróbki marmuru w tym samym magazynie.",
+   "data": "2026-12-11"
+  },
   {
    "p": "Czy dym z piwnicy może trafić do mieszkań przez wentylację?",
    "o": "Tak, jeśli instalacja wentylacyjna łączy piwnicę z kondygnacjami mieszkalnymi bez przegród ogniowych. W Ratingen dym rozszedł się tak po całym 13-piętrowym wieżowcu i trzeba było ewakuować wszystkich.",

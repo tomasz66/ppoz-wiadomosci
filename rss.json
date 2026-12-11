@@ -1,6 +1,51 @@
 {
- "aktualizacja": "2026-12-10T20:00+00:00",
+ "aktualizacja": "2026-12-11T05:11+00:00",
  "wpisy": [
+  {
+   "zrodlo": "Fire Law Blog",
+   "kraj": "USA",
+   "typ": "prawo",
+   "tytul": "Tennessee Firefighters’ Suit Over Termination for Union Activities to Proceed",
+   "link": "https://firelawblog.com/2026/12/10/tennessee-firefighters-suit-over-termination-for-union-activities-to-proceed/",
+   "data": "2026-12-11T01:27+00:00",
+   "opis": "A federal judge in Tennessee has denied a motion to dismiss most of a lawsuit filed by five probationary firefighters who allege they were terminated in retaliation for their union activities. The court also rejected the fire chief’s claim of qualified immunit"
+  },
+  {
+   "zrodlo": "Wildfire Today",
+   "kraj": "Świat",
+   "typ": "akcje",
+   "tytul": "New expertise for IAWF Board in 2027",
+   "link": "https://wildfiretoday.com/new-expertise-for-iawf-board-in-2027/",
+   "data": "2026-12-10T23:11+00:00",
+   "opis": "Partnership development, strategy, community links and wildland fire operations – these are the mix of skills and expertise coming into the International Association of Wildland Fire in 2027. The IAWF is pleased to welcome two new members to its Board of Direc"
+  },
+  {
+   "zrodlo": "Firefighter Close Calls",
+   "kraj": "USA",
+   "typ": "akcje",
+   "tytul": "DETROIT FIRE FALLS THROUGH FLOOR AT HOUSE FIRE – MICHIGAN",
+   "link": "https://www.firefighterclosecalls.com/detroit-fire-falls-through-floor-at-house-fire-michigan/",
+   "data": "2026-12-10T22:57+00:00",
+   "opis": "DETROIT &#8211; A Detroit firefighter and a resident were injured after a fire on the east side Thursday morning. DFD put out the fire at a home in the 500 block of Philadelphia sometime after 5 a.m. but extensive damage on the back side of the house can be se"
+  },
+  {
+   "zrodlo": "Fire Engineering",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "Report: Netherlands Hydrogen Pipeline Fire May Have Been Started Deliberately",
+   "link": "https://www.fireengineering.com/fire-safety/report-netherlands-hydrogen-pipeline-fire-may-have-been-started-deliberately/",
+   "data": "2026-12-10T21:14+00:00",
+   "opis": "Dutch police are investigating whether a fire in a Rotterdam hydrogen pipeline was deliberate."
+  },
+  {
+   "zrodlo": "Fire Engineering",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "Boss: An Alternative View",
+   "link": "https://www.fireengineering.com/firefighting/fire-leadership/fire-service-boss-an-alternative-view/",
+   "data": "2026-12-10T20:49+00:00",
+   "opis": "What makes a good boss? Larry Di Camillo considers the characteristics and traits that make for an effective and trusted fire officer."
+  },
   {
    "zrodlo": "Akademia Pożarnicza",
    "kraj": "PL",
@@ -9,6 +54,15 @@
    "link": "https://apoz.edu.pl/spotkanie-oplatkowe-w-akademii-pozarniczej-2/",
    "data": "2026-12-10T19:35+00:00",
    "opis": "Dziś w Akademii Pożarniczej odbyło się spotkanie opłatkowe, które zgromadziło kadrę kierowniczą Państwowej Straży Pożarnej oraz druhów Ochotniczych Straży Pożarnych z Zarządu Głównego ZOSP RP. Obecni byli również przedstawiciele służb i instytucji współpracują"
+  },
+  {
+   "zrodlo": "Firefighter Close Calls",
+   "kraj": "USA",
+   "typ": "akcje",
+   "tytul": "MORE FROM OHIO FIREFIGHTER LODD’s Editorial (The Secret List)",
+   "link": "https://www.firefighterclosecalls.com/more-from-ohio-firefighter-lodds-editorial-the-secret-list/",
+   "data": "2026-12-10T18:48+00:00",
+   "opis": "All, Here is the editorial as previously mentioned: No excuse for the chaos, poor coordination and lack of urgency at Broadview Hts fire where a firefighter died: editorial By Editorial Board, cleveland.com and The Plain Dealer Published: Dec. 09, 2026, 5:55 a"
   },
   {
    "zrodlo": "Remiza.pl",
@@ -353,6 +407,24 @@
    "opis": ""
   },
   {
+   "zrodlo": "Firefighter Nation",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "Frontline Communications Delivers a Mobile Command Unit to Howard County (MD)",
+   "link": "https://www.firefighternation.com/industry-news/frontline-communications-delivers-a-mobile-command-unit-to-howard-county-md/",
+   "data": "2026-12-10T07:21+00:00",
+   "opis": "Howard County purchased a custom mobile command vehicle from Frontline Communications."
+  },
+  {
+   "zrodlo": "Fire Apparatus Magazine",
+   "kraj": "USA",
+   "typ": "sprzet",
+   "tytul": "Frontline Communications Delivers a Mobile Command Unit to Howard County (MD)",
+   "link": "https://www.fireapparatusmagazine.com/industry-news/frontline-communications-delivers-a-mobile-command-unit-to-howard-county-md/",
+   "data": "2026-12-10T07:15+00:00",
+   "opis": "Howard County purchased a custom mobile command vehicle from Frontline Communications."
+  },
+  {
    "zrodlo": "Feuerwehr-Magazin",
    "kraj": "DE",
    "typ": "akcje",
@@ -368,16 +440,7 @@
    "tytul": "Seasonal Affective Disorder, Holiday Stress, and Firefighter Mental Health",
    "link": "https://www.firefighternation.com/health-wellness/firefighter-mental-health/aps-radio-seasonal-affective-disorder-holiday-stress-and-firefighter-mental-health/",
    "data": "2026-12-10T05:31+00:00",
-   "opis": "APS Radio discusses seasonal affective disorder, holiday stress, and mental health challenges for firefighters, including grief, overtime, missed family celebrations, and coping strategies."
-  },
-  {
-   "zrodlo": "Fire Engineering",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "UL Research Institutes’ Fire Safety Research Institute Releases Film About the Lahaina Wildfires",
-   "link": "https://www.fireengineering.com/firefighting/wildland-firefighting/ul-research-institutes-fire-safety-research-institute-film-lahaina-wildfires/",
-   "data": "2026-12-10T05:25+00:00",
-   "opis": "UL’s Fire Safety Research Institute released a film and reports on the 2023 Lahaina wildfire, detailing causes, response, and prevention. Hawaiʻi has enacted new wildfire laws and strategies to enhance resilience."
+   "opis": "Beth Flaherty discusses seasonal affective disorder, holiday stress, and mental health challenges for firefighters, including grief, overtime, missed family celebrations, and coping strategies."
   },
   {
    "zrodlo": "Wildfire Today",
@@ -407,15 +470,6 @@
    "opis": "A Springfield man was rescued by firefighters after fleeing a traffic stop and jumping into the Mill River. He was charged with multiple offenses."
   },
   {
-   "zrodlo": "Fire Engineering",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "Live Fire Training: Safety, NFPA 1403 and Realistic Fireground Experience",
-   "link": "https://www.fireengineering.com/firefighter-training/key-hangout-live-fire-training-safety-nfpa-1403-and-realistic-fireground-experience/",
-   "data": "2026-12-09T18:03+00:00",
-   "opis": "How much live fire training do firefighters really need, and are departments doing enough to prepare them for the realities of the fireground? Sponsored by Key Hose."
-  },
-  {
    "zrodlo": "Firefighter Nation",
    "kraj": "USA",
    "typ": "taktyka",
@@ -425,15 +479,6 @@
    "opis": "Haverhill Fire Department, with local and state partners, gave away 200 winter coats at the Boys and Girls Club of Greater Haverhill in a new community event."
   },
   {
-   "zrodlo": "Firefighter Nation",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "Some Pulaski (KY) Volunteer Fire Departments Under Criminal Investigation",
-   "link": "https://www.firefighternation.com/finance/some-pulaski-ky-volunteer-fire-departments-under-criminal-investigation/",
-   "data": "2026-12-09T17:40+00:00",
-   "opis": "Pulaski County officials said an ongoing criminal investigation is looking into misappropriated taxpayer dollars at some volunteer fire departments."
-  },
-  {
    "zrodlo": "Remiza.pl",
    "kraj": "PL",
    "typ": "akcje",
@@ -441,15 +486,6 @@
    "link": "https://remiza.pl/stracili-woz-podczas-pozaru-lasu-osp-jadow-otrzymala-stara-z-prac-malych/",
    "data": "2026-12-09T17:22+00:00",
    "opis": "Po utracie samochodu podczas akcji gaśniczej strażacy z OSP Jadów otrzymali wsparcie z gminy Tarczyn. Do jednostki trafił sprawny Star 244, który przez ponad dwie dekady służył druhom z Prac Małych."
-  },
-  {
-   "zrodlo": "Fire Apparatus Magazine",
-   "kraj": "USA",
-   "typ": "sprzet",
-   "tytul": "Jersey City (NJ) Commits to Buy Three New Fire Apparatus",
-   "link": "https://www.fireapparatusmagazine.com/fire-apparatus/jersey-city-nj-commits-to-buy-three-new-fire-apparatus/",
-   "data": "2026-12-09T16:25+00:00",
-   "opis": "Jersey City (NJ) plans to buy three new fire apparatus as part of investments in its fire service, and has reiterated its commitment to complete a new fire training facility."
   },
   {
    "zrodlo": "Fire Law Blog",
@@ -531,24 +567,6 @@
    "link": "https://fireandsafetyjournalamericas.com/california-park-fire-arsonist/",
    "data": "2026-12-09T11:58+00:00",
    "opis": "A Butte County judge sentenced Ronnie Dean Stout II to 34 years to life in prison for starting the 2024 Park Fire, a Northern California wildfire that destroyed more than 700 structures, including more than 200 homes. Judge Kristen Lucena found Stout, 44, guil"
-  },
-  {
-   "zrodlo": "Firefighter Close Calls",
-   "kraj": "USA",
-   "typ": "akcje",
-   "tytul": "TWO FIREFIGHTERS SUFFER ELECTRICAL SHOCKS AT HOUSE FIRE – ARIZONA",
-   "link": "https://www.firefighterclosecalls.com/two-firefighters-suffer-electrical-shocks-at-house-fire-arizona/",
-   "data": "2026-12-09T11:57+00:00",
-   "opis": "Two Tempe firefighters were injured after sustaining electrical shocks while battling a house fire near Rural Road and Alameda Drive on Monday. Both were transported to area hospitals for treatment. One firefighter was treated and released from HonorHealth Tem"
-  },
-  {
-   "zrodlo": "Firefighter Close Calls",
-   "kraj": "USA",
-   "typ": "akcje",
-   "tytul": "TWO FIREFIGHTERS INJURED AT COMMERCIAL BUILDING FIRE – UNITED KINGDOM",
-   "link": "https://www.firefighterclosecalls.com/two-firefighters-injured-at-commercial-building-fire-united-kingdom/",
-   "data": "2026-12-09T11:52+00:00",
-   "opis": "Two firefighters were injured while tackling a fire in Eccles, one of them potentially suffering life-changing injuries, Greater Manchester Fire and Rescue Service (GMFRS) has said. Emergency services were called to reports of a fire on Liverpool Road in the E"
   },
   {
    "zrodlo": "Fire & Safety Journal Americas",
@@ -702,24 +720,6 @@
    "link": "https://nipv.nl/nieuws/ontwikkelfonds-veiligheidsregios-en-nipv-ontwikkelen-samen-lesmateriaal-voor-onderdeel-thv",
    "data": "2026-12-08T07:53+00:00",
    "opis": "Vier veiligheidsregio’s en het NIPV ontwikkelden met steun van het Ontwikkelfonds nieuwe les- en leerstof voor het horizontaal en verticaal verplaatsen van lasten. Dit is onderdeel van technische hulpverlening (THV) en omvat technieken zoals heffen, hijsen en "
-  },
-  {
-   "zrodlo": "Wildfire Today",
-   "kraj": "Świat",
-   "typ": "akcje",
-   "tytul": "For fire volunteers, trust is the glue binds it all together",
-   "link": "https://wildfiretoday.com/for-fire-volunteers-trust-is-the-glue-binds-it-all-together/",
-   "data": "2026-12-08T04:11+00:00",
-   "opis": "By John Stalker Over the years many researchers have explored the factors that influence motivation and retention of volunteer firefighters. However, there is one factor upon which every volunteer fire organisation depends that receives remarkably little atten"
-  },
-  {
-   "zrodlo": "Przegląd Pożarniczy (KG PSP)",
-   "kraj": "PL",
-   "typ": "wiedza",
-   "tytul": "Słowo wstępne 11/2026",
-   "link": "https://www.ppoz.pl/aktualne-wydanie/slowo-wstepne/Slowo-wstepne-112026/idn:3486",
-   "data": "2026-12-02T09:43+00:00",
-   "opis": "Prewencja społeczna w Państwowej Straży Pożarnej to pojęcie obejmujące szereg działań edukacyjnych, informacyjnych i profilaktycznych, prowadzonych przez strażaków – i skierowanych do społeczeństwa – od najmłodszych po seniorów."
   }
  ],
  "bledy": [
