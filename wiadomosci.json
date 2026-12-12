@@ -1,6 +1,120 @@
 {
- "aktualizacja": "2026-12-11",
+ "aktualizacja": "2026-12-12",
  "wydarzenia": [
+  {
+   "id": "2026-12-11-brooklyn-zderzenie-wozow",
+   "data": "2026-12-11",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "BROOKLYN - ZDERZENIE DWÓCH WOZÓW FDNY",
+   "tytul": "Dwa wozy strażackie zderzyły się na skrzyżowaniu w Brooklynie. Jedenastu strażaków w szpitalu",
+   "zajawka": "W piątek tuż po 3:00 w dzielnicy Bedford-Stuyvesant zderzyły się Engine 230 i Ladder 102. Jeden wóz się przewrócił, czterech strażaków jest w ciężkim, ale podobno niezagrażającym życiu stanie.",
+   "tresc": [
+    "Do wypadku doszło w piątek 11 grudnia nad ranem, tuż po godzinie 3:00, na skrzyżowaniu w nowojorskiej dzielnicy Bedford-Stuyvesant. Zderzyły się dwa pojazdy FDNY: Engine 230 przewrócił się na bok, a Ladder 102 miał uszkodzony przód i rozbitą szybę. Uszkodzone zostały też zaparkowane samochody.",
+    "Do szpitala trafiło 11 strażaków, czterech z poważnymi, ale według wstępnych informacji niezagrażającymi życiu obrażeniami. Nagrania lokalnych mediów pokazują, że oba wozy wjeżdżały na skrzyżowanie z włączonymi sygnałami. Przyczyn wypadku i celu wyjazdu oficjalnie nie podano."
+   ],
+   "wniosek": "Skrzyżowanie to najgorsze miejsce przejazdu uprzywilejowanego. Dwa wozy z sygnałami mogą się nie widzieć i nie słyszeć, gdy jadą z różnych kierunków.",
+   "praktyka": "Strażak: na skrzyżowaniu zwalniaj do prędkości pozwalającej zatrzymać się, patrz na wszystkie wloty i nie zakładaj, że drugi wóz Cię widzi. Wszyscy w kabinie mają zapięte pasy. Szkolenie: przećwicz z kierowcami zasady wspólnego dojazdu do tego samego zdarzenia.",
+   "tematy": [
+    "wypadek wozu",
+    "dojazd"
+   ],
+   "powiazane": [],
+   "zrodla": [
+    [
+     "Fire Apparatus Magazine",
+     "https://www.fireapparatusmagazine.com/fire-apparatus/fdny-rigs-crash-in-brooklyn-11-firefighters-injured/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-11-teksas-czujki-gazu",
+   "data": "2026-12-11",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "CZUJKI GAZU ZIEMNEGO - TEKSAS NIE WYMAGA",
+   "tytul": "Czujki gazu ratują życie, a w Teksasie nikt ich nie wymaga. Śledztwo dziennika o wybuchach domów",
+   "zajawka": "NTSB od ponad 50 lat zaleca czujki metanu w budynkach. Nowy Jork zainstalował ich ponad 663 tysiące, a Teksas, gdzie notuje się najwięcej nieszczelności gazowych w kraju, nie ma żadnych przepisów.",
+   "tresc": [
+    "Dziennik The Dallas Morning News opisał, że czujki gazu ziemnego (działają podobnie jak czujki dymu) nie są w Teksasie wymagane, choć stan odpowiada średnio za ok. 29 proc. nieszczelności w kraju czekających na naprawę. Dziennik naliczył co najmniej 28 domów w Teksasie, które wybuchły po wyciekach gazu od 2006 roku.",
+    "Amerykańska agencja badająca wypadki, NTSB, zaleciła czujki po wybuchach w Maryland (2016, siedem ofiar), Dallas (2018, zginęła 12-letnia dziewczynka) i w fabryce cukierków w West Reading (2023, siedem ofiar, pracownicy czuli gaz, ale budynku nie ewakuowano). Nowy Jork wprowadził obowiązek w wielu budynkach mieszkalnych. Zwykłe czujki dymu i czadu metanu ani propanu nie wykrywają."
+   ],
+   "wniosek": "Zapach dodany do gazu można przeoczyć albo go nie poczuć. Czujka reaguje, zanim stężenie dojdzie do wybuchowego.",
+   "praktyka": "Inspektor: w kotłowniach, kuchniach zbiorowych i budynkach z instalacją gazową sprawdź, czy jest czujka gazu właściwa dla rodzaju gazu (metan lub propan-butan) i czy jest powiązana z zaworem odcinającym. Dla klienta: czujka czadu nie wykrywa gazu.",
+   "tematy": [
+    "gaz ziemny",
+    "czujki"
+   ],
+   "powiazane": [
+    "Gaz ziemny (metan)",
+    "Czujki i SSP",
+    "Propan-butan"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (za Dallas Morning News)",
+     "https://www.fireengineering.com/fire-safety/methane-detectors-can-alert-residents-to-gas-leaks-why-hasnt-tx-adopted-them/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-09-mandan-ebike-bateria",
+   "data": "2026-12-09",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "MANDAN - BATERIA E-ROWERU SPALIŁA DOM",
+   "tytul": "Bateria do e-roweru ładowana w domu spaliła przyczepę mieszkalną. Straż potwierdza przyczynę",
+   "zajawka": "W sobotę wieczorem w Mandan w Dakocie Północnej ogień zniszczył dom. Straż po kilku dniach ustaliła: zawiodły baterie litowo-jonowe ładowane w środku.",
+   "tresc": [
+    "Pożar w Mandan wybuchł w sobotę przed godziną 19:00. Strażacy zastali silnie palącą się przednią część domu mobilnego. Pożar ugaszono w około pół godziny. Dwie osoby, które były w domu, trafiły do szpitala na badania.",
+    "We wtorek 8 grudnia straż potwierdziła, że przyczyną były baterie litowo-jonowe do e-roweru, ładowane wewnątrz. Straż przypomina, że awaria takiej baterii daje bardzo wysoką temperaturę, toksyczne gazy i szybko rozwijający się pożar."
+   ],
+   "wniosek": "Źródłem pożaru jest ładowany sprzęt, który stoi w mieszkaniu, często przy wyjściu. Sam moment ładowania i pora nocna zwiększają skutki.",
+   "praktyka": "Zalecenia straży: ładuj zgodnie z zaleceniami producenta, nie ładuj pod nieobecność ani w czasie snu, duże urządzenia (rower, hulajnoga) ładuj poza budynkiem, jeśli się da. Inspektor: w regulaminie obiektu wskaż miejsce ładowania z dala od dróg ewakuacji.",
+   "tematy": [
+    "baterie litowe",
+    "e-rower"
+   ],
+   "powiazane": [
+    "Akumulatory i baterie",
+    "Przyczyny pożarów"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (za Bismarck Tribune)",
+     "https://www.fireengineering.com/firefighting/fire-that-destroyed-nd-mobile-home-caused-by-lithium-ion-batteries/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-11-finnlady-prom-straz",
+   "data": "2026-12-11",
+   "kraj": "Niemcy / Finlandia",
+   "etykieta": "MEDIA",
+   "naglowek": "POŻAR NA PROMIE - STRAŻ BEZ STRAŻY",
+   "tytul": "Pożar na promie: załoga gasi sama. Jak to wygląda na „Finnlady” z ponad tysiącem czujek",
+   "zajawka": "Niemiecki miesięcznik opisuje załogę promu Travemünde - Helsinki. Przed przybyciem pomocy marynarze muszą ugasić pożar i ewakuować do 554 pasażerów.",
+   "tresc": [
+    "Na promie „Finnlady” zamontowano ponad 1000 czujek pożarowych. Jeśli zadziała jedna, kapitan wysyła na kontrolę wachtowego. Gdy zadziała kilka naraz, od razu alarmuje obie drużyny gaśnicze, po czterech marynarzy, pracujących w aparatach powietrznych. Wachtowy nocą obchodzi statek i zwraca uwagę także na zapach jedzenia, bo zdarza się, że pasażerowie gotują kawę na kuchenkach gazowych.",
+    "Konwencja SOLAS wymaga cotygodniowych ćwiczeń ratunkowych. Do ewakuacji w długich, bezokiennych korytarzach służą kaptury ucieczkowe. Szef mechaników zwraca uwagę na nowe zagrożenia: samochody elektryczne i powerbanki. Przykładem tego, jak szybko pożar na morzu wymyka się spod kontroli, jest tankowiec „Annika”, który zapalił się w maszynowni w październiku 2024 roku. Załoga opuściła statek, a pożar ugaszono dopiero po holowaniu do Rostocku."
+   ],
+   "wniosek": "Tam, gdzie straż nie dojedzie, liczą się czujki, ćwiczona załoga i prosty podział zadań. Pasażer nie zna statku, a komunikacja bywa utrudniona.",
+   "praktyka": "Inspektor: w obiektach z dużą liczbą obcych osób (hotele, pensjonaty, domki) sprawdź, czy jest prosty plan alarmowy, kto robi pierwszą kontrolę po alarmie i czy goście wiedzą, jak wyjść. Dodaj zakaz gotowania na kuchenkach gazowych w pokojach.",
+   "tematy": [
+    "prom",
+    "ewakuacja"
+   ],
+   "powiazane": [
+    "Ewakuacja",
+    "Czujki i SSP"
+   ],
+   "zrodla": [
+    [
+     "Feuerwehr-Magazin",
+     "https://www.feuerwehrmagazin.de/nachrichten/loeschen-wo-keine-feuerwehr-hinkommt-146326"
+    ]
+   ]
+  },
   {
    "id": "2026-12-10-olecko-hala-stocznia",
    "data": "2026-12-10",
@@ -2698,6 +2812,10 @@
  ],
  "czywiesz": [
   {
+   "tekst": "Nowy Jork ma ponad 663 tysiące zainstalowanych czujek gazu ziemnego i planuje ponad milion kolejnych do 2035 roku. W Teksasie, który ma najwięcej nieszczelności w kraju, nie ma takiego obowiązku.",
+   "zrodlo": "https://www.fireengineering.com/fire-safety/methane-detectors-can-alert-residents-to-gas-leaks-why-hasnt-tx-adopted-them/"
+  },
+  {
    "tekst": "W pożarze magazynu w San Jose paliwem były trociny, lakier i farba ze stolarni. Pierwsze zgłoszenie mówiło o wybuchu, a ogień przeszedł na sąsiedni zakład w tym samym budynku.",
    "zrodlo": "https://www.fireengineering.com/firefighting/huge-san-jose-ca-warehouse-fire-began-in-cabinet-store/"
   },
@@ -2752,10 +2870,6 @@
   {
    "tekst": "W Phuket najwięcej ofiar było 3 piętra nad ogniskiem pożaru. Dym idzie do góry szybciej, niż człowiek schodzi w dół.",
    "zrodlo": ""
-  },
-  {
-   "tekst": "Na balkonie, klatce schodowej i w piwnicy nie wolno trzymać materiałów niebezpiecznych pożarowo, a w piwnicy i na strychu - butli z gazem, nawet pustych.",
-   "zrodlo": "§ 4 ust. 1 pkt 13 rozp. 2010"
   }
  ],
  "terminy": [
@@ -2915,6 +3029,16 @@
   }
  ],
  "pytania": [
+  {
+   "p": "Czy czujka czadu wykryje wyciek gazu ziemnego?",
+   "o": "Nie. Czujki dymu i czadu nie wykrywają metanu ani propanu. Do gazu potrzebna jest osobna czujka gazu, właściwa dla rodzaju gazu.",
+   "data": "2026-12-12"
+  },
+  {
+   "p": "Gdzie ładować duże baterie litowe, np. do e-roweru?",
+   "o": "Według zaleceń straży: zgodnie z instrukcją producenta, pod nadzorem, nie w czasie snu i nieobecności, a duże urządzenia możliwie poza budynkiem.",
+   "data": "2026-12-12"
+  },
   {
    "p": "Dlaczego pożar rurociągu z wodorem czy gazem często się nie gasi, tylko pozwala się wypalić?",
    "o": "Gdy gaz wypływa pod ciśnieniem, samo ugaszenie płomienia groziłoby chmurą wybuchowej mieszaniny. Dlatego odcina się dopływ, a resztę gazu wypala. Tak było w porcie Maasvlakte.",
