@@ -1,6 +1,43 @@
 {
  "opis": "Baza wiedzy - wpisy przeniesione z wiadomosci.json. Nic stąd nie jest usuwane.",
- "wydarzenia": [],
+ "wydarzenia": [
+  {
+   "id": "2026-11-12-knowles",
+   "data": "2026-11-12",
+   "kraj": "USA",
+   "etykieta": "RAPORT",
+   "naglowek": "RAPORT",
+   "tytul": "9 sekund na decyzję. Raport o śmierci czterech strażaków w Kolorado",
+   "zajawka": "Duży pożar przeszedł prawie 12 km w niecałe 3 godziny i okrążył załogę. Zawiodła łączność i wspólny obraz sytuacji, nie sprzęt.",
+   "tresc": [
+    "27.06.2026 pięcioosobowa załoga śmigłowcowa gasiła dwa bardzo małe pożary w kanionach zachodniego Kolorado. Plan odwrotu: śmigłowiec.",
+    "Inny, duży pożar, zasłonięty dymem i terenem, zbliżał się niezauważony. Między komunikatem, że śmigłowiec nie wyląduje, a informacją o rozkładaniu namiotów ratunkowych minęło 9 sekund. Zginęło 4 strażaków, jedna osoba przeżyła.",
+    "Raport (19 ustaleń) wskazuje m.in.: starą sieć radiową, przeciążonych dyspozytorów, brak wspólnej mapy sił, lukę w nadzorze z powietrza i radiotelefony skanujące zbyt wiele kanałów."
+   ],
+   "wniosek": "Tragedie to zwykle suma kilku znanych, tolerowanych problemów - nie jeden błąd.",
+   "praktyka": "Droga odwrotu zawsze dwiema metodami. Nie widzisz czoła pożaru przez dym - to sygnał alarmowy. Skanowanie w radiotelefonie: raport zaleca najwyżej 16 kanałów.",
+   "analiza": [
+    "Pełny raport (ang., PDF)",
+    "https://lessonslearned-prod-media-bucket.s3.us-gov-west-1.amazonaws.com/s3fs-public/2026-11/Knowles%20Fire%20Entrapment%20Serious%20Accident%20Investigation%20Report.pdf?VersionId=qKxzDERYoNOlPaKWWz58iE8TSaxpJ6qS"
+   ],
+   "zrodla": [
+    [
+     "Departament Spraw Wewnętrznych USA",
+     "https://www.doi.gov/wildlandfireservice/interior-releases-findings-investigation-firefighter-fatalities-and-injury-0"
+    ]
+   ],
+   "tematy": [
+    "dowodzenie",
+    "łączność",
+    "pożary lasów",
+    "raporty",
+    "bezpieczeństwo strażaka"
+   ],
+   "powiazane": [
+    "Lasy i żniwa"
+   ]
+  }
+ ],
  "pytania": [],
  "tipy": [
   {
@@ -65,6 +102,18 @@
  "badania": [],
  "baterie": [],
  "obserwuje": [
+  {
+   "tytul": "Polska norma z grupą pożarów L (baterie)",
+   "stan": "ISO 3941:2026 już ma grupę L. Europejska EN 2 (u nas PN-EN 2) ma ją przejąć - jeszcze niewydana.",
+   "ostatnio": "2026-11-19",
+   "zrodla": [
+    [
+     "ANPI",
+     "https://www.anpi.be/en/news/new-fire-class-l"
+    ]
+   ],
+   "zarchiwizowano": "2026-12-13"
+  },
   {
    "tytul": "Phuket - oficjalna przyczyna pożaru",
    "stan": "Wstępnie: wybuch transformatora przy magazynie paliwa. Czekamy na ustalenia śledczych.",

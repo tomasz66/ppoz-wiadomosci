@@ -1,6 +1,103 @@
 {
- "aktualizacja": "2026-12-12",
+ "aktualizacja": "2026-12-13",
  "wydarzenia": [
+  {
+   "id": "2026-12-12-serbia-baric-fabryka-wybuchowych",
+   "data": "2026-12-12",
+   "kraj": "Serbia",
+   "etykieta": "MEDIA",
+   "naglowek": "SERBIA - WYBUCH W FABRYCE MATERIAŁÓW WYBUCHOWYCH",
+   "tytul": "Serie eksplozji w fabryce Prva Iskra pod Belgradem. Co najmniej 11 zabitych, ponad 1770 rannych",
+   "zajawka": "W sobotę około 3:40 w Bariczu wybuchła fabryka materiałów wybuchowych. Fala uderzeniowa uszkodziła domy w miasteczku. Strażakom udało się ochronić część zakładu z największym zapasem ładunków.",
+   "tresc": [
+    "Według AP seria potężnych wybuchów w zakładach Prva Iskra w miejscowości Barič, około 29 km od Belgradu, zabiła co najmniej 11 osób i raniła ponad 1770. Pierwszy wybuch miał miejsce około 3:40 w sobotę 12 grudnia, potem były mniejsze. Lokalny instytut sejsmologiczny zarejestrował wstrząs o magnitudzie 2,8. Władze zarządziły ewakuację miasteczka (około 6 tysięcy mieszkańców), bo obawiano się kolejnych eksplozji. Wśród rannych jest 41 dzieci. Woda z wodociągu została uznana za skażoną.",
+    "Szef pionu sytuacji nadzwyczajnych MSW Serbii Luka Čaušić powiedział, że strażakom udało się nie dopuścić do rozprzestrzenienia ognia na część zakładu, w której było znacznie więcej materiałów wybuchowych, i nazwał sytuację „niesamowicie ryzykowną”. Według Remiza.pl zginął też strażak z jednostki w Obrenovacu. Liczby ofiar w pierwszych godzinach różnią się między źródłami (polski portal podawał około 700 rannych), dlatego podajemy dane AP. Przyczyna nie jest znana. Minister obrony nie wyklucza żadnej wersji, także sabotażu, a prokuratura bada sprawę."
+   ],
+   "wniosek": "Zakład z materiałami wybuchowymi to scenariusz, w którym o skali zdarzenia decyduje powstrzymanie ognia przed kolejną strefą magazynową. Skutki dotykają też okolicznych domów, nie tylko terenu zakładu.",
+   "praktyka": "Inspektor: przy obiektach z materiałami wybuchowymi i strefami Ex pilnuj podziału na strefy, odległości bezpieczeństwa i aktualnych planów ratowniczych dla służb. Strażak: priorytetem jest ochrona sąsiednich składów, a nie gaszenie zniszczonej części. Planuj ewakuację w szerokim promieniu i uwzględniaj ryzyko wtórnych wybuchów.",
+   "tematy": [
+    "wybuch",
+    "materiały wybuchowe",
+    "ewakuacja"
+   ],
+   "powiazane": [
+    "Strefy Ex i wybuch",
+    "Ewakuacja",
+    "Strefy pożarowe"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (AP)",
+     "https://www.fireengineering.com/fire-safety/blast-at-explosives-factory-in-serbia-causes-fatalities-injures-over-1000/"
+    ],
+    [
+     "Remiza.pl",
+     "https://remiza.pl/potezne-eksplozje-w-serbii-zginal-strazak-okolo-700-osob-rannych/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-12-lexington-ntsb-wyciek-gazu",
+   "data": "2026-12-12",
+   "kraj": "USA",
+   "etykieta": "RAPORT",
+   "naglowek": "LEXINGTON (MISSOURI) - RAPORT NTSB O WYBUCHU GAZU",
+   "tytul": "Wybuch gazu zabił 5-latka. NTSB: złe mapy gazociągów i brak ewakuacji przez ponad trzy godziny wycieku",
+   "zajawka": "Raport NTSB o wybuchu z 9 kwietnia 2025 wskazuje na błędne mapy sieci, niepełne badanie wycieku i brak ewakuacji okolicznych domów. Straż nie miała pisemnych procedur na długotrwały wyciek gazu.",
+   "tresc": [
+    "9 kwietnia 2025 około 19:45 w Lexington w Missouri wybuchł gaz w domu przy 17th Street. Zginął 5-letni Alistair, jego ojciec i 10-letnia siostra zostali ciężko poparzeni. Około 4:15 po południu robotnik podwykonawcy kładący kabel światłowodowy uszkodził gazociąg. Gaz uchodził ponad trzy godziny, zanim doszło do wybuchu.",
+    "NTSB uznał za prawdopodobną przyczynę błędne mapowanie sieci przez operatora (Algonquin) i niezastosowanie procedur ochrony przed uszkodzeniem. Raport wskazuje też niewystarczające badanie wycieku po uszkodzeniu przewodu oraz brak ewakuacji sąsiednich domów przez straż i operatora. Straż nie miała wtedy pisemnych wytycznych ani szkolenia na długotrwały wyciek gazu. Po wybuchu wprowadziła takie procedury i zastosowała je przy dwóch kolejnych uszkodzeniach gazociągów. NTSB zauważa także, że w domu nie było czujki gazu ziemnego."
+   ],
+   "wniosek": "Zapach gazu przez godziny i brak ewakuacji to połączenie, które zabija. Gaz potrafi migrować pod ziemią do budynków poza miejscem wycieku, więc pomiary trzeba robić także wewnątrz sąsiednich domów.",
+   "praktyka": "Strażak: przy długim wycieku z uszkodzonego gazociągu ewakuuj sąsiednie budynki wcześnie, nie czekaj na potwierdzenie pomiarem w każdym z nich. Mierz stężenie gazu w piwnicach i instalacjach, nie tylko przy miejscu uszkodzenia. Inspektor: przy obiektach z instalacją gazową zalecaj czujkę gazu odpowiednią do rodzaju gazu.",
+   "tematy": [
+    "gaz ziemny",
+    "wybuch",
+    "ewakuacja"
+   ],
+   "powiazane": [
+    "Gaz ziemny (metan)",
+    "Ewakuacja",
+    "Czujki i SSP"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (Kansas City Star / TNS)",
+     "https://www.fireengineering.com/fire-safety/report-fire-department-utility-blamed-in-explosion-that-killed-mo-boy/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-11-bronx-merriam-ave-zagracenie",
+   "data": "2026-12-11",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "BRONX - POŻAR STAREJ KAMIENICY I ZAGRACENIE MIESZKAŃ",
+   "tytul": "Pożar w Bronksie: zagracone mieszkania spowolniły strażaków. Dziewięć osób rannych, w tym dwóch strażaków",
+   "zajawka": "Czwarty alarm przy Merriam Ave. Ogień z czwartego piętra przeszedł na wyższe kondygnacje i do poddasza budynku z 1929 roku. Szef operacji FDNY wskazał na ogromne zagracenie wielu mieszkań.",
+   "tresc": [
+    "W czwartek 10 grudnia około 23:47 wybuchł pożar na czwartym piętrze budynku mieszkalnego przy Merriam Ave. w Bronksie. Ogień objął piąte i szóste piętro, a potem przeszedł na przestrzeń stropodachu (cockloft) i drewniane poszycie dachu. Do akcji skierowano ponad 200 osób z FDNY. Rannych zostało dziewięć osób, w tym dwóch strażaków. Dwoje z siedmiu rannych mieszkańców było w stanie ciężkim.",
+    "Szef operacji FDNY Kevin Woods powiedział, że budynek z 1929 roku miał wiele pustek i że w wielu mieszkaniach było ogromne zagracenie. Utrudniało ono prowadzenie linii gaśniczych i sprawiło, że akcja była powolna i żmudna. Przyczyny pożaru nie podano."
+   ],
+   "wniosek": "Zagracenie to nie tylko ryzyko dla mieszkańców, ale też spowolnienie akcji i zagrożenie dla strażaków. Stare budynki z pustkami i wspólnym poddaszem sprzyjają szybkiemu rozprzestrzenianiu się ognia ponad strefami.",
+   "praktyka": "Inspektor: w częściach wspólnych pilnuj drożności dróg ewakuacyjnych i braku składowania. Zwracaj uwagę administratorom na przegrody i zamknięcia przestrzeni stropodachu. Strażak: w zagraconych mieszkaniach zakładaj utrudnione prowadzenie linii i dłuższe rozpoznanie, wyznacz kierunek odwrotu.",
+   "tematy": [
+    "zagracenie",
+    "stare budynki",
+    "poddasze"
+   ],
+   "powiazane": [
+    "Ewakuacja",
+    "Obciążenie ogniowe",
+    "Obowiązki właściciela"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (NY Daily News / TNS)",
+     "https://www.fireengineering.com/firefighting/nine-people-injured-including-two-firefighters-in-bronx-ny-apartment-fire/"
+    ]
+   ]
+  },
   {
    "id": "2026-12-11-brooklyn-zderzenie-wozow",
    "data": "2026-12-11",
@@ -2403,42 +2500,6 @@
    ]
   },
   {
-   "id": "2026-11-12-knowles",
-   "data": "2026-11-12",
-   "kraj": "USA",
-   "etykieta": "RAPORT",
-   "naglowek": "RAPORT",
-   "tytul": "9 sekund na decyzję. Raport o śmierci czterech strażaków w Kolorado",
-   "zajawka": "Duży pożar przeszedł prawie 12 km w niecałe 3 godziny i okrążył załogę. Zawiodła łączność i wspólny obraz sytuacji, nie sprzęt.",
-   "tresc": [
-    "27.06.2026 pięcioosobowa załoga śmigłowcowa gasiła dwa bardzo małe pożary w kanionach zachodniego Kolorado. Plan odwrotu: śmigłowiec.",
-    "Inny, duży pożar, zasłonięty dymem i terenem, zbliżał się niezauważony. Między komunikatem, że śmigłowiec nie wyląduje, a informacją o rozkładaniu namiotów ratunkowych minęło 9 sekund. Zginęło 4 strażaków, jedna osoba przeżyła.",
-    "Raport (19 ustaleń) wskazuje m.in.: starą sieć radiową, przeciążonych dyspozytorów, brak wspólnej mapy sił, lukę w nadzorze z powietrza i radiotelefony skanujące zbyt wiele kanałów."
-   ],
-   "wniosek": "Tragedie to zwykle suma kilku znanych, tolerowanych problemów - nie jeden błąd.",
-   "praktyka": "Droga odwrotu zawsze dwiema metodami. Nie widzisz czoła pożaru przez dym - to sygnał alarmowy. Skanowanie w radiotelefonie: raport zaleca najwyżej 16 kanałów.",
-   "analiza": [
-    "Pełny raport (ang., PDF)",
-    "https://lessonslearned-prod-media-bucket.s3.us-gov-west-1.amazonaws.com/s3fs-public/2026-11/Knowles%20Fire%20Entrapment%20Serious%20Accident%20Investigation%20Report.pdf?VersionId=qKxzDERYoNOlPaKWWz58iE8TSaxpJ6qS"
-   ],
-   "zrodla": [
-    [
-     "Departament Spraw Wewnętrznych USA",
-     "https://www.doi.gov/wildlandfireservice/interior-releases-findings-investigation-firefighter-fatalities-and-injury-0"
-    ]
-   ],
-   "tematy": [
-    "dowodzenie",
-    "łączność",
-    "pożary lasów",
-    "raporty",
-    "bezpieczeństwo strażaka"
-   ],
-   "powiazane": [
-    "Lasy i żniwa"
-   ]
-  },
-  {
    "id": "2026-11-16-phuket",
    "data": "2026-11-16",
    "kraj": "Tajlandia",
@@ -2936,6 +2997,17 @@
  ],
  "obserwuje": [
   {
+   "tytul": "Barič (Serbia) - wybuchy w fabryce Prva Iskra",
+   "stan": "Co najmniej 11 zabitych, ponad 1770 rannych (AP). Przyczyna nieustalona, śledztwo prowadzi prokuratura, nie wykluczono sabotażu. Miasteczko ewakuowane.",
+   "ostatnio": "2026-12-12",
+   "zrodla": [
+    [
+     "Fire Engineering (AP)",
+     "https://www.fireengineering.com/fire-safety/blast-at-explosives-factory-in-serbia-causes-fatalities-injures-over-1000/"
+    ]
+   ]
+  },
+  {
    "tytul": "Maasvlakte (Holandia) - pożar rurociągu wodorowego",
    "stan": "Policja znalazła ślady możliwego celowego działania. Gasunie mówi, że nie może wyprzedzać ustaleń śledczych. Początkowo mówiono o uszkodzeniu przy pracach ziemnych.",
    "ostatnio": "2026-12-10",
@@ -3015,20 +3087,19 @@
      "https://lub.piib.org.pl/warunki-techniczne-po-20-wrzesnia-2026-r-wazne-informacje-dla-inwestorow-i-projektantow/"
     ]
    ]
-  },
-  {
-   "tytul": "Polska norma z grupą pożarów L (baterie)",
-   "stan": "ISO 3941:2026 już ma grupę L. Europejska EN 2 (u nas PN-EN 2) ma ją przejąć - jeszcze niewydana.",
-   "ostatnio": "2026-11-19",
-   "zrodla": [
-    [
-     "ANPI",
-     "https://www.anpi.be/en/news/new-fire-class-l"
-    ]
-   ]
   }
  ],
  "pytania": [
+  {
+   "p": "Co robić, gdy dłużej niż kilka minut czuć gaz w okolicy uszkodzonego gazociągu?",
+   "o": "Wcześnie ewakuować okoliczne budynki i mierzyć gaz także w ich wnętrzach. Raport NTSB z Lexington pokazał, że gaz potrafi przejść pod ziemią do domów oddalonych od wycieku.",
+   "data": "2026-12-13"
+  },
+  {
+   "p": "Dlaczego zagracenie mieszkań jest problemem dla straży?",
+   "o": "Utrudnia przemieszczanie się z linią gaśniczą i wydłuża rozpoznanie. Szef operacji FDNY opisał to po pożarze w Bronksie jako powolną i żmudną pracę.",
+   "data": "2026-12-13"
+  },
   {
    "p": "Czy czujka czadu wykryje wyciek gazu ziemnego?",
    "o": "Nie. Czujki dymu i czadu nie wykrywają metanu ani propanu. Do gazu potrzebna jest osobna czujka gazu, właściwa dla rodzaju gazu.",
