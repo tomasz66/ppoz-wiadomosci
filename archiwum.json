@@ -103,6 +103,18 @@
  "baterie": [],
  "obserwuje": [
   {
+   "tytul": "Nowe warunki techniczne budynków",
+   "stan": "Stare WT straciły moc 20.09.2026, nowych jeszcze nie ogłoszono. Gdy się pojawią, zmieni się sporo wymiarów i wymagań.",
+   "ostatnio": "2026-10-14",
+   "zrodla": [
+    [
+     "Lubelska Izba Inżynierów Budownictwa",
+     "https://lub.piib.org.pl/warunki-techniczne-po-20-wrzesnia-2026-r-wazne-informacje-dla-inwestorow-i-projektantow/"
+    ]
+   ],
+   "zarchiwizowano": "2026-12-14"
+  },
+  {
    "tytul": "Polska norma z grupą pożarów L (baterie)",
    "stan": "ISO 3941:2026 już ma grupę L. Europejska EN 2 (u nas PN-EN 2) ma ją przejąć - jeszcze niewydana.",
    "ostatnio": "2026-11-19",

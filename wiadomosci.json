@@ -1,6 +1,98 @@
 {
- "aktualizacja": "2026-12-13",
+ "aktualizacja": "2026-12-14",
  "wydarzenia": [
+  {
+   "id": "2026-12-14-atlanta-upadek-schody-budowa",
+   "data": "2026-12-14",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "USA - STRAŻAK SPADŁ Z PIĘTRA W BUDYNKU W BUDOWIE",
+   "tytul": "Atlanta: strażak spadł z piętra, bo w domu w budowie nie było balustrad",
+   "zajawka": "W niedzielę rano w Atlancie strażak spadł z pierwszego piętra na parter domu, który jeszcze się budował. Przez dym nie widział, że nie ma barierek.",
+   "tresc": [
+    "W niedzielę 13 grudnia około 6:30 Atlanta Fire Rescue pojechała do dwukondygnacyjnego domu przy Ashby Terrace. Jak podał rzecznik straży, ogień był głównie na froncie, na ganku, a w części mieszkalnej były niewielkie straty.",
+    "Podczas akcji jeden ze strażaków spadł z piętra na parter. Dom był w budowie i na piętrze nie zamontowano jeszcze balustrad. Widoczność była ograniczona przez dym. Koledzy, którzy nie gasili akurat ognia, szybko wyprowadzili go z budynku. Trafił do szpitala, jest w stabilnym stanie. Ma za sobą prawie 20 lat służby. Przyczyna pożaru nie jest znana, ogień zaczął się na ganku."
+   ],
+   "wniosek": "Budynek w budowie to inny obiekt niż gotowy dom. Brakuje balustrad, osłon otworów, czasem schodów i stropów. W dymie takie miejsca są praktycznie niewidoczne.",
+   "praktyka": "Przy pożarze obiektu w budowie zakładaj, że krawędzie stropów i otwory są niezabezpieczone. Na piętrze idź przy ścianie, sprawdzaj podłoże sprzętem (np. toporkiem lub prądownicą) przed każdym krokiem i pracuj w parach. Inspektor: na placu budowy trzymaj zabezpieczone krawędzie i otwory także ze względu na ewentualną akcję gaśniczą.",
+   "tematy": [
+    "upadek z wysokości",
+    "budowa",
+    "bezpieczeństwo strażaków"
+   ],
+   "powiazane": [
+    "Przyczyny pożarów",
+    "Obowiązki właściciela"
+   ],
+   "zrodla": [
+    [
+     "Firefighter Close Calls (WSB-TV)",
+     "https://www.firefighterclosecalls.com/firefighter-injured-after-falling-from-2nd-floor-at-fire-atlanta-ga/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-14-lapeer-wybuchy-amunicja-zawalenie",
+   "data": "2026-12-11",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "USA - POŻAR DOMU Z AMUNICJĄ I TANNERITEM",
+   "tytul": "Michigan: w płonącym domu wybuchała amunicja, a pod strażakami zawaliła się podłoga parteru",
+   "zajawka": "W piątek wieczorem w Mayfield Township strażacy weszli do płonącego domu szukać syna właściciela. Wcześniej w środku wybuchały amunicja i materiał do wybuchowych tarcz. Gdy weszli przez piwnicę, zawalił się parter.",
+   "tresc": [
+    "W piątek 11 grudnia o 17:25 straż z Lapeer została wezwana do domu przy Fish Lake Road w Mayfield Township (Michigan). Gdy przyjechała, dom był w pełni objęty ogniem. Zgłaszający słyszeli wiele wybuchów i mówili, że w domu trzymano dużo amunicji i Tannerite, czyli materiału do wybuchowych tarcz strzeleckich.",
+    "Właściciel powiedział dowódcy, że syn może być w piwnicy. Straż podniosła alarm do trzeciego i przeszła do poszukiwania. Kilka wybuchów było jeszcze przed wejściem. Gdy strażacy weszli przez piwnicę z wyjściem na zewnątrz, zawaliła się podłoga parteru i musieli wyjść. Po pewnym czasie okazało się, że wszyscy mieszkańcy są cali, syn był u znajomego. Nikt nie ucierpiał. Akcję utrudniały też kolejne zawalenia i brak hydrantów w pobliżu, wodę dowożono cysternami. Przyczyna pożaru jest badana."
+   ],
+   "wniosek": "Informacja „może ktoś jest w środku” wymusiła wejście w mocno rozwinięty pożar, a okazała się nieprawdziwa. Do tego dochodzi materiał wybuchowy w budynku i woda spoza hydrantów.",
+   "praktyka": "Przy pożarze w pełni rozwiniętym pytaj o materiały wybuchowe, amunicję i butle jeszcze po drodze. Ustal, kto naprawdę jest w budynku, i zbierz mieszkańców w jednym punkcie. Inspektor i zarządca: dla gospodarstw i domów poza siecią wodną pamiętaj o zaopatrzeniu w wodę do gaszenia.",
+   "tematy": [
+    "zawalenie",
+    "materiały wybuchowe",
+    "woda do gaszenia"
+   ],
+   "powiazane": [
+    "Woda do gaszenia",
+    "Hydranty",
+    "Spalanie i pożar"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (mlive.com)",
+     "https://www.fireengineering.com/firefighting/firefighters-escape-collapse-in-mi-house-fire/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-14-hackensack-pozar-drewniany-dom",
+   "data": "2026-12-13",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "USA - POŻAR DREWNIANEGO DOMU, STRAŻACY WYCOFANI",
+   "tytul": "Hackensack: po pół godzinie strażacy musieli wyjść z płonącego domu i przejść na atak z zewnątrz",
+   "zajawka": "Pożar drewnianego domu w New Jersey. Po około 30 minutach strażacy wycofali się z budynku, bo ogień rozwijał się w ukrytych przestrzeniach. Na trzecim piętrze znaleziono zmarłego mężczyznę.",
+   "tresc": [
+    "Około 22:50 straż w Hackensack pojechała do 2,5-kondygnacyjnego drewnianego domu przy Anderson St. Zastała mocny pożar. Dowódca zarządził drugi alarm i strażacy zaczęli przeszukiwanie, jednocześnie broniąc sąsiednie budynki. Mieszkańcy, którzy sami uciekli, mieli lekkie obrażenia.",
+    "Około 30 minut po rozpoczęciu akcji strażacy wycofali się z budynku, bo ognia było dużo w niedostępnych przestrzeniach. Przeszli na atak z zewnątrz, z drabin. Później wrócili dogasić i dokończyć przeszukiwanie. Na trzecim piętrze znaleziono zmarłego mężczyznę. Dwóch strażaków doznało drobnych obrażeń. Przyczyna pożaru jest badana wspólnie przez policję, straż i grupę ds. podpaleń z hrabstwa Bergen."
+   ],
+   "wniosek": "W starych drewnianych budynkach ogień szybko wchodzi w ukryte przestrzenie, a stan konstrukcji się pogarsza. Dobrze mieć z góry ustalony moment, w którym wychodzimy na zewnątrz.",
+   "praktyka": "Ustal z dowódcą sygnał i czas ponownej oceny sytuacji (np. po kilkunastu minutach). Gdy ogień jest w stropach i ścianach, nie wchodź głębiej. Inspektor: w domach z drewna najskuteczniejszy jest czujnik dymu w każdym pomieszczeniu sypialnym i wiedza mieszkańców, jak wyjść.",
+   "tematy": [
+    "dom drewniany",
+    "taktyka",
+    "ukryte przestrzenie"
+   ],
+   "powiazane": [
+    "Czujki i SSP",
+    "Ewakuacja",
+    "Materiały budowlane"
+   ],
+   "zrodla": [
+    [
+     "Firefighter Close Calls (NorthJersey.com)",
+     "https://www.firefighterclosecalls.com/two-firefighters-injured-at-fatal-fire-new-jersey-2/"
+    ]
+   ]
+  },
   {
    "id": "2026-12-12-serbia-baric-fabryka-wybuchowych",
    "data": "2026-12-12",
@@ -2704,6 +2796,17 @@
  ],
  "nowosci": [
   {
+   "tytul": "Nadgodziny w PSP: limit płatnych godzin od 1 stycznia 2027 wyniesie 249",
+   "tresc": "Z końcem grudnia kończy się drugi w tym roku okres rozliczeniowy czasu służby strażaków PSP. Maksymalna liczba godzin z rekompensatą pieniężną wynosi 229 w II półroczu 2026 i 249 w I półroczu 2027. Rekompensata za godzinę to 1/172 średniego miesięcznego uposażenia zasadniczego z dodatkami stałymi. Pieniądze za II półrocze 2026 powinny być wypłacone najpóźniej do 31 marca 2027.",
+   "etykieta": "MEDIA",
+   "zrodla": [
+    [
+     "Remiza.pl",
+     "https://remiza.pl/nadgodziny-w-psp-za-ile-godzin-strazacy-moga-otrzymac-rekompensate/"
+    ]
+   ]
+  },
+  {
    "tytul": "Wielka Brytania zapowiada obowiązkową certyfikację oceniających ryzyko pożarowe",
    "tresc": "Rząd brytyjski potwierdził w odpowiedzi na konsultację, że chce wprowadzić obowiązkowe standardy kompetencji i certyfikację dla osób wykonujących oceny ryzyka pożarowego, z centralnym rejestrem i regulatorem. To odpowiedź na zalecenie komisji badającej pożar Grenfell Tower. Zmiany wymagają jeszcze ustawy. Dotyczy to tylko Anglii i nie jest to prawo polskie.",
    "etykieta": "MEDIA",
@@ -2872,6 +2975,10 @@
   }
  ],
  "czywiesz": [
+  {
+   "tekst": "Komendy PSP przypominają, że choinkę ustawia się co najmniej metr od kominka, pieca, grzejnika i świeczek, a lampki przed snem i wyjściem z domu trzeba wyłączać. Nie ma znaczenia, czy drzewko jest żywe, czy sztuczne.",
+   "zrodlo": "https://www.gov.pl/web/kmpsp-lomza/niebezpieczna-choinka"
+  },
   {
    "tekst": "Nowy Jork ma ponad 663 tysiące zainstalowanych czujek gazu ziemnego i planuje ponad milion kolejnych do 2035 roku. W Teksasie, który ma najwięcej nieszczelności w kraju, nie ma takiego obowiązku.",
    "zrodlo": "https://www.fireengineering.com/fire-safety/methane-detectors-can-alert-residents-to-gas-leaks-why-hasnt-tx-adopted-them/"
@@ -3076,20 +3183,19 @@
      "https://www.fireengineering.com/fire-safety/me-lumber-company-faces-54k-in-fines-over-deadly-blast/"
     ]
    ]
-  },
-  {
-   "tytul": "Nowe warunki techniczne budynków",
-   "stan": "Stare WT straciły moc 20.09.2026, nowych jeszcze nie ogłoszono. Gdy się pojawią, zmieni się sporo wymiarów i wymagań.",
-   "ostatnio": "2026-10-14",
-   "zrodla": [
-    [
-     "Lubelska Izba Inżynierów Budownictwa",
-     "https://lub.piib.org.pl/warunki-techniczne-po-20-wrzesnia-2026-r-wazne-informacje-dla-inwestorow-i-projektantow/"
-    ]
-   ]
   }
  ],
  "pytania": [
+  {
+   "p": "Czy sztuczna choinka jest bezpieczniejsza od żywej?",
+   "o": "Nie. Według komend PSP obie łatwo się palą, a ryzykiem są głównie lampki i bliskość źródeł ciepła. Ustaw choinkę co najmniej metr od kominka, pieca i grzejnika.",
+   "data": "2026-12-14"
+  },
+  {
+   "p": "Co zrobić, gdy w domu w budowie wybuchnie pożar, a my mamy tam wejść?",
+   "o": "Zakładaj brak balustrad i osłon otworów. W dymie sprawdzaj podłoże przed każdym krokiem i idź przy ścianie. W Atlancie strażak spadł z piętra domu w budowie bez barierek.",
+   "data": "2026-12-14"
+  },
   {
    "p": "Co robić, gdy dłużej niż kilka minut czuć gaz w okolicy uszkodzonego gazociągu?",
    "o": "Wcześnie ewakuować okoliczne budynki i mierzyć gaz także w ich wnętrzach. Raport NTSB z Lexington pokazał, że gaz potrafi przejść pod ziemią do domów oddalonych od wycieku.",
@@ -4149,6 +4255,23 @@
  ],
  "zlecenia": [],
  "post_tygodnia": [
+  {
+   "id": "post-2026-12-14",
+   "data": "2026-12-14",
+   "tytul": "Choinka i lampki. Sprawdź, zanim zaświecisz",
+   "tresc": "Komendy PSP zalecają, żeby choinkę ustawić co najmniej metr od kominka, pieca, grzejnika i świeczek. Ma to znaczenie, bo drzewko żywe i sztuczne pali się równie łatwo.\nNajczęściej problemem są lampki: uszkodzone, przypięte zszywkami albo podłączone przez zły przedłużacz. Ogień rozchodzi się po suchych igłach bardzo szybko i dym wypełnia pokój, zanim ktoś się obudzi.\nCo sprawdzić przed świętami:\n1. Lampki i przewody. Wymień te z pękniętą izolacją, wybierz lampki z oznaczeniem CE. Nie przypinaj kabli zszywkami ani spinaczami.\n2. Odległość. Co najmniej 1 metr od kominka, pieca, grzejnika i świeczek, z dala od firan i zasłon.\n3. Stojak. Żywa choinka powinna stać stabilnie i mieć wodę, żeby igły nie wyschły.\n4. Wyjście. Nie stawiaj drzewka na drodze do drzwi.\n5. Czujnik dymu w pokoju z choinką lub na korytarzu. Wyłączaj lampki przed snem i przed wyjściem z domu.\nJeśli macie pytanie o choinkę, lampki albo czujniki, napiszcie w komentarzu. Odpowiem.",
+   "krotki": "Komendy PSP zalecają: choinka co najmniej 1 metr od kominka, pieca, grzejnika i świeczek. Sztuczna pali się tak samo łatwo jak żywa.\nSprawdź lampki (znak CE, brak uszkodzeń), wyłączaj je przed snem, nie blokuj choinką wyjścia, zamontuj czujnik dymu.\n#choinka #bezpiecznydom #czujnikdymu #święta #Jura",
+   "zrodla": [
+    [
+     "KMPSP w Łomży - Niebezpieczna choinka",
+     "https://www.gov.pl/web/kmpsp-lomza/niebezpieczna-choinka"
+    ],
+    [
+     "KWPSP w Krakowie - Co zrobić, aby choinka świeciła się a nie paliła",
+     "https://www.gov.pl/web/kwpsp-krakow/co-zrobic-aby-choinka-swiecila-sie-a-nie-palila"
+    ]
+   ]
+  },
   {
    "id": "post-2026-12-07",
    "data": "2026-12-07",
