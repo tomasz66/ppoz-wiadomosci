@@ -1,6 +1,60 @@
 {
- "aktualizacja": "2026-12-14T21:25+00:00",
+ "aktualizacja": "2026-12-15T05:11+00:00",
  "wpisy": [
+  {
+   "zrodlo": "Fire Law Blog",
+   "kraj": "USA",
+   "typ": "prawo",
+   "tytul": "New York Fire Lieutenant Loses Disability Discrimination Suit Following Workplace Threats",
+   "link": "https://firelawblog.com/2026/12/14/new-york-fire-lieutenant-loses-disability-discrimination-suit-following-workplace-threats/",
+   "data": "2026-12-15T02:51+00:00",
+   "opis": "A federal judge in New York has dismissed an ADA discrimination suit filed by a Binghamton fire lieutenant who was placed on leave and required to undergo a psychological evaluation after making statements that fellow firefighters perceived as threats."
+  },
+  {
+   "zrodlo": "Wildfire Today",
+   "kraj": "Świat",
+   "typ": "akcje",
+   "tytul": "What fire on the Prairie taught me about feeding a warming world",
+   "link": "https://wildfiretoday.com/what-fire-on-the-prairie-taught-me-about-feeding-a-warming-world/",
+   "data": "2026-12-14T23:38+00:00",
+   "opis": "Fire crews and agricultural researchers are quietly solving the same problem, says guest writer Philip Appiah The first time I dropped a torch into dry prairie grass, it was March 21, 2024, at the Wigwam Hollow Bird Sanctuary outside Macomb, Illinois, a couple"
+  },
+  {
+   "zrodlo": "Fire Apparatus Magazine",
+   "kraj": "USA",
+   "typ": "sprzet",
+   "tytul": "Moving Water: Dump/Fill Site Pump Capacity",
+   "link": "https://www.fireapparatusmagazine.com/podcasts/moving-water-dump-fill-site-pump-capacity/",
+   "data": "2026-12-14T22:13+00:00",
+   "opis": "Following a short video that sparked considerable discussion about the advantages of a 2,000-gpm pump, the crew addresses the real world considerations behind choosing the right pump for your apparatus."
+  },
+  {
+   "zrodlo": "Firefighter Nation",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "A Holiday Tradition Brings First Responders, Community Together to Light Up MI Children’s Hospital",
+   "link": "https://www.firefighternation.com/news/a-holiday-tradition-brings-first-responders-community-together-to-light-up-mi-childrens-hospital/",
+   "data": "2026-12-14T21:21+00:00",
+   "opis": "Hurley Medical Center will host Hurley’s Glow 2026 in Flint on Dec. 15, with a procession of first responders and a lighting ceremony to support pediatric patients and their families."
+  },
+  {
+   "zrodlo": "Firefighter Nation",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "Southington (CT) town leaders to reconsider firefighter staffing in wake of deadly Fire",
+   "link": "https://www.firefighternation.com/fire-leadership/management/southington-ct-town-leaders-to-reconsider-firefighter-staffing-in-wake-of-deadly-fire/",
+   "data": "2026-12-14T21:16+00:00",
+   "opis": "Southington Town Council is set to reconsider a FEMA fire grant request as debate continues over staffing."
+  },
+  {
+   "zrodlo": "Fire Engineering",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "Strategies, Tactics, Tasks, and Techniques: Determining What Good Looks Like",
+   "link": "https://www.fireengineering.com/firefighting/strategies-tactics-tasks-and-techniques-determining-what-good-looks-like/",
+   "data": "2026-12-14T19:56+00:00",
+   "opis": "Gerard Mann breaks down the distinction between firefighting tactics and techniques and the benefits of reducing cognitive load on firefighters during high-stress situations."
+  },
   {
    "zrodlo": "Fire Law Blog",
    "kraj": "USA",
@@ -9,6 +63,15 @@
    "link": "https://firelawblog.com/2026/12/14/fire-law-roundup-for-december-14-2026/",
    "data": "2026-12-14T18:47+00:00",
    "opis": "In this episode of Fire Law Roundup for December 14, 2026, Brad and Curt discuss a suit filed by a firefighter union president in New Jersey alleging he was denied a promotion to captain in retaliation for speaking out about fire department staffing; a ruling "
+  },
+  {
+   "zrodlo": "Fire Apparatus Magazine",
+   "kraj": "USA",
+   "typ": "sprzet",
+   "tytul": "KY Apparatus Operator Disciplined After Rollover",
+   "link": "https://www.fireapparatusmagazine.com/fire-apparatus/ky-apparatus-operator-disciplined-after-rollover/",
+   "data": "2026-12-14T18:26+00:00",
+   "opis": "The operator of a fire apparatus that rolled over in Kentucky has been disciplined and assigned more training before being allowed to operate a rig again."
   },
   {
    "zrodlo": "Remiza.pl",
@@ -36,6 +99,15 @@
    "link": "https://www.firefighternation.com/news/norwich-ct-community-shows-outpouring-of-support-at-firefighters-funeral/",
    "data": "2026-12-14T16:12+00:00",
    "opis": "Norwich honored Kafi Davis, the city’s first Black female paid firefighter, who diedof stomach cancer age 44."
+  },
+  {
+   "zrodlo": "Fire Apparatus Magazine",
+   "kraj": "USA",
+   "typ": "sprzet",
+   "tytul": "Buffalo (NY) Adjusts New Apparatus Configs After Firefighter Feedback",
+   "link": "https://www.fireapparatusmagazine.com/fire-apparatus/buffalo-ny-adjusts-new-apparatus-configs-after-firefighter-feedback/",
+   "data": "2026-12-14T15:31+00:00",
+   "opis": "The Buffalo Fire Department is making some adjustments to its request for new apparatus, based on feedback from its membership."
   },
   {
    "zrodlo": "Feuerwehr-Magazin",
@@ -173,6 +245,15 @@
    "opis": "Veolia has broken ground on a $63 million water infrastructure project designed to improve the water supply for firefighting in northwestern Bergen County, New Jersey. The Bergen Water Resiliency Initiative will expand capacity in a system that serves about 13"
   },
   {
+   "zrodlo": "Fire Apparatus Magazine",
+   "kraj": "USA",
+   "typ": "sprzet",
+   "tytul": "CA Town Council’s New Majority Pledges to Restore Closed Firehouse",
+   "link": "https://www.fireapparatusmagazine.com/the-fire-station/the-station-news/ca-town-councils-new-majority-pledges-to-restore-closed-firehouse/",
+   "data": "2026-12-14T10:59+00:00",
+   "opis": "The new Ross Town Council majority swiftly appointed leadership backing reopening a firehouse."
+  },
+  {
    "zrodlo": "International Fire & Safety Journal",
    "kraj": "Świat",
    "typ": "technologie",
@@ -200,6 +281,15 @@
    "opis": "The 26th International Water Mist Conference (#IWMC2027) will take place in Paris, France, on 6th and 7th October 2027. The event will be hosted at the Meliá Paris La Défense Hotel. The Call for Papers will be published on 15th December 2026. From that date on"
   },
   {
+   "zrodlo": "Fire Apparatus Magazine",
+   "kraj": "USA",
+   "typ": "sprzet",
+   "tytul": "Keene (NH) Poised to Sell Tanker, Buy Two Engines",
+   "link": "https://www.fireapparatusmagazine.com/fire-apparatus/keene-nh-poised-to-sell-tanker-buy-two-engines/",
+   "data": "2026-12-14T10:53+00:00",
+   "opis": "Keene plans to sell a tanker for about $700,000 to buy two used fire engines, expanding the fleet from two to four engines."
+  },
+  {
    "zrodlo": "International Fire & Safety Journal",
    "kraj": "Świat",
    "typ": "technologie",
@@ -216,6 +306,24 @@
    "link": "https://remiza.pl/nowe-smiglowce-dla-lpr-trzecie-podejscie-i-zmiana-wymagan/",
    "data": "2026-12-14T10:48+00:00",
    "opis": "Lotnicze Pogotowie Ratunkowe po raz trzeci podejmuje próbę zakupu pięciu nowych śmigłowców ratunkowych. Tym razem zdecydowano się na zmianę trybu postępowania i części wymagań technicznych."
+  },
+  {
+   "zrodlo": "Fire Apparatus Magazine",
+   "kraj": "USA",
+   "typ": "sprzet",
+   "tytul": "Warrensburg (VA) EMS Finds New Quarters",
+   "link": "https://www.fireapparatusmagazine.com/the-fire-station/the-station-news/warrensburg-va-ems-finds-new-quarters/",
+   "data": "2026-12-14T10:47+00:00",
+   "opis": "Warrensburg EMS is expanding from a 2,156 sq ft facility to a 10,688 sq ft complex on River Street."
+  },
+  {
+   "zrodlo": "Fire Apparatus Magazine",
+   "kraj": "USA",
+   "typ": "sprzet",
+   "tytul": "Flagstaff (AZ) City Council Approves AI Tools for Dispatchers",
+   "link": "https://www.fireapparatusmagazine.com/equipment/radio-communication-tools/flagstaff-az-city-council-approves-ai-tools-for-dispatchers/",
+   "data": "2026-12-14T10:45+00:00",
+   "opis": "Flagstaff’s dispatch center will gradually implement AI for non-emergency calls, keeping humans for 911 calls."
   },
   {
    "zrodlo": "Fire Engineering",
@@ -299,15 +407,6 @@
    "opis": "Bonn (NW) – Fällt in einer ganzen Region tagelang der Strom aus, reichen herkömmliche Notstromlösungen nur begrenzt. Unter Koordination des Bundesamts für Bevölkerungsschutz und Katastrophenhilfe (BBK) untersucht ein Forschungsverbund deshalb ..."
   },
   {
-   "zrodlo": "Fire Engineering",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "Post-Fire Scene Safety and Health: Practices and Strategies",
-   "link": "https://www.fireengineering.com/fire-safety/post-fire-scene-safety-and-health-practices-and-strategies/",
-   "data": "2026-12-14T05:07+00:00",
-   "opis": "Jeff Pauley discusses his book, which book treats post‑fire scene safety as an interconnected whole, emphasizing how people, procedures, and resources work together to protect investigators and other personnel."
-  },
-  {
    "zrodlo": "Firefighter Close Calls",
    "kraj": "USA",
    "typ": "akcje",
@@ -389,6 +488,15 @@
    "opis": "Clinton Township shut two fire companies for 24 hours after the board failed to approve a $350,000 overtime budget amendment, raising concerns about response times and staffing."
   },
   {
+   "zrodlo": "Fire Apparatus Magazine",
+   "kraj": "USA",
+   "typ": "sprzet",
+   "tytul": "Exeter (PA) Breaks Ground on Long-Awaited Township First-Responder Center",
+   "link": "https://www.fireapparatusmagazine.com/the-fire-station/exeter-pa-breaks-ground-on-long-awaited-township-first-responder-center/",
+   "data": "2026-12-13T17:05+00:00",
+   "opis": "Exeter Township broke ground on a $19 million, 30,000-square-foot emergency services center to unite fire and ambulance services, focusing on volunteer firefighter retention and modern responder wellness."
+  },
+  {
    "zrodlo": "Remiza.pl",
    "kraj": "PL",
    "typ": "akcje",
@@ -405,24 +513,6 @@
    "link": "https://remiza.pl/nadgodziny-w-psp-za-ile-godzin-strazacy-moga-otrzymac-rekompensate/",
    "data": "2026-12-13T14:04+00:00",
    "opis": "Z końcem grudnia upływa drugi w tym roku okres rozliczeniowy czasu służby strażaków Państwowej Straży Pożarnej. W pierwszym półroczu 2027 roku limit płatnych nadgodzin będzie wyższy o 20 godzin."
-  },
-  {
-   "zrodlo": "Firefighter Nation",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "Red Bluff (CA) Fire Department Honoring Late Captain",
-   "link": "https://www.firefighternation.com/fire-leadership/red-bluff-ca-fire-department-honoring-late-captain/",
-   "data": "2026-12-12T17:43+00:00",
-   "opis": "Red Bluff Fire Department will honor firefighters in December, including a bell dedication for late Capt. John Campbell at St. Elizabeth Oncology and Infusion Center, plus badge-pinning and Firefighter of the Year ceremonies."
-  },
-  {
-   "zrodlo": "Firefighter Nation",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "Utica (NY) Firefighter Fired Months Before Retirement Over Medical Marijuana Use, Union Says",
-   "link": "https://www.firefighternation.com/fire-leadership/utica-ny-firefighter-fired-months-before-retirement-over-medical-marijuana-use-union-says/",
-   "data": "2026-12-12T17:15+00:00",
-   "opis": "Utica firefighters union criticized the city for firing firefighter Ryan Quinn over off-duty medical marijuana use, despite a court ruling restoring his injury pay."
   },
   {
    "zrodlo": "Przegląd Pożarniczy (KG PSP)",
@@ -472,6 +562,6 @@
  ],
  "bledy": [
   "Strazacki.pl: HTTPError",
-  "Fire Apparatus Magazine: ParseError"
+  "Pożarnik (YouTube): HTTPError"
  ]
 }

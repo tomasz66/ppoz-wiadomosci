@@ -2,6 +2,69 @@
  "opis": "Baza wiedzy - wpisy przeniesione z wiadomosci.json. Nic stąd nie jest usuwane.",
  "wydarzenia": [
   {
+   "id": "2026-12-05-pocahontas-maska-zdjeta",
+   "data": "2026-11-13",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "IOWA - STRAŻAK BEZ MASKI",
+   "tytul": "Zdjął maskę, żeby dać dziecku powietrze. Strażak z Iowa walczy o płuca",
+   "zajawka": "Po pożarze domu w Pocahontas zginęły dwie osoby, a jeden z pierwszych strażaków trafił do szpitala z oparzeniami, uszkodzonymi płucami i zawałem.",
+   "tresc": [
+    "13 listopada w Pocahontas w stanie Iowa w pożarze domu zginęły 65-letnia kobieta i jej 3-letni wnuk. Strażak Eric Bruckner był wśród pierwszych, którzy weszli do środka. Według jego siostry zdjął maskę, żeby pomóc chłopcu i dać mu świeże powietrze.",
+    "Nawdychał się dymu, doznał oparzeń drugiego stopnia ucha i szyi. Potem jego stan się pogorszył: funkcja płuc spadła do ok. 30%, doszedł zawał typu 2. Przewieziono go do specjalistycznego szpitala w Omaha. Hełm wycofano z użytku po tym, jak wytrzymał ekstremalne ciepło.",
+    "To relacja rodziny przekazana lokalnej telewizji. Brak oficjalnej oceny akcji - nie ma więc wniosków o przebiegu działań, a tylko o ryzyku, które ta historia pokazuje."
+   ],
+   "wniosek": "Odruch ratowania jest silny, ale zdjęcie maski w dymie odbiera strażakowi to, co daje mu przeżyć. Dym i temperatura potrafią zaszkodzić płucom i sercu w kilka chwil.",
+   "praktyka": "Na ćwiczeniach utrwalaj zasadę: maska zostaje na twarzy. Poszkodowanemu podaj tlen lub wynieś go na zewnątrz. Po akcji z dużym narażeniem na dym - badanie lekarskie, nawet gdy czujesz się dobrze.",
+   "tematy": [
+    "aparat powietrzny",
+    "wdychanie dymu",
+    "zdrowie strażaka"
+   ],
+   "powiazane": [
+    "Spalanie i pożar"
+   ],
+   "zrodla": [
+    [
+     "Firefighter Close Calls (KCCI)",
+     "https://www.firefighterclosecalls.com/iowa-firefighter-suffers-lung-damage-heart-attack-after-smoke-inhalation-at-fire/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-11-14-grecja-zawalenie",
+   "data": "2026-11-14",
+   "kraj": "Grecja",
+   "etykieta": "MEDIA",
+   "naglowek": "ŚMIERĆ STRAŻAKÓW",
+   "tytul": "Podłoga pustostanu zapadła się pod strażakami. Dwóch nie żyje",
+   "zajawka": "W zachodniej Attyce strażacy spadli do piwnicy opuszczonego budynku i zostali przysypani gruzem.",
+   "tresc": [
+    "Zefyri, zachodnia Attyka. Ok. 20 strażaków gasiło pożar opuszczonego budynku. Dwóch było w środku, gdy część budynku się zawaliła - podłoga ustąpiła i spadli do piwnicy.",
+    "Obaj zginęli, trzeci strażak został ranny. Przyczynę pożaru bada wydział dochodzeń."
+   ],
+   "wniosek": "W pustostanie zwykle nie ma kogo ratować, a konstrukcja jest nieznana i osłabiona. Ten sam tydzień: dwóch rannych strażaków w opuszczonej hali w Lęborku.",
+   "praktyka": "Pustostan bez potwierdzonych osób w środku - działania z zewnątrz, strefa zawalenia, obserwator konstrukcji.",
+   "zrodla": [
+    [
+     "Firefighter Close Calls",
+     "https://www.firefighterclosecalls.com/two-firefighters-killed-in-abandoned-fire-building-collapse-greece/"
+    ],
+    [
+     "Lębork - Trybuna Polska",
+     "https://trybunapolska.pl/kraj/lebork-dwoch-strazakow-rannych-podczas-pozaru-hali"
+    ]
+   ],
+   "tematy": [
+    "pustostany",
+    "zawalenie",
+    "bezpieczeństwo strażaka"
+   ],
+   "powiazane": [
+    "Materiały budowlane"
+   ]
+  },
+  {
    "id": "2026-11-12-knowles",
    "data": "2026-11-12",
    "kraj": "USA",
@@ -89,6 +152,16 @@
   }
  ],
  "czywiesz": [
+  {
+   "tekst": "Komendy PSP przypominają, że choinkę ustawia się co najmniej metr od kominka, pieca, grzejnika i świeczek, a lampki przed snem i wyjściem z domu trzeba wyłączać. Nie ma znaczenia, czy drzewko jest żywe, czy sztuczne.",
+   "zrodlo": "https://www.gov.pl/web/kmpsp-lomza/niebezpieczna-choinka",
+   "zarchiwizowano": "2026-12-15"
+  },
+  {
+   "tekst": "Nowy Jork ma ponad 663 tysiące zainstalowanych czujek gazu ziemnego i planuje ponad milion kolejnych do 2035 roku. W Teksasie, który ma najwięcej nieszczelności w kraju, nie ma takiego obowiązku.",
+   "zrodlo": "https://www.fireengineering.com/fire-safety/methane-detectors-can-alert-residents-to-gas-leaks-why-hasnt-tx-adopted-them/",
+   "zarchiwizowano": "2026-12-15"
+  },
   {
    "tekst": "Na balkonie, klatce schodowej i w piwnicy nie wolno trzymać materiałów niebezpiecznych pożarowo, a w piwnicy i na strychu - butli z gazem, nawet pustych.",
    "zrodlo": "§ 4 ust. 1 pkt 13 rozp. 2010",

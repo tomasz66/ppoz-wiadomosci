@@ -1,6 +1,100 @@
 {
- "aktualizacja": "2026-12-14",
+ "aktualizacja": "2026-12-15",
  "wydarzenia": [
+  {
+   "id": "2026-12-11-carlin-tunele-nevada",
+   "data": "2026-12-11",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "USA - POŻAR W TUNELU, CZĘŚCIOWE ZAWALENIE",
+   "tytul": "Karambol 14 pojazdów w tunelu w Nevadzie. Paliwo i propan, a tunel częściowo się zawalił",
+   "zajawka": "W piątek 11 grudnia w tunelach Carlin w hrabstwie Elko zderzyło się 14 pojazdów, w tym pięć ciężarówek. Pożar był tak silny, że fragmenty tunelu uległy zawaleniu.",
+   "tresc": [
+    "W piątek 11 grudnia w tunelach Carlin (hrabstwo Elko, Nevada) doszło do wypadku z udziałem 14 pojazdów, w tym pięciu ciężarówek: dwóch z rudą, jednej z propanem, jednej z paliwem i jednej z sianem. Wybuchł pożar, który rozwijał się bardzo szybko.",
+    "Według straży (Elko County Fire Protection District) trzeba było od razu ewakuować ludzi z tunelu, a część osób wyszła na piechotę. Dziewięć osób przewieziono karetkami z niewielkimi obrażeniami, wszystkie zostały już wypisane. Służby jeszcze ustalały, czy wszyscy uczestnicy zostali odnalezieni. Około 18:30 w piątek pożar nadal się palił, a straż szacowała, że potrwa jeszcze 24-48 godzin. Konstrukcja tunelu została uszkodzona, w niektórych miejscach doszło do częściowego zawalenia, więc pełnej oceny szkód nie dało się zrobić. Informacje są wstępne."
+   ],
+   "wniosek": "Pożar w tunelu z cysterną paliwa i propanem to scenariusz, w którym liczy się pierwsze kilka minut: ewakuacja ludzi, a gaszenie dopiero potem. Wysoka temperatura potrafi uszkodzić samą konstrukcję i zamknąć drogę na wiele dni.",
+   "praktyka": "Przy tunelach i garażach podziemnych ćwicz plan zakładający, że ognia nie ugasisz, a ludzie wychodzą sami: znajomość wyjść ewakuacyjnych, łączność z dyspozytorem, wstrzymanie ruchu przed tunelem. Przy ocenie ryzyka uwzględniaj przewóz gazów i paliw przez obiekt.",
+   "tematy": [
+    "tunel",
+    "propan",
+    "ewakuacja",
+    "konstrukcja"
+   ],
+   "powiazane": [
+    "Ewakuacja",
+    "Propan-butan",
+    "Benzyna i ciecze palne",
+    "Strefy pożarowe"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (Elko Daily Free Press)",
+     "https://www.fireengineering.com/firefighting/co-tunnels-partially-collapse-after-fiery-14-vehicle-crash/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-14-niemcy-taschenkarte-bev",
+   "data": "2026-12-14",
+   "kraj": "Niemcy",
+   "etykieta": "PRODUCENT",
+   "naglowek": "NIEMCY - KARTA DZIAŁAŃ PRZY POJAZDACH ELEKTRYCZNYCH",
+   "tytul": "Niemieckie straże dostały kieszonkową kartę na pożary i wypadki aut elektrycznych",
+   "zajawka": "AGBF NRW, IdF NRW i VdF NRW opracowały kartę formatu A6 dla akcji z pojazdami elektrycznymi: od pożaru osobówki po uszkodzoną ciężarówkę z napędem bateryjnym. Jest darmowa.",
+   "tresc": [
+    "Straże z Nadrenii Północnej-Westfalii (AGBF NRW, Instytut Straży Pożarnej IdF NRW i związek VdF NRW) opracowały wspólnie kieszonkową kartę w formacie A6. Opisuje, jak działać, gdy ulegnie wypadkowi lub zapali się samochód elektryczny, autobus elektryczny albo ciężarówka z napędem bateryjnym.",
+    "Przy zjawiskach cieplnych w akumulatorze wysokiego napięcia autorzy zalecają najpierw taktykę obronną: chronić otoczenie, nie dopuścić do rozprzestrzenienia ognia na sąsiednie obiekty i przygotować natarcie gaśnicze. Gdy nie da się odsunąć sąsiednich obiektów, karta podaje drugą opcję: przeniesienie uszkodzonego pojazdu w inne miejsce. Karta obejmuje przykłady od pożaru osobówki, przez wypadek z osobą zakleszczoną, po uszkodzony samochód z towarami niebezpiecznymi. Według autorów zwykłe straże gminne nie potrzebują dodatkowego sprzętu, żeby działać według niej. Karta jest dostępna bezpłatnie w Lernkompass instytutu IdF NRW, tylko w pliku z dodatkowymi informacjami. Instytut planuje wideo i aplikację."
+   ],
+   "wniosek": "Nie każdy pożar pojazdu elektrycznego trzeba gasić od razu i za wszelką cenę. Czasem lepsza jest obrona otoczenia, a potem przeniesienie pojazdu.",
+   "praktyka": "Pobierz kartę z Lernkompass IdF NRW i omów ją na szkoleniu z zespołem. Sprawdź, czy w twojej jednostce jest jedna, krótka procedura dla pojazdów z napędem bateryjnym, razem z miejscem, gdzie można pojazd odholować.",
+   "tematy": [
+    "pojazdy elektryczne",
+    "akumulatory",
+    "taktyka"
+   ],
+   "powiazane": [
+    "Akumulatory i baterie",
+    "Szkolenia"
+   ],
+   "zrodla": [
+    [
+     "Feuerwehr-Magazin",
+     "https://www.feuerwehrmagazin.de/nachrichten/neue-taschenkarte-fuer-einsaetze-mit-e-fahrzeugen-146349"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-14-southington-pozar-stacja-3",
+   "data": "2026-12-14",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "USA - ŚMIERĆ W POŻARZE, SPÓR O OBSADĘ REMIZY",
+   "tytul": "Southington: ofiara pożaru i pytanie, czy zdążyłaby bliższa remiza, gdyby była obsadzona",
+   "zajawka": "W nocy 1 grudnia w pożarze domu zginął 60-letni mężczyzna. Związkowcy mówią, że bliższa remiza obsadzona całą dobę mogłaby dojechać o połowę szybciej. Rada miasta wraca do sprawy grantu.",
+   "tresc": [
+    "1 grudnia 2026 w nocnym pożarze domu przy Pratt Street w Southington (Connecticut) zginął 60-letni Ian Parenteau. Związkowcy z tamtejszej straży uważają, że mężczyzna by nie zginął, gdyby najbliższa remiza była obsadzona. Remiza nr 3, przy Clark Street, obsługuje południe miasta, ale ma załogę tylko w dni robocze, nie w nocy ani w weekendy.",
+    "Według przewodniczącego związku Edwarda Crandalla wóz z remizy nr 3, oddalonej o ok. 2,4 mili (ok. 3,9 km), mógłby dojechać z wodą mniej więcej w połowie czasu, który potrzebował pierwszy wóz z remizy głównej. W październiku rada odrzuciła grant FEMA (SAFER) na ok. 3 mln dolarów, który pozwoliłby zatrudnić 12 strażaków i obsadzić remizę 24 godziny na dobę. W listopadzie poparła wniosek o grant tylko na trzy etaty. W poniedziałek 14 grudnia rada miała ponownie zająć się sprawą. To stanowisko związku, a przyczyny i przebieg pożaru nie są jeszcze znane z tego źródła."
+   ],
+   "wniosek": "Czas dojazdu pierwszego zastępu zależy od tego, skąd wyjeżdża i czy w ogóle ma obsadę. W nocy mały pożar rozwija się szybciej niż dojeżdża pomoc.",
+   "praktyka": "W swoim obiekcie nie licz na szybki dojazd. Zadbaj o czujki dymu w sypialniach, plan wyjścia i zamykanie drzwi na noc. W ocenie ryzyka sprawdź realny czas dojazdu JRG i uwzględnij go przy ewakuacji.",
+   "tematy": [
+    "czas dojazdu",
+    "obsada",
+    "czujki dymu"
+   ],
+   "powiazane": [
+    "Czujki i SSP",
+    "Ewakuacja",
+    "Obowiązki właściciela"
+   ],
+   "zrodla": [
+    [
+     "Fire Nation (Journal Inquirer)",
+     "https://www.firefighternation.com/fire-leadership/management/southington-ct-town-leaders-to-reconsider-firefighter-staffing-in-wake-of-deadly-fire/"
+    ]
+   ]
+  },
   {
    "id": "2026-12-14-atlanta-upadek-schody-budowa",
    "data": "2026-12-14",
@@ -915,36 +1009,6 @@
     [
      "Fire Engineering (Bellingham Herald)",
      "https://www.fireengineering.com/fire-safety/wa-refinery-fined-for-serious-lapses-after-explosion-injured-seven/"
-    ]
-   ]
-  },
-  {
-   "id": "2026-12-05-pocahontas-maska-zdjeta",
-   "data": "2026-11-13",
-   "kraj": "USA",
-   "etykieta": "MEDIA",
-   "naglowek": "IOWA - STRAŻAK BEZ MASKI",
-   "tytul": "Zdjął maskę, żeby dać dziecku powietrze. Strażak z Iowa walczy o płuca",
-   "zajawka": "Po pożarze domu w Pocahontas zginęły dwie osoby, a jeden z pierwszych strażaków trafił do szpitala z oparzeniami, uszkodzonymi płucami i zawałem.",
-   "tresc": [
-    "13 listopada w Pocahontas w stanie Iowa w pożarze domu zginęły 65-letnia kobieta i jej 3-letni wnuk. Strażak Eric Bruckner był wśród pierwszych, którzy weszli do środka. Według jego siostry zdjął maskę, żeby pomóc chłopcu i dać mu świeże powietrze.",
-    "Nawdychał się dymu, doznał oparzeń drugiego stopnia ucha i szyi. Potem jego stan się pogorszył: funkcja płuc spadła do ok. 30%, doszedł zawał typu 2. Przewieziono go do specjalistycznego szpitala w Omaha. Hełm wycofano z użytku po tym, jak wytrzymał ekstremalne ciepło.",
-    "To relacja rodziny przekazana lokalnej telewizji. Brak oficjalnej oceny akcji - nie ma więc wniosków o przebiegu działań, a tylko o ryzyku, które ta historia pokazuje."
-   ],
-   "wniosek": "Odruch ratowania jest silny, ale zdjęcie maski w dymie odbiera strażakowi to, co daje mu przeżyć. Dym i temperatura potrafią zaszkodzić płucom i sercu w kilka chwil.",
-   "praktyka": "Na ćwiczeniach utrwalaj zasadę: maska zostaje na twarzy. Poszkodowanemu podaj tlen lub wynieś go na zewnątrz. Po akcji z dużym narażeniem na dym - badanie lekarskie, nawet gdy czujesz się dobrze.",
-   "tematy": [
-    "aparat powietrzny",
-    "wdychanie dymu",
-    "zdrowie strażaka"
-   ],
-   "powiazane": [
-    "Spalanie i pożar"
-   ],
-   "zrodla": [
-    [
-     "Firefighter Close Calls (KCCI)",
-     "https://www.firefighterclosecalls.com/iowa-firefighter-suffers-lung-damage-heart-attack-after-smoke-inhalation-at-fire/"
     ]
    ]
   },
@@ -2623,39 +2687,6 @@
    ]
   },
   {
-   "id": "2026-11-14-grecja-zawalenie",
-   "data": "2026-11-14",
-   "kraj": "Grecja",
-   "etykieta": "MEDIA",
-   "naglowek": "ŚMIERĆ STRAŻAKÓW",
-   "tytul": "Podłoga pustostanu zapadła się pod strażakami. Dwóch nie żyje",
-   "zajawka": "W zachodniej Attyce strażacy spadli do piwnicy opuszczonego budynku i zostali przysypani gruzem.",
-   "tresc": [
-    "Zefyri, zachodnia Attyka. Ok. 20 strażaków gasiło pożar opuszczonego budynku. Dwóch było w środku, gdy część budynku się zawaliła - podłoga ustąpiła i spadli do piwnicy.",
-    "Obaj zginęli, trzeci strażak został ranny. Przyczynę pożaru bada wydział dochodzeń."
-   ],
-   "wniosek": "W pustostanie zwykle nie ma kogo ratować, a konstrukcja jest nieznana i osłabiona. Ten sam tydzień: dwóch rannych strażaków w opuszczonej hali w Lęborku.",
-   "praktyka": "Pustostan bez potwierdzonych osób w środku - działania z zewnątrz, strefa zawalenia, obserwator konstrukcji.",
-   "zrodla": [
-    [
-     "Firefighter Close Calls",
-     "https://www.firefighterclosecalls.com/two-firefighters-killed-in-abandoned-fire-building-collapse-greece/"
-    ],
-    [
-     "Lębork - Trybuna Polska",
-     "https://trybunapolska.pl/kraj/lebork-dwoch-strazakow-rannych-podczas-pozaru-hali"
-    ]
-   ],
-   "tematy": [
-    "pustostany",
-    "zawalenie",
-    "bezpieczeństwo strażaka"
-   ],
-   "powiazane": [
-    "Materiały budowlane"
-   ]
-  },
-  {
    "id": "2026-11-19-garaz-remizy",
    "data": "2026-11-19",
    "kraj": "Polska",
@@ -2976,14 +3007,6 @@
  ],
  "czywiesz": [
   {
-   "tekst": "Komendy PSP przypominają, że choinkę ustawia się co najmniej metr od kominka, pieca, grzejnika i świeczek, a lampki przed snem i wyjściem z domu trzeba wyłączać. Nie ma znaczenia, czy drzewko jest żywe, czy sztuczne.",
-   "zrodlo": "https://www.gov.pl/web/kmpsp-lomza/niebezpieczna-choinka"
-  },
-  {
-   "tekst": "Nowy Jork ma ponad 663 tysiące zainstalowanych czujek gazu ziemnego i planuje ponad milion kolejnych do 2035 roku. W Teksasie, który ma najwięcej nieszczelności w kraju, nie ma takiego obowiązku.",
-   "zrodlo": "https://www.fireengineering.com/fire-safety/methane-detectors-can-alert-residents-to-gas-leaks-why-hasnt-tx-adopted-them/"
-  },
-  {
    "tekst": "W pożarze magazynu w San Jose paliwem były trociny, lakier i farba ze stolarni. Pierwsze zgłoszenie mówiło o wybuchu, a ogień przeszedł na sąsiedni zakład w tym samym budynku.",
    "zrodlo": "https://www.fireengineering.com/firefighting/huge-san-jose-ca-warehouse-fire-began-in-cabinet-store/"
   },
@@ -3038,6 +3061,10 @@
   {
    "tekst": "W Phuket najwięcej ofiar było 3 piętra nad ogniskiem pożaru. Dym idzie do góry szybciej, niż człowiek schodzi w dół.",
    "zrodlo": ""
+  },
+  {
+   "tekst": "Niemieckie straże z NRW mają darmową kartę A6 na pożary pojazdów elektrycznych. Zaleca ona najpierw obronę otoczenia, a gdy nie da się odsunąć sąsiednich obiektów, przeniesienie pojazdu.",
+   "zrodlo": "Feuerwehr-Magazin, 14.12.2026"
   }
  ],
  "terminy": [
@@ -3104,13 +3131,28 @@
  ],
  "obserwuje": [
   {
+   "tytul": "Tunele Carlin (Nevada) - pożar po karambolu",
+   "stan": "Pożar po wypadku 14 pojazdów (11.12), tunel częściowo zawalony. Straż szacowała, że ogień potrwa jeszcze 24-48 godzin. Informacje wstępne.",
+   "ostatnio": "2026-12-11",
+   "zrodla": [
+    [
+     "Fire Engineering",
+     "https://www.fireengineering.com/firefighting/co-tunnels-partially-collapse-after-fiery-14-vehicle-crash/"
+    ]
+   ]
+  },
+  {
    "tytul": "Barič (Serbia) - wybuchy w fabryce Prva Iskra",
-   "stan": "Co najmniej 11 zabitych, ponad 1770 rannych (AP). Przyczyna nieustalona, śledztwo prowadzi prokuratura, nie wykluczono sabotażu. Miasteczko ewakuowane.",
-   "ostatnio": "2026-12-12",
+   "stan": "Remiza.pl (14.12): liczba ofiar śmiertelnych wzrosła do 14. Wśród zabitych jest strażak, który dotarł jako jeden z pierwszych (41 lat). Przyczyna nieustalona, śledztwo prowadzi prokuratura.",
+   "ostatnio": "2026-12-14",
    "zrodla": [
     [
      "Fire Engineering (AP)",
      "https://www.fireengineering.com/fire-safety/blast-at-explosives-factory-in-serbia-causes-fatalities-injures-over-1000/"
+    ],
+    [
+     "Remiza.pl",
+     "https://remiza.pl/eksplozje-w-serbii-wiadomo-jak-zginal-41-letni-strazak/"
     ]
    ]
   },
@@ -3186,6 +3228,16 @@
   }
  ],
  "pytania": [
+  {
+   "p": "Czy w tunelu z pożarem ciężarówki z paliwem i propanem trzeba najpierw gasić, czy ewakuować?",
+   "o": "Najpierw ewakuować. W Nevadzie 11 grudnia pożar po karambolu 14 pojazdów rozwijał się tak szybko, że ludzie wychodzili z tunelu na piechotę, a konstrukcja częściowo się zawaliła.",
+   "data": "2026-12-15"
+  },
+  {
+   "p": "Co zaleca niemiecka karta dla pożarów aut elektrycznych, gdy nie da się odsunąć sąsiednich obiektów?",
+   "o": "Przeniesienie uszkodzonego pojazdu w inne miejsce. Zasadniczo karta zaleca najpierw obronę otoczenia i przygotowanie natarcia gaśniczego.",
+   "data": "2026-12-15"
+  },
   {
    "p": "Czy sztuczna choinka jest bezpieczniejsza od żywej?",
    "o": "Nie. Według komend PSP obie łatwo się palą, a ryzykiem są głównie lampki i bliskość źródeł ciepła. Ustaw choinkę co najmniej metr od kominka, pieca i grzejnika.",
