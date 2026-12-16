@@ -1,6 +1,100 @@
 {
- "aktualizacja": "2026-12-15",
+ "aktualizacja": "2026-12-16",
  "wydarzenia": [
+  {
+   "id": "2026-12-15-fsri-kurs-ev",
+   "data": "2026-12-15",
+   "kraj": "USA",
+   "etykieta": "BADANIE",
+   "naglowek": "USA - DARMOWY KURS O POŻARACH AUT ELEKTRYCZNYCH",
+   "tytul": "Darmowy kurs o gaszeniu aut elektrycznych oparty na 18 pełnoskalowych próbach pożarowych",
+   "zajawka": "Instytut FSRI z UL Research Institutes wypuścił bezpłatny kurs taktyczny dla strażaków. Opiera się na 18 doświadczeniach w skali rzeczywistej i badaniach nad podejmowaniem decyzji w akcji.",
+   "tresc": [
+    "Fire Safety Research Institute, część UL Research Institutes, opublikował bezpłatny kurs o działaniach przy pożarach pojazdów elektrycznych. Według opisu w Fire Engineering kurs bazuje na 18 eksperymentach w pełnej skali oraz na badaniach nad tym, jak dowódcy podejmują decyzje taktyczne.",
+    "Kurs ma pomóc strażakom ocenić sytuację i wybrać sposób działania. To kolejny materiał szkoleniowy o autach elektrycznych, który pojawił się w tym tygodniu, po niemieckiej karcie kieszonkowej z NRW."
+   ],
+   "wniosek": "Zalecenia o autach elektrycznych coraz częściej opierają się na prawdziwych próbach w dużej skali, a nie na domysłach.",
+   "praktyka": "Przejrzyj kurs i zestaw go z własną procedurą dla pojazdów z napędem bateryjnym. Dobry materiał na szkolenie jednostki lub kursy dla obsługi parkingów i garaży.",
+   "tematy": [
+    "pojazdy elektryczne",
+    "akumulatory",
+    "szkolenia"
+   ],
+   "powiazane": [
+    "Akumulatory i baterie",
+    "Szkolenia",
+    "Garaże"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering",
+     "https://www.fireengineering.com/fire-safety/new-ev-firefighting-course-tactical-considerations-for-electric-vehicle-fire-response/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-15-jerozolima-wiezowiec-rozdzielnice",
+   "data": "2026-12-15",
+   "kraj": "Izrael",
+   "etykieta": "MEDIA",
+   "naglowek": "IZRAEL - POŻAR W PIWNICY WIEŻOWCA",
+   "tytul": "Jerozolima: pożar w piwnicy wieżowca poszedł rozdzielnicami, dym trafił do mieszkań. 28 osób w szpitalu",
+   "zajawka": "Ogień zaczął się w piwnicy i przeszedł przez rozdzielnice elektryczne. Dym uniósł się do mieszkań na wyższych piętrach.",
+   "tresc": [
+    "Według izraelskich służb ratowniczych, cytowanych przez Fire Engineering za agencją Adnkronos, pożar wybuchł późnym wieczorem w piwnicy wieżowca w Jerozolimie. Rozprzestrzenił się przez rozdzielnice elektryczne, a dym wzniósł się do mieszkań na górnych kondygnacjach.",
+    "Do szpitali trafiło 28 osób. Dwie osoby po siedemdziesiątce są w stanie ciężkim z powodu zatrucia dymem. Przyczyna pożaru nie została podana."
+   ],
+   "wniosek": "W wysokich budynkach głównym zabójcą jest dym, a pionowe szyby i instalacje elektryczne działają jak kominy.",
+   "praktyka": "Przy kontroli budynku wielokondygnacyjnego sprawdź zamknięcia otworów w rozdzielnicach i szybach instalacyjnych oraz porządek w piwnicach i pomieszczeniach technicznych.",
+   "tematy": [
+    "dym",
+    "rozdzielnice",
+    "wysokie budynki"
+   ],
+   "powiazane": [
+    "Elektryka i PWP",
+    "Strefy pożarowe",
+    "Ewakuacja"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering",
+     "https://www.fireengineering.com/firefighting/fire-in-jerusalem-skyscraper-leaves-28-injured/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-15-filderhalle-pozar-elewacji",
+   "data": "2026-12-15",
+   "kraj": "Niemcy",
+   "etykieta": "MEDIA",
+   "naglowek": "NIEMCY - POŻAR W WARSTWACH ELEWACJI",
+   "tytul": "Filderhalle: ogień w stropie foyer przeszedł w wielowarstwową obudowę. Straż otwierała elewację koparką",
+   "zajawka": "Pożar hali miejskiej w Leinfelden-Echterdingen 23 czerwca 2026 trwał ponad 8 godzin, bo ogień siedział w ścianach i dachu pod blachą.",
+   "tresc": [
+    "Feuerwehr-Magazin opisuje pożar hali Filderhalle w Leinfelden-Echterdingen (Badenia-Wirtembergia) z 23 czerwca 2026. Zgłoszenie wpłynęło o 11:15, jednocześnie zadziałała instalacja sygnalizacji pożaru. W hali trwał remont, a w sali panoramicznej konferencja. Dzięki dostatecznej liczbie dróg ewakuacji wszyscy wyszli szybko. Czy remont wywołał pożar, nie wiadomo.",
+    "Obudowa budynku składała się z murowanej ściany, drewna, izolacji, drugiej warstwy drewna i zewnętrznej blachy. Ogień rozchodził się w tych warstwach, a metalowa osłona utrudniała gaszenie. Straż chłodziła blachę z dwóch drabin i otwierała elewację koparką z pobliskiej budowy, a wyżej ręcznie. O 19:15 ogłoszono koniec pożaru. Na miejscu było 120 strażaków i ponad 20 pojazdów, dwóch lekko rannych. Przy 37 stopniach kluczowa była częsta zmiana zespołów. Sale z widowni udało się zachować."
+   ],
+   "wniosek": "Pożar ukryty w warstwach elewacji i dachu jest trudny do znalezienia i do ugaszenia, a metalowa okładzina to jeszcze utrudnia.",
+   "praktyka": "Przy opiniowaniu obiektów z lekką, wielowarstwową obudową zwróć uwagę na szczelność przejść i przegród w stropach i ścianach oraz na dostęp do otwarcia elewacji. Podczas remontów tym bardziej pilnuj prac niebezpiecznych.",
+   "tematy": [
+    "elewacja",
+    "dach",
+    "remont"
+   ],
+   "powiazane": [
+    "Materiały budowlane",
+    "Prace niebezpieczne",
+    "Strefy pożarowe",
+    "Ewakuacja"
+   ],
+   "zrodla": [
+    [
+     "Feuerwehr-Magazin",
+     "https://www.feuerwehrmagazin.de/nachrichten/wenn-das-feuer-in-der-fassade-sitzt-146365"
+    ]
+   ]
+  },
   {
    "id": "2026-12-11-carlin-tunele-nevada",
    "data": "2026-12-11",
@@ -3228,6 +3322,16 @@
   }
  ],
  "pytania": [
+  {
+   "p": "Dlaczego pożar w ścianie lub dachu z blachą trwa tak długo?",
+   "o": "Ogień rozchodzi się w warstwach pod osłoną. W Filderhalle straż musiała otwierać elewację koparką, a akcja trwała ponad 8 godzin.",
+   "data": "2026-12-16"
+  },
+  {
+   "p": "Czemu pożar w piwnicy wieżowca zagraża mieszkańcom wyższych pięter?",
+   "o": "Dym idzie szachtami i instalacjami w górę. W Jerozolimie pożar z piwnicy przeszedł przez rozdzielnice, a 28 osób trafiło do szpitala.",
+   "data": "2026-12-16"
+  },
   {
    "p": "Czy w tunelu z pożarem ciężarówki z paliwem i propanem trzeba najpierw gasić, czy ewakuować?",
    "o": "Najpierw ewakuować. W Nevadzie 11 grudnia pożar po karambolu 14 pojazdów rozwijał się tak szybko, że ludzie wychodzili z tunelu na piechotę, a konstrukcja częściowo się zawaliła.",
