@@ -2,6 +2,134 @@
  "opis": "Baza wiedzy - wpisy przeniesione z wiadomosci.json. Nic stąd nie jest usuwane.",
  "wydarzenia": [
   {
+   "id": "2026-11-16-new-paltz-opony",
+   "data": "2026-11-16",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "BRAK WODY I LINIE NAD ZIEMIĄ",
+   "tytul": "Pożar hurtowni z setką opon: zerwane linie energetyczne i hydrant za daleko",
+   "zajawka": "W New Paltz (stan Nowy Jork) sprawa zaczęła się od wypadku przy słupie. Skończyła się pożarem magazynu bez dojazdu do wody.",
+   "tresc": [
+    "W poniedziałek 16 listopada 2026 r. rano straż z New Paltz jechała do wypadku, w którym auto uderzyło w słup. Potem doszło zgłoszenie o zerwanych liniach i pożarze domu, który strażacy szybko ugasili gaśnicą. O 9:32 w sklepie z wyposażeniem dla domowych piwowarów i win znaleźli gęsty dym, a około 9:50 ogień przebił się przez dach.",
+    "Do posesji nie dało się dojechać przez zerwane linie - jedna płonęła przy wjeździe. W pobliżu nie było hydrantu, a dojazd do najbliższego źródła blokowało zamknięte przejście pod autostradą. Wodę dowożono cysternami z liceum (2 mile w obie strony) i ze stawu (6 mil). W budynku było 200-300 opon, co - jak podała straż - pogorszyło pożar. Strażak doznał lekkiego urazu. 11 mieszkańców straciło dach nad głową. Następnego dnia rano doszło do rozgorzenia ognia na zgliszczach."
+   ],
+   "wniosek": "Zaopatrzenie w wodę to często największy problem akcji poza miastem. Do tego składowane opony i ponowne zapalenia ognisk po akcji.",
+   "praktyka": "Ćwicz transport wody: ustal z gminą miejsca czerpania wody i punkty dla cystern. Po akcji zostaw wartę lub zaplanuj kontrolę zgliszcz - rekindle po nocy to nie wyjątek.",
+   "tematy": [
+    "woda",
+    "opony",
+    "rekindle",
+    "linie energetyczne"
+   ],
+   "powiazane": [
+    "Woda do gaszenia",
+    "Hydranty",
+    "Drogi pożarowe",
+    "Obciążenie ogniowe"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering",
+     "https://www.fireengineering.com/firefighting/ny-firefighters-faced-significant-challenges-during-fire-that-also-involved-hundred-of-tires/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-11-16-rose-township-amunicja",
+   "data": "2026-11-16",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "WYBUCHY W BUDYNKU GOSPODARCZYM",
+   "tytul": "Eksplodowała amunicja w płonącej stodole. Strażacy nie mogli wejść - w środku był człowiek",
+   "zajawka": "W stanie Michigan strażacy zastali stodołę w ogniu i słyszeli wybuchy. Dopiero po ugaszeniu znaleźli w gruzach 68-latka.",
+   "tresc": [
+    "W poniedziałek około 13:08 straż z North Oakland County dostała zgłoszenie o pożarze stodoły (pole barn) w Rose Township, z informacją, że może tam być osoba. Po przyjeździe strażacy zastali obiekt w płomieniach i zobaczyli kilka wybuchów, które uniemożliwiły bezpieczne wejście.",
+    "Zamknięto pobliską drogę. Strażacy gasili ogień i chronili sąsiednie budynki. Dowiedzieli się, że w stodole przechowywano amunicję. Po ugaszeniu w zgliszczach znaleziono 68-letniego mężczyznę - nie żył. Przyczyna pożaru nie została podana."
+   ],
+   "wniosek": "Amunicja i inne materiały wybuchowe w budynku gospodarczym zmieniają całą taktykę. Czasem najlepszą decyzją jest odmowa wejścia i walka z ogniem z dystansu.",
+   "praktyka": "Przy pierwszych wybuchach - zatrzymaj wejście, wycofaj ludzi, zamknij strefę (droga, sąsiedzi) i dopiero potem decyduj o gaszeniu. Dla inspektora: pytaj o składowanie amunicji, butli i środków pirotechnicznych w obiektach gospodarczych.",
+   "tematy": [
+    "wybuch",
+    "amunicja",
+    "budynek gospodarczy"
+   ],
+   "powiazane": [
+    "Przyczyny pożarów",
+    "Strefy Ex i wybuch"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (za The Detroit News)",
+     "https://www.fireengineering.com/firefighting/explosions-hampered-firefighters-at-fatal-mi-barn-fire/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-11-16-buffalo-mayday",
+   "data": "2026-11-16",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "MAYDAY",
+   "tytul": "Stracili wodę w natarciu. Kilka sekund później ogień uwięził strażaków",
+   "zajawka": "Sześciu strażaków rannych, uratowana 11-latka. Strażak w MAYDAY nie wiedział, po której stronie budynku jest.",
+   "tresc": [
+    "Buffalo (Nowy Jork), pożar domu, ludzie skakali z okien. Rota weszła na piętro. Linia na chwilę straciła wodę - według komendanta ogień uwięził strażaków w ciągu kilku sekund.",
+    "Ogłoszono MAYDAY. Uwięziony strażak meldował, że jest przy otwartym oknie, ale nie wiedział, po której stronie budynku.",
+    "Wszystkich wyprowadzono, uratowano 11-letnią dziewczynkę. Sześciu strażaków odniosło obrażenia (oparzenia, oczy, kręgosłup, dym) - wszyscy wyszli już ze szpitala."
+   ],
+   "wniosek": "Utrata wody w natarciu to zagrożenie życia, nie usterka. Strażak w MAYDAY musi umieć powiedzieć, gdzie jest.",
+   "praktyka": "Ćwicz meldunek MAYDAY z położeniem: piętro, strona budynku, przy czym jestem. Zapamiętaj stronę wejścia. Zabezpiecz linię zasilającą.",
+   "zrodla": [
+    [
+     "Firefighter Close Calls",
+     "https://www.firefighterclosecalls.com/six-buffalo-firefighters-injured-in-mayday-at-fire-with-rescue-of-child-new-york/"
+    ],
+    [
+     "Fire Engineering",
+     "https://www.fireengineering.com/firefighting/mayday-three-firefighters-among-six-injured-in-buffalo-ny-fire/"
+    ]
+   ],
+   "tematy": [
+    "MAYDAY",
+    "bezpieczeństwo strażaka",
+    "woda"
+   ],
+   "powiazane": [
+    "Woda do gaszenia"
+   ]
+  },
+  {
+   "id": "2026-11-16-phuket",
+   "data": "2026-11-16",
+   "kraj": "Tajlandia",
+   "etykieta": "MEDIA",
+   "naglowek": "POŻAR BUDYNKU",
+   "tytul": "11 ofiar w Phuket. Ogień był na parterze, ludzie ginęli piętra wyżej",
+   "zajawka": "Prawdopodobnie wybuchł transformator obok wypożyczalni motocykli z paliwem. Ocalała: „nie dało się znaleźć schodów”.",
+   "tresc": [
+    "Patong, budynek kilkukondygnacyjny z wypożyczalnią motocykli na parterze. Według śledczych prawdopodobnie wybuchł transformator, a zgromadzone paliwo i oleje przyspieszyły pożar.",
+    "Ofiary znaleziono na 3., 4. i 5. piętrze. Ponad 30 osób rannych, głównie zatrucia dymem. Jedna osoba uciekła przez dach na sąsiedni budynek."
+   ],
+   "wniosek": "Ogień na dole, ofiary na górze - zabija dym. Jedyna klatka schodowa bez drzwi działa jak komin.",
+   "praktyka": "Dla inspektora: źródło zapłonu przy materiałach palnych, paliwo pod częścią noclegową i otwarta klatka to trzy błędy naraz.",
+   "zrodla": [
+    [
+     "Thai PBS World",
+     "https://thaipbsworld.com/around-thailand/572806"
+    ]
+   ],
+   "tematy": [
+    "ewakuacja",
+    "dym",
+    "transformator"
+   ],
+   "powiazane": [
+    "Ewakuacja",
+    "Elektryka i PWP",
+    "Benzyna i ciecze palne"
+   ]
+  },
+  {
    "id": "2026-12-05-pocahontas-maska-zdjeta",
    "data": "2026-11-13",
    "kraj": "USA",
@@ -153,6 +281,11 @@
  ],
  "czywiesz": [
   {
+   "tekst": "Niemieckie straże z NRW mają darmową kartę A6 na pożary pojazdów elektrycznych. Zaleca ona najpierw obronę otoczenia, a gdy nie da się odsunąć sąsiednich obiektów, przeniesienie pojazdu.",
+   "zrodlo": "Feuerwehr-Magazin, 14.12.2026",
+   "zarchiwizowano": "2026-12-17"
+  },
+  {
    "tekst": "Komendy PSP przypominają, że choinkę ustawia się co najmniej metr od kominka, pieca, grzejnika i świeczek, a lampki przed snem i wyjściem z domu trzeba wyłączać. Nie ma znaczenia, czy drzewko jest żywe, czy sztuczne.",
    "zrodlo": "https://www.gov.pl/web/kmpsp-lomza/niebezpieczna-choinka",
    "zarchiwizowano": "2026-12-15"
@@ -175,6 +308,18 @@
  "badania": [],
  "baterie": [],
  "obserwuje": [
+  {
+   "tytul": "Robbins Lumber (Maine) - wybuch silosu",
+   "stan": "OSHA: 5 naruszeń i ponad 54 tys. dol. kar dla firmy. Stan ukarał 11 jednostek straży (kary w większości umorzone). Szczegółów naruszeń jeszcze brak.",
+   "ostatnio": "2026-11-19",
+   "zrodla": [
+    [
+     "Fire Engineering",
+     "https://www.fireengineering.com/fire-safety/me-lumber-company-faces-54k-in-fines-over-deadly-blast/"
+    ]
+   ],
+   "zarchiwizowano": "2026-12-17"
+  },
   {
    "tytul": "Nowe warunki techniczne budynków",
    "stan": "Stare WT straciły moc 20.09.2026, nowych jeszcze nie ogłoszono. Gdy się pojawią, zmieni się sporo wymiarów i wymagań.",

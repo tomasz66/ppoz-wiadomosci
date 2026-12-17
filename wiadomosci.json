@@ -1,6 +1,97 @@
 {
- "aktualizacja": "2026-12-16",
+ "aktualizacja": "2026-12-17",
  "wydarzenia": [
+  {
+   "id": "2026-12-16-leeseringen-silo-co2",
+   "data": "2026-12-16",
+   "kraj": "Niemcy",
+   "etykieta": "MEDIA",
+   "naglowek": "NIEMCY - POŻAR SILOSÓW, ZALANIE CO₂",
+   "tytul": "Leeseringen: ponad 30 godzin przy silosie z paszą. Glut gasili dwutlenkiem węgla",
+   "zajawka": "Ogień zaczął się w piwnicy zakładu paszowego i przeszedł na dwa silosy. Większy zalano CO₂, a potem trzeba było mierzyć, czy gaz nie został w hali.",
+   "tresc": [
+    "Według Feuerwehr-Magazin zgłoszenie o pożarze w piwnicy zakładu paszowego w Leeseringen (Dolna Saksonia) wpłynęło w poniedziałek o 7:32. Paliła się maszyna, która w chwili wykrycia pożaru jeszcze pracowała. Strażacy obawiali się, że żar trafił do silosu z około 60 tonami paszy. Później okazało się, że ogień objął silos paszowy i mniejszy silos pyłowy. W obu były gniazda żaru i szedł dym. W szczytowym momencie było tam około 100 strażaków.",
+    "Do większego silosu wezwano specjalny moduł gaśniczy CO₂ z Berufsfeuerwehr Hannover. Gaz wyparł tlen i zdusił żar. Silos opróżniono maszynowo jeszcze wieczorem. We wtorek przed dalszą pracą zmierzono stężenie CO₂ w halach produkcyjnych, bo gaz jest groźny także dla ludzi. W strefie po zalaniu pracowano wyłącznie w aparatach niezależnych od powietrza, więc potrzeba było wielu ratowników z aparatami i dużo sprzętu na wymianę. Przy kontroli kamerą termowizyjną znaleziono jeszcze gorące miejsce w miejscu zapłonu i dogaszono je wodą. Akcja zakończyła się we wtorek około 15:00."
+   ],
+   "wniosek": "Żar w silosie i w pyle potrafi tkwić długo. Zalanie gazem obojętnym działa, ale tworzy nowe zagrożenie: duszące atmosfery i ogromne zapotrzebowanie na aparaty.",
+   "praktyka": "Przy ocenie zakładów z silosami i pyłami zapytaj, kto i jak ma gasić wnętrze silosu, czy jest dostęp do gazu obojętnego i kto zmierzy atmosferę po zalaniu. Przy wejściu po akcji kontroluj termowizją miejsce zapłonu.",
+   "tematy": [
+    "silos",
+    "pyły",
+    "CO₂",
+    "atmosfera duszna"
+   ],
+   "powiazane": [
+    "Pyły",
+    "Strefy Ex i wybuch",
+    "Spalanie i pożar"
+   ],
+   "zrodla": [
+    [
+     "Feuerwehr-Magazin",
+     "https://www.feuerwehrmagazin.de/nachrichten/feuerwehr-flutet-brennendes-silo-mit-co%e2%82%82-146390"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-16-dfv-handbuch-wojsko",
+   "data": "2026-12-16",
+   "kraj": "Niemcy",
+   "etykieta": "RAPORT",
+   "naglowek": "NIEMCY - STRAŻ I WOJSKO",
+   "tytul": "Niemcy: wspólny podręcznik straży i Bundeswehry. Co robić przy wypadku z kolumną wojskową",
+   "zajawka": "DFV, AGBF i Bundeswehra wydały podręcznik współpracy cywilno-wojskowej. Są w nim karty na wypadki z pojazdami wojskowymi, kolumnami i transportami amunicji.",
+   "tresc": [
+    "Niemiecki Związek Straży Pożarnych (DFV), AGBF (komendanci straży zawodowych) i Bundeswehra opublikowały wspólny podręcznik współpracy cywilno-wojskowej. Pierwsza część opisuje podstawy: strukturę bezpieczeństwa państwa, ramy prawne i rolę straży w czterech fazach konfliktu. Druga zawiera wytyczne dla kadry kierowniczej, na razie dla fazy I, czyli zagrożeń hybrydowych.",
+    "Z podręcznika wynika m.in. że straż zawsze alarmuje żandarmerię wojskową (Feldjäger) i dowodzi akcją do czasu, gdy wojsko wyznaczy swoją strefę bezpieczeństwa. Siły ogranicza się do niezbędnych, a stanowisko dowodzenia ustala wspólnie. Nie fotografuje się i nie filmuje pojazdów oraz miejsca akcji, a telefony przechodzą w tryb samolotowy. Uzgodnienia idą przez łączność BOS, a nie komunikatory. Autorzy proponują włączyć temat do szkoleń."
+   ],
+   "wniosek": "Wypadek z konwojem wojskowym czy amunicją to zdarzenie, na które trzeba mieć plan współpracy zanim się zdarzy.",
+   "praktyka": "Na szkoleniu omów, kogo powiadomić i kto kieruje akcją przy zdarzeniu z udziałem pojazdów lub transportów wojskowych. Ustal zasady dokumentowania akcji na telefonach.",
+   "tematy": [
+    "wojsko",
+    "współpraca",
+    "szkolenia"
+   ],
+   "powiazane": [
+    "Szkolenia"
+   ],
+   "zrodla": [
+    [
+     "Feuerwehr-Magazin",
+     "https://www.feuerwehrmagazin.de/nachrichten/dfv-agbf-und-bundeswehr-legen-gemeinsames-handbuch-fuer-feuerwehren-vor-146371"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-16-channelview-lyondellbasell",
+   "data": "2026-12-16",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "USA - WYBUCH W ZAKŁADZIE CHEMICZNYM",
+   "tytul": "Teksas: wybuch i pożar w zakładzie LyondellBasell w Channelview. Mieszkańcy mieli zostać w domach",
+   "zajawka": "Po południu w środę doszło do eksplozji i pożaru w zakładzie. Ogień wznawiał się, a mieszkańcy dostali nakaz schronienia w miejscu.",
+   "tresc": [
+    "Według Fire Engineering w środę po południu doszło do wybuchu i pożaru w zakładzie LyondellBasell w Channelview w Teksasie. Na początku nie zgłoszono ofiar. Mieszkańcy dostali nakaz schronienia się na miejscu (shelter-in-place), który później odwołano.",
+    "Na terenie zakładu dochodziło do ponownych wznieceń ognia, a według doniesień pożar mógł się palić w nocy i w czwartek. Artykuł nie podaje przyczyny ani rodzaju instalacji, więc to na razie informacja prasowa bez ustaleń."
+   ],
+   "wniosek": "Przy awariach przemysłowych ochrona ludności często polega na zamknięciu się w budynkach, a nie na ewakuacji. Pożar bywa długi, bo wraca.",
+   "praktyka": "Sprawdź, czy w obiekcie przy zakładzie z substancjami niebezpiecznymi wiadomo, jak wyłączyć wentylację i uszczelnić pomieszczenia oraz jak dociera ostrzeżenie.",
+   "tematy": [
+    "przemysł",
+    "wybuch",
+    "schronienie"
+   ],
+   "powiazane": [
+    "Strefy Ex i wybuch",
+    "Ewakuacja"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering",
+     "https://www.fireengineering.com/technical-rescue/industrial/explosion-fire-at-tx-plant/"
+    ]
+   ]
+  },
   {
    "id": "2026-12-15-fsri-kurs-ev",
    "data": "2026-12-15",
@@ -2428,69 +2519,6 @@
    ]
   },
   {
-   "id": "2026-11-16-new-paltz-opony",
-   "data": "2026-11-16",
-   "kraj": "USA",
-   "etykieta": "MEDIA",
-   "naglowek": "BRAK WODY I LINIE NAD ZIEMIĄ",
-   "tytul": "Pożar hurtowni z setką opon: zerwane linie energetyczne i hydrant za daleko",
-   "zajawka": "W New Paltz (stan Nowy Jork) sprawa zaczęła się od wypadku przy słupie. Skończyła się pożarem magazynu bez dojazdu do wody.",
-   "tresc": [
-    "W poniedziałek 16 listopada 2026 r. rano straż z New Paltz jechała do wypadku, w którym auto uderzyło w słup. Potem doszło zgłoszenie o zerwanych liniach i pożarze domu, który strażacy szybko ugasili gaśnicą. O 9:32 w sklepie z wyposażeniem dla domowych piwowarów i win znaleźli gęsty dym, a około 9:50 ogień przebił się przez dach.",
-    "Do posesji nie dało się dojechać przez zerwane linie - jedna płonęła przy wjeździe. W pobliżu nie było hydrantu, a dojazd do najbliższego źródła blokowało zamknięte przejście pod autostradą. Wodę dowożono cysternami z liceum (2 mile w obie strony) i ze stawu (6 mil). W budynku było 200-300 opon, co - jak podała straż - pogorszyło pożar. Strażak doznał lekkiego urazu. 11 mieszkańców straciło dach nad głową. Następnego dnia rano doszło do rozgorzenia ognia na zgliszczach."
-   ],
-   "wniosek": "Zaopatrzenie w wodę to często największy problem akcji poza miastem. Do tego składowane opony i ponowne zapalenia ognisk po akcji.",
-   "praktyka": "Ćwicz transport wody: ustal z gminą miejsca czerpania wody i punkty dla cystern. Po akcji zostaw wartę lub zaplanuj kontrolę zgliszcz - rekindle po nocy to nie wyjątek.",
-   "tematy": [
-    "woda",
-    "opony",
-    "rekindle",
-    "linie energetyczne"
-   ],
-   "powiazane": [
-    "Woda do gaszenia",
-    "Hydranty",
-    "Drogi pożarowe",
-    "Obciążenie ogniowe"
-   ],
-   "zrodla": [
-    [
-     "Fire Engineering",
-     "https://www.fireengineering.com/firefighting/ny-firefighters-faced-significant-challenges-during-fire-that-also-involved-hundred-of-tires/"
-    ]
-   ]
-  },
-  {
-   "id": "2026-11-16-rose-township-amunicja",
-   "data": "2026-11-16",
-   "kraj": "USA",
-   "etykieta": "MEDIA",
-   "naglowek": "WYBUCHY W BUDYNKU GOSPODARCZYM",
-   "tytul": "Eksplodowała amunicja w płonącej stodole. Strażacy nie mogli wejść - w środku był człowiek",
-   "zajawka": "W stanie Michigan strażacy zastali stodołę w ogniu i słyszeli wybuchy. Dopiero po ugaszeniu znaleźli w gruzach 68-latka.",
-   "tresc": [
-    "W poniedziałek około 13:08 straż z North Oakland County dostała zgłoszenie o pożarze stodoły (pole barn) w Rose Township, z informacją, że może tam być osoba. Po przyjeździe strażacy zastali obiekt w płomieniach i zobaczyli kilka wybuchów, które uniemożliwiły bezpieczne wejście.",
-    "Zamknięto pobliską drogę. Strażacy gasili ogień i chronili sąsiednie budynki. Dowiedzieli się, że w stodole przechowywano amunicję. Po ugaszeniu w zgliszczach znaleziono 68-letniego mężczyznę - nie żył. Przyczyna pożaru nie została podana."
-   ],
-   "wniosek": "Amunicja i inne materiały wybuchowe w budynku gospodarczym zmieniają całą taktykę. Czasem najlepszą decyzją jest odmowa wejścia i walka z ogniem z dystansu.",
-   "praktyka": "Przy pierwszych wybuchach - zatrzymaj wejście, wycofaj ludzi, zamknij strefę (droga, sąsiedzi) i dopiero potem decyduj o gaszeniu. Dla inspektora: pytaj o składowanie amunicji, butli i środków pirotechnicznych w obiektach gospodarczych.",
-   "tematy": [
-    "wybuch",
-    "amunicja",
-    "budynek gospodarczy"
-   ],
-   "powiazane": [
-    "Przyczyny pożarów",
-    "Strefy Ex i wybuch"
-   ],
-   "zrodla": [
-    [
-     "Fire Engineering (za The Detroit News)",
-     "https://www.fireengineering.com/firefighting/explosions-hampered-firefighters-at-fatal-mi-barn-fire/"
-    ]
-   ]
-  },
-  {
    "id": "2026-11-20-ohio-bodycam",
    "data": "2026-11-20",
    "kraj": "USA",
@@ -2651,40 +2679,6 @@
    ]
   },
   {
-   "id": "2026-11-16-buffalo-mayday",
-   "data": "2026-11-16",
-   "kraj": "USA",
-   "etykieta": "MEDIA",
-   "naglowek": "MAYDAY",
-   "tytul": "Stracili wodę w natarciu. Kilka sekund później ogień uwięził strażaków",
-   "zajawka": "Sześciu strażaków rannych, uratowana 11-latka. Strażak w MAYDAY nie wiedział, po której stronie budynku jest.",
-   "tresc": [
-    "Buffalo (Nowy Jork), pożar domu, ludzie skakali z okien. Rota weszła na piętro. Linia na chwilę straciła wodę - według komendanta ogień uwięził strażaków w ciągu kilku sekund.",
-    "Ogłoszono MAYDAY. Uwięziony strażak meldował, że jest przy otwartym oknie, ale nie wiedział, po której stronie budynku.",
-    "Wszystkich wyprowadzono, uratowano 11-letnią dziewczynkę. Sześciu strażaków odniosło obrażenia (oparzenia, oczy, kręgosłup, dym) - wszyscy wyszli już ze szpitala."
-   ],
-   "wniosek": "Utrata wody w natarciu to zagrożenie życia, nie usterka. Strażak w MAYDAY musi umieć powiedzieć, gdzie jest.",
-   "praktyka": "Ćwicz meldunek MAYDAY z położeniem: piętro, strona budynku, przy czym jestem. Zapamiętaj stronę wejścia. Zabezpiecz linię zasilającą.",
-   "zrodla": [
-    [
-     "Firefighter Close Calls",
-     "https://www.firefighterclosecalls.com/six-buffalo-firefighters-injured-in-mayday-at-fire-with-rescue-of-child-new-york/"
-    ],
-    [
-     "Fire Engineering",
-     "https://www.fireengineering.com/firefighting/mayday-three-firefighters-among-six-injured-in-buffalo-ny-fire/"
-    ]
-   ],
-   "tematy": [
-    "MAYDAY",
-    "bezpieczeństwo strażaka",
-    "woda"
-   ],
-   "powiazane": [
-    "Woda do gaszenia"
-   ]
-  },
-  {
    "id": "2026-11-19-wedel-sufit",
    "data": "2026-11-19",
    "kraj": "Niemcy",
@@ -2747,37 +2741,6 @@
    ],
    "powiazane": [
     "Lasy i żniwa"
-   ]
-  },
-  {
-   "id": "2026-11-16-phuket",
-   "data": "2026-11-16",
-   "kraj": "Tajlandia",
-   "etykieta": "MEDIA",
-   "naglowek": "POŻAR BUDYNKU",
-   "tytul": "11 ofiar w Phuket. Ogień był na parterze, ludzie ginęli piętra wyżej",
-   "zajawka": "Prawdopodobnie wybuchł transformator obok wypożyczalni motocykli z paliwem. Ocalała: „nie dało się znaleźć schodów”.",
-   "tresc": [
-    "Patong, budynek kilkukondygnacyjny z wypożyczalnią motocykli na parterze. Według śledczych prawdopodobnie wybuchł transformator, a zgromadzone paliwo i oleje przyspieszyły pożar.",
-    "Ofiary znaleziono na 3., 4. i 5. piętrze. Ponad 30 osób rannych, głównie zatrucia dymem. Jedna osoba uciekła przez dach na sąsiedni budynek."
-   ],
-   "wniosek": "Ogień na dole, ofiary na górze - zabija dym. Jedyna klatka schodowa bez drzwi działa jak komin.",
-   "praktyka": "Dla inspektora: źródło zapłonu przy materiałach palnych, paliwo pod częścią noclegową i otwarta klatka to trzy błędy naraz.",
-   "zrodla": [
-    [
-     "Thai PBS World",
-     "https://thaipbsworld.com/around-thailand/572806"
-    ]
-   ],
-   "tematy": [
-    "ewakuacja",
-    "dym",
-    "transformator"
-   ],
-   "powiazane": [
-    "Ewakuacja",
-    "Elektryka i PWP",
-    "Benzyna i ciecze palne"
    ]
   },
   {
@@ -2920,6 +2883,16 @@
   }
  ],
  "nowosci": [
+  {
+   "tytul": "CNBOP-PIB: podcast o badaniu urządzeń przeciwpożarowych",
+   "tresc": "W 15. odcinku „Laboratorium Bezpieczeństwa” inżynier Marcin Ochenkowski opowiada o pracy laboratoriów CNBOP-PIB. Rozmowa dotyczy badań sygnalizacji pożarowej, dźwiękowych systemów ostrzegawczych, automatyki pożarniczej, oświetlenia awaryjnego i znaków bezpieczeństwa oraz możliwości użycia sztucznej inteligencji w detekcji pożaru.",
+   "zrodla": [
+    [
+     "CNBOP-PIB",
+     "https://cnbop.pl/laboratorium-bezpieczenstwa-15-od-wykrycia-pozaru-do-bezpiecznej-ewakuacji-jak-badamy-urzadzenia-przeciwpozarowe/"
+    ]
+   ]
+  },
   {
    "tytul": "Nadgodziny w PSP: limit płatnych godzin od 1 stycznia 2027 wyniesie 249",
    "tresc": "Z końcem grudnia kończy się drugi w tym roku okres rozliczeniowy czasu służby strażaków PSP. Maksymalna liczba godzin z rekompensatą pieniężną wynosi 229 w II półroczu 2026 i 249 w I półroczu 2027. Rekompensata za godzinę to 1/172 średniego miesięcznego uposażenia zasadniczego z dodatkami stałymi. Pieniądze za II półrocze 2026 powinny być wypłacone najpóźniej do 31 marca 2027.",
@@ -3101,6 +3074,10 @@
  ],
  "czywiesz": [
   {
+   "tekst": "Gniazda żaru w silosie z paszą potrafią tkwić godzinami. W Leeseringen strażacy zalali silos dwutlenkiem węgla, a przed powrotem do hali mierzyli, czy gaz się nie zebrał.",
+   "zrodlo": "Feuerwehr-Magazin, 16.12.2026"
+  },
+  {
    "tekst": "W pożarze magazynu w San Jose paliwem były trociny, lakier i farba ze stolarni. Pierwsze zgłoszenie mówiło o wybuchu, a ogień przeszedł na sąsiedni zakład w tym samym budynku.",
    "zrodlo": "https://www.fireengineering.com/firefighting/huge-san-jose-ca-warehouse-fire-began-in-cabinet-store/"
   },
@@ -3155,10 +3132,6 @@
   {
    "tekst": "W Phuket najwięcej ofiar było 3 piętra nad ogniskiem pożaru. Dym idzie do góry szybciej, niż człowiek schodzi w dół.",
    "zrodlo": ""
-  },
-  {
-   "tekst": "Niemieckie straże z NRW mają darmową kartę A6 na pożary pojazdów elektrycznych. Zaleca ona najpierw obronę otoczenia, a gdy nie da się odsunąć sąsiednich obiektów, przeniesienie pojazdu.",
-   "zrodlo": "Feuerwehr-Magazin, 14.12.2026"
   }
  ],
  "terminy": [
@@ -3224,6 +3197,17 @@
   }
  ],
  "obserwuje": [
+  {
+   "tytul": "Channelview (Teksas) - pożar w zakładzie LyondellBasell",
+   "stan": "Wybuch i pożar w środę 16.12. Ogień wznawiał się, nakaz schronienia w domach odwołano. Przyczyna nieznana.",
+   "ostatnio": "2026-12-17",
+   "zrodla": [
+    [
+     "Fire Engineering",
+     "https://www.fireengineering.com/technical-rescue/industrial/explosion-fire-at-tx-plant/"
+    ]
+   ]
+  },
   {
    "tytul": "Tunele Carlin (Nevada) - pożar po karambolu",
    "stan": "Pożar po wypadku 14 pojazdów (11.12), tunel częściowo zawalony. Straż szacowała, że ogień potrwa jeszcze 24-48 godzin. Informacje wstępne.",
@@ -3308,20 +3292,19 @@
      "https://www.fireengineering.com/news/report-details-confusion-lack-of-urgency-at-fire-that-killed-oh-firefighter/"
     ]
    ]
-  },
-  {
-   "tytul": "Robbins Lumber (Maine) - wybuch silosu",
-   "stan": "OSHA: 5 naruszeń i ponad 54 tys. dol. kar dla firmy. Stan ukarał 11 jednostek straży (kary w większości umorzone). Szczegółów naruszeń jeszcze brak.",
-   "ostatnio": "2026-11-19",
-   "zrodla": [
-    [
-     "Fire Engineering",
-     "https://www.fireengineering.com/fire-safety/me-lumber-company-faces-54k-in-fines-over-deadly-blast/"
-    ]
-   ]
   }
  ],
  "pytania": [
+  {
+   "p": "Po co mierzyć stężenie CO₂ w hali po zalaniu silosu gazem gaśniczym?",
+   "o": "Bo dwutlenek węgla wypiera tlen i jest groźny dla ludzi. Dopiero po pomiarze, że nic się nie zebrało, wolno wracać do pracy w hali.",
+   "data": "2026-12-17"
+  },
+  {
+   "p": "Kogo straż alarmuje przy wypadku z kolumną wojskową (wg niemieckiego podręcznika)?",
+   "o": "Zawsze żandarmerię wojskową. Straż kieruje akcją do czasu, aż wojsko wyznaczy własną strefę bezpieczeństwa.",
+   "data": "2026-12-17"
+  },
   {
    "p": "Dlaczego pożar w ścianie lub dachu z blachą trwa tak długo?",
    "o": "Ogień rozchodzi się w warstwach pod osłoną. W Filderhalle straż musiała otwierać elewację koparką, a akcja trwała ponad 8 godzin.",
