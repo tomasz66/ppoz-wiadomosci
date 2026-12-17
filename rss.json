@@ -1,6 +1,51 @@
 {
- "aktualizacja": "2026-12-17T05:06+00:00",
+ "aktualizacja": "2026-12-17T11:11+00:00",
  "wpisy": [
+  {
+   "zrodlo": "CNBOP-PIB",
+   "kraj": "PL",
+   "typ": "badania",
+   "tytul": "KOMUNIKAT CNBOP-PIB w sprawie możliwości stosowania różnych torów transmisji alarmów pożarowych",
+   "link": "https://cnbop.pl/komunikat-cnbop-pib-w-sprawie-mozliwosci-stosowania-roznych-torow-transmisji-alarmow-pozarowych/",
+   "data": "2026-12-17T10:46+00:00",
+   "opis": ""
+  },
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Tragiczny wypadek w Sobowie. Zginęło rodzeństwo",
+   "link": "https://remiza.pl/tragiczny-wypadek-w-sobowie-zginelo-rodzenstwo/",
+   "data": "2026-12-17T10:40+00:00",
+   "opis": "19-latek i jego 17-letnia siostra zginęli w wypadku, do którego doszło w czwartek rano w województwie świętokrzyskim. W akcji ratowniczej uczestniczyło sześć zastępów straży pożarnej."
+  },
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Zderzenie dwóch radiowozów w centrum Warszawy. Ranni policjanci",
+   "link": "https://remiza.pl/zderzenie-dwoch-radiowozow-w-centrum-warszawy-ranni-policjanci/",
+   "data": "2026-12-17T09:10+00:00",
+   "opis": "Troje policjantów trafiło do szpitala po zderzeniu dwóch radiowozów na placu Zawiszy w Warszawie. Jedną z policjantek musieli ewakuować strażacy."
+  },
+  {
+   "zrodlo": "Feuerwehr-Magazin",
+   "kraj": "DE",
+   "typ": "akcje",
+   "tytul": "Blaulicht im Bollerwagen-Format",
+   "link": "https://www.feuerwehrmagazin.de/nachrichten/blaulicht-im-bollerwagen-format-146397",
+   "data": "2026-12-17T05:33+00:00",
+   "opis": "Berkenthin (SH) – 17 Feuerwehrfahrzeuge im Kleinformat, jedes davon in Handarbeit entstanden, standen vor dem Feuerwehrhaus der FF Berkenthin im Kreis Herzogtum Lauenburg. Zum zweiten Mal fand dort das deutschlandweite Treffen der ..."
+  },
+  {
+   "zrodlo": "Fire Engineering",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "CA Fire Chief Announces Retirement",
+   "link": "https://www.fireengineering.com/firefighting/fire-leadership/ca-fire-chief-announces-retirement/",
+   "data": "2026-12-17T04:43+00:00",
+   "opis": "Amelia RichardsonPetaluma Argus-Courier(TNS) Jeff Schach, the Petaluma Fire Department’s current chief and a member of the department for more than 26 years, is hanging up his firefighter hat at the end of the year. City officials formally acknowledged Schach’"
+  },
   {
    "zrodlo": "Wildfire Today",
    "kraj": "Świat",
@@ -344,15 +389,6 @@
    "opis": "Exeter Township, Pennsylvania, has broken ground on a $19 million emergency services center that will bring its volunteer fire department and ambulance service provider together under one roof following more than 30 years of planning. The 30,000-square-foot fa"
   },
   {
-   "zrodlo": "Fire Engineering",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "HI Firefighters Rescue Eight Hikers After Night Spent Sheltering on Trail",
-   "link": "https://www.fireengineering.com/technical-rescue/hi-firefighters-rescue-eight-hikers-after-night-spent-sheltering-on-trail/",
-   "data": "2026-12-16T09:27+00:00",
-   "opis": "Honolulu firefighters rescued eight hikers stranded overnight on Manoa Falls Trail due to poor weather."
-  },
-  {
    "zrodlo": "Fire & Safety Journal Americas",
    "kraj": "Świat",
    "typ": "technologie",
@@ -524,15 +560,6 @@
    "opis": "Dwie osoby zginęły w katastrofie samolotu, do której doszło we wtorek po południu w miejscowości Złotniki w województwie podkarpackim."
   },
   {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Nowy garaż dla OSP Budzisław Kościelny za ponad milion złotych",
-   "link": "https://remiza.pl/nowy-garaz-dla-osp-budzislaw-koscielny-za-ponad-milion-zlotych/",
-   "data": "2026-12-15T19:10+00:00",
-   "opis": "Zakończyła się budowa nowego garażu dla strażaków z Ochotniczej Straży Pożarnej w Budzisławiu Kościelnym w powiecie konińskim. Inwestycję w całości sfinansowała gmina Kleczew."
-  },
-  {
    "zrodlo": "Firefighter Nation",
    "kraj": "USA",
    "typ": "taktyka",
@@ -558,15 +585,6 @@
    "link": "https://apoz.edu.pl/nowy-schron-w-malborku-inwestycja-w-bezpieczenstwo-mieszkancow/",
    "data": "2026-12-15T17:05+00:00",
    "opis": "W Malborku minister spraw wewnętrznych i administracji Marcin Kierwiński, z udziałem komendanta głównego PSP nadbryg. Wojciecha Kruczka, uroczyście otworzył nowy schron powiatowy przy KP PSP Malbork. W wydarzeniu uczestniczył Rektor-Komendant Akademii Pożarnic"
-  },
-  {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Strażacy gasili pożar, wójt zarzuca im niewiedzę. Poszło o wodę",
-   "link": "https://remiza.pl/strazacy-gasili-pozar-wojt-zarzuca-im-niewiedze-poszlo-o-wode/",
-   "data": "2026-12-15T16:26+00:00",
-   "opis": "Strażacy z Ochotniczych Straży Pożarnych w Kamienniku i Lipnikach zostali wezwani przez gminę do rozliczenia ilości wody zużytej podczas gaszenia pożaru suszarni w miejscowości Białowieża w województwie opolskim. Sprawa trafiła na sesję rady gminy, podczas któ"
   },
   {
    "zrodlo": "Firefighter Close Calls",
@@ -702,24 +720,6 @@
    "link": "https://www.feuerwehrmagazin.de/nachrichten/neue-taschenkarte-fuer-einsaetze-mit-e-fahrzeugen-146349",
    "data": "2026-12-14T15:16+00:00",
    "opis": "Münster (NW) – Wie gehen Einsatzkräfte vor, wenn ein Elektroauto, ein E-Bus oder ein batterieelektrischer Lkw verunglückt oder brennt? Antworten darauf liefert eine Taschenkarte im DIN-A6-Format, die AGBF NRW, IdF NRW und VdF NRW gemeinsam ..."
-  },
-  {
-   "zrodlo": "Akademia Pożarnicza",
-   "kraj": "PL",
-   "typ": "badania",
-   "tytul": "W Akademii Pożarniczej odbyła się uroczystość jubileuszu pracy i służby",
-   "link": "https://apoz.edu.pl/w-akademii-pozarniczej-odbyla-sie-uroczystosc-jubileuszu-pracy-i-sluzby/",
-   "data": "2026-12-14T14:24+00:00",
-   "opis": "W Akademii Pożarniczej odbyła się uroczystość jubileuszu pracy i służby. Spotkaliśmy się, aby wyrazić uznanie i wdzięczność osobom, które obchodzą 30 i 35-lecie pracy oraz służby na rzecz ochrony przeciwpożarowej, ratownictwa i bezpieczeństwa wewnętrznego. W g"
-  },
-  {
-   "zrodlo": "NIPV - holenderski instytut bezpieczeństwa",
-   "kraj": "NL",
-   "typ": "badania",
-   "tytul": "Bijeenkomst Onderwijs in Opdracht: samen ophalen, verbinden en vooruitkijken",
-   "link": "https://nipv.nl/nieuws/bijeenkomst-onderwijs-in-opdracht-samen-ophalen-verbinden-en-vooruitkijken",
-   "data": "2026-12-14T13:59+00:00",
-   "opis": "Hoe zorgen we ervoor dat bijscholingen en vakbekwaamheidsontwikkeling blijven aansluiten bij de praktijk? Die vraag stond centraal tijdens de bijeenkomst Onderwijs in Opdracht. Het bericht Bijeenkomst Onderwijs in Opdracht: samen ophalen, verbinden en vooruitk"
   }
  ],
  "bledy": [
