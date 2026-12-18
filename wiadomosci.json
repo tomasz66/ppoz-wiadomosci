@@ -1,6 +1,128 @@
 {
- "aktualizacja": "2026-12-17",
+ "aktualizacja": "2026-12-18",
  "wydarzenia": [
+  {
+   "id": "2026-12-17-londonderry-nh-flashover-niosh",
+   "data": "2026-12-17",
+   "kraj": "USA",
+   "etykieta": "RAPORT",
+   "naglowek": "USA - FLASHOVER, RAPORT NIOSH",
+   "tytul": "Londonderry: porucznik w płomieniach, bo nikt nie sprawdził, czy wąż jest pod wodą",
+   "zajawka": "NIOSH opisał pożar domu z 2 października 2026. Źle zrozumiana odpowiedź dziecka, rozmowa bez końca i wąż bez wody skończyły się poparzeniem strażaka.",
+   "tresc": [
+    "Według NIOSH, który opisuje Fire Engineering, 2 października 2026 w Londonderry (New Hampshire) pożar objął dom drewniany z poddaszem. Porucznik z wozu Truck 1 wszedł od frontu, bo odpowiedź małej dziewczynki na pytanie, czy ktoś jest w środku, zrozumiano jako informację o uwięzionej osobie. Po około 3 metrach ogień szybko przeszedł przez kuchnię, jadalnię i salon. Porucznik schował się pod stołem, wyszedł frontowymi drzwiami, a koledzy zgasili płomienie na jego ubraniu. Miał oparzenia i złamaną nogę.",
+    "NIOSH wskazał kilka przyczyn. Między zespołem poszukiwania a dowódcą akcji prawie nie było wymiany informacji o warunkach w domu i o zmianie rozkazu dla Truck 1 (miał nawodnić linię osłaniającą szukających). Truck 1 zaczął rozwijać linię, ale przerwał, gdy przyjechał Engine 3. Załoga Engine 3 uznała z kolei, że linię da Truck 1, i podłączyła do niej zasilanie. Żadna z załóg nie zauważyła, że linia nie jest napełniona wodą, gdy porucznik wszedł do budynku. Informacja o możliwych osobach w domu dodała presji i przyspieszyła decyzje."
+   ],
+   "wniosek": "Presja czasu przy domniemanej osobie w środku nie zwalnia z zasady: nie wchodzimy bez wody. Każda linia osłaniająca musi mieć jednego właściciela.",
+   "praktyka": "Na odprawie ćwicz zasadę: wchodzący do poszukiwania pytają głośno 'linia napełniona?' i czekają na potwierdzenie. Informację od świadka (zwłaszcza dziecka) powtarzaj w pytaniu zamkniętym i potwierdzaj drugą osobą.",
+   "tematy": [
+    "flashover",
+    "komunikacja",
+    "linia gaśnicza",
+    "NIOSH"
+   ],
+   "powiazane": [
+    "Spalanie i pożar",
+    "Szkolenia"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering",
+     "https://www.fireengineering.com/firefighting/niosh-communication-breakdowns-uncharged-hoseline-were-factors-in-nh-firefighter-injury-during-flashover/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-17-maryland-czujnik-co-remiza",
+   "data": "2026-12-17",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "USA - CZAD W REMIZIE",
+   "tytul": "Maryland: czujnik czadu kupiony za własne pieniądze obudził strażaków w remizie",
+   "zajawka": "W remizie Station 816 w hrabstwie Prince George's nad ranem odezwał się czujnik. Stężenie CO przekroczyło 50 ppm. Czujnik kupili sami strażacy.",
+   "tresc": [
+    "Według komunikatu związku zawodowego Local 1619, opublikowanego przez Firefighter Close Calls, około 3:00 w nocy strażaków ze Station 816 obudził alarm czujnika tlenku węgla. Źródłem miał być duży wyciek CO z komercyjnej instalacji HVAC remizy, a odczyty w całym budynku przekraczały 50 ppm.",
+    "Związek podaje, że czujnik w części sypialnej strażacy kupili sami. Zarzuca też zarządowi straży, że w rokowaniach zbiorowych sprzeciwia się zapisom o obowiązku sprawnych czujek dymu i czadu w remizach, oraz że związek dokumentował naruszenia przepisów pożarowych w kilku remizach. To stanowisko jednej ze stron sporu. Straż nie przedstawiła tu swojej wersji."
+   ],
+   "wniosek": "Czad nie omija nawet strażaków. Gdzie ludzie śpią, tam czujnik musi być sprawny, bo sami go nie wyczują.",
+   "praktyka": "Sprawdź w obiektach z noclegiem (remizy, pensjonaty, internaty) czy czujniki CO są przy sypialniach, czy mają ważny termin i czy ktoś je testuje. Kotły, wentylacja i instalacje grzewcze z wyciągiem sprawdzaj przed sezonem.",
+   "tematy": [
+    "czad",
+    "czujniki",
+    "remiza"
+   ],
+   "powiazane": [
+    "Tlenek węgla (czad)",
+    "Czujki i SSP"
+   ],
+   "zrodla": [
+    [
+     "Firefighter Close Calls (komunikat Local 1619)",
+     "https://www.firefighterclosecalls.com/co-alarm-saves-firefighters-maryland/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-17-fall-river-gabriel-house-akt-oskarzenia",
+   "data": "2026-12-17",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "USA - DOM OPIEKI, AKT OSKARŻENIA",
+   "tytul": "Fall River: akt oskarżenia po pożarze domu opieki, w którym zginęło 10 osób",
+   "zajawka": "Właściciel firmy prowadzącej Gabriel House i jeszcze jedna osoba oskarżeni o nieumyślne spowodowanie śmierci. Pożar z lipca 2025 był najtragiczniejszy w Massachusetts od ponad 40 lat.",
+   "tresc": [
+    "Według AP (za Fire Engineering) firma Gabriel Care, jej właściciel Dennis Etzkorn i trzecia osoba zostali oskarżeni o dziewięć zarzutów nieumyślnego spowodowania śmierci przez zaniedbanie obowiązków. Firma i właściciel odpowiadają też za dopuszczenie do znęcania się nad osobami starszymi lub niepełnosprawnymi. Pożar w trzykondygnacyjnym domu opieki w Fall River w lipcu 2025 zabił 10 mieszkańców i zranił dziesiątki. Część osób wołała o pomoc, wisząc w oknach.",
+    "Śledczy podawali, że ogień powstał nieumyślnie. Wskazywali papierosa albo usterkę elektryczną urządzenia do tlenu. Obrońca właściciela mówi, że inspektorzy trzykrotnie przed pożarem uznali instalację tryskaczową za sprawną, w tym pięć dni wcześniej, i zapowiada obronę. Zarzuty nie są wyrokiem. Po tragedii stan zaostrzył kontrole w domach opieki."
+   ],
+   "wniosek": "Za pożar w obiekcie z osobami niesamodzielnymi może odpowiadać nie tylko sprawca zapłonu, ale też zarządzający. Sprawna tryskaczownia to za mało, jeśli ludzie nie mogą szybko wyjść.",
+   "praktyka": "W obiektach opieki sprawdź, ile osób wymaga pomocy przy ewakuacji i czy plan personelu na noc to uwzględnia. Zapytaj o zasady palenia i o użytkowanie koncentratorów tlenu (kable, miejsce ustawienia, zakaz źródeł zapłonu).",
+   "tematy": [
+    "dom opieki",
+    "ewakuacja",
+    "odpowiedzialność"
+   ],
+   "powiazane": [
+    "Ewakuacja",
+    "Obowiązki właściciela",
+    "Tryskacze"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (AP)",
+     "https://www.fireengineering.com/fire-safety/owner-of-ma-assisted-living-company-indicted-over-fire-that-killed-10/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-17-usa-ustawa-baterie-rowery",
+   "data": "2026-12-17",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "USA - BATERIE LI-ION W ROWERACH",
+   "tytul": "USA: federalna ustawa o bateriach do e-rowerów i hulajnóg. Standardy w 180 dni",
+   "zajawka": "Prezydent USA podpisał 9 grudnia ustawę, która każe komisji CPSC ustalić obowiązkowe normy bezpieczeństwa dla baterii litowo-jonowych w mikromobilności.",
+   "tresc": [
+    "Według International Fire & Safety Journal ustawa Setting Consumer Standards for Lithium-Ion Batteries Act została podpisana 9 grudnia 2026. Przeszła w Izbie Reprezentantów w 2025 roku, a Senat przyjął ją jednogłośnie w listopadzie. Nakłada na Consumer Product Safety Commission obowiązek wydania norm w ciągu 180 dni od wejścia w życie.",
+    "Tło stanowią pożary w Nowym Jorku. Źródło podaje, że ok. miesiąc wcześniej w pożarze związanym z baterią litowo-jonową w Sunset Park zginęło sześć osób, a w 2026 roku w mieście odnotowano ponad 400 pożarów takich baterii. Od 2019 roku, według danych FDNY, spowodowały one 46 zgonów i 628 rannych."
+   ],
+   "wniosek": "Regulacje dopiero powstają. Do tego czasu ryzyko leży po stronie użytkownika i właściciela obiektu.",
+   "praktyka": "Przy kontrolach i szkoleniach pytaj o miejsce ładowania hulajnóg i rowerów: nie na drodze ewakuacji, nie na noc, ładowarka oryginalna, bez przykrywania. Dotyczy też pensjonatów i wypożyczalni.",
+   "tematy": [
+    "baterie",
+    "e-bike",
+    "litowo-jonowe"
+   ],
+   "powiazane": [
+    "Akumulatory i baterie",
+    "Przyczyny pożarów"
+   ],
+   "zrodla": [
+    [
+     "International Fire & Safety Journal",
+     "https://fireandsafetyjournalamericas.com/trump-e-bike-battery-safety-bill/"
+    ]
+   ]
+  },
   {
    "id": "2026-12-16-leeseringen-silo-co2",
    "data": "2026-12-16",
@@ -2884,6 +3006,16 @@
  ],
  "nowosci": [
   {
+   "tytul": "CNBOP-PIB: różne tory transmisji alarmów pożarowych (GSM, światłowód)",
+   "tresc": "Instytut dopuszcza różne tory transmisji alarmów, ale do dopuszczenia lub KOT potrzebne są badania zgodne z PN-EN 54-21 i pkt 10.4 załącznika do rozporządzenia MSWiA. Przy GSM operator monitoringu musi mieć pozwolenie radiowe na wyłączność. Każdy przypadek CNBOP rozpatruje indywidualnie.",
+   "zrodla": [
+    [
+     "CNBOP-PIB",
+     "https://cnbop.pl/komunikat-cnbop-pib-w-sprawie-mozliwosci-stosowania-roznych-torow-transmisji-alarmow-pozarowych/"
+    ]
+   ]
+  },
+  {
    "tytul": "CNBOP-PIB: podcast o badaniu urządzeń przeciwpożarowych",
    "tresc": "W 15. odcinku „Laboratorium Bezpieczeństwa” inżynier Marcin Ochenkowski opowiada o pracy laboratoriów CNBOP-PIB. Rozmowa dotyczy badań sygnalizacji pożarowej, dźwiękowych systemów ostrzegawczych, automatyki pożarniczej, oświetlenia awaryjnego i znaków bezpieczeństwa oraz możliwości użycia sztucznej inteligencji w detekcji pożaru.",
    "zrodla": [
@@ -3074,6 +3206,10 @@
  ],
  "czywiesz": [
   {
+   "tekst": "Nawet strażacy potrafią spać w remizie bez czujnika czadu. W Maryland stężenie CO przekroczyło 50 ppm, a obudził ich czujnik kupiony z własnych pieniędzy.",
+   "zrodlo": "Firefighter Close Calls, 18.12.2026"
+  },
+  {
    "tekst": "Gniazda żaru w silosie z paszą potrafią tkwić godzinami. W Leeseringen strażacy zalali silos dwutlenkiem węgla, a przed powrotem do hali mierzyli, czy gaz się nie zebrał.",
    "zrodlo": "Feuerwehr-Magazin, 16.12.2026"
   },
@@ -3128,10 +3264,6 @@
   {
    "tekst": "Z każdego miejsca w budynku do gaśnicy ma być najwyżej 30 m.",
    "zrodlo": "§ 33 ust. 1 rozp. 2010"
-  },
-  {
-   "tekst": "W Phuket najwięcej ofiar było 3 piętra nad ogniskiem pożaru. Dym idzie do góry szybciej, niż człowiek schodzi w dół.",
-   "zrodlo": ""
   }
  ],
  "terminy": [
@@ -3197,6 +3329,17 @@
   }
  ],
  "obserwuje": [
+  {
+   "tytul": "Fall River (Massachusetts) - akt oskarżenia po pożarze Gabriel House",
+   "stan": "Firma, właściciel i jedna osoba oskarżeni o nieumyślne spowodowanie śmierci 9 osób. Obrona zapowiada walkę, zarzuty nie są wyrokiem.",
+   "ostatnio": "2026-12-18",
+   "zrodla": [
+    [
+     "Fire Engineering (AP)",
+     "https://www.fireengineering.com/fire-safety/owner-of-ma-assisted-living-company-indicted-over-fire-that-killed-10/"
+    ]
+   ]
+  },
   {
    "tytul": "Channelview (Teksas) - pożar w zakładzie LyondellBasell",
    "stan": "Wybuch i pożar w środę 16.12. Ogień wznawiał się, nakaz schronienia w domach odwołano. Przyczyna nieznana.",
@@ -3277,24 +3420,19 @@
      "https://www.fireengineering.com/firefighting/indonesian-rescuers-race-to-find-34-missing-workers-after-a-deadly-candy-factory-fire/"
     ]
    ]
-  },
-  {
-   "tytul": "North Royalton (Ohio) - śmierć strażaka Ryana Milligana",
-   "stan": "Pożar 2.11.2026, MAYDAY w piwnicy. Raporty strażaków z Seven Hills (4.12) opisują brak jasnego dowodzenia; szef Broadview Heights wskazuje na zerwaną linię energetyczną. Pożar uznano za wypadek, czekamy na raport NIOSH i stanowego marszałka pożarowego.",
-   "ostatnio": "2026-12-04",
-   "zrodla": [
-    [
-     "Fire Engineering",
-     "https://www.fireengineering.com/firefighting/north-royalton-oh-firefighter-from-fire-that-claimed-his-life-chief-says/"
-    ],
-    [
-     "Fire Engineering (cleveland.com)",
-     "https://www.fireengineering.com/news/report-details-confusion-lack-of-urgency-at-fire-that-killed-oh-firefighter/"
-    ]
-   ]
   }
  ],
  "pytania": [
+  {
+   "p": "Po co przed wejściem do poszukiwania sprawdzać, czy linia gaśnicza jest napełniona wodą?",
+   "o": "Bo bez wody nie da się zatrzymać nagłego rozwoju pożaru. W Londonderry porucznik wszedł do domu z nienapełnioną linią i został poparzony we flashoverze.",
+   "data": "2026-12-18"
+  },
+  {
+   "p": "Czy czujnik tlenku węgla jest potrzebny w remizie?",
+   "o": "Tak, tam gdzie ktoś śpi. W remizie w Maryland to czujnik kupiony przez strażaków obudził ich przy stężeniu CO powyżej 50 ppm.",
+   "data": "2026-12-18"
+  },
   {
    "p": "Po co mierzyć stężenie CO₂ w hali po zalaniu silosu gazem gaśniczym?",
    "o": "Bo dwutlenek węgla wypiera tlen i jest groźny dla ludzi. Dopiero po pomiarze, że nic się nie zebrało, wolno wracać do pracy w hali.",
@@ -4037,6 +4175,18 @@
   }
  ],
  "baterie": [
+  {
+   "tytul": "USA: ustawa o normach dla baterii e-rowerów i hulajnóg",
+   "tresc": "Podpisana 9 grudnia 2026. Komisja CPSC ma w 180 dni ustalić obowiązkowe standardy. W Nowym Jorku od 2019 roku baterie li-ion spowodowały 46 zgonów i 628 rannych (dane FDNY).",
+   "etykieta": "MEDIA",
+   "link": "#/wiadomosci/w/2026-12-17-usa-ustawa-baterie-rowery",
+   "zrodla": [
+    [
+     "International Fire & Safety Journal",
+     "https://fireandsafetyjournalamericas.com/trump-e-bike-battery-safety-bill/"
+    ]
+   ]
+  },
   {
    "tytul": "Pożary BEV w Polsce: 44 w 9 miesięcy, akcje do 15 godzin",
    "tresc": "Średnio 3 h 5 min na pożar BEV, najdłuższa akcja (elektryczny pickup) trwała 15 h 34 min. Wstępne przyczyny: usterki 40,9 proc.",

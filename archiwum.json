@@ -281,6 +281,11 @@
  ],
  "czywiesz": [
   {
+   "tekst": "W Phuket najwięcej ofiar było 3 piętra nad ogniskiem pożaru. Dym idzie do góry szybciej, niż człowiek schodzi w dół.",
+   "zrodlo": "",
+   "zarchiwizowano": "2026-12-18"
+  },
+  {
    "tekst": "Niemieckie straże z NRW mają darmową kartę A6 na pożary pojazdów elektrycznych. Zaleca ona najpierw obronę otoczenia, a gdy nie da się odsunąć sąsiednich obiektów, przeniesienie pojazdu.",
    "zrodlo": "Feuerwehr-Magazin, 14.12.2026",
    "zarchiwizowano": "2026-12-17"
@@ -308,6 +313,22 @@
  "badania": [],
  "baterie": [],
  "obserwuje": [
+  {
+   "tytul": "North Royalton (Ohio) - śmierć strażaka Ryana Milligana",
+   "stan": "Pożar 2.11.2026, MAYDAY w piwnicy. Raporty strażaków z Seven Hills (4.12) opisują brak jasnego dowodzenia; szef Broadview Heights wskazuje na zerwaną linię energetyczną. Pożar uznano za wypadek, czekamy na raport NIOSH i stanowego marszałka pożarowego.",
+   "ostatnio": "2026-12-04",
+   "zrodla": [
+    [
+     "Fire Engineering",
+     "https://www.fireengineering.com/firefighting/north-royalton-oh-firefighter-from-fire-that-claimed-his-life-chief-says/"
+    ],
+    [
+     "Fire Engineering (cleveland.com)",
+     "https://www.fireengineering.com/news/report-details-confusion-lack-of-urgency-at-fire-that-killed-oh-firefighter/"
+    ]
+   ],
+   "zarchiwizowano": "2026-12-18"
+  },
   {
    "tytul": "Robbins Lumber (Maine) - wybuch silosu",
    "stan": "OSHA: 5 naruszeń i ponad 54 tys. dol. kar dla firmy. Stan ukarał 11 jednostek straży (kary w większości umorzone). Szczegółów naruszeń jeszcze brak.",
