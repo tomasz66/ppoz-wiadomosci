@@ -1,0 +1,816 @@
+{
+ "sprawdzono": "2026-12-18",
+ "ile_aktow": 24,
+ "zmiany": [
+  {
+   "id": "DU/2026/1709",
+   "rodzaj": "ZMIANA",
+   "data": "2026-12-16",
+   "od": "2026-12-31",
+   "tytul": "Ustawa z dnia 19 listopada 2026 r. o usprawnieniu procesu inwestycyjnego w zakresie kluczowych inwestycji infrastrukturalnych",
+   "dotyczy": [
+    {
+     "eli": "DU/1994/414",
+     "nazwa": "Prawo budowlane",
+     "od": "2026-12-31"
+    }
+   ],
+   "glowny": false,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001709",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1709/text.pdf",
+   "wykryto": "2026-12-18"
+  },
+  {
+   "id": "DU/2026/1678",
+   "rodzaj": "NOWY AKT",
+   "data": "2026-12-14",
+   "od": "2026-12-15",
+   "tytul": "Rozporządzenie Ministra Energii z dnia 9 grudnia 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać sieci gazowe i ich usytuowanie",
+   "dotyczy": [],
+   "glowny": true,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001678",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1678/text.pdf",
+   "wykryto": "2026-12-18",
+   "krotko": "Nowe warunki techniczne sieci gazowych",
+   "co": "Nowe warunki techniczne dla sieci gazowych. Zastępują rozporządzenie Dz.U. poz. 640, które straciło moc 21.09.2026.",
+   "dla": "Przydatne przy odległościach gazociągu od budynku. Dotyczy sieci, a nie instalacji gazowej wewnątrz budynku."
+  },
+  {
+   "id": "DU/2026/1632",
+   "rodzaj": "ZMIANA",
+   "data": "2026-12-07",
+   "od": "2026-12-22",
+   "tytul": "Ustawa z dnia 8 października 2026 r. o zmianie ustawy - Prawo ochrony środowiska oraz niektórych innych ustaw",
+   "dotyczy": [
+    {
+     "eli": "DU/2001/627",
+     "nazwa": "Prawo ochrony środowiska (poważne awarie)",
+     "od": "2026-12-22"
+    }
+   ],
+   "glowny": false,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001632",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1632/text.pdf",
+   "wykryto": "2026-12-18"
+  },
+  {
+   "id": "DU/2026/1604",
+   "rodzaj": "ZMIANA",
+   "data": "2026-12-03",
+   "od": "2027-01-01",
+   "tytul": "Ustawa z dnia 22 października 2026 r. o zmianie ustawy o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne oraz niektórych innych ustaw",
+   "dotyczy": [
+    {
+     "eli": "DU/2001/627",
+     "nazwa": "Prawo ochrony środowiska (poważne awarie)",
+     "od": "2027-01-01"
+    }
+   ],
+   "glowny": false,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001604",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1604/text.pdf",
+   "wykryto": "2026-12-18"
+  },
+  {
+   "id": "DU/2026/1579",
+   "rodzaj": "NOWY AKT",
+   "data": "2026-11-30",
+   "od": "2026-12-01",
+   "tytul": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych",
+   "dotyczy": [],
+   "glowny": true,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001579",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1579/text.pdf",
+   "wykryto": "2026-12-18",
+   "krotko": "Nowe warunki techniczne budynków (WT 2026)",
+   "co": "Są nowe warunki techniczne budynków. Zastępują rozporządzenie z 2002 r., które straciło moc we wrześniu, i przepisy o użytkowaniu budynków mieszkalnych z 1999 r. Bezpieczeństwo pożarowe jest teraz w dziale VI, od § 217. Doszły rozdziały o fotowoltaice i o magazynach energii powyżej 2 kWh. Przykład: pomieszczenie z falownikiem musi mieć autonomiczną czujkę dymu, chyba że chroni je system sygnalizacji pożarowej albo stałe samoczynne urządzenie gaśnicze (§ 305 ust. 4).",
+   "dla": "Numery paragrafów z WT 2002 nie pasują do nowego aktu. Zanim powołasz się na paragraf, ustal, według których przepisów powstał budynek. Do spraw rozpoczętych przed 1.12.2026 stosuje się co do zasady stare WT (§ 394)."
+  },
+  {
+   "id": "DU/2026/1473",
+   "rodzaj": "TEKST JEDNOLITY",
+   "data": "2026-11-09",
+   "od": "",
+   "tytul": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 2 października 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o Państwowej Straży Pożarnej",
+   "dotyczy": [
+    {
+     "eli": "DU/1991/400",
+     "nazwa": "Ustawa o Państwowej Straży Pożarnej",
+     "od": ""
+    }
+   ],
+   "glowny": false,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001473",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1473/text.pdf",
+   "wykryto": "2026-12-18"
+  },
+  {
+   "id": "DU/2026/1466",
+   "rodzaj": "ZMIANA",
+   "data": "2026-11-06",
+   "od": "2026-11-21",
+   "tytul": "Ustawa z dnia 8 października 2026 r. o zmianie ustawy - Prawo o ruchu drogowym oraz niektórych innych ustaw",
+   "dotyczy": [
+    {
+     "eli": "DU/1997/553",
+     "nazwa": "Kodeks karny",
+     "od": "2026-11-21"
+    }
+   ],
+   "glowny": false,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001466",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1466/text.pdf",
+   "wykryto": "2026-12-18"
+  },
+  {
+   "id": "DU/2026/1453",
+   "rodzaj": "TEKST JEDNOLITY",
+   "data": "2026-11-04",
+   "od": "",
+   "tytul": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 22 października 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy - Prawo ochrony środowiska",
+   "dotyczy": [
+    {
+     "eli": "DU/2001/627",
+     "nazwa": "Prawo ochrony środowiska (poważne awarie)",
+     "od": ""
+    }
+   ],
+   "glowny": false,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001453",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1453/text.pdf",
+   "wykryto": "2026-12-18"
+  },
+  {
+   "id": "DU/2026/1372",
+   "rodzaj": "TEKST JEDNOLITY",
+   "data": "2026-10-21",
+   "od": "",
+   "tytul": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 2 października 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy - Kodeks wykroczeń",
+   "dotyczy": [
+    {
+     "eli": "DU/1971/114",
+     "nazwa": "Kodeks wykroczeń (art. 82)",
+     "od": ""
+    }
+   ],
+   "glowny": false,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001372",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1372/text.pdf",
+   "wykryto": "2026-12-18"
+  },
+  {
+   "id": "DU/2026/1347",
+   "rodzaj": "ZMIANA",
+   "data": "2026-10-16",
+   "od": "2026-12-01",
+   "tytul": "Ustawa z dnia 4 września 2026 r. o zmianie ustawy o odnawialnych źródłach energii oraz niektórych innych ustaw",
+   "dotyczy": [
+    {
+     "eli": "DU/1994/414",
+     "nazwa": "Prawo budowlane",
+     "od": "2026-10-17"
+    }
+   ],
+   "glowny": false,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001347",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1347/text.pdf",
+   "wykryto": "2026-12-18"
+  },
+  {
+   "id": "DU/2026/1342",
+   "rodzaj": "TEKST JEDNOLITY",
+   "data": "2026-10-16",
+   "od": "",
+   "tytul": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 2 października 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy - Kodeks karny",
+   "dotyczy": [
+    {
+     "eli": "DU/1997/553",
+     "nazwa": "Kodeks karny",
+     "od": ""
+    }
+   ],
+   "glowny": false,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001342",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1342/text.pdf",
+   "wykryto": "2026-12-18"
+  },
+  {
+   "id": "DU/2026/1336",
+   "rodzaj": "TEKST JEDNOLITY",
+   "data": "2026-10-15",
+   "od": "",
+   "tytul": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 2 października 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy - Kodeks postępowania w sprawach o wykroczenia",
+   "dotyczy": [
+    {
+     "eli": "DU/2001/1148",
+     "nazwa": "Kodeks postępowania w sprawach o wykroczenia (mandaty)",
+     "od": ""
+    }
+   ],
+   "glowny": false,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001336",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1336/text.pdf",
+   "wykryto": "2026-12-18"
+  },
+  {
+   "id": "DU/2026/1276",
+   "rodzaj": "ZMIANA",
+   "data": "2026-09-29",
+   "od": "2026-09-30",
+   "tytul": "Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 28 września 2026 r. zmieniające rozporządzenie w sprawie ochrony przeciwpożarowej budynków, innych obiektów budowlanych i terenów",
+   "dotyczy": [
+    {
+     "eli": "DU/2010/719",
+     "nazwa": "Rozporządzenie o ochronie ppoż. budynków (2010)",
+     "od": "2026-09-30"
+    }
+   ],
+   "glowny": true,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001276",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1276/text.pdf",
+   "wykryto": "2026-12-18",
+   "co": "Do obowiązków z § 4 ust. 2 doszedł pkt 7: oznakowanie punktów schronienia. Na budynku tabliczka 200 × 200 mm z niebieskim trójkątem na pomarańczowym tle, pod nią zielona tabliczka „PUNKT SCHRONIENIA” 100 × 200 mm. Na drzwiach naklejki 80 × 80 mm.",
+   "dla": "Punkty wyznaczone przed 30.09.2026 trzeba oznakować do 31.12.2026. Dopisz to do obchodu i do instrukcji bezpieczeństwa pożarowego."
+  },
+  {
+   "id": "DU/2002/690#uchylony",
+   "rodzaj": "UCHYLONY",
+   "data": "2026-09-21",
+   "od": "2026-09-21",
+   "tytul": "Rozporządzenie Ministra Infrastruktury z dnia 12 kwietnia 2002 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie.",
+   "dotyczy": [
+    {
+     "eli": "DU/2002/690",
+     "nazwa": "Warunki techniczne budynków (WT 2002)",
+     "od": "2026-09-21"
+    }
+   ],
+   "glowny": true,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20020750690",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2002/690/text.pdf",
+   "wykryto": "2026-12-18",
+   "co": "Stare warunki techniczne budynków (WT 2002) straciły moc. Od 1.12.2026 obowiązują nowe: Dz.U. 2026 poz. 1579.",
+   "dla": "Starych WT nie wyrzucaj. Nadal są potrzebne przy budynkach i projektach, które powstały według nich."
+  },
+  {
+   "id": "DU/2026/1161",
+   "rodzaj": "ZMIANA",
+   "data": "2026-09-01",
+   "od": "2026-10-02",
+   "tytul": "Ustawa z dnia 31 lipca 2026 r. o zmianie ustawy o samorządach zawodowych architektów oraz inżynierów budownictwa oraz ustawy - Prawo budowlane",
+   "dotyczy": [
+    {
+     "eli": "DU/1994/414",
+     "nazwa": "Prawo budowlane",
+     "od": "2026-10-02"
+    }
+   ],
+   "glowny": false,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001161",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1161/text.pdf",
+   "wykryto": "2026-12-18",
+   "co": "Prawo budowlane pozwala jeszcze korzystać ze starych warunków technicznych. Przez 18 miesięcy od 20.09.2026 inwestor może złożyć projekt według przepisów obowiązujących do 19.09.2026, jeśli złoży o tym oświadczenie (art. 102a).",
+   "dla": "Do około 20.03.2028 możesz trafić na nowe projekty według starych WT. Zapytaj o oświadczenie inwestora.",
+   "wazne": true
+  },
+  {
+   "id": "DU/2026/1157",
+   "rodzaj": "ZMIANA",
+   "data": "2026-09-01",
+   "od": "2026-09-16",
+   "tytul": "Ustawa z dnia 31 lipca 2026 r. o zmianie ustaw w celu wsparcia zrównoważonego lotnictwa",
+   "dotyczy": [
+    {
+     "eli": "DU/2001/627",
+     "nazwa": "Prawo ochrony środowiska (poważne awarie)",
+     "od": "2026-09-16"
+    }
+   ],
+   "glowny": false,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001157",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1157/text.pdf",
+   "wykryto": "2026-12-18"
+  },
+  {
+   "id": "DU/2026/1150",
+   "rodzaj": "ZMIANA",
+   "data": "2026-08-31",
+   "od": "2026-09-15",
+   "tytul": "Rozporządzenie Ministra Sportu i Turystyki z dnia 19 sierpnia 2026 r. zmieniające rozporządzenie w sprawie obiektów hotelarskich i innych obiektów, w których są świadczone usługi hotelarskie",
+   "dotyczy": [],
+   "glowny": true,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001150",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1150/text.pdf",
+   "wykryto": "2026-12-18",
+   "krotko": "Wymagania dla hoteli, moteli i kempingów",
+   "co": "Nowe wymagania co do wyposażenia i usług w hotelach, motelach i na kempingach. Istniejące obiekty mają 6 miesięcy na dostosowanie, licząc od 15.09.2026.",
+   "dla": "To zmiana głównie o wyposażeniu i usługach, a nie o ochronie ppoż. W tabeli wymagań jest pozycja „Sprzęt przeciwpożarowy i instrukcja bezpieczeństwa pożarowego”."
+  },
+  {
+   "id": "DU/2026/1123",
+   "rodzaj": "ZMIANA",
+   "data": "2026-08-25",
+   "od": "2028-01-01",
+   "tytul": "Ustawa z dnia 31 lipca 2026 r. o zmianie ustawy o opiece nad dziećmi w wieku do lat 3 oraz niektórych innych ustaw",
+   "dotyczy": [
+    {
+     "eli": "DU/1991/400",
+     "nazwa": "Ustawa o Państwowej Straży Pożarnej",
+     "od": "2028-01-01"
+    }
+   ],
+   "glowny": false,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001123",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1123/text.pdf",
+   "wykryto": "2026-12-18"
+  },
+  {
+   "id": "DU/2026/988",
+   "rodzaj": "ZMIANA",
+   "data": "2026-07-23",
+   "od": "2026-08-23",
+   "tytul": "Ustawa z dnia 11 czerwca 2026 r. o zmianie ustawy - Kodeks karny",
+   "dotyczy": [
+    {
+     "eli": "DU/1997/553",
+     "nazwa": "Kodeks karny",
+     "od": "2026-08-23"
+    }
+   ],
+   "glowny": false,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000988",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/988/text.pdf",
+   "wykryto": "2026-12-18"
+  },
+  {
+   "id": "DU/2026/982",
+   "rodzaj": "ZMIANA",
+   "data": "2026-07-22",
+   "od": "2026-09-21",
+   "tytul": "Ustawa z dnia 29 maja 2026 r. o zmianie ustawy o drogach publicznych oraz niektórych innych ustaw",
+   "dotyczy": [
+    {
+     "eli": "DU/2001/627",
+     "nazwa": "Prawo ochrony środowiska (poważne awarie)",
+     "od": "2026-07-23"
+    }
+   ],
+   "glowny": false,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000982",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/982/text.pdf",
+   "wykryto": "2026-12-18"
+  },
+  {
+   "id": "DU/2026/912",
+   "rodzaj": "ZMIANA",
+   "data": "2026-07-07",
+   "od": "2026-07-31",
+   "tytul": "Ustawa z dnia 11 czerwca 2026 r. o związku metropolitalnym w województwie pomorskim",
+   "dotyczy": [
+    {
+     "eli": "DU/2001/627",
+     "nazwa": "Prawo ochrony środowiska (poważne awarie)",
+     "od": "2026-07-31"
+    }
+   ],
+   "glowny": false,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000912",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/912/text.pdf",
+   "wykryto": "2026-12-18"
+  },
+  {
+   "id": "DU/2026/902",
+   "rodzaj": "ZMIANA",
+   "data": "2026-07-06",
+   "od": "2026-07-21",
+   "tytul": "Ustawa z dnia 15 maja 2026 r. o zmianie ustawy - Kodeks karny",
+   "dotyczy": [
+    {
+     "eli": "DU/1997/553",
+     "nazwa": "Kodeks karny",
+     "od": "2026-07-21"
+    }
+   ],
+   "glowny": false,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000902",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/902/text.pdf",
+   "wykryto": "2026-12-18"
+  },
+  {
+   "id": "DU/2026/872",
+   "rodzaj": "NOWY AKT",
+   "data": "2026-06-30",
+   "od": "2026-07-01",
+   "tytul": "Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 24 czerwca 2026 r. w sprawie szczegółowej organizacji krajowego systemu ratowniczo-gaśniczego",
+   "dotyczy": [],
+   "glowny": true,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000872",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/872/text.pdf",
+   "wykryto": "2026-12-18",
+   "krotko": "Krajowy system ratowniczo-gaśniczy",
+   "co": "Nowe rozporządzenie o organizacji krajowego systemu ratowniczo-gaśniczego. Zastąpiło rozporządzenie z 2021 r.",
+   "dla": "Ważne na służbie. W aplikacji masz już nowy tekst."
+  },
+  {
+   "id": "DU/2026/847",
+   "rodzaj": "NOWY AKT",
+   "data": "2026-06-25",
+   "od": "2026-07-01",
+   "tytul": "Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 23 czerwca 2026 r. w sprawie włączania jednostek ochrony przeciwpożarowej do krajowego systemu ratowniczo-gaśniczego i wyłączania ich z tego systemu",
+   "dotyczy": [],
+   "glowny": true,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000847",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/847/text.pdf",
+   "wykryto": "2026-12-18",
+   "krotko": "Włączanie jednostek do KSRG",
+   "co": "Nowe zasady włączania jednostek do KSRG. Jednostka musi mieć między innymi średni lub ciężki samochód ratowniczo-gaśniczy, co najmniej 12 ratowników, 4 komplety ochrony dróg oddechowych, zestaw R-1 i AED.",
+   "dla": "Dotyczy głównie OSP. Przy usługach dla firm i pensjonatów nic nie zmienia."
+  },
+  {
+   "id": "DU/2026/821",
+   "rodzaj": "ZMIANA",
+   "data": "2026-06-22",
+   "od": "2026-06-23",
+   "tytul": "Ustawa z dnia 29 maja 2026 r. o utworzeniu Wojskowej Akademii Medycznej",
+   "dotyczy": [
+    {
+     "eli": "DU/1991/400",
+     "nazwa": "Ustawa o Państwowej Straży Pożarnej",
+     "od": "2026-06-23"
+    }
+   ],
+   "glowny": false,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000821",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/821/text.pdf",
+   "wykryto": "2026-12-18"
+  },
+  {
+   "id": "DU/2026/815",
+   "rodzaj": "ZMIANA",
+   "data": "2026-06-19",
+   "od": "2026-07-04",
+   "tytul": "Ustawa z dnia 29 maja 2026 r. o zmianie ustawy o zarządzaniu kryzysowym oraz niektórych innych ustaw",
+   "dotyczy": [
+    {
+     "eli": "DU/1991/351",
+     "nazwa": "Ustawa o ochronie przeciwpożarowej",
+     "od": "2026-07-04"
+    },
+    {
+     "eli": "DU/2024/1907",
+     "nazwa": "Ochrona ludności i obrona cywilna",
+     "od": "2026-07-04"
+    }
+   ],
+   "glowny": true,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000815",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/815/text.pdf",
+   "wykryto": "2026-12-18",
+   "co": "W ustawie o ochronie przeciwpożarowej zmienił się art. 14fa ust. 3: plany ratownicze mają być zgodne z planami reagowania kryzysowego.",
+   "dla": "Sprawa służby i administracji. Obowiązki właścicieli budynków się nie zmieniły."
+  },
+  {
+   "id": "DU/2026/646",
+   "rodzaj": "ZMIANA",
+   "data": "2026-05-14",
+   "od": "2026-05-29",
+   "tytul": "Ustawa z dnia 17 kwietnia 2026 r. o zmianie ustawy o ochronie ludności i obronie cywilnej oraz niektórych innych ustaw",
+   "dotyczy": [
+    {
+     "eli": "DU/1994/414",
+     "nazwa": "Prawo budowlane",
+     "od": "2026-05-29"
+    },
+    {
+     "eli": "DU/1991/400",
+     "nazwa": "Ustawa o Państwowej Straży Pożarnej",
+     "od": "2026-06-01"
+    },
+    {
+     "eli": "DU/2024/1907",
+     "nazwa": "Ochrona ludności i obrona cywilna",
+     "od": "2026-05-29"
+    }
+   ],
+   "glowny": false,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000646",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/646/text.pdf",
+   "wykryto": "2026-12-18"
+  },
+  {
+   "id": "DU/2026/635",
+   "rodzaj": "ZMIANA",
+   "data": "2026-05-12",
+   "od": "2026-05-27",
+   "tytul": "Ustawa z dnia 17 kwietnia 2026 r. o zmianie ustawy o finansach publicznych oraz niektórych innych ustaw",
+   "dotyczy": [
+    {
+     "eli": "DU/2001/627",
+     "nazwa": "Prawo ochrony środowiska (poważne awarie)",
+     "od": "2026-05-27"
+    }
+   ],
+   "glowny": false,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000635",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/635/text.pdf",
+   "wykryto": "2026-12-18"
+  },
+  {
+   "id": "DU/2026/605",
+   "rodzaj": "ZMIANA",
+   "data": "2026-05-06",
+   "od": "2026-05-21",
+   "tytul": "Ustawa z dnia 13 marca 2026 r. o zmianie ustawy o zbiorowym zaopatrzeniu w wodę i zbiorowym odprowadzaniu ścieków oraz niektórych innych ustaw",
+   "dotyczy": [
+    {
+     "eli": "DU/1994/414",
+     "nazwa": "Prawo budowlane",
+     "od": "2026-05-21"
+    },
+    {
+     "eli": "DU/2001/627",
+     "nazwa": "Prawo ochrony środowiska (poważne awarie)",
+     "od": "2026-05-21"
+    }
+   ],
+   "glowny": false,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000605",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/605/text.pdf",
+   "wykryto": "2026-12-18"
+  },
+  {
+   "id": "DU/2026/607",
+   "rodzaj": "ZMIANA",
+   "data": "2026-05-06",
+   "od": "2026-05-21",
+   "tytul": "Ustawa z dnia 13 marca 2026 r. o zmianie ustawy - Prawo lotnicze oraz niektórych innych ustaw",
+   "dotyczy": [
+    {
+     "eli": "DU/2001/627",
+     "nazwa": "Prawo ochrony środowiska (poważne awarie)",
+     "od": "2026-05-21"
+    }
+   ],
+   "glowny": false,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000607",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/607/text.pdf",
+   "wykryto": "2026-12-18"
+  },
+  {
+   "id": "DU/2026/556",
+   "rodzaj": "ZMIANA",
+   "data": "2026-04-22",
+   "od": "2026-05-07",
+   "tytul": "Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 26 stycznia 2026 r. zmieniające rozporządzenie w sprawie wykazu wyrobów służących zapewnieniu bezpieczeństwa publicznego lub ochronie zdrowia i życia oraz mienia, a także zasad wydawania dopuszczenia tych wyrobów do użytkowania",
+   "dotyczy": [
+    {
+     "eli": "DU/2007/1002",
+     "nazwa": "Wyroby wymagające dopuszczenia (CNBOP)",
+     "od": "2026-05-07"
+    }
+   ],
+   "glowny": true,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000556",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/556/text.pdf",
+   "wykryto": "2026-12-18",
+   "co": "Zmienił się jeden punkt wykazu wyrobów wymagających dopuszczenia: wymagania dla pojazdów pożarniczych (pkt 4.2.1).",
+   "dla": "Nie dotyczy gaśnic, czujek ani hydrantów."
+  },
+  {
+   "id": "DU/2026/524",
+   "rodzaj": "TEKST JEDNOLITY",
+   "data": "2026-04-16",
+   "od": "",
+   "tytul": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 27 marca 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy - Prawo budowlane",
+   "dotyczy": [
+    {
+     "eli": "DU/1994/414",
+     "nazwa": "Prawo budowlane",
+     "od": ""
+    }
+   ],
+   "glowny": false,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000524",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/524/text.pdf",
+   "wykryto": "2026-12-18"
+  },
+  {
+   "id": "DU/2026/473",
+   "rodzaj": "ZMIANA",
+   "data": "2026-04-07",
+   "od": "2026-07-08",
+   "tytul": "Ustawa z dnia 11 marca 2026 r. o zmianie ustawy o Państwowej Inspekcji Pracy oraz niektórych innych ustaw",
+   "dotyczy": [
+    {
+     "eli": "DU/2001/1148",
+     "nazwa": "Kodeks postępowania w sprawach o wykroczenia (mandaty)",
+     "od": "2026-07-08"
+    }
+   ],
+   "glowny": false,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000473",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/473/text.pdf",
+   "wykryto": "2026-12-18"
+  },
+  {
+   "id": "DU/2026/426",
+   "rodzaj": "ZMIANA",
+   "data": "2026-03-30",
+   "od": "2026-04-14",
+   "tytul": "Ustawa z dnia 27 lutego 2026 r. o zmianie ustawy o finansach publicznych oraz niektórych innych ustaw",
+   "dotyczy": [
+    {
+     "eli": "DU/2001/627",
+     "nazwa": "Prawo ochrony środowiska (poważne awarie)",
+     "od": "2026-04-14"
+    }
+   ],
+   "glowny": false,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000426",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/426/text.pdf",
+   "wykryto": "2026-12-18"
+  },
+  {
+   "id": "DU/2026/252",
+   "rodzaj": "ZMIANA",
+   "data": "2026-03-02",
+   "od": "2026-04-03",
+   "tytul": "Ustawa z dnia 23 stycznia 2026 r. o zmianie ustawy o krajowym systemie cyberbezpieczeństwa oraz niektórych innych ustaw",
+   "dotyczy": [
+    {
+     "eli": "DU/1991/400",
+     "nazwa": "Ustawa o Państwowej Straży Pożarnej",
+     "od": "2026-04-03"
+    }
+   ],
+   "glowny": false,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000252",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/252/text.pdf",
+   "wykryto": "2026-12-18"
+  },
+  {
+   "id": "DU/2026/176",
+   "rodzaj": "ZMIANA",
+   "data": "2026-02-17",
+   "od": "2027-02-18",
+   "tytul": "Ustawa z dnia 23 stycznia 2026 r. o zmianie ustawy - Kodeks spółek handlowych oraz niektórych innych ustaw",
+   "dotyczy": [
+    {
+     "eli": "DU/2001/627",
+     "nazwa": "Prawo ochrony środowiska (poważne awarie)",
+     "od": "2027-02-18"
+    }
+   ],
+   "glowny": false,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000176",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/176/text.pdf",
+   "wykryto": "2026-12-18"
+  },
+  {
+   "id": "DU/2025/1872",
+   "rodzaj": "ZMIANA",
+   "data": "2025-12-29",
+   "od": "2026-01-29",
+   "tytul": "Ustawa z dnia 4 grudnia 2025 r. o zmianie niektórych ustaw w celu poprawy bezpieczeństwa ruchu drogowego",
+   "dotyczy": [
+    {
+     "eli": "DU/1971/114",
+     "nazwa": "Kodeks wykroczeń (art. 82)",
+     "od": "2026-01-29"
+    },
+    {
+     "eli": "DU/2001/1148",
+     "nazwa": "Kodeks postępowania w sprawach o wykroczenia (mandaty)",
+     "od": "2026-01-29"
+    },
+    {
+     "eli": "DU/1997/553",
+     "nazwa": "Kodeks karny",
+     "od": "2026-01-29"
+    }
+   ],
+   "glowny": false,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001872",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2025/1872/text.pdf",
+   "wykryto": "2026-12-18"
+  },
+  {
+   "id": "DU/2025/1863",
+   "rodzaj": "ZMIANA",
+   "data": "2025-12-29",
+   "od": "2026-01-13",
+   "tytul": "Ustawa z dnia 21 listopada 2025 r. o zmianie ustawy o systemie zarządzania emisjami gazów cieplarnianych i innych substancji oraz niektórych innych ustaw",
+   "dotyczy": [
+    {
+     "eli": "DU/2001/627",
+     "nazwa": "Prawo ochrony środowiska (poważne awarie)",
+     "od": "2026-01-13"
+    }
+   ],
+   "glowny": false,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001863",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2025/1863/text.pdf",
+   "wykryto": "2026-12-18"
+  },
+  {
+   "id": "DU/2025/1847",
+   "rodzaj": "ZMIANA",
+   "data": "2025-12-23",
+   "od": "2026-01-07",
+   "tytul": "Ustawa z dnia 4 grudnia 2025 r. o zmianie ustawy - Prawo budowlane oraz niektórych innych ustaw",
+   "dotyczy": [
+    {
+     "eli": "DU/1994/414",
+     "nazwa": "Prawo budowlane",
+     "od": "2026-01-07"
+    }
+   ],
+   "glowny": false,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001847",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2025/1847/text.pdf",
+   "wykryto": "2026-12-18"
+  },
+  {
+   "id": "DU/2025/1818",
+   "rodzaj": "ZMIANA",
+   "data": "2025-12-18",
+   "od": "2026-01-02",
+   "tytul": "Ustawa z dnia 7 listopada 2025 r. o zmianie ustawy - Kodeks karny, ustawy - Kodeks wykroczeń oraz ustawy - Kodeks postępowania w sprawach o wykroczenia",
+   "dotyczy": [
+    {
+     "eli": "DU/1971/114",
+     "nazwa": "Kodeks wykroczeń (art. 82)",
+     "od": "2026-01-02"
+    },
+    {
+     "eli": "DU/2001/1148",
+     "nazwa": "Kodeks postępowania w sprawach o wykroczenia (mandaty)",
+     "od": "2026-01-02"
+    },
+    {
+     "eli": "DU/1997/553",
+     "nazwa": "Kodeks karny",
+     "od": "2026-01-02"
+    }
+   ],
+   "glowny": false,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001818",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2025/1818/text.pdf",
+   "wykryto": "2026-12-18"
+  },
+  {
+   "id": "DU/2025/1814",
+   "rodzaj": "ZMIANA",
+   "data": "2025-12-18",
+   "od": "2026-01-02",
+   "tytul": "Ustawa z dnia 7 listopada 2025 r. o zmianie ustawy - Kodeks wykroczeń oraz ustawy - Kodeks postępowania w sprawach o wykroczenia",
+   "dotyczy": [
+    {
+     "eli": "DU/1971/114",
+     "nazwa": "Kodeks wykroczeń (art. 82)",
+     "od": "2026-01-02"
+    },
+    {
+     "eli": "DU/2001/1148",
+     "nazwa": "Kodeks postępowania w sprawach o wykroczenia (mandaty)",
+     "od": "2026-01-02"
+    }
+   ],
+   "glowny": false,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001814",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2025/1814/text.pdf",
+   "wykryto": "2026-12-18"
+  },
+  {
+   "id": "DU/2025/1812",
+   "rodzaj": "ZMIANA",
+   "data": "2025-12-18",
+   "od": "2025-12-31",
+   "tytul": "Ustawa z dnia 7 listopada 2025 r. o zmianie ustawy - Prawo ochrony środowiska oraz niektórych innych ustaw",
+   "dotyczy": [
+    {
+     "eli": "DU/2001/627",
+     "nazwa": "Prawo ochrony środowiska (poważne awarie)",
+     "od": "2025-12-31"
+    }
+   ],
+   "glowny": false,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001812",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2025/1812/text.pdf",
+   "wykryto": "2026-12-18"
+  }
+ ],
+ "projekty": [
+  {
+   "id": "druk-2865",
+   "tytul": "Rządowy projekt ustawy o zmianie ustawy o usługach hotelarskich oraz usługach pilotów wycieczek i przewodników turystycznych oraz niektórych innych ustaw",
+   "etap": "Prezydent podpisał ustawę",
+   "data": "2026-12-11",
+   "link": "https://www.sejm.gov.pl/sejm10.nsf/PrzebiegProc.xsp?nr=2865",
+   "wykryto": "2026-12-18",
+   "krotko": "Ustawa o najmie krótkoterminowym",
+   "co": "Ustawa o najmie krótkoterminowym. Nowy obiekt przy zgłoszeniu do gminy będzie potrzebował opinii ppoż. Obiekty już działające w istniejących budynkach mają na nią czas do 1.01.2030. Wejdzie w życie 14 dni po ogłoszeniu w Dzienniku Ustaw, część przepisów od 1.01.2028.",
+   "dla": "Opinię wydaje osoba z kwalifikacjami z art. 4 ust. 2a ustawy o ochronie ppoż., zwykle inżynier pożarnictwa. Inspektor może przygotować obiekt."
+  }
+ ]
+}

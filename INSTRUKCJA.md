@@ -45,6 +45,17 @@ Tomek publikuje raz w tygodniu post w lokalnych grupach na Facebooku (Jura, Zawi
 - ZASADY STYLU (bezwzględne, Tomek od razu widzi tekst pisany przez AI): po polsku, poprawnie (jak u Miodka i Bralczyka), zdania różnej długości, ŻADNEGO myślnika w środku zdania (zamiast niego kropka, przecinek, dwukropek), bez porównań i metafor, bez puent na końcu zdań, bez „to nie X, to Y”, bez pytań retorycznych na start, bez wykrzykników, bez emotek, bez zwrotów „warto pamiętać”, „kluczowe”, „w dzisiejszych czasach”, bez podsumowania. Pisz jak strażak do sąsiada: rzeczowo i prosto. Nie strasz, nie sprzedawaj, nie podawaj cen.
 - Nowy na POCZĄTEK listy `post_tygodnia`: `{"id":"post-RRRR-MM-DD","data":"RRRR-MM-DD","tytul":"temat w kilku słowach","tresc":"...","krotki":"...","zrodla":[["Nazwa","https://..."]]}`. W `wiadomosci.json` zostaw 8 najnowszych, starsze PRZENIEŚ do `archiwum.json` (lista `post_tygodnia`).
 
+## Krok 2c - zmiany w przepisach (wyjaśnienia)
+Uruchom `python3 skrypty/sprawdz_przepisy.py` (bez AI, około 20 s). Odświeża `przepisy-zmiany.json` z oficjalnej bazy Sejmu. Błąd API - pomiń cały krok.
+Potem znajdź w `zmiany` i `projekty` pozycje BEZ pola `co`, które mają `"glowny": true` albo są w `projekty`, albo mają `wykryto` z dzisiaj. Najwyżej 3 dziennie, najnowsze najpierw. Gdy takich nie ma - nic nie rób.
+Dla każdej pobierz tekst z pola `pdf` (przy projekcie: strona z pola `link`), znajdź część dotyczącą aktów z pola `dotyczy` i dopisz:
+- `krotko` - krótka nazwa do nagłówka, do 60 znaków (tylko gdy `dotyczy` jest puste albo to projekt),
+- `co` - co się zmieniło, 2-4 krótkie zdania po ludzku, z numerem paragrafu lub artykułu i datami,
+- `dla` - co z tego wynika dla inspektora ochrony ppoż., 1-2 zdania. Gdy nic, napisz to wprost,
+- `"wazne": true` - tylko gdy zmiana w akcie pobocznym (kodeksy, Prawo budowlane, Prawo ochrony środowiska) naprawdę dotyczy ochrony ppoż.
+Pisz TYLKO to, co jest w tekście aktu. Nie udało się otworzyć tekstu - zostaw bez opisu. Nie zmieniaj innych pól. Dołącz `przepisy-zmiany.json` do commita.
+Gdy ogłoszono akt, o którym `wiadomosci.json` pisze, że go jeszcze nie ma - popraw tamten wpis.
+
 ## Krok 3 - zaktualizuj `wiadomosci.json`
 Zachowaj strukturę pliku. Zmieniaj tylko to, co opisane niżej. Nie usuwaj kluczy.
 1. `aktualizacja` = dzisiejsza data (RRRR-MM-DD, strefa Europe/Warsaw).

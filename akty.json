@@ -1,0 +1,122 @@
+[
+ {
+  "eli": "DU/1991/351",
+  "nazwa": "Ustawa o ochronie przeciwpożarowej",
+  "glowny": true
+ },
+ {
+  "eli": "DU/2010/719",
+  "nazwa": "Rozporządzenie o ochronie ppoż. budynków (2010)",
+  "glowny": true
+ },
+ {
+  "eli": "DU/2009/1030",
+  "nazwa": "Woda do gaszenia i drogi pożarowe (2009)",
+  "glowny": true
+ },
+ {
+  "eli": "DU/2002/690",
+  "nazwa": "Warunki techniczne budynków (WT 2002)",
+  "glowny": true
+ },
+ {
+  "eli": "DU/2023/1563",
+  "nazwa": "Uzgadnianie projektów pod względem ppoż. (2023)",
+  "glowny": true
+ },
+ {
+  "eli": "DU/1994/414",
+  "nazwa": "Prawo budowlane",
+  "glowny": false
+ },
+ {
+  "eli": "DU/1991/400",
+  "nazwa": "Ustawa o Państwowej Straży Pożarnej",
+  "glowny": false
+ },
+ {
+  "eli": "DU/2005/1934",
+  "nazwa": "Czynności kontrolno-rozpoznawcze PSP (2005)",
+  "glowny": true
+ },
+ {
+  "eli": "DU/2026/872",
+  "nazwa": "Krajowy system ratowniczo-gaśniczy (2026)",
+  "glowny": true
+ },
+ {
+  "eli": "DU/2015/1964",
+  "nazwa": "Szkolenia inspektorów ochrony ppoż. (2015)",
+  "glowny": true
+ },
+ {
+  "eli": "DU/2007/1002",
+  "nazwa": "Wyroby wymagające dopuszczenia (CNBOP)",
+  "glowny": true
+ },
+ {
+  "eli": "DU/2024/1907",
+  "nazwa": "Ochrona ludności i obrona cywilna",
+  "glowny": false
+ },
+ {
+  "eli": "DU/1971/114",
+  "nazwa": "Kodeks wykroczeń (art. 82)",
+  "glowny": false
+ },
+ {
+  "eli": "DU/2001/1148",
+  "nazwa": "Kodeks postępowania w sprawach o wykroczenia (mandaty)",
+  "glowny": false
+ },
+ {
+  "eli": "DU/1997/553",
+  "nazwa": "Kodeks karny",
+  "glowny": false
+ },
+ {
+  "eli": "DU/2001/627",
+  "nazwa": "Prawo ochrony środowiska (poważne awarie)",
+  "glowny": false
+ },
+ {
+  "eli": "DU/2016/138",
+  "nazwa": "Progi substancji - zakłady ZZR i ZDR (2016)",
+  "glowny": true
+ },
+ {
+  "eli": "DU/2010/931",
+  "nazwa": "Atmosfera wybuchowa w miejscu pracy (ATEX 2010)",
+  "glowny": true
+ },
+ {
+  "eli": "DU/2016/817",
+  "nazwa": "Urządzenia do stref zagrożonych wybuchem (2016)",
+  "glowny": true
+ },
+ {
+  "eli": "DU/2023/1707",
+  "nazwa": "Bazy i stacje paliw, gaz płynny, rurociągi (2023)",
+  "glowny": true
+ },
+ {
+  "eli": "DU/2019/1316",
+  "nazwa": "Stacje ładowania pojazdów elektrycznych (2019)",
+  "glowny": true
+ },
+ {
+  "eli": "DU/2020/296",
+  "nazwa": "Ochrona ppoż. miejsc gospodarowania odpadami (2020)",
+  "glowny": true
+ },
+ {
+  "eli": "DU/2026/1579",
+  "nazwa": "Nowe warunki techniczne budynków (WT 2026)",
+  "glowny": true
+ },
+ {
+  "eli": "DU/1997/884",
+  "nazwa": "Usługi hotelarskie (najem krótkoterminowy)",
+  "glowny": true
+ }
+]

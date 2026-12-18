@@ -2946,16 +2946,16 @@
  "przepisy": [
   {
    "status": "WAŻNE",
-   "tytul": "Warunki techniczne budynków (WT 2002) straciły moc - nowych jeszcze nie ma",
-   "tresc": "Rozporządzenie o warunkach technicznych budynków przestało obowiązywać 20.09.2026. Ustawa przewiduje 18-miesięczny okres przejściowy, w którym stosuje się dotychczasowe przepisy. Istniejące budynki ocenia się według przepisów, według których je zaprojektowano. Obserwuj ogłoszenie nowych WT.",
+   "tytul": "Nowe warunki techniczne budynków obowiązują od 1.12.2026",
+   "tresc": "Stare WT z 2002 r. straciły moc we wrześniu. Nowe rozporządzenie ogłoszono 30.11.2026 (Dz.U. 2026 poz. 1579). Przez 18 miesięcy od 20.09.2026 inwestor może jeszcze złożyć projekt według starych przepisów, jeśli złoży o tym oświadczenie (art. 102a Prawa budowlanego). Przepisy pożarowe są teraz w dziale VI, od § 217.",
    "zrodla": [
     [
-     "ISAP - WT 2002",
-     "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20020750690"
+     "Dz.U. 2026 poz. 1579",
+     "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001579"
     ],
     [
-     "Lubelska Izba Inżynierów Budownictwa",
-     "https://lub.piib.org.pl/warunki-techniczne-po-20-wrzesnia-2026-r-wazne-informacje-dla-inwestorow-i-projektantow/"
+     "Prawo budowlane - zmiana, Dz.U. 2026 poz. 1161",
+     "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001161"
     ]
    ]
   },
