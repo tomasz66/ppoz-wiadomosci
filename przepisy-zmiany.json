@@ -1188,11 +1188,14 @@
    "punkty": [
     "Usługą hotelarską jest wynajem krótszy niż 30 dni: domu, mieszkania, pokoju albo miejsca noclegowego.",
     "Nowy obiekt: do zgłoszenia w gminie dołącza się projekt regulaminu, oświadczenie o spełnieniu wymagań i opinię ppoż.",
-    "Obiekt działający w budynku już oddanym do użytku ma na oświadczenie i opinię czas do 1.01.2030. Projekt regulaminu składa w 4 miesiące od wejścia ustawy w życie.",
+    "Budynek już oddany do użytku: kto jest w ewidencji albo zgłosi się do 1.01.2029, składa oświadczenie i opinię do 1.01.2030. Przy późniejszym zgłoszeniu opinia jest potrzebna od razu.",
+    "Kto już przyjmuje gości, składa projekt regulaminu w 4 miesiące od wejścia ustawy w życie.",
+    "Hotel lub pensjonat z kategorią jest w ewidencji marszałka województwa, więc ta opinia do gminy go nie dotyczy.",
+    "Wynajem bez wpisu do ewidencji: kara do 50 000 zł.",
     "Łagodniejsze zasady dla małych: najwyżej 6 lokali i 30 miejsc noclegowych w budynku, a w domu jednorodzinnym najwyżej 6 pokoi i 15 miejsc.",
     "Ustawa wejdzie w życie 14 dni po ogłoszeniu. Przepisy o zakazach uchwalanych przez wspólnoty i spółdzielnie ruszą 1.01.2028."
    ],
-   "przyklad": "Gospodarz od lat wynajmuje 4 pokoje we własnym domu pod Ogrodzieńcem i jest wpisany do ewidencji w gminie. Opinię składa do 1.01.2030. Sąsiad, który dopiero wybuduje domek na wynajem, dołączy ją już do zgłoszenia.",
+   "przyklad": "Gospodarz od lat wynajmuje 4 pokoje we własnym domu pod Ogrodzieńcem i jest wpisany do ewidencji w gminie. Opinię składa do 1.01.2030. Sąsiad, który za dwa lata wybuduje domek na wynajem, dołączy ją już do zgłoszenia.",
    "dla": "Opinię podpisuje osoba z kwalifikacjami z art. 4 ust. 2a ustawy o ochronie przeciwpożarowej, zwykle inżynier pożarnictwa. Samo uprawnienie inspektora nie wystarczy. Możesz jednak przygotować obiekt: obchód, lista braków, czujki, gaśnice, drogi wyjścia.",
    "podsumowanie": "Właściciele mają czas, ale lista braków przyda im się dużo wcześniej niż w 2029 roku."
   }
