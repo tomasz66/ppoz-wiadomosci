@@ -16,6 +16,7 @@ from pathlib import Path
 
 API = "https://api.sejm.gov.pl/"
 KADENCJA = "term10"
+POLA_OPISU = ("krotko", "co", "punkty", "przyklad", "dla", "podsumowanie", "wazne")  # pisze automat Claude
 DNI_WSTECZ = 365
 TIMEOUT_S = 40
 PROB = 3
@@ -140,7 +141,7 @@ def main():
         for z in nowe:
             s = poprzednie.get(z["id"], {})
             z["wykryto"] = s.get("wykryto", date.today().isoformat())
-            z.update({k: s[k] for k in ("krotko", "co", "dla", "wazne") if k in s})
+            z.update({k: s[k] for k in POLA_OPISU if k in s})
 
     wynik = {
         "sprawdzono": date.today().isoformat(), "ile_aktow": len(akty),

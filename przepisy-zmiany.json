@@ -18,7 +18,16 @@
    "glowny": false,
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001709",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1709/text.pdf",
-   "wykryto": "2026-12-18"
+   "wykryto": "2026-12-18",
+   "krotko": "Wielkie inwestycje bez pozwolenia na budowę",
+   "co": "Ustawa przyspiesza wybrane wielkie inwestycje. W Prawie budowlanym dopisano je do listy robót bez pozwolenia na budowę.",
+   "punkty": [
+    "Chodzi o inwestycje wymienione w ustawie, na przykład port w Świnoujściu i Gdyni oraz wskazane linie kolejowe.",
+    "Do art. 29 ust. 1 Prawa budowlanego doszły punkty 41-44.",
+    "Zmiana wchodzi w życie 31.12.2026."
+   ],
+   "dla": "Zwykłych domów, pensjonatów i firm to nie dotyczy.",
+   "podsumowanie": "Przepis dla kilku dużych budów państwowych, bez znaczenia w codziennej pracy inspektora."
   },
   {
    "id": "DU/2026/1678",
@@ -32,8 +41,16 @@
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1678/text.pdf",
    "wykryto": "2026-12-18",
    "krotko": "Nowe warunki techniczne sieci gazowych",
-   "co": "Nowe warunki techniczne dla sieci gazowych. Zastępują rozporządzenie Dz.U. poz. 640, które straciło moc 21.09.2026.",
-   "dla": "Przydatne przy odległościach gazociągu od budynku. Dotyczy sieci, a nie instalacji gazowej wewnątrz budynku."
+   "co": "Od 15.12.2026 obowiązują nowe warunki techniczne sieci gazowych. Zastąpiły rozporządzenie z 2013 r.",
+   "punkty": [
+    "Rozporządzenie dotyczy sieci, czyli gazociągów i stacji. Nie obejmuje instalacji wewnątrz budynku.",
+    "Wzdłuż gazociągu wyznacza się strefę kontrolowaną. Nie wolno w niej stawiać budynków ani urządzać składów i magazynów (§ 7 ust. 4).",
+    "Szerokość strefy przy ciśnieniu do 0,5 MPa wynosi 1 m, a powyżej 0,5 do 1,6 MPa 2 m. Przy wyższym ciśnieniu od 4 do 12 m, zależnie od średnicy.",
+    "Prace w strefie trzeba wcześniej uzgodnić z operatorem sieci."
+   ],
+   "przyklad": "Właściciel pensjonatu chce postawić drewutnię przy ogrodzeniu, pod którym biegnie gazociąg. Najpierw ustala z operatorem ciśnienie i szerokość strefy.",
+   "dla": "Przy obchodzie terenu zapytaj, czy przez działkę biegnie gazociąg. Jeśli w strefie stoi wiata, kontener albo skład materiałów, wpisz to do uwag i odeślij właściciela do operatora sieci.",
+   "podsumowanie": "Nad gazociągiem niczego się nie buduje i nie składuje, a przed kopaniem dzwoni się do operatora."
   },
   {
    "id": "DU/2026/1632",
@@ -51,7 +68,16 @@
    "glowny": false,
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001632",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1632/text.pdf",
-   "wykryto": "2026-12-18"
+   "wykryto": "2026-12-18",
+   "krotko": "Pozwolenia dla dużych zakładów",
+   "co": "Zmieniono zasady dostosowywania pozwoleń dużych zakładów do unijnych standardów środowiskowych (konkluzji BAT).",
+   "punkty": [
+    "Urząd w 60 dni od publikacji standardów wzywa zakład do działania.",
+    "Zakład ma rok na wniosek o zmianę pozwolenia albo 3 miesiące na analizę, że zmiana nie jest potrzebna.",
+    "Zmiana wchodzi w życie 22.12.2026."
+   ],
+   "dla": "Przepisy o poważnych awariach przemysłowych, czyli część ważna dla ochrony ppoż., nie są przedmiotem tej zmiany.",
+   "podsumowanie": "Dotyczy dużych instalacji z pozwoleniem zintegrowanym, a nie małych firm."
   },
   {
    "id": "DU/2026/1604",
@@ -69,7 +95,15 @@
    "glowny": false,
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001604",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1604/text.pdf",
-   "wykryto": "2026-12-18"
+   "wykryto": "2026-12-18",
+   "krotko": "Fundusz poręczeń: uchylony ustęp",
+   "co": "W Prawie ochrony środowiska uchylono jeden ustęp: art. 421l ust. 7.",
+   "punkty": [
+    "Artykuł dotyczy Ekologicznego Funduszu Poręczeń i Gwarancji.",
+    "Zmiana działa od 1.01.2027."
+   ],
+   "dla": "Przepisy o poważnych awariach przemysłowych, czyli część ważna dla ochrony ppoż., nie są przedmiotem tej zmiany.",
+   "podsumowanie": "Zmiana finansowa, którą możesz pominąć."
   },
   {
    "id": "DU/2026/1579",
@@ -83,8 +117,19 @@
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1579/text.pdf",
    "wykryto": "2026-12-18",
    "krotko": "Nowe warunki techniczne budynków (WT 2026)",
-   "co": "Są nowe warunki techniczne budynków. Zastępują rozporządzenie z 2002 r., które straciło moc we wrześniu, i przepisy o użytkowaniu budynków mieszkalnych z 1999 r. Bezpieczeństwo pożarowe jest teraz w dziale VI, od § 217. Doszły rozdziały o fotowoltaice i o magazynach energii powyżej 2 kWh. Przykład: pomieszczenie z falownikiem musi mieć autonomiczną czujkę dymu, chyba że chroni je system sygnalizacji pożarowej albo stałe samoczynne urządzenie gaśnicze (§ 305 ust. 4).",
-   "dla": "Numery paragrafów z WT 2002 nie pasują do nowego aktu. Zanim powołasz się na paragraf, ustal, według których przepisów powstał budynek. Do spraw rozpoczętych przed 1.12.2026 stosuje się co do zasady stare WT (§ 394)."
+   "co": "Od 1.12.2026 obowiązują nowe warunki techniczne budynków. Zastąpiły rozporządzenie z 2002 r. i przepisy o użytkowaniu budynków mieszkalnych z 1999 r.",
+   "punkty": [
+    "Bezpieczeństwo pożarowe to teraz dział VI, od § 217. Numery dalszych paragrafów są inne niż w WT 2002.",
+    "Fotowoltaika: ratownicy muszą mieć możliwość odłączenia instalacji albo obniżenia napięcia poniżej 30 V w 30 sekund (§ 304). Pomieszczenie z falownikiem dostaje czujkę dymu (§ 305).",
+    "Panele na dachu: najwyżej 1600 m² w jednym sektorze, 5 m przerwy między sektorami i 2,5 m od ściany oddzielenia przeciwpożarowego (§ 306).",
+    "Panele na balkonie w bloku: falowniki do 2 kW, montaż do 25 m nad ziemią (§ 309).",
+    "Magazyn energii powyżej 2 kWh ma własny rozdział (§ 311 i dalsze). Nie wolno go stawiać na strychu ani na poddaszu nieużytkowym (§ 313).",
+    "Magazyn do 30 kWh wewnątrz budynku: czujka dymu i czujka czadu w pomieszczeniu oraz wydzielenie od reszty domu (§ 317).",
+    "W użytkowanym budynku mieszkalnym nie wolno zastawiać klatek schodowych ani ograniczać dostępu do urządzeń przeciwpożarowych (§ 363)."
+   ],
+   "przyklad": "Klient chce postawić magazyn energii 10 kWh na strychu domu. Nowe przepisy tego zabraniają. Może go umieścić na przykład w pomieszczeniu gospodarczym lub garażu na najwyżej dwa auta, jeśli spełni warunki wydzielenia i zamontuje czujki.",
+   "dla": "Zanim powołasz się na paragraf, ustal, według których przepisów zaprojektowano budynek. Do spraw rozpoczętych przed 1.12.2026 stosuje się co do zasady stare WT (§ 394). W protokole zawsze podawaj numer Dziennika Ustaw.",
+   "podsumowanie": "Stary budynek oceniasz według starych przepisów, nowy według nowych. Najwięcej nowości dotyczy fotowoltaiki i magazynów energii."
   },
   {
    "id": "DU/2026/1473",
@@ -102,7 +147,16 @@
    "glowny": false,
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001473",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1473/text.pdf",
-   "wykryto": "2026-12-18"
+   "wykryto": "2026-12-18",
+   "krotko": "Ustawa o Państwowej Straży Pożarnej: nowy tekst jednolity",
+   "co": "Ogłoszono nowy tekst jednolity: ustawa o Państwowej Straży Pożarnej. Prawo się przez to nie zmieniło.",
+   "punkty": [
+    "Tekst jednolity zbiera w jednym dokumencie ustawę i jej późniejsze zmiany.",
+    "Nie wprowadza nowych obowiązków.",
+    "Zmiany ogłoszone po jego przygotowaniu trzeba sprawdzać osobno."
+   ],
+   "dla": "W pismach powołuj się na Dz.U. 2026 poz. 1473 zamiast 2025 poz. 1312. Tekst w aplikacji jest jeszcze z 2025 r.",
+   "podsumowanie": "Nowy numer do cytowania, ta sama treść obowiązków."
   },
   {
    "id": "DU/2026/1466",
@@ -120,7 +174,16 @@
    "glowny": false,
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001466",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1466/text.pdf",
-   "wykryto": "2026-12-18"
+   "wykryto": "2026-12-18",
+   "krotko": "Kodeks karny: zakazy prowadzenia pojazdów",
+   "co": "W Kodeksie karnym zaostrzono zakazy prowadzenia pojazdów po katastrofie w ruchu i sprowadzeniu jej niebezpieczeństwa.",
+   "punkty": [
+    "Za katastrofę w ruchu (art. 173) sąd orzeka zakaz na co najmniej 3 lata.",
+    "Za sprowadzenie niebezpieczeństwa katastrofy (art. 174) zakaz też jest obowiązkowy.",
+    "Zmieniono zasady wcześniejszego kończenia zakazu."
+   ],
+   "dla": "Nie dotyczy przepisów o pożarach, czyli art. 163 i 164.",
+   "podsumowanie": "Zmiana drogowa, bez wpływu na ochronę ppoż."
   },
   {
    "id": "DU/2026/1453",
@@ -138,7 +201,16 @@
    "glowny": false,
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001453",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1453/text.pdf",
-   "wykryto": "2026-12-18"
+   "wykryto": "2026-12-18",
+   "krotko": "Prawo ochrony środowiska: nowy tekst jednolity",
+   "co": "Ogłoszono nowy tekst jednolity: Prawo ochrony środowiska. Prawo się przez to nie zmieniło.",
+   "punkty": [
+    "Tekst jednolity zbiera w jednym dokumencie ustawę i jej późniejsze zmiany.",
+    "Nie wprowadza nowych obowiązków.",
+    "Zmiany ogłoszone po jego przygotowaniu trzeba sprawdzać osobno."
+   ],
+   "dla": "Przy zakładach z ryzykiem poważnej awarii cytuj Dz.U. 2026 poz. 1453. Tekst w aplikacji jest jeszcze z 2025 r.",
+   "podsumowanie": "Nowy numer do cytowania, ta sama treść obowiązków."
   },
   {
    "id": "DU/2026/1372",
@@ -156,7 +228,16 @@
    "glowny": false,
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001372",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1372/text.pdf",
-   "wykryto": "2026-12-18"
+   "wykryto": "2026-12-18",
+   "krotko": "Kodeks wykroczeń: nowy tekst jednolity",
+   "co": "Ogłoszono nowy tekst jednolity: Kodeks wykroczeń. Prawo się przez to nie zmieniło.",
+   "punkty": [
+    "Tekst jednolity zbiera w jednym dokumencie ustawę i jej późniejsze zmiany.",
+    "Nie wprowadza nowych obowiązków.",
+    "Zmiany ogłoszone po jego przygotowaniu trzeba sprawdzać osobno."
+   ],
+   "dla": "Wykroczenia pożarowe są w art. 82 i 82a. Cytuj Dz.U. 2026 poz. 1372. Ten tekst masz już w aplikacji.",
+   "podsumowanie": "Nowy numer do cytowania, ta sama treść obowiązków."
   },
   {
    "id": "DU/2026/1347",
@@ -174,7 +255,15 @@
    "glowny": false,
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001347",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1347/text.pdf",
-   "wykryto": "2026-12-18"
+   "wykryto": "2026-12-18",
+   "krotko": "Gazociągi z biogazem: nowy art. 9a",
+   "co": "W Prawie budowlanym dodano art. 9a o gazociągach bezpośrednich z biogazem i biometanem.",
+   "punkty": [
+    "Do takich gazociągów nie stosuje się art. 9, czyli przepisu o odstępstwach od warunków technicznych.",
+    "W Prawie budowlanym zmiana działa od 17.10.2026."
+   ],
+   "dla": "Może się pojawić przy biogazowni. W pensjonatach i zwykłych firmach nie występuje.",
+   "podsumowanie": "Wąska zmiana dla branży biogazu."
   },
   {
    "id": "DU/2026/1342",
@@ -192,7 +281,16 @@
    "glowny": false,
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001342",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1342/text.pdf",
-   "wykryto": "2026-12-18"
+   "wykryto": "2026-12-18",
+   "krotko": "Kodeks karny: nowy tekst jednolity",
+   "co": "Ogłoszono nowy tekst jednolity: Kodeks karny. Prawo się przez to nie zmieniło.",
+   "punkty": [
+    "Tekst jednolity zbiera w jednym dokumencie ustawę i jej późniejsze zmiany.",
+    "Nie wprowadza nowych obowiązków.",
+    "Zmiany ogłoszone po jego przygotowaniu trzeba sprawdzać osobno."
+   ],
+   "dla": "Sprowadzenie pożaru to art. 163, a sprowadzenie niebezpieczeństwa pożaru art. 164. Cytuj Dz.U. 2026 poz. 1342. Ten tekst masz już w aplikacji.",
+   "podsumowanie": "Nowy numer do cytowania, ta sama treść obowiązków."
   },
   {
    "id": "DU/2026/1336",
@@ -210,7 +308,16 @@
    "glowny": false,
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001336",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1336/text.pdf",
-   "wykryto": "2026-12-18"
+   "wykryto": "2026-12-18",
+   "krotko": "Kodeks postępowania w sprawach o wykroczenia: nowy tekst jednolity",
+   "co": "Ogłoszono nowy tekst jednolity: Kodeks postępowania w sprawach o wykroczenia. Prawo się przez to nie zmieniło.",
+   "punkty": [
+    "Tekst jednolity zbiera w jednym dokumencie ustawę i jej późniejsze zmiany.",
+    "Nie wprowadza nowych obowiązków.",
+    "Zmiany ogłoszone po jego przygotowaniu trzeba sprawdzać osobno."
+   ],
+   "dla": "Limit mandatu za art. 82 jest w art. 96 § 1ad. Cytuj Dz.U. 2026 poz. 1336. Ten tekst masz już w aplikacji.",
+   "podsumowanie": "Nowy numer do cytowania, ta sama treść obowiązków."
   },
   {
    "id": "DU/2026/1276",
@@ -229,8 +336,16 @@
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001276",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1276/text.pdf",
    "wykryto": "2026-12-18",
-   "co": "Do obowiązków z § 4 ust. 2 doszedł pkt 7: oznakowanie punktów schronienia. Na budynku tabliczka 200 × 200 mm z niebieskim trójkątem na pomarańczowym tle, pod nią zielona tabliczka „PUNKT SCHRONIENIA” 100 × 200 mm. Na drzwiach naklejki 80 × 80 mm.",
-   "dla": "Punkty wyznaczone przed 30.09.2026 trzeba oznakować do 31.12.2026. Dopisz to do obchodu i do instrukcji bezpieczeństwa pożarowego."
+   "co": "Właściciele, zarządcy i użytkownicy budynków mają nowy obowiązek: oznakować punkty schronienia. Nie dotyczy to domów jednorodzinnych. Dopisano go jako pkt 7 w § 4 ust. 2 rozporządzenia z 2010 r.",
+   "punkty": [
+    "Na budynku wisi tabliczka 200 × 200 mm: niebieski trójkąt na pomarańczowym tle.",
+    "Pod nią zielona tabliczka 100 × 200 mm z białym napisem „PUNKT SCHRONIENIA”.",
+    "Na drzwiach wejściowych do budynku i na drzwiach do samego punktu naklejka 80 × 80 mm. Na drzwiach wejściowych w prawym górnym rogu.",
+    "Punkty wyznaczone przed 30.09.2026 trzeba oznakować niezwłocznie, najpóźniej do 31.12.2026."
+   ],
+   "przyklad": "W piwnicy szkoły wyznaczono punkt schronienia w sierpniu. Dyrektor zakłada jedną parę tabliczek na elewacji i dwie naklejki: na wejściu do szkoły i na drzwiach do piwnicy.",
+   "dla": "Dopisz do obchodu pytanie: czy w budynku wyznaczono punkt schronienia? Jeśli tak, sprawdź tabliczki i naklejki. Przy najbliższej aktualizacji wpisz punkt także do instrukcji bezpieczeństwa pożarowego.",
+   "podsumowanie": "Nie każdy budynek ma punkt schronienia. Ten, który go ma, musi go oznakować do końca roku."
   },
   {
    "id": "DU/2002/690#uchylony",
@@ -249,8 +364,16 @@
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20020750690",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2002/690/text.pdf",
    "wykryto": "2026-12-18",
-   "co": "Stare warunki techniczne budynków (WT 2002) straciły moc. Od 1.12.2026 obowiązują nowe: Dz.U. 2026 poz. 1579.",
-   "dla": "Starych WT nie wyrzucaj. Nadal są potrzebne przy budynkach i projektach, które powstały według nich."
+   "krotko": "Stare warunki techniczne budynków (WT 2002)",
+   "co": "Warunki techniczne z 2002 r. straciły moc 21.09.2026. Nowe rozporządzenie obowiązuje od 1.12.2026 (Dz.U. 2026 poz. 1579).",
+   "punkty": [
+    "Przez 18 miesięcy od 20.09.2026 inwestor może jeszcze złożyć projekt według starych przepisów, jeśli złoży o tym oświadczenie (art. 102a Prawa budowlanego).",
+    "Do spraw rozpoczętych przed 1.12.2026, na przykład złożonych wniosków o pozwolenie, stosuje się co do zasady stare WT.",
+    "Budynki, które już stoją, powstały według przepisów ze swoich czasów. Samo wejście nowego rozporządzenia nie każe ich przebudować."
+   ],
+   "przyklad": "Sprawdzasz hurtownię z 2015 r. Szerokość drzwi i klasę odporności pożarowej porównujesz z projektem i przepisami, według których powstała.",
+   "dla": "Zachowaj stary tekst i używaj go przy istniejących budynkach. W dokumentach pisz pełną nazwę aktu, a nie samo „WT”, bo są teraz dwa.",
+   "podsumowanie": "Stare WT nie obowiązują przy nowych sprawach, ale jako punkt odniesienia będą potrzebne jeszcze przez lata."
   },
   {
    "id": "DU/2026/1161",
@@ -269,8 +392,17 @@
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001161",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1161/text.pdf",
    "wykryto": "2026-12-18",
-   "co": "Prawo budowlane pozwala jeszcze korzystać ze starych warunków technicznych. Przez 18 miesięcy od 20.09.2026 inwestor może złożyć projekt według przepisów obowiązujących do 19.09.2026, jeśli złoży o tym oświadczenie (art. 102a).",
-   "dla": "Do około 20.03.2028 możesz trafić na nowe projekty według starych WT. Zapytaj o oświadczenie inwestora.",
+   "krotko": "Stare czy nowe warunki techniczne: okres przejściowy",
+   "co": "Prawo budowlane dało okres przejściowy po utracie mocy starych warunków technicznych. Można z niego korzystać do około 20.03.2028.",
+   "punkty": [
+    "Przez 18 miesięcy od 20.09.2026 projekt działki i projekt budowlany mogą powstać według przepisów obowiązujących do 19.09.2026 (art. 102a).",
+    "Warunek: inwestor składa oświadczenie, że stosuje stare przepisy. Projekt techniczny musi być wtedy zgodny z tymi samymi przepisami.",
+    "Podobna możliwość dotyczy części budów i robót bez pozwolenia (art. 102b).",
+    "Budynki mieszkalne można w tym czasie utrzymywać i użytkować według starych zasad (art. 102c)."
+   ],
+   "przyklad": "Inwestor składa w styczniu 2027 r. wniosek o pozwolenie na mały pensjonat i dołącza oświadczenie. Cały budynek oceniasz wtedy według WT 2002.",
+   "dla": "Przy nowym budynku zacznij od pytania: które przepisy wybrał inwestor i gdzie jest jego oświadczenie? Bez tego nie wiesz, z czym porównywać wymagania.",
+   "podsumowanie": "Do wiosny 2028 r. obok siebie będą powstawać budynki według starych i nowych przepisów.",
    "wazne": true
   },
   {
@@ -289,7 +421,15 @@
    "glowny": false,
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001157",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1157/text.pdf",
-   "wykryto": "2026-12-18"
+   "wykryto": "2026-12-18",
+   "krotko": "Opłaty za emisję CO₂",
+   "co": "Poprawiono zasady opłat za emisję dwutlenku węgla.",
+   "punkty": [
+    "Opłatę liczy się od liczby uprawnień wydanych w danym roku (art. 274 ust. 1a).",
+    "Usunięto wzmianki o operatorach statków powietrznych."
+   ],
+   "dla": "Przepisy o poważnych awariach przemysłowych, czyli część ważna dla ochrony ppoż., nie są przedmiotem tej zmiany.",
+   "podsumowanie": "Zmiana dla branży środowiskowej. W pracy inspektora możesz ją pominąć."
   },
   {
    "id": "DU/2026/1150",
@@ -303,8 +443,16 @@
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1150/text.pdf",
    "wykryto": "2026-12-18",
    "krotko": "Wymagania dla hoteli, moteli i kempingów",
-   "co": "Nowe wymagania co do wyposażenia i usług w hotelach, motelach i na kempingach. Istniejące obiekty mają 6 miesięcy na dostosowanie, licząc od 15.09.2026.",
-   "dla": "To zmiana głównie o wyposażeniu i usługach, a nie o ochronie ppoż. W tabeli wymagań jest pozycja „Sprzęt przeciwpożarowy i instrukcja bezpieczeństwa pożarowego”."
+   "co": "Zmieniły się wymagania dla hoteli, moteli i kempingów. Dotyczą wyposażenia i zakresu usług, od których zależy liczba gwiazdek.",
+   "punkty": [
+    "Nowe brzmienie dostały załączniki nr 1 (hotele i motele) i nr 3 (kempingi).",
+    "Obiekty już zaszeregowane mają 6 miesięcy na dostosowanie, licząc od 15.09.2026, czyli do połowy marca 2027.",
+    "W tabeli dla kempingów jest pozycja „Sprzęt przeciwpożarowy i instrukcja bezpieczeństwa pożarowego”.",
+    "Dostosowanie z tego rozporządzenia nie obejmuje pensjonatów: przepis mówi o hotelach, motelach i kempingach."
+   ],
+   "przyklad": "Kemping na Jurze ma czas do połowy marca 2027. Przy okazji przeglądu wymagań właściciel sprawdza, czy ma aktualną instrukcję.",
+   "dla": "Jeśli rozmawiasz z właścicielem kempingu, zapytaj o instrukcję bezpieczeństwa pożarowego i stan gaśnic. Przy hotelu ta zmiana niczego w ochronie ppoż. nie przestawia.",
+   "podsumowanie": "To przepisy o standardzie obiektu. Dla inspektora liczy się głównie wiersz o sprzęcie i instrukcji na kempingu."
   },
   {
    "id": "DU/2026/1123",
@@ -322,7 +470,16 @@
    "glowny": false,
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001123",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1123/text.pdf",
-   "wykryto": "2026-12-18"
+   "wykryto": "2026-12-18",
+   "krotko": "Strażak rodzic: opieka nad dzieckiem",
+   "co": "Zmiana w ustawie o PSP dla strażaków, którzy są rodzicami małych dzieci. Zacznie obowiązywać 1.01.2028.",
+   "punkty": [
+    "Przepis wymienia teraz wprost: żłobek, klub dziecięcy, punkt opieki dziennej, przedszkole i szkołę.",
+    "Dotyczy ich nieprzewidzianego zamknięcia oraz choroby niani zatrudnionej na umowę uaktywniającą.",
+    "Przełożony może sprawdzić oświadczenie strażaka w tej sprawie."
+   ],
+   "dla": "Sprawa kadrowa. Nie dotyczy usług inspektora.",
+   "podsumowanie": "Doprecyzowano, kiedy strażak może zająć się dzieckiem z powodu zamkniętej placówki."
   },
   {
    "id": "DU/2026/988",
@@ -340,7 +497,16 @@
    "glowny": false,
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000988",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/988/text.pdf",
-   "wykryto": "2026-12-18"
+   "wykryto": "2026-12-18",
+   "krotko": "Kodeks karny: patostreaming",
+   "co": "Nowe przestępstwo: zarabianie na pokazywaniu w internecie przemocy i poniżania ludzi.",
+   "punkty": [
+    "Dodano art. 255b Kodeksu karnego.",
+    "Grozi za to do 3 lat więzienia, a gdy w nagraniu jest dziecko, od 3 miesięcy do 5 lat.",
+    "Wyjątek dotyczy między innymi działalności edukacyjnej, informacyjnej i prasowej."
+   ],
+   "dla": "Nie dotyczy ochrony ppoż. Pokazywanie skutków pożarów w celach edukacyjnych to inna sytuacja, ale wizerunek poszkodowanych i tak trzeba chronić.",
+   "podsumowanie": "Przepis przeciwko patostreamom."
   },
   {
    "id": "DU/2026/982",
@@ -358,7 +524,15 @@
    "glowny": false,
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000982",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/982/text.pdf",
-   "wykryto": "2026-12-18"
+   "wykryto": "2026-12-18",
+   "krotko": "Zadania Narodowego Funduszu",
+   "co": "Zmienił się zakres zadań, które może finansować Narodowy Fundusz Ochrony Środowiska.",
+   "punkty": [
+    "Zmieniono art. 400b ust. 1, czyli listę celów funduszu.",
+    "Nie ma tu nowych obowiązków dla właścicieli budynków."
+   ],
+   "dla": "Przepisy o poważnych awariach przemysłowych, czyli część ważna dla ochrony ppoż., nie są przedmiotem tej zmiany.",
+   "podsumowanie": "Zmiana dla branży środowiskowej. W pracy inspektora możesz ją pominąć."
   },
   {
    "id": "DU/2026/912",
@@ -376,7 +550,15 @@
    "glowny": false,
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000912",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/912/text.pdf",
-   "wykryto": "2026-12-18"
+   "wykryto": "2026-12-18",
+   "krotko": "Metropolia w województwie pomorskim",
+   "co": "Powstaje związek metropolitalny w województwie pomorskim, więc dopisano go do przepisów o ochronie środowiska.",
+   "punkty": [
+    "Metropolia będzie uchwalać własny program ochrony środowiska.",
+    "Raport z wykonania programów powstaje co 2 lata."
+   ],
+   "dla": "Przepisy o poważnych awariach przemysłowych, czyli część ważna dla ochrony ppoż., nie są przedmiotem tej zmiany.",
+   "podsumowanie": "Zmiana dla Pomorza, bez znaczenia na Jurze."
   },
   {
    "id": "DU/2026/902",
@@ -394,7 +576,15 @@
    "glowny": false,
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000902",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/902/text.pdf",
-   "wykryto": "2026-12-18"
+   "wykryto": "2026-12-18",
+   "krotko": "Kodeks karny: narzędzia hakerskie",
+   "co": "Drobna zmiana w przepisach o hakerach.",
+   "punkty": [
+    "Art. 269b § 1 Kodeksu karnego odsyła teraz do całego art. 267 § 1-3, a nie tylko do § 3.",
+    "Chodzi o narzędzia do nielegalnego dostępu do danych i systemów."
+   ],
+   "dla": "Bez związku z ochroną ppoż.",
+   "podsumowanie": "Zmiana informatyczna, możesz ją pominąć."
   },
   {
    "id": "DU/2026/872",
@@ -408,8 +598,15 @@
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/872/text.pdf",
    "wykryto": "2026-12-18",
    "krotko": "Krajowy system ratowniczo-gaśniczy",
-   "co": "Nowe rozporządzenie o organizacji krajowego systemu ratowniczo-gaśniczego. Zastąpiło rozporządzenie z 2021 r.",
-   "dla": "Ważne na służbie. W aplikacji masz już nowy tekst."
+   "co": "Od 1.07.2026 obowiązuje nowe rozporządzenie o organizacji krajowego systemu ratowniczo-gaśniczego. Zastąpiło rozporządzenie z 2021 r.",
+   "punkty": [
+    "Określa działanie systemu w powiecie, województwie i kraju.",
+    "Reguluje plany ratownicze oraz analizy zagrożeń i zabezpieczenia operacyjnego.",
+    "Opisuje dysponowanie sił, kierowanie działaniem ratowniczym, odwody operacyjne i dokumentację.",
+    "Obejmuje też działania przy zagrożeniu biologicznym i zdarzeniu radiacyjnym."
+   ],
+   "dla": "To przepis na służbę. W pracy inspektora przydaje się, gdy tłumaczysz klientowi, jak wygląda dojazd i kto dowodzi na miejscu.",
+   "podsumowanie": "Właściciele budynków nie dostali tu nowych obowiązków. Pełny tekst masz w zakładce Przepisy."
   },
   {
    "id": "DU/2026/847",
@@ -423,8 +620,17 @@
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/847/text.pdf",
    "wykryto": "2026-12-18",
    "krotko": "Włączanie jednostek do KSRG",
-   "co": "Nowe zasady włączania jednostek do KSRG. Jednostka musi mieć między innymi średni lub ciężki samochód ratowniczo-gaśniczy, co najmniej 12 ratowników, 4 komplety ochrony dróg oddechowych, zestaw R-1 i AED.",
-   "dla": "Dotyczy głównie OSP. Przy usługach dla firm i pensjonatów nic nie zmienia."
+   "co": "Od 1.07.2026 są nowe zasady włączania jednostek do krajowego systemu ratowniczo-gaśniczego. Najbardziej dotyczą ochotniczych straży pożarnych.",
+   "punkty": [
+    "Sprzęt: co najmniej jeden średni lub ciężki samochód ratowniczo-gaśniczy z miejscem dla 4 osób, zestaw R-1 i AED, 4 komplety ochrony dróg oddechowych, narzędzia hydrauliczne.",
+    "Ludzie: co najmniej 12 ratowników, którzy mogą brać bezpośredni udział w akcji.",
+    "OSP potrzebuje też osób z uprawnieniami: 2 do funkcji naczelnika, 3 do kierowania działaniem, 4 kierowców i 8 po kursie kwalifikowanej pierwszej pomocy.",
+    "Przed włączeniem komendant powiatowy, jednostka i wójt zawierają porozumienie.",
+    "Przy dużym zagrożeniu w powiecie można włączyć jednostkę, która nie spełnia wszystkich warunków."
+   ],
+   "przyklad": "OSP ma dobry średni samochód i 14 ratowników, ale tylko 5 osób po kursie kwalifikowanej pierwszej pomocy. Do wymaganych 8 brakuje jej trzech.",
+   "dla": "Przydatne na służbie i w rozmowach z OSP. W usługach dla firm i pensjonatów nic nie zmienia.",
+   "podsumowanie": "Liczy się nie tylko samochód. Bez przeszkolonych ludzi OSP nie wejdzie do systemu."
   },
   {
    "id": "DU/2026/821",
@@ -442,7 +648,18 @@
    "glowny": false,
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000821",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/821/text.pdf",
-   "wykryto": "2026-12-18"
+   "wykryto": "2026-12-18",
+   "krotko": "Zwrot kosztów nauki przez strażaka",
+   "co": "Nowe zasady zwrotu kosztów nauki przez strażaków PSP. Obowiązują od 23.06.2026.",
+   "punkty": [
+    "Przy drogim szkoleniu lub studiach na koszt PSP podpisuje się umowę. Próg to trzykrotność płacy minimalnej.",
+    "Kto odejdzie za wcześnie, oddaje koszty. Okres wynosi 3, 5 albo 10 lat po nauce, zależnie od jej ceny.",
+    "Kwota maleje proporcjonalnie do przepracowanego czasu i nie obejmuje uposażenia.",
+    "Komendant Główny może na wniosek strażaka zwolnić go ze zwrotu w całości lub części."
+   ],
+   "przyklad": "Koszt studiów przekracza pięciokrotność płacy minimalnej. Strażak, który odejdzie przed upływem 5 lat od ich ukończenia, co do zasady zwraca część kosztów.",
+   "dla": "Ważne dla Ciebie jako strażaka, gdy służba skieruje Cię na drogi kurs. Kurs opłacony samodzielnie to inna sytuacja.",
+   "podsumowanie": "Zanim zgodzisz się na drogie szkolenie na koszt PSP, sprawdź w umowie, ile lat musisz potem przepracować."
   },
   {
    "id": "DU/2026/815",
@@ -466,8 +683,14 @@
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000815",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/815/text.pdf",
    "wykryto": "2026-12-18",
-   "co": "W ustawie o ochronie przeciwpożarowej zmienił się art. 14fa ust. 3: plany ratownicze mają być zgodne z planami reagowania kryzysowego.",
-   "dla": "Sprawa służby i administracji. Obowiązki właścicieli budynków się nie zmieniły."
+   "co": "W ustawie o ochronie przeciwpożarowej zmienił się jeden ustęp: art. 14fa ust. 3 o planach ratowniczych.",
+   "punkty": [
+    "Plany ratownicze na wypadek zdarzeń z wieloma poszkodowanymi, katastrof i klęsk mają być skorelowane z planami reagowania kryzysowego.",
+    "Mają też pasować do planów postępowania awaryjnego z Prawa atomowego.",
+    "Ta sama ustawa przebudowała przepisy o zarządzaniu kryzysowym i zmieniła ustawę o ochronie ludności."
+   ],
+   "dla": "To zadanie dla służb i administracji. Artykuł 4, czyli obowiązki właściciela budynku, się nie zmienił.",
+   "podsumowanie": "Nowe brzmienie dotyczy planowania w służbach, a nie wymagań dla budynków."
   },
   {
    "id": "DU/2026/646",
@@ -495,7 +718,20 @@
    "glowny": false,
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000646",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/646/text.pdf",
-   "wykryto": "2026-12-18"
+   "wykryto": "2026-12-18",
+   "krotko": "Punkty schronienia i ochrona ludności",
+   "co": "Nowelizacja ustawy o ochronie ludności. To z niej pochodzą punkty schronienia, które trzeba teraz oznakować.",
+   "punkty": [
+    "Punkt schronienia to miejsce do krótkiego ukrycia ludzi przed gwałtowną pogodą i odłamkami (art. 84a).",
+    "Punkty wyszukuje komendant powiatowy lub miejski PSP (art. 91a) i zawiadamia o nich właściciela lub zarządcę.",
+    "Inwestor wskazanych w ustawie obiektów zawiadamia wójta o planowanej budowie, a urząd ustala, jaką ochronę trzeba zapewnić (art. 95a).",
+    "Do wniosku o pozwolenie na budowę takich obiektów dołącza się oświadczenie w sprawie budowli ochronnej albo miejsca doraźnego schronienia.",
+    "W ustawie o PSP uregulowano wypłatę należności strażakom oddelegowanym do ministerstwa."
+   ],
+   "przyklad": "Komendant powiatowy wskazuje podziemny garaż jako punkt schronienia i zawiadamia zarządcę. Zarządca bloku nie buduje schronu, ale musi powiesić tabliczki i naklejki.",
+   "dla": "Gdy klient pyta, czy jego piwnica jest punktem schronienia, odeślij go do komendy powiatowej PSP. Sposób oznakowania jest w rozporządzeniu Dz.U. 2026 poz. 1276.",
+   "podsumowanie": "Ustawa mówi, czym jest punkt schronienia i kto go wyznacza. Rozporządzenie mówi, jak go oznakować.",
+   "wazne": true
   },
   {
    "id": "DU/2026/635",
@@ -513,7 +749,15 @@
    "glowny": false,
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000635",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/635/text.pdf",
-   "wykryto": "2026-12-18"
+   "wykryto": "2026-12-18",
+   "krotko": "Fundusz poręczeń: lokaty",
+   "co": "Zmieniono zasady przechowywania pieniędzy Ekologicznego Funduszu Poręczeń i Gwarancji.",
+   "punkty": [
+    "Doprecyzowano, skąd fundusz ma odsetki.",
+    "Wolne środki w obcych walutach mogą leżeć w bankach."
+   ],
+   "dla": "Przepisy o poważnych awariach przemysłowych, czyli część ważna dla ochrony ppoż., nie są przedmiotem tej zmiany.",
+   "podsumowanie": "Zmiana finansowa, którą możesz pominąć."
   },
   {
    "id": "DU/2026/605",
@@ -536,7 +780,16 @@
    "glowny": false,
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000605",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/605/text.pdf",
-   "wykryto": "2026-12-18"
+   "wykryto": "2026-12-18",
+   "krotko": "Książka obiektu: ocena ryzyka dla wody",
+   "co": "Do książki obiektu budowlanego dochodzi nowy dokument: ocena ryzyka w wewnętrznej sieci wodociągowej.",
+   "punkty": [
+    "Zmieniono art. 64 ust. 3 Prawa budowlanego.",
+    "W książce nadal przechowuje się protokoły kontroli, oceny, ekspertyzy i świadectwo energetyczne.",
+    "W Prawie ochrony środowiska zmiany dotyczą jakości wody i finansowania inwestycji wodnych."
+   ],
+   "dla": "Przy obchodzie książka obiektu to dobre miejsce, żeby znaleźć protokoły kominiarskie i elektryczne. Sama zmiana nie dotyczy hydrantów ani wody do gaszenia.",
+   "podsumowanie": "Książka obiektu jest trochę grubsza, a obowiązki ppoż. pozostają takie same."
   },
   {
    "id": "DU/2026/607",
@@ -554,7 +807,15 @@
    "glowny": false,
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000607",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/607/text.pdf",
-   "wykryto": "2026-12-18"
+   "wykryto": "2026-12-18",
+   "krotko": "Paliwa lotnicze i Narodowy Fundusz",
+   "co": "Zmieniono przepisy o programach Narodowego Funduszu dotyczących zrównoważonych paliw lotniczych.",
+   "punkty": [
+    "Takie programy opiniują też ministrowie od energii i transportu.",
+    "Zmiana wdraża unijne rozporządzenie o paliwach dla lotnictwa."
+   ],
+   "dla": "Przepisy o poważnych awariach przemysłowych, czyli część ważna dla ochrony ppoż., nie są przedmiotem tej zmiany.",
+   "podsumowanie": "Zmiana dla branży środowiskowej. W pracy inspektora możesz ją pominąć."
   },
   {
    "id": "DU/2026/556",
@@ -573,8 +834,15 @@
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000556",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/556/text.pdf",
    "wykryto": "2026-12-18",
-   "co": "Zmienił się jeden punkt wykazu wyrobów wymagających dopuszczenia: wymagania dla pojazdów pożarniczych (pkt 4.2.1).",
-   "dla": "Nie dotyczy gaśnic, czujek ani hydrantów."
+   "co": "W wykazie wyrobów wymagających dopuszczenia zmienił się tylko punkt 4.2.1 o pojazdach pożarniczych.",
+   "punkty": [
+    "Pojazd ma spełniać warunki techniczne dla pojazdów specjalnych z przepisów Prawa o ruchu drogowym.",
+    "Gdy zabudowa przekracza to, na co pozwolił producent podwozia, potrzebne jest świadectwo indywidualnego dopuszczenia pojazdu.",
+    "Zasady dla gaśnic, czujek i hydrantów zostały bez zmian."
+   ],
+   "przyklad": "Gmina zamawia samochód dla OSP z zabudową cięższą, niż przewidział producent podwozia. W dokumentach powinna być zgoda na taki pojazd.",
+   "dla": "Przy sprawdzaniu gaśnic w obiekcie nic się nie zmienia. Punkt przyda się komuś, kto kupuje samochód dla straży.",
+   "podsumowanie": "Zmiana dotyczy samochodów strażackich, a nie sprzętu w budynkach."
   },
   {
    "id": "DU/2026/524",
@@ -592,7 +860,16 @@
    "glowny": false,
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000524",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/524/text.pdf",
-   "wykryto": "2026-12-18"
+   "wykryto": "2026-12-18",
+   "krotko": "Prawo budowlane: nowy tekst jednolity",
+   "co": "Ogłoszono nowy tekst jednolity: Prawo budowlane. Prawo się przez to nie zmieniło.",
+   "punkty": [
+    "Tekst jednolity zbiera w jednym dokumencie ustawę i jej późniejsze zmiany.",
+    "Nie wprowadza nowych obowiązków.",
+    "Zmiany ogłoszone po jego przygotowaniu trzeba sprawdzać osobno."
+   ],
+   "dla": "Kontrole okresowe budynków są w art. 62. Cytuj Dz.U. 2026 poz. 524 ze zmianami. Ten tekst masz już w aplikacji.",
+   "podsumowanie": "Nowy numer do cytowania, ta sama treść obowiązków."
   },
   {
    "id": "DU/2026/473",
@@ -610,7 +887,16 @@
    "glowny": false,
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000473",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/473/text.pdf",
-   "wykryto": "2026-12-18"
+   "wykryto": "2026-12-18",
+   "krotko": "Wyższe mandaty inspekcji pracy",
+   "co": "Wyższe mandaty Państwowej Inspekcji Pracy. Obowiązują od 8.07.2026.",
+   "punkty": [
+    "Zwykły mandat inspektora pracy: do 5000 zł. Wcześniej do 2000 zł.",
+    "Przy kolejnym ukaraniu w ciągu dwóch lat: do 10 000 zł. Wcześniej do 5000 zł.",
+    "To osobne stawki. Mandaty za wykroczenia pożarowe z art. 82 mają własny limit."
+   ],
+   "dla": "Przyda się w rozmowie z firmą, którą kontroluje też inspekcja pracy. Nie mieszaj tych kwot z mandatami PSP.",
+   "podsumowanie": "Inspektor pracy i strażak mogą dziś wystawić mandat do tej samej kwoty 5000 zł, ale za co innego."
   },
   {
    "id": "DU/2026/426",
@@ -628,7 +914,15 @@
    "glowny": false,
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000426",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/426/text.pdf",
-   "wykryto": "2026-12-18"
+   "wykryto": "2026-12-18",
+   "krotko": "Drobna poprawka w finansowaniu",
+   "co": "Skreślono kilka słów w art. 400q ust. 6 Prawa ochrony środowiska.",
+   "punkty": [
+    "Usunięto wyrazy „i dwa kolejne lata”.",
+    "Przepis należy do części o finansowaniu ochrony środowiska."
+   ],
+   "dla": "Przepisy o poważnych awariach przemysłowych, czyli część ważna dla ochrony ppoż., nie są przedmiotem tej zmiany.",
+   "podsumowanie": "Zmiana techniczna, którą możesz pominąć."
   },
   {
    "id": "DU/2026/252",
@@ -646,7 +940,16 @@
    "glowny": false,
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000252",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/252/text.pdf",
-   "wykryto": "2026-12-18"
+   "wykryto": "2026-12-18",
+   "krotko": "Dodatek dla strażaków od cyberbezpieczeństwa",
+   "co": "Strażacy zajmujący się cyberbezpieczeństwem dostają osobny dodatek: świadczenie teleinformatyczne.",
+   "punkty": [
+    "Dodano art. 97g w ustawie o PSP.",
+    "Dodatek przysługuje na czas wykonywania takich zadań.",
+    "Decyzję wydaje przełożony w ciągu 30 dni od ich rozpoczęcia."
+   ],
+   "dla": "Dotyczy wąskiej grupy w służbie. Nie ma związku z ochroną ppoż. budynków.",
+   "podsumowanie": "Zmiana płacowa dla strażackich informatyków."
   },
   {
    "id": "DU/2026/176",
@@ -664,7 +967,15 @@
    "glowny": false,
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000176",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/176/text.pdf",
-   "wykryto": "2026-12-18"
+   "wykryto": "2026-12-18",
+   "krotko": "Poprawka po zmianie Kodeksu spółek",
+   "co": "Drobna poprawka w art. 421d Prawa ochrony środowiska. Zacznie działać 18.02.2027.",
+   "punkty": [
+    "Uchylono ust. 1 i usunięto z kolejnych ustępów słowo „imienne”.",
+    "Wynika to ze zmian w Kodeksie spółek handlowych."
+   ],
+   "dla": "Przepisy o poważnych awariach przemysłowych, czyli część ważna dla ochrony ppoż., nie są przedmiotem tej zmiany.",
+   "podsumowanie": "Zmiana techniczna, którą możesz pominąć."
   },
   {
    "id": "DU/2025/1872",
@@ -692,7 +1003,17 @@
    "glowny": false,
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001872",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2025/1872/text.pdf",
-   "wykryto": "2026-12-18"
+   "wykryto": "2026-12-18",
+   "krotko": "Nielegalne wyścigi i zloty samochodowe",
+   "co": "Pakiet przeciwko nielegalnym wyścigom i najgroźniejszym kierowcom. Obowiązuje od 29.01.2026.",
+   "punkty": [
+    "Nowe wykroczenie: organizowanie zlotu samochodowego bez wymaganego zawiadomienia, z grzywną co najmniej 2000 zł (art. 52aa KW).",
+    "Karany jest też udział w takim zlocie i oglądanie nielegalnego wyścigu.",
+    "Rozszerzono obowiązkowe zakazy prowadzenia pojazdów.",
+    "Pokrzywdzony może zostać zawiadomiony, że sprawca dostał prawomocny mandat."
+   ],
+   "dla": "Art. 82, czyli wykroczenia pożarowe, tu się nie zmienił.",
+   "podsumowanie": "Zmiana drogowa. Warto o niej wiedzieć na służbie, ale nie wpływa na pracę inspektora."
   },
   {
    "id": "DU/2025/1863",
@@ -710,7 +1031,15 @@
    "glowny": false,
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001863",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2025/1863/text.pdf",
-   "wykryto": "2026-12-18"
+   "wykryto": "2026-12-18",
+   "krotko": "Finansowanie ochrony środowiska",
+   "co": "Poprawiono odwołania w przepisach o finansowaniu ochrony środowiska.",
+   "punkty": [
+    "Zmieniono art. 400b ust. 1 i uchylono art. 401d ust. 3.",
+    "Nie ma tu nowych obowiązków dla właścicieli budynków."
+   ],
+   "dla": "Przepisy o poważnych awariach przemysłowych, czyli część ważna dla ochrony ppoż., nie są przedmiotem tej zmiany.",
+   "podsumowanie": "Zmiana techniczna, którą możesz pominąć."
   },
   {
    "id": "DU/2025/1847",
@@ -728,7 +1057,21 @@
    "glowny": false,
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001847",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2025/1847/text.pdf",
-   "wykryto": "2026-12-18"
+   "wykryto": "2026-12-18",
+   "krotko": "Prawo budowlane: magazyny energii i pensjonaty",
+   "co": "Duża zmiana Prawa budowlanego. Dla ochrony ppoż. najważniejsze są magazyny energii i definicja budynku, do której należy pensjonat.",
+   "punkty": [
+    "Magazyn energii do 30 kWh, wolno stojący albo instalowany: bez pozwolenia i bez zgłoszenia.",
+    "Powyżej 30 do 300 kWh: potrzebne zgłoszenie, uzgodnienie pod względem ochrony ppoż. oraz zawiadomienie PSP po zakończeniu prac.",
+    "Wolno stojący powyżej 300 do 2000 kWh: projekt także uzgadnia się pod względem ppoż. i zawiadamia PSP.",
+    "Do zawiadomienia dołącza się plan dla ekip ratowniczych z lokalizacją magazynu.",
+    "Fotowoltaika powyżej 6,5 kW: nadal projekt uzgadnia rzeczoznawca do spraw zabezpieczeń przeciwpożarowych, a PSP dostaje zawiadomienie i plan.",
+    "Od 20.09.2026 ustawa wprost zalicza pensjonat, hotel i dom wypoczynkowy do budynków zamieszkania zbiorowego."
+   ],
+   "przyklad": "Pensjonat ma panele 12 kW i magazyn 20 kWh. Dla paneli szukasz uzgodnienia z rzeczoznawcą i zawiadomienia PSP. Magazyn mieści się w progu 30 kWh, ale nadal trzeba sprawdzić, gdzie i jak stoi.",
+   "dla": "Przy obchodzie pytaj o moc paneli i pojemność magazynu energii. Gdy przekraczają progi, poproś o uzgodnienie i kopię zawiadomienia do PSP. Samo uzgodnienie robi rzeczoznawca, a nie inspektor.",
+   "podsumowanie": "Zapamiętaj dwa progi: 6,5 kW dla paneli i 30 kWh dla magazynu energii.",
+   "wazne": true
   },
   {
    "id": "DU/2025/1818",
@@ -756,7 +1099,18 @@
    "glowny": false,
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001818",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2025/1818/text.pdf",
-   "wykryto": "2026-12-18"
+   "wykryto": "2026-12-18",
+   "krotko": "Ochrona ratowników i funkcjonariuszy",
+   "co": "Mocniejsza ochrona osób, które niosą pomoc, oraz surowsze kary za zakłócanie spokoju w szpitalach i urzędach.",
+   "punkty": [
+    "Zaostrzono kary za naruszenie nietykalności funkcjonariusza, gdy naraża go to na utratę życia lub ciężki uszczerbek: od 3 miesięcy do 5 lat (art. 222 § 1a KK).",
+    "Podobny przepis dotyczy osób zaatakowanych za to, że interweniowały w obronie innych (art. 217a KK).",
+    "Za zakłócanie porządku w placówce medycznej, w trakcie akcji medycznej lub w urzędzie grozi grzywna co najmniej 1000 zł (art. 51 § 2a KW).",
+    "Mandat w takiej sprawie wynosi 1000 zł."
+   ],
+   "przyklad": "Agresywny świadek krzyczy i przeszkadza ratownikom medycznym podczas akcji. Za samo zakłócanie porządku może dostać 1000 zł mandatu.",
+   "dla": "Ważne na służbie, gdy ktoś atakuje ratowników albo przeszkadza im w pracy. Przy usługach inspektora bez znaczenia.",
+   "podsumowanie": "Atak na interweniującego funkcjonariusza może dziś kosztować sprawcę do 5 lat więzienia."
   },
   {
    "id": "DU/2025/1814",
@@ -779,7 +1133,20 @@
    "glowny": false,
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001814",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2025/1814/text.pdf",
-   "wykryto": "2026-12-18"
+   "wykryto": "2026-12-18",
+   "krotko": "Wyższe kary za wykroczenia pożarowe (art. 82)",
+   "co": "Kary za wykroczenia pożarowe mocno wzrosły. Od 2.01.2026 mandat może sięgać 5000 zł, a grzywna z sądu 30 000 zł.",
+   "punkty": [
+    "Dotyczy wykroczeń z art. 82 § 1-3, 4 i 5 Kodeksu wykroczeń.",
+    "Mandat: do 5000 zł, a gdy jeden czyn narusza kilka przepisów, do 6000 zł. Wcześniej było to 500 i 1000 zł.",
+    "Grzywna w sądzie: do 30 000 zł. Wcześniej do 5000 zł.",
+    "Z tych wykroczeń zniknęła kara nagany. Zostały areszt, ograniczenie wolności albo grzywna.",
+    "Chodzi między innymi o zastawione wyjście ewakuacyjne, niesprawne gaśnice, brak instrukcji na wypadek pożaru, nieczyszczone kominy i wypalanie traw."
+   ],
+   "przyklad": "W pensjonacie wyjście ewakuacyjne jest zastawione łóżkami. To wykroczenie z art. 82 § 1. W 2025 r. mandat mógł wynieść najwyżej 500 zł, a teraz ustawa pozwala na 5000 zł.",
+   "dla": "Mów o tym klientom spokojnie i z podaniem przepisu, bez straszenia. Uwaga: taryfikator mandatów, stan na 18.12.2026, nadal podaje dla art. 82 kwoty 50-500 zł. Dlatego mówisz „ustawa pozwala do 5000 zł”, a nie „dostaniesz 5000 zł”.",
+   "podsumowanie": "Za to samo zaniedbanie górna granica mandatu jest dziś dziesięć razy wyższa niż w 2025 roku.",
+   "wazne": true
   },
   {
    "id": "DU/2025/1812",
@@ -797,7 +1164,15 @@
    "glowny": false,
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001812",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2025/1812/text.pdf",
-   "wykryto": "2026-12-18"
+   "wykryto": "2026-12-18",
+   "krotko": "Pozwolenia środowiskowe: terminy",
+   "co": "Przedłużono jeden z terminów dotyczących pozwoleń środowiskowych i ułatwiono testowanie nowych technologii.",
+   "punkty": [
+    "Termin z art. 193 ust. 1c przesunięto z 31.12.2025 na 31.12.2026.",
+    "Zakład badający nową technikę może dostać odstępstwo na najwyżej 30 miesięcy (art. 211a)."
+   ],
+   "dla": "Przepisy o poważnych awariach przemysłowych, czyli część ważna dla ochrony ppoż., nie są przedmiotem tej zmiany.",
+   "podsumowanie": "Dotyczy zakładów z pozwoleniami środowiskowymi."
   }
  ],
  "projekty": [
@@ -809,8 +1184,17 @@
    "link": "https://www.sejm.gov.pl/sejm10.nsf/PrzebiegProc.xsp?nr=2865",
    "wykryto": "2026-12-18",
    "krotko": "Ustawa o najmie krótkoterminowym",
-   "co": "Ustawa o najmie krótkoterminowym. Nowy obiekt przy zgłoszeniu do gminy będzie potrzebował opinii ppoż. Obiekty już działające w istniejących budynkach mają na nią czas do 1.01.2030. Wejdzie w życie 14 dni po ogłoszeniu w Dzienniku Ustaw, część przepisów od 1.01.2028.",
-   "dla": "Opinię wydaje osoba z kwalifikacjami z art. 4 ust. 2a ustawy o ochronie ppoż., zwykle inżynier pożarnictwa. Inspektor może przygotować obiekt."
+   "co": "Najem na doby trafia pod przepisy o usługach hotelarskich. Przy zgłoszeniu obiektu do gminy potrzebna będzie opinia ppoż.",
+   "punkty": [
+    "Usługą hotelarską jest wynajem krótszy niż 30 dni: domu, mieszkania, pokoju albo miejsca noclegowego.",
+    "Nowy obiekt: do zgłoszenia w gminie dołącza się projekt regulaminu, oświadczenie o spełnieniu wymagań i opinię ppoż.",
+    "Obiekt działający w budynku już oddanym do użytku ma na oświadczenie i opinię czas do 1.01.2030. Projekt regulaminu składa w 4 miesiące od wejścia ustawy w życie.",
+    "Łagodniejsze zasady dla małych: najwyżej 6 lokali i 30 miejsc noclegowych w budynku, a w domu jednorodzinnym najwyżej 6 pokoi i 15 miejsc.",
+    "Ustawa wejdzie w życie 14 dni po ogłoszeniu. Przepisy o zakazach uchwalanych przez wspólnoty i spółdzielnie ruszą 1.01.2028."
+   ],
+   "przyklad": "Gospodarz od lat wynajmuje 4 pokoje we własnym domu pod Ogrodzieńcem i jest wpisany do ewidencji w gminie. Opinię składa do 1.01.2030. Sąsiad, który dopiero wybuduje domek na wynajem, dołączy ją już do zgłoszenia.",
+   "dla": "Opinię podpisuje osoba z kwalifikacjami z art. 4 ust. 2a ustawy o ochronie przeciwpożarowej, zwykle inżynier pożarnictwa. Samo uprawnienie inspektora nie wystarczy. Możesz jednak przygotować obiekt: obchód, lista braków, czujki, gaśnice, drogi wyjścia.",
+   "podsumowanie": "Właściciele mają czas, ale lista braków przyda im się dużo wcześniej niż w 2029 roku."
   }
  ]
 }

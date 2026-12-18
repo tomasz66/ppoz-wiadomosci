@@ -48,10 +48,13 @@ Tomek publikuje raz w tygodniu post w lokalnych grupach na Facebooku (Jura, Zawi
 ## Krok 2c - zmiany w przepisach (wyjaśnienia)
 Uruchom `python3 skrypty/sprawdz_przepisy.py` (bez AI, około 20 s). Odświeża `przepisy-zmiany.json` z oficjalnej bazy Sejmu. Błąd API - pomiń cały krok.
 Potem znajdź w `zmiany` i `projekty` pozycje BEZ pola `co`, które mają `"glowny": true` albo są w `projekty`, albo mają `wykryto` z dzisiaj. Najwyżej 3 dziennie, najnowsze najpierw. Gdy takich nie ma - nic nie rób.
-Dla każdej pobierz tekst z pola `pdf` (przy projekcie: strona z pola `link`), znajdź część dotyczącą aktów z pola `dotyczy` i dopisz:
-- `krotko` - krótka nazwa do nagłówka, do 60 znaków (tylko gdy `dotyczy` jest puste albo to projekt),
-- `co` - co się zmieniło, 2-4 krótkie zdania po ludzku, z numerem paragrafu lub artykułu i datami,
-- `dla` - co z tego wynika dla inspektora ochrony ppoż., 1-2 zdania. Gdy nic, napisz to wprost,
+Dla każdej pobierz CAŁY tekst z pola `pdf` (przy projekcie: strona z pola `link`), znajdź część dotyczącą aktów z pola `dotyczy` i napisz pełne omówienie. Ton: rzeczowo jak w notatce służbowej, ale po ludzku. Wzór: gotowe wpisy w tym pliku, np. `DU/2025/1814`.
+- `krotko` - krótka nazwa do nagłówka, do 60 znaków,
+- `co` - wstęp: co się zmieniło i od kiedy, 1-2 zdania,
+- `punkty` - lista 3-7 najważniejszych punktów: liczby, terminy, kogo dotyczy, numer paragrafu lub artykułu. Gdy znasz z tekstu poprzednią wartość - podaj „wcześniej…”. Przy drobnej zmianie wystarczą 2 punkty,
+- `przyklad` - krótka sytuacja z życia (pensjonat, szkoła, firma, OSP), 2-3 zdania. Musi wynikać z przepisu. Gdy nie pasuje - pomiń pole,
+- `dla` - co to znaczy dla inspektora ochrony ppoż.: co sprawdzić, o co zapytać klienta. Gdy nic, napisz to wprost,
+- `podsumowanie` - jedno zdanie do zapamiętania,
 - `"wazne": true` - tylko gdy zmiana w akcie pobocznym (kodeksy, Prawo budowlane, Prawo ochrony środowiska) naprawdę dotyczy ochrony ppoż.
 Pisz TYLKO to, co jest w tekście aktu. Nie udało się otworzyć tekstu - zostaw bez opisu. Nie zmieniaj innych pól. Dołącz `przepisy-zmiany.json` do commita.
 Gdy ogłoszono akt, o którym `wiadomosci.json` pisze, że go jeszcze nie ma - popraw tamten wpis.
