@@ -59,6 +59,20 @@ Dla każdej pobierz CAŁY tekst z pola `pdf` (przy projekcie: strona z pola `lin
 Pisz TYLKO to, co jest w tekście aktu. Nie udało się otworzyć tekstu - zostaw bez opisu. Nie zmieniaj innych pól. Dołącz `przepisy-zmiany.json` do commita.
 Gdy ogłoszono akt, o którym `wiadomosci.json` pisze, że go jeszcze nie ma - popraw tamten wpis.
 
+## Krok 2d - polskie ppoż. i ciekawostki (codziennie)
+Tomek chce wiedzieć o trzech rzeczach: co się w polskim ppoż. zmieniło, co właśnie weszło w życie i co wejdzie niebawem. To najważniejsza część prasówki. Najwyżej 5 zapytań WebSearch dziennie na cały krok.
+1. POLSKIE PPOŻ. Krok 2c pilnuje aktów z `akty.json`. Tu szukaj tego, czego on nie widzi:
+   - nowy akt ważny dla ppoż., budynków, instalacji, PSP, OSP lub ochrony ludności, którego nie ma w `akty.json` - dopisz go tam w tym samym formacie co pozostałe,
+   - projekty na Rządowym Centrum Legislacji (legislacja.rcl.gov.pl) i konsultacje MSWiA, KG PSP i ministerstwa od budownictwa,
+   - wytyczne i komunikaty KG PSP i CNBOP-PIB, zmiany norm PN (pkn.pl), standardy SITP,
+   - przepisy UE, które zadziałają w Polsce.
+   Rzecz z konkretną datą dodaj do `terminy`. Rzecz bez daty do `obserwuje`. Wytyczne, normy i komunikaty do `przepisy`. W treści zawsze napisz: co się zmienia, od kiedy, kogo dotyczy i czy to już obowiązuje, czy jest projektem.
+2. AKTUALNOŚĆ STARYCH WPISÓW. Przejrzyj `terminy`, `przepisy` i `obserwuje`. Gdy wpis mówi, że czegoś jeszcze nie ma albo nie wiadomo, a to już ogłoszono - popraw go jeszcze dziś i podaj numer Dziennika Ustaw.
+3. CIEKAWOSTKA. Codziennie jedna nowa pozycja w `czywiesz`: dziwne zdarzenie, zaskakujący fakt techniczny albo historia. Najpierw szukaj w Polsce, dopiero potem na świecie. Oprócz `tekst` i `zrodlo` dodaj `"link":"https://..."`.
+4. SPRZĘT I PATENTY. Co najmniej dwa razy w tygodniu jedna pozycja w `nowosci`: nowy sprzęt strażacki, system ppoż. albo patent. Pierwszeństwo mają polskie firmy, uczelnie i Urząd Patentowy RP (uprp.gov.pl), potem Espacenet i Google Patents. Przy patencie dodaj `"rodzaj":"PATENT"` i napisz: co to robi, kto zgłosił, numer, oraz czy to zgłoszenie, czy udzielony patent. Nie pisz, że coś działa lub jest w sprzedaży, jeśli źródło tego nie potwierdza.
+5. POLSKA NAJPIERW. Wśród wydarzeń z kroku 2 co najmniej połowa z Polski, o ile są wartościowe. Gdy brakuje, sprawdź gov.pl/web/kgpsp, strony komend wojewódzkich i remiza.pl.
+Każda pozycja ze źródłem, które sam otworzyłeś. Nic pewnego nie ma - nie dodawaj nic na siłę.
+
 ## Krok 3 - zaktualizuj `wiadomosci.json`
 Zachowaj strukturę pliku. Zmieniaj tylko to, co opisane niżej. Nie usuwaj kluczy.
 1. `aktualizacja` = dzisiejsza data (RRRR-MM-DD, strefa Europe/Warsaw).
@@ -70,7 +84,7 @@ Zachowaj strukturę pliku. Zmieniaj tylko to, co opisane niżej. Nie usuwaj kluc
 3. `pytania` - dodaj 2 nowe na podstawie dzisiejszych wydarzeń: `{"p":"pytanie","o":"krótka odpowiedź","data":"RRRR-MM-DD"}`. Starsze niż 30 dni PRZENIEŚ do `archiwum.json` (lista `pytania`), ale w `wiadomosci.json` zostaw co najmniej 10.
 4. `terminy` - minione PRZENIEŚ do `archiwum.json` (lista `terminy`). Dodaj nowy tylko, gdy w źródle jest konkretna data (przepis, nabór, konferencja): `{"data":"RRRR-MM-DD","tytul":"...","opis":"1 zdanie","wiecej":"2-3 zdania po ludzku","zrodla":[[...]]}`.
 5. `obserwuje` - gdy w sprawie pojawiło się coś nowego: zaktualizuj `stan` i `ostatnio`. Nowa ważna sprawa w toku - dodaj (najwyżej 8 pozycji).
-6. Co 1-2 dni dodaj 1 pozycję do `czywiesz` (`{"tekst":"...","zrodlo":"..."}`) albo `tipy` (`{"tytul":"...","tresc":"...","przepis":"§ ... (tylko pewny)","dla":"inspektor" albo "strażak"}`) - ciekawą i sprawdzoną.
+6. Pozycja do `czywiesz` - patrz krok 2d. Co 1-2 dni dodaj też 1 pozycję do `tipy` (`{"tytul":"...","tresc":"...","przepis":"§ ... (tylko pewny)","dla":"inspektor" albo "strażak"}`) - ciekawą i sprawdzoną.
 7. `przepisy`, `wyroki`, `nowosci`, `badania`, `baterie`, `faktmit`, `liczby`, `raporty`, `materialy` - dodawaj tylko z pewnych źródeł. `liczby` wyłącznie z danych PSP.
 8. `akcja_miesiaca` - w pierwszym dniu miesiąca wybierz najciekawsze polskie zdarzenie z poprzedniego miesiąca (jest w `wydarzenia`) i napisz omówienie: `{"id":"id wydarzenia","miesiac":"Grudzień 2026","analiza":["3 akapity"],"wnioski":["3 wnioski"],"zrodla":[[...]]}`.
 8a. PRZEGLĄD POŻARNICZY W PIGUŁCE - gdy w kanale „Przegląd Pożarniczy (KG PSP)” jest numer, którego jeszcze nie ma w `przeglad_pigulka` (porównaj pole `numer`, np. „10/2026”):
