@@ -3298,7 +3298,21 @@
      "https://eli.gov.pl/eli/DU/2026/1276/ogl/pol/pdf"
     ]
    ],
-   "wiecej": "Punkt schronienia to miejsce, w którym ludzie mogą przeczekać zagrożenie, np. piwnica szkoły czy urzędu. Listę punktów ustala się na podstawie ustawy o ochronie ludności i obronie cywilnej (art. 84a). Wzór oznakowania jest w załączniku 1a do rozporządzenia o ochronie ppoż. budynków. Na inspekcji: zapytaj, czy budynek jest na liście i czy ma tabliczki."
+   "wiecej": "Punkt schronienia to miejsce, w którym ludzie mogą przeczekać zagrożenie, np. piwnica szkoły czy urzędu. Listę punktów ustala się na podstawie ustawy o ochronie ludności i obronie cywilnej (art. 84a). Wzór oznakowania jest w załączniku 1a do rozporządzenia o ochronie ppoż. budynków. Na inspekcji: zapytaj, czy budynek jest na liście i czy ma tabliczki.",
+   "opowiedz": "Punkt schronienia to miejsce, w którym ludzie mogą się na chwilę ukryć, na przykład piwnica szkoły. Jeśli straż wyznaczyła taki punkt w budynku, trzeba go oznakować. Na ścianie wisi niebieski trójkąt na pomarańczowym tle, a pod nim zielona tabliczka z napisem. Na drzwiach są mniejsze naklejki. Punkty wyznaczone przed 30 września 2026 r. muszą mieć oznakowanie najpóźniej 31 grudnia 2026 r."
+  },
+  {
+   "data": "2026-12-31",
+   "tytul": "Fotowoltaika w większych budynkach niemieszkalnych",
+   "opis": "Nowe warunki techniczne wymagają paneli lub kolektorów słonecznych w budynkach niemieszkalnych: nowych powyżej 250 m² i użytkowanych powyżej 500 m² przy większym remoncie.",
+   "wiecej": "Chodzi o § 358 ust. 2 i 4. W budynku użytkowanym obowiązek powstaje dopiero przy robotach, które wymagają pozwolenia na budowę, albo przy robotach z art. 5 ust. 2b Prawa budowlanego. Wymóg stosuje się tylko wtedy, gdy jest to możliwe technicznie i zwróci się w ciągu 15 lat. Budynki mieszkalne dostały termin do 31.12.2029.",
+   "zrodla": [
+    [
+     "Dz.U. 2026 poz. 1579",
+     "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001579"
+    ]
+   ],
+   "opowiedz": "Od 31 grudnia 2026 r. nowe sklepy, szkoły, biura i inne budynki niemieszkalne powyżej 250 m² mają mieć panele albo kolektory słoneczne. Istniejące powyżej 500 m² dostają ten obowiązek dopiero przy większym remoncie. Jeśli się to technicznie nie da albo nie zwróci w 15 lat, wymogu nie ma. Dla straży oznacza to więcej budynków z panelami na dachu."
   },
   {
    "data": "2027-01-26",
@@ -3322,7 +3336,21 @@
      "https://eur-lex.europa.eu/eli/reg/2025/1988/oj/eng"
     ]
    ],
-   "wiecej": "Piana AR (ang. alcohol resistant) to piana odporna na alkohol. Zwykła piana na alkoholu, acetonie czy rozpuszczalniku znika, bo te ciecze mieszają się z wodą i „zjadają” pianę. Piana AR ma dodatek, który tworzy na cieczy cienką błonę - piana leży na niej i gasi. Takie piany trudniej zastąpić wersją bez fluoru, dlatego UE dała na nie więcej czasu. PFAS to tzw. wieczne chemikalia - nie rozkładają się w środowisku. Dla właściciela obiektu: przy przeglądzie zapytaj serwis, jaki środek jest w gaśnicach pianowych."
+   "wiecej": "Piana AR (ang. alcohol resistant) to piana odporna na alkohol. Zwykła piana na alkoholu, acetonie czy rozpuszczalniku znika, bo te ciecze mieszają się z wodą i „zjadają” pianę. Piana AR ma dodatek, który tworzy na cieczy cienką błonę - piana leży na niej i gasi. Takie piany trudniej zastąpić wersją bez fluoru, dlatego UE dała na nie więcej czasu. PFAS to tzw. wieczne chemikalia - nie rozkładają się w środowisku. Dla właściciela obiektu: przy przeglądzie zapytaj serwis, jaki środek jest w gaśnicach pianowych.",
+   "opowiedz": "PFAS to bardzo trwałe związki chemiczne, które zostają w środowisku na lata. Unia wycofuje je z pian gaśniczych etapami. Od 23 kwietnia 2027 r. nie będzie można sprzedawać nowych gaśnic z taką pianą odporną na alkohol. Zwykłych gaśnic pianowych z PFAS nie można sprzedawać od 23 października 2026 r. Gaśnica, która już wisi na ścianie, może zostać do końca 2030 r."
+  },
+  {
+   "data": "2027-04-23",
+   "tytul": "Straż pożarna przestaje używać pian z PFAS",
+   "opis": "Po 23.04.2027 straż pożarna nie może używać pian gaśniczych z PFAS. Wyjątkiem są pożary w dużych zakładach przemysłowych objętych dyrektywą Seveso.",
+   "wiecej": "Ten sam termin dotyczy szkoleń i testowania pian. Zakaz obejmuje pianę, w której suma PFAS wynosi co najmniej 1 mg/l. Przy wyjątku dla zakładów piana i sprzęt mają służyć tylko do tego celu. Podstawa: pkt 6 lit. a dodany do załącznika XVII rozporządzenia REACH.",
+   "zrodla": [
+    [
+     "Rozporządzenie Komisji (UE) 2025/1988, tekst polski",
+     "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32025R1988"
+    ]
+   ],
+   "opowiedz": "PFAS to bardzo trwałe związki chemiczne dodawane do części pian gaśniczych. Zostają w wodzie i glebie na lata, dlatego Unia ich zakazuje. Straż może używać takich pian do 23 kwietnia 2027 r. Potem wolno jej to robić tylko przy pożarach w dużych zakładach chemicznych i paliwowych. Na ćwiczeniach też nie będzie można ich używać."
   },
   {
    "data": "2028-03-20",
@@ -3330,11 +3358,12 @@
    "opis": "Przez 18 miesięcy od 20.09.2026 projekt budynku może jeszcze powstać według starych warunków technicznych (art. 102a Prawa budowlanego). Data wyliczona z ustawy.",
    "zrodla": [
     [
-     "Lubelska Izba Inżynierów Budownictwa",
-     "https://lub.piib.org.pl/warunki-techniczne-po-20-wrzesnia-2026-r-wazne-informacje-dla-inwestorow-i-projektantow/"
+     "Prawo budowlane, zmiana: Dz.U. 2026 poz. 1161",
+     "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001161"
     ]
    ],
-   "wiecej": "Inwestor musi złożyć oświadczenie, że stosuje stare przepisy. Nowe warunki techniczne obowiązują od 1.12.2026 (Dz.U. 2026 poz. 1579). Istniejące budynki nadal ocenia się według przepisów, według których je zaprojektowano."
+   "wiecej": "Inwestor musi złożyć oświadczenie, że stosuje stare przepisy. Nowe warunki techniczne obowiązują od 1.12.2026 (Dz.U. 2026 poz. 1579). Istniejące budynki nadal ocenia się według przepisów, według których je zaprojektowano.",
+   "opowiedz": "Do około 20 marca 2028 r. inwestor może wybrać, czy projektuje budynek według starych, czy nowych warunków technicznych. Jeśli wybiera stare, musi złożyć o tym oświadczenie w urzędzie. Wtedy cały projekt robi według starych przepisów i nie może ich mieszać z nowymi. Dlatego przy nowym budynku najpierw pytamy o to oświadczenie."
   },
   {
    "data": "2030-01-01",
@@ -3346,7 +3375,8 @@
      "https://eli.gov.pl/eli/DU/2024/1716/ogl/pol/pdf"
     ]
    ],
-   "wiecej": "Dotyczy mieszkań użytkowanych przed 23.12.2024 (nowsze mają obowiązek od razu). Czujka dymu: co najmniej jedna w mieszkaniu. Czujka czadu: w pomieszczeniu z piecem lub kotłem z otwartą komorą spalania - nie przy kuchence gazowej. Konserwacja według instrukcji producenta, bez obowiązkowych przeglądów serwisowych."
+   "wiecej": "Dotyczy mieszkań użytkowanych przed 23.12.2024 (nowsze mają obowiązek od razu). Czujka dymu: co najmniej jedna w mieszkaniu. Czujka czadu: w pomieszczeniu z piecem lub kotłem z otwartą komorą spalania - nie przy kuchence gazowej. Konserwacja według instrukcji producenta, bez obowiązkowych przeglądów serwisowych.",
+   "opowiedz": "Od 1 stycznia 2030 r. w każdym mieszkaniu musi być czujka dymu. Gdzie pali się paliwo, na przykład w piecu lub kotle, potrzebna jest też czujka czadu. Ten termin dotyczy mieszkań używanych już przed 23 grudnia 2024 r. Pokoje na wynajem i lokale użytkowe z piecem mają ten obowiązek od 30 czerwca 2026 r."
   }
  ],
  "obserwuje": [
