@@ -1,6 +1,24 @@
 {
- "aktualizacja": "2026-12-18T21:59+00:00",
+ "aktualizacja": "2026-12-19T05:06+00:00",
  "wpisy": [
+  {
+   "zrodlo": "Fire Apparatus Magazine",
+   "kraj": "USA",
+   "typ": "sprzet",
+   "tytul": "Performance Advantage Company Announces Move to New, Expanded Facility",
+   "link": "https://www.fireapparatusmagazine.com/industry-news/performance-advantage-company-announces-move-to-new-expanded-facility/",
+   "data": "2026-12-18T22:24+00:00",
+   "opis": "The company's phased relocation, to be completed by February 2027, marks another milestone in continued growth and commitment to customer service."
+  },
+  {
+   "zrodlo": "Fire Apparatus Magazine",
+   "kraj": "USA",
+   "typ": "sprzet",
+   "tytul": "EPA Finalizes Rule on 2027 Engines",
+   "link": "https://www.fireapparatusmagazine.com/fire-apparatus/epa-finalizes-rule-on-2027-engines/",
+   "data": "2026-12-18T21:35+00:00",
+   "opis": "The final rule addresses regulatory costs, technological feasibility, and implementation timelines."
+  },
   {
    "zrodlo": "Remiza.pl",
    "kraj": "PL",
@@ -281,6 +299,15 @@
    "opis": "77-letnia kobieta i 81-letni mężczyzna zginęli w nocnym pożarze domu jednorodzinnego w Brześciu Kujawskim w województwie kujawsko-pomorskim."
   },
   {
+   "zrodlo": "Fire Engineering",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "Performance Advantage Company Announces Move to New, Expanded Facility",
+   "link": "https://www.fireengineering.com/industry-news/performance-advantage-company-announces-move-to-new-expanded-facility/",
+   "data": "2026-12-18T06:01+00:00",
+   "opis": "The company's phased relocation, to be completed by February 2027, marks another milestone in continued growth and commitment to customer service."
+  },
+  {
    "zrodlo": "Feuerwehr-Magazin",
    "kraj": "DE",
    "typ": "akcje",
@@ -288,15 +315,6 @@
    "link": "https://www.feuerwehrmagazin.de/nachrichten/wenn-nichts-mehr-nach-plan-laeuft-146405",
    "data": "2026-12-18T05:53+00:00",
    "opis": "Ulm (BW) – Als die Leitstelle im Oktober 2024 von Patrick Schulz wissen wollte, was brennt, reichten dem Stadtbrandinspektor von Stadtallendorf zwei Worte: „Alle Fahrzeuge!“ Die Einsatzadresse: das eigene Feuerwehrhaus. Innerhalb weniger Minuten ..."
-  },
-  {
-   "zrodlo": "Fire Engineering",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "Interim Chief Tapped to Lead IL Fire Department",
-   "link": "https://www.fireengineering.com/firefighting/fire-leadership/interim-chief-tapped-to-lead-il-fire-department/",
-   "data": "2026-12-18T05:49+00:00",
-   "opis": "Aurora named Kevin Nickel as fire chief after a lengthy vacancy. The fire department faces rising calls, staffing cuts, and budget limits despite new stations improving response times."
   },
   {
    "zrodlo": "Fire Apparatus Magazine",
@@ -479,15 +497,6 @@
    "opis": "IAFC Wildfire Programs has revealed that it is seeking up to four instructors from the fire service, law enforcement and emergency management. The company said that the new instructors will help to deliver &#8216;Evacuation Management for Law, Fire and Emergen"
   },
   {
-   "zrodlo": "Fire Apparatus Magazine",
-   "kraj": "USA",
-   "typ": "sprzet",
-   "tytul": "Fountain (CO) Approves New Fire Station",
-   "link": "https://www.fireapparatusmagazine.com/the-fire-station/the-station-news/fountain-co-approves-new-fire-station/",
-   "data": "2026-12-17T12:29+00:00",
-   "opis": "Fountain plans to build a $4.9M fire station in 2027 to serve its growing eastern area."
-  },
-  {
    "zrodlo": "Fire & Safety Journal Americas",
    "kraj": "Świat",
    "typ": "technologie",
@@ -513,15 +522,6 @@
    "link": "https://nipv.nl/nieuws/aankondiging-release-lcms-2027-30-7",
    "data": "2026-12-17T11:23+00:00",
    "opis": "De Release LCMS 2027 Q1 - 30.7 komt eraan. In dit bericht informeren we je over de planning, impact en inhoud. Het bericht Aankondiging Release LCMS 2027 Q1 – 30.7 verscheen eerst op Nederlands Instituut Publieke Veiligheid ."
-  },
-  {
-   "zrodlo": "Fire Apparatus Magazine",
-   "kraj": "USA",
-   "typ": "sprzet",
-   "tytul": "How L.A. City Hall Could Raid the Fire Department’s New Tax Money",
-   "link": "https://www.fireapparatusmagazine.com/news/how-l-a-city-hall-could-raid-the-fire-departments-new-tax-money/",
-   "data": "2026-12-17T11:10+00:00",
-   "opis": "Los Angeles voters approved Measure FD, raising sales tax by 0.5% to fund the fire department, but city officials may use the new funds to cover existing overspending."
   },
   {
    "zrodlo": "CNBOP-PIB",
@@ -713,13 +713,13 @@
    "opis": "Het LEC en Netwerk Industriële Veiligheid maken zich op voor een dynamisch jaar, zo valt te lezen in het Jaarplan 2027 van de twee samenwerkingsplatforms. Het bericht Druk programma voor LEC en Netwerk Industriële Veiligheid in jubileumjaar verscheen eerst op "
   },
   {
-   "zrodlo": "Fire Law Blog",
-   "kraj": "USA",
-   "typ": "prawo",
-   "tytul": "Pennsylvania Assistant Chief Charged With Sexual Assault of Junior Firefighter",
-   "link": "https://firelawblog.com/2026/12/15/pennsylvania-assistant-chief-charged-with-sexual-assault-of-junior-firefighter-2/",
-   "data": "2026-12-16T01:57+00:00",
-   "opis": "A former assistant fire chief in Pennsylvania is facing four felony charges following an investigation into allegations he engaged in a sexual relationship with a junior firefighter."
+   "zrodlo": "Przegląd Pożarniczy (KG PSP)",
+   "kraj": "PL",
+   "typ": "wiedza",
+   "tytul": "Lekcja odwagi w murach Akademii – 45 lat później",
+   "link": "https://www.ppoz.pl/czytelnia/historia-i-tradycje/Lekcja-odwagi-w-murach-Akademii-45-lat-pozniej/idn:3495",
+   "data": "2026-12-15T10:18+00:00",
+   "opis": "W Akademii Pożarniczej 25 listopada obchodziliśmy 45. rocznicę strajku podchorążych Wyższej Oficerskiej Szkoły Pożarniczej. Uroczystości, objęte honorowym patronatem Prezydenta RP, zgromadziły uczestników strajku, absolwentów, kadrę i"
   }
  ],
  "bledy": [

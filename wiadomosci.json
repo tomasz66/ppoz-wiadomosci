@@ -1,6 +1,97 @@
 {
- "aktualizacja": "2026-12-18",
+ "aktualizacja": "2026-12-19",
  "wydarzenia": [
+  {
+   "id": "2026-12-19-berlin-skok-do-kosza-drehleiter",
+   "data": "2026-12-19",
+   "kraj": "Niemcy",
+   "etykieta": "MEDIA",
+   "naglowek": "BERLIN - RATOWANIE Z WYSOKOŚCI",
+   "tytul": "Berlin: kobieta skoczyła z 11. piętra do kosza drabiny. Fachowcy radzą, kiedy to ostatnia opcja",
+   "zajawka": "W sierpniu 2026 w Friedrichshain pożar wysokiego budynku. Kobieta zeskoczyła do kosza drabiny, a nagranie obiegło sieć. Specjaliści od drabin tłumaczą, czemu zwykle tego unikamy.",
+   "tresc": [
+    "Według wywiadu opublikowanego 18 grudnia 2026 przez Feuerwehr-Magazin (rozmowa z J. O. Ungerem i N. Beneke z Drehleiter.info), w sierpniu 2026 w berlińskiej dzielnicy Friedrichshain paliło się w wysokim budynku. Drogi ewakuacyjne były niedostępne. Załoga drabiny Berliner Feuerwehr docisnęła kosz do fasady mniej więcej na wysokości 9. piętra. Strażak w koszu rozmawiał z kobietą. Odwróciła się do fasady, zsunęła jak najniżej i spadła do kosza z wysokości około dwóch kondygnacji, z 11. piętra.",
+    "Autorzy podkreślają, że skakaniu do kosza trzeba zasadniczo zapobiegać. Grozi urazami obu osób, upadkiem z kosza i utratą stabilności drabiny przy obciążeniu dynamicznym. Przyjęcie skaczącej osoby może być w pojedynczym przypadku ostatnią opcją, gdy życie jest bezpośrednio zagrożone i nie ma innego szybkiego sposobu. Autorzy zaznaczają, że nie mogą ocenić, czy berlińska załoga miała inne możliwości."
+   ],
+   "wniosek": "Drabina pracująca na granicy możliwości i decyzja w kilka sekund wymagają załogi, która ćwiczyła razem, nie tylko operatora.",
+   "praktyka": "Ćwicz z całą załogą drabiny, nie tylko z operatorem: kto rozmawia z poszkodowanym, kto pilnuje stabilizacji, kto decyduje. Omów na odprawie, kiedy skok do kosza jest ostatnią opcją. Wywiad odwołuje się do europejskich standardów z projektu EUROFFAD.",
+   "tematy": [
+    "drabina",
+    "ratownictwo wysokościowe",
+    "ewakuacja"
+   ],
+   "powiazane": [
+    "Ewakuacja",
+    "Szkolenia"
+   ],
+   "zrodla": [
+    [
+     "Feuerwehr-Magazin",
+     "https://www.feuerwehrmagazin.de/nachrichten/dramatische-personenrettung-in-berlin-146432"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-19-damme-scheune-riegelstellung",
+   "data": "2026-12-19",
+   "kraj": "Niemcy",
+   "etykieta": "MEDIA",
+   "naglowek": "NIEMCY - POŻAR STODOŁY, TAKTYKA",
+   "tytul": "Damme: stodoła spłonęła, ale trzy budynki obok ocalały. Zadecydowała zapora wodna i woda z wielu źródeł",
+   "zajawka": "5 grudnia 2026 koło Vechty stodoła z pojazdami i fotowoltaiką paliła się w pełnym rozwoju. Około 170 strażaków obroniło dom obok i dwa inne budynki.",
+   "tresc": [
+    "Według Feuerwehr-Magazin 5 grudnia 2026 w Bergfeine (powiat Vechta, Dolna Saksonia) doszczętnie spłonęła stodoła o wymiarach około 15 na 40 m. Stały w niej pojazdy, a na dachu była instalacja fotowoltaiczna. Alarm o 16:34, po przyjeździe pierwszej jednostki obiekt płonął już w pełnym rozmiarze. Ponieważ obok stał dom mieszkalny i dwa inne budynki, dowódca podniósł alarm z „Feuer 3” do „Feuer 4”. Zadysponowano m.in. grupę dronów powiatu i dowodzenie ELW 2.",
+    "Strażacy od razu ustawili zaporę wodną (Riegelstellung) między stodołą a zagrożonymi budynkami i atakowali ogień z ziemi oraz z drabiny. Wody z sieci nie wystarczało, więc ciągnięto długie linie, ściągnięto cysterny z kilku gmin i wojskową straż lotniskową z Diepholz. Wodę wozili też rolnicy i firmy usługowe. Po zawaleniu stodoły gniazda żaru wybierano koparkami dwóch prywatnych firm, rozciągano i dogaszano, a na końcu położono kołderkę pianową. „Ogień ugaszony” ogłoszono o 0:30, po około ośmiu godzinach. Łącznie około 40 pojazdów, nikt nie został ranny, wstępne straty policja szacuje na co najmniej 500 tys. euro."
+   ],
+   "wniosek": "Gdy budynku nie da się uratować, wygrywa ten, kto od razu ustawi obronę sąsiednich obiektów i zapewni wodę z kilku źródeł.",
+   "praktyka": "Przy dużych obiektach gospodarczych zaplanuj z góry źródła wody poza siecią: zbiorniki, zbiorniki rolników, cysterny. Przy ćwiczeniach trenuj ustawianie zapory wodnej wobec sąsiednich budynków i dogaszanie zawalonej konstrukcji ciężkim sprzętem. Pamiętaj o fotowoltaice na dachu przy ocenie zagrożeń.",
+   "tematy": [
+    "pożar stodoły",
+    "zaopatrzenie wodne",
+    "fotowoltaika"
+   ],
+   "powiazane": [
+    "Woda do gaszenia",
+    "Fotowoltaika",
+    "Odległości"
+   ],
+   "zrodla": [
+    [
+     "Feuerwehr-Magazin",
+     "https://www.feuerwehrmagazin.de/nachrichten/scheune-verloren-nachbargebaeude-gehalten-so-ging-die-feuerwehr-vor-146414"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-19-nfpa-25-wadliwe-tryskacze-tia",
+   "data": "2026-12-19",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "USA - TRYSKACZE, NFPA 25",
+   "tytul": "NFPA zmienia normę po Fall River: coroczne sprawdzanie odwołanych tryskaczy i wymiana wadliwych uszczelek",
+   "zajawka": "Dwie tymczasowe poprawki do NFPA 25 wejdą w życie 5 stycznia 2027. Impulsem był pożar domu opieki, w którym zginęło 10 osób.",
+   "tresc": [
+    "Według Fire & Safety Journal Americas NFPA wydała dwie tymczasowe poprawki (TIA) do wydania NFPA 25 z 2026 r. Od 5 stycznia 2027 co roku trzeba sprawdzać listę zainstalowanych tryskaczy, wywieszoną w szafce z zapasowymi, pod kątem odwołań ogłoszonych przez producentów lub amerykańską komisję CPSC. Tryskacze objęte odwołaniem trzeba wymienić, a do czasu wymiany system lub jego część traktuje się jako wyłączony z działania (impaired).",
+    "Druga poprawka dotyczy tryskaczy z uszczelkami typu dynamic O-ring water seals, powiązanymi z problemami wydajności i niezawodności. Mają być wymieniane niezależnie od tego, czy objęto je odwołaniem. Dodano aneks, który pomaga rozpoznać tryskacze objęte odwołaniami obowiązkowymi i dobrowolnymi. Zmiany wynikają z obaw o odwołane tryskacze w istniejących budynkach po pożarze w lipcu 2025 w domu opieki Gabriel House w Fall River (Massachusetts), gdzie zginęło 10 osób. To przepisy amerykańskie, nie obowiązują w Polsce."
+   ],
+   "wniosek": "Odwołanie producenta to nie ciekawostka. Zainstalowany tryskacz trzeba umieć zidentyfikować i sprawdzić, czy nie jest na liście.",
+   "praktyka": "Przy przeglądzie tryskaczy w obiekcie sprawdź typ i producenta zamontowanych głowic oraz komunikaty producentów o odwołaniach. W dokumentacji obiektu miej listę zainstalowanych tryskaczy, a przy wykryciu wadliwych zgłoś zarządcy wyłączenie części instalacji z działania.",
+   "tematy": [
+    "tryskacze",
+    "NFPA 25",
+    "Fall River"
+   ],
+   "powiazane": [
+    "Tryskacze",
+    "Obowiązki właściciela"
+   ],
+   "zrodla": [
+    [
+     "Fire & Safety Journal Americas",
+     "https://fireandsafetyjournalamericas.com/nfpa-25-defective-fire-sprinklers/"
+    ]
+   ]
+  },
   {
    "id": "2026-12-17-londonderry-nh-flashover-niosh",
    "data": "2026-12-17",
@@ -2731,76 +2822,6 @@
    ]
   },
   {
-   "id": "2026-11-18-bielsko-czad",
-   "data": "2026-11-18",
-   "kraj": "Polska",
-   "etykieta": "MEDIA",
-   "naglowek": "ZATRUCIE CZADEM",
-   "tytul": "25-latka zmarła w łazience. Czad był w mieszkaniu mimo wietrzenia",
-   "zajawka": "Strażacy zmierzyli 100 ppm tlenku węgla już po przewietrzeniu. To czwarta taka ofiara w tym roku w rejonie jednej komendy.",
-   "tresc": [
-    "Bielsko-Biała, ok. 4:00 rano. 25-letnią kobietę znaleziono nieprzytomną w łazience. Zespół ratownictwa medycznego stwierdził zgon.",
-    "Strażacy sprawdzili mieszkanie detektorami wielogazowymi i wykazali 100 ppm tlenku węgla - mimo że wcześniej było wietrzone. Prawdopodobna przyczyna: wada urządzenia grzewczego.",
-    "Według strażaków to czwarta ofiara śmiertelna zatrucia czadem w 2026 roku w rejonie działania KM PSP Bielsko-Biała."
-   ],
-   "wniosek": "Wietrzenie nie usuwa problemu, gdy urządzenie dalej produkuje tlenek węgla. Mała łazienka z piecykiem to miejsce, w którym stężenie rośnie najszybciej.",
-   "praktyka": "Przy każdym wezwaniu „źle się poczuł w łazience” - pomiar detektorem od wejścia, zanim zespół zdejmie maski. Mieszkańcom: czujka czadu i coroczny przegląd pieca.",
-   "zrodla": [
-    [
-     "Strazacki.pl",
-     "https://strazacki.pl/akcje/martwa-kobieta-w-lazience-strazacy-apeluja/"
-    ]
-   ],
-   "tematy": [
-    "czad",
-    "zatrucia",
-    "sezon grzewczy"
-   ],
-   "powiazane": [
-    "Tlenek węgla (czad)",
-    "Kominy i kotłownie",
-    "Czujki i SSP"
-   ]
-  },
-  {
-   "id": "2026-11-18-nipv-uhd",
-   "data": "2026-11-18",
-   "kraj": "Holandia",
-   "etykieta": "BADANIE",
-   "naglowek": "BATERIE",
-   "tytul": "Holendrzy przetestowali gaszenie baterii elektrycznej ciężarówki „od środka”",
-   "zajawka": "System ultra wysokiego ciśnienia przecina obudowę i gasi samą baterię. Autorzy piszą o pierwszym takim badaniu na świecie.",
-   "tresc": [
-    "Konsorcjum BITET (straż przemysłowa Tata Steel, regiony bezpieczeństwa Utrecht i Haaglanden, instytut NIPV) podpaliło baterię elektrycznej ciężarówki razem z ładunkiem.",
-    "Najpierw dwa samochody gaśnicze opanowały pożar pojazdu. Potem zespół z systemem UHD (ultra wysokie ciśnienie, cięcie i gaszenie) zajął się samą baterią w stanie niekontrolowanego wzrostu temperatury.",
-    "Wynik: metoda działa jako dodatkowa możliwość obok długiego chłodzenia albo pozwolenia, by bateria się wypaliła. Ograniczenie: bateria musi być dostępna - pod kabiną metoda sprawdza się słabiej."
-   ],
-   "wniosek": "Przy ciężkich pojazdach elektrycznych pojawia się trzecia droga poza długim chłodzeniem i czekaniem.",
-   "praktyka": "Zespół UHD osłaniany prądami niskiego ciśnienia (inne baterie, butle). Warto znać kartę działań przed pierwszym takim zdarzeniem.",
-   "analiza": [
-    "Pełny raport (NL, PDF)",
-    "https://nipv.nl/wp-content/uploads/2026/11/20261118-NIPV-Inzet-van-UHD-blussystemen-bij-branden-in-batterijpakketten-van-elektrische-vrachtwagens.pdf"
-   ],
-   "zrodla": [
-    [
-     "NIPV",
-     "https://nipv.nl/nieuws/uhd-blussysteem-geeft-brandweer-aanvullend-handelingsperspectief-bij-branden-met-elektrische-trucks/"
-    ],
-    [
-     "Karta działań (NL, PDF)",
-     "https://nipv.nl/wp-content/uploads/2026/11/20261118-NIPV-handelingsperspectief-inzet-uhd-blussysteem-bij-brand-in-batterijpakket-van-een-elektrische-vrachtwagen.pdf"
-    ]
-   ],
-   "tematy": [
-    "baterie",
-    "pojazdy elektryczne",
-    "badania"
-   ],
-   "powiazane": [
-    "Akumulatory i baterie"
-   ]
-  },
-  {
    "id": "2026-11-19-wedel-sufit",
    "data": "2026-11-19",
    "kraj": "Niemcy",
@@ -3423,6 +3444,16 @@
   }
  ],
  "pytania": [
+  {
+   "p": "Po co w obiekcie z tryskaczami sprawdzać, czy producent nie odwołał zamontowanych głowic?",
+   "o": "Bo odwołana głowica może zawieść w pożarze. Po Fall River NFPA wprowadza od 5.01.2027 coroczne sprawdzanie listy tryskaczy pod kątem odwołań i wymianę wadliwych.",
+   "data": "2026-12-19"
+  },
+  {
+   "p": "Co zrobić, gdy płonącej stodoły nie da się uratować, a obok stoją budynki?",
+   "o": "Od razu ustawić zaporę wodną między stodołą a sąsiednimi budynkami i zapewnić wodę z wielu źródeł. Tak obroniono dom i dwa budynki w Damme.",
+   "data": "2026-12-19"
+  },
   {
    "p": "Po co przed wejściem do poszukiwania sprawdzać, czy linia gaśnicza jest napełniona wodą?",
    "o": "Bo bez wody nie da się zatrzymać nagłego rozwoju pożaru. W Londonderry porucznik wszedł do domu z nienapełnioną linią i został poparzony we flashoverze.",
