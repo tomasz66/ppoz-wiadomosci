@@ -55,6 +55,7 @@ Dla każdej pobierz CAŁY tekst z pola `pdf` (przy projekcie: strona z pola `lin
 - `przyklad` - krótka sytuacja z życia (pensjonat, szkoła, firma, OSP), 2-3 zdania. Musi wynikać z przepisu. Gdy nie pasuje - pomiń pole,
 - `dla` - co to znaczy dla inspektora ochrony ppoż.: co sprawdzić, o co zapytać klienta. Gdy nic, napisz to wprost,
 - `podsumowanie` - jedno zdanie do zapamiętania,
+- `opowiedz` - OBOWIĄZKOWE. 3-5 prostych zdań, którymi Tomek opowie o zmianie komuś, kto nie zna przepisów: co się zmienia, kogo dotyczy, od kiedy i co trzeba zrobić. Bez numerów paragrafów i skrótów bez wyjaśnienia, bez myślnika w środku zdania, bez porównań. Każda liczba i data z tekstu aktu. Wzór: gotowe wpisy w tym pliku,
 - `"wazne": true` - tylko gdy zmiana w akcie pobocznym (kodeksy, Prawo budowlane, Prawo ochrony środowiska) naprawdę dotyczy ochrony ppoż.
 Pisz TYLKO to, co jest w tekście aktu. Nie udało się otworzyć tekstu - zostaw bez opisu. Nie zmieniaj innych pól. Dołącz `przepisy-zmiany.json` do commita.
 Gdy ogłoszono akt, o którym `wiadomosci.json` pisze, że go jeszcze nie ma - popraw tamten wpis.
@@ -72,6 +73,13 @@ Tomek chce wiedzieć o trzech rzeczach: co się w polskim ppoż. zmieniło, co w
 4. SPRZĘT I PATENTY. Co najmniej dwa razy w tygodniu jedna pozycja w `nowosci`: nowy sprzęt strażacki, system ppoż. albo patent. Pierwszeństwo mają polskie firmy, uczelnie i Urząd Patentowy RP (uprp.gov.pl), potem Espacenet i Google Patents. Przy patencie dodaj `"rodzaj":"PATENT"` i napisz: co to robi, kto zgłosił, numer, oraz czy to zgłoszenie, czy udzielony patent. Nie pisz, że coś działa lub jest w sprzedaży, jeśli źródło tego nie potwierdza.
 5. POLSKA NAJPIERW. Wśród wydarzeń z kroku 2 co najmniej połowa z Polski, o ile są wartościowe. Gdy brakuje, sprawdź gov.pl/web/kgpsp, strony komend wojewódzkich i remiza.pl.
 Każda pozycja ze źródłem, które sam otworzyłeś. Nic pewnego nie ma - nie dodawaj nic na siłę.
+
+### Przepisy i terminy: tylko oficjalne źródła (BEZWZGLĘDNE)
+- Pozycje w `przepisy`, `terminy` (gdy chodzi o prawo) i `przepisy-zmiany.json` mogą mieć źródło WYŁĄCZNIE z: isap.sejm.gov.pl, eli.gov.pl, api.sejm.gov.pl, sejm.gov.pl, dziennikustaw.gov.pl, legislacja.rcl.gov.pl, gov.pl (w tym KG PSP i ministerstwa), cnbop.pl, pkn.pl, iso.org, eur-lex.europa.eu. Portal, izba, blog albo firma mogą być tylko wskazówką, gdzie szukać. Nie podawaj ich jako źródła.
+- Otwórz tekst aktu i sprawdź w nim każdą liczbę, datę i adresata. Czego nie ma w tekście, tego nie pisz. Zero domysłów i interpretacji. Nie da się otworzyć oficjalnego tekstu - nie dodawaj pozycji.
+- Projekt zawsze nazwij projektem i podaj etap prac.
+- Każda pozycja w `terminy` i `przepisy` ma pole `opowiedz` według zasad z kroku 2c. Starym pozycjom bez niego dopisuj po 2 dziennie, po sprawdzeniu w źródle.
+- Stara pozycja z nieoficjalnym źródłem: znajdź oficjalne i podmień. Gdy go nie ma - przenieś ją do `archiwum.json`.
 
 ## Krok 3 - zaktualizuj `wiadomosci.json`
 Zachowaj strukturę pliku. Zmieniaj tylko to, co opisane niżej. Nie usuwaj kluczy.
