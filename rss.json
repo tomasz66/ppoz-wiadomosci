@@ -1,6 +1,15 @@
 {
- "aktualizacja": "2026-12-19T05:06+00:00",
+ "aktualizacja": "2026-12-19T10:14+00:00",
  "wpisy": [
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Pralnia na kołach dla strażaków. Ma ograniczyć ryzyko nowotworów",
+   "link": "https://remiza.pl/pralnia-na-kolach-dla-strazakow-ma-ograniczyc-ryzyko-nowotworow/",
+   "data": "2026-12-19T09:28+00:00",
+   "opis": "Strażacy z amerykańskiego stanu Connecticut będą mogli wezwać do swojej remizy mobilną pralnię. Specjalistyczny samochód ma pomóc w ograniczeniu ryzyka zachorowania strażaków na nowotwory."
+  },
   {
    "zrodlo": "Fire Apparatus Magazine",
    "kraj": "USA",
@@ -452,15 +461,6 @@
    "opis": "Pierce Manufacturing is investing more than US$100 million across five sites in Wisconsin’s Fox Valley to expand and modernize fire apparatus production. The Wisconsin Economic Development Corporation (WEDC) recently announced up to US$5 million in state incom"
   },
   {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Psy ratownicze OSP w akcji. Kiedy potrzebna jest umowa z PSP?",
-   "link": "https://remiza.pl/psy-ratownicze-osp-w-akcji-kiedy-potrzebna-jest-umowa-z-psp/",
-   "data": "2026-12-17T13:57+00:00",
-   "opis": "Dwa zespoły OSP z psami ratowniczymi mogą uczestniczyć w tych samych poszukiwaniach, ale tylko w jednym przypadku konieczne będzie zawarcie umowy z Państwową Strażą Pożarną. Ministerstwo Spraw Wewnętrznych i Administracji wyjaśniło obowiązujące zasady i zapowi"
-  },
-  {
    "zrodlo": "Fire Apparatus Magazine",
    "kraj": "USA",
    "typ": "sprzet",
@@ -623,96 +623,6 @@
    "opis": "De dreiging van extreem geweld en terrorisme is de afgelopen tien jaar veranderd. Waar de aandacht voorheen vooral uitging naar internationale terroristische organisaties, komen dreigingen tegenwoordig ook steeds vaker vanuit de eigen samenleving. Het bericht "
   },
   {
-   "zrodlo": "CNBOP-PIB",
-   "kraj": "PL",
-   "typ": "badania",
-   "tytul": "Laboratorium Bezpieczeństwa #15: Od wykrycia pożaru do bezpiecznej ewakuacji. Jak badamy urządzenia przeciwpożarowe?",
-   "link": "https://cnbop.pl/laboratorium-bezpieczenstwa-15-od-wykrycia-pozaru-do-bezpiecznej-ewakuacji-jak-badamy-urzadzenia-przeciwpozarowe/",
-   "data": "2026-12-16T09:32+00:00",
-   "opis": ""
-  },
-  {
-   "zrodlo": "Fire & Safety Journal Americas",
-   "kraj": "Świat",
-   "typ": "technologie",
-   "tytul": "Exeter Township breaks ground on $19 million emergency services center in Pennsylvania",
-   "link": "https://fireandsafetyjournalamericas.com/exeter-township-breaks-ground/",
-   "data": "2026-12-16T09:30+00:00",
-   "opis": "Exeter Township, Pennsylvania, has broken ground on a $19 million emergency services center that will bring its volunteer fire department and ambulance service provider together under one roof following more than 30 years of planning. The 30,000-square-foot fa"
-  },
-  {
-   "zrodlo": "Fire & Safety Journal Americas",
-   "kraj": "Świat",
-   "typ": "technologie",
-   "tytul": "Detroit Fire Commissioner Chuck Simms to retire after 40 years of service",
-   "link": "https://fireandsafetyjournalamericas.com/detroit-fire-commissioner-retires/",
-   "data": "2026-12-16T09:15+00:00",
-   "opis": "Detroit Executive Fire Commissioner Chuck Simms will retire on January 4, 2027, ending a career spanning 40 years of public service to the city. Mayor Mary Sheffield announced the departure, highlighting Simms’ contribution to public safety. Simms joined the D"
-  },
-  {
-   "zrodlo": "International Fire & Safety Journal",
-   "kraj": "Świat",
-   "typ": "technologie",
-   "tytul": "Tenmat and Laminators complete NFPA 285 test for rainscreen assembly",
-   "link": "https://internationalfireandsafetyjournal.com/tenmat-nfpa-285-test/",
-   "data": "2026-12-16T08:56+00:00",
-   "opis": "Tenmat USA and Laminators Incorporated have completed NFPA 285 testing of an exterior wall assembly combining AdaptaClad RS rainscreen cladding with intumescent fireblocking technology, supporting compliance with New York City’s updated exterior wall fire safe"
-  },
-  {
-   "zrodlo": "International Fire & Safety Journal",
-   "kraj": "Świat",
-   "typ": "technologie",
-   "tytul": "ASFP releases new design guide for passive fire protection",
-   "link": "https://internationalfireandsafetyjournal.com/asfp-passive-fire-protection/",
-   "data": "2026-12-16T08:49+00:00",
-   "opis": "The Association for Specialist Fire Protection (ASFP) has published a new Design Guide to improve the co-ordination of passive fire protection throughout the building design and construction process, setting out responsibilities and processes across all seven "
-  },
-  {
-   "zrodlo": "NIPV - holenderski instytut bezpieczeństwa",
-   "kraj": "NL",
-   "typ": "badania",
-   "tytul": "Trainees Risicobeheersing delen hun eerste ervaringen",
-   "link": "https://nipv.nl/nieuws/traineeship-risicobeheersing-de-eerste-ervaringen",
-   "data": "2026-12-16T08:25+00:00",
-   "opis": "Het tweede traineeship Risicobeheersing bij de veiligheidsregio’s is gestart. Drie trainees vertellen over hun eerste ervaringen en ambities. Het bericht Trainees Risicobeheersing delen hun eerste ervaringen verscheen eerst op Nederlands Instituut Publieke Vei"
-  },
-  {
-   "zrodlo": "NIPV - holenderski instytut bezpieczeństwa",
-   "kraj": "NL",
-   "typ": "badania",
-   "tytul": "Meer internationale kennisdeling rond Seveso-inspecties",
-   "link": "https://nipv.nl/nieuws/meer-internationale-kennisdeling-rond-seveso-inspecties",
-   "data": "2026-12-16T07:00+00:00",
-   "opis": "Europese lidstaten gaan nauwer samenwerken en kennis delen over Seveso-inspecties en industriële ongevalsanalyse. Dit gebeurt binnen de nieuwe EU-werkgroep TEMSI, waarin o.a. Jan Meinster van het LEC Industriële Veiligheid Nederland vertegenwoordigt. Het beric"
-  },
-  {
-   "zrodlo": "NIPV - holenderski instytut bezpieczeństwa",
-   "kraj": "NL",
-   "typ": "badania",
-   "tytul": "Update voor Scenarioboek Industriële Veiligheid",
-   "link": "https://nipv.nl/nieuws/update-voor-scenarioboek-industriele-veiligheid",
-   "data": "2026-12-16T07:00+00:00",
-   "opis": "Het Scenarioboek Industriële Veiligheid uit 2022 wordt geactualiseerd. De scenario’s worden aangepast aan de actuele regelgeving en nieuwe inzichten en praktijkervaringen worden meegenomen. Het bericht Update voor Scenarioboek Industriële Veiligheid verscheen "
-  },
-  {
-   "zrodlo": "NIPV - holenderski instytut bezpieczeństwa",
-   "kraj": "NL",
-   "typ": "badania",
-   "tytul": "Inspectiechecklist afvalbedrijven beschikbaar",
-   "link": "https://nipv.nl/nieuws/inspectiechecklist-afvalbedrijven-beschikbaar",
-   "data": "2026-12-16T07:00+00:00",
-   "opis": "Het LEC Industriële Veiligheid heeft een inspectiechecklist gepubliceerd waarmee veiligheidsregio’s afvalbedrijven gericht op belangrijke brandveiligheidsthema’s kunnen inspecteren. Het bericht Inspectiechecklist afvalbedrijven beschikbaar verscheen eerst op N"
-  },
-  {
-   "zrodlo": "NIPV - holenderski instytut bezpieczeństwa",
-   "kraj": "NL",
-   "typ": "badania",
-   "tytul": "Druk programma voor LEC en Netwerk Industriële Veiligheid in jubileumjaar",
-   "link": "https://nipv.nl/nieuws/druk-programma-voor-lec-en-netwerk-industriele-veiligheid-in-jubileumjaar",
-   "data": "2026-12-16T07:00+00:00",
-   "opis": "Het LEC en Netwerk Industriële Veiligheid maken zich op voor een dynamisch jaar, zo valt te lezen in het Jaarplan 2027 van de twee samenwerkingsplatforms. Het bericht Druk programma voor LEC en Netwerk Industriële Veiligheid in jubileumjaar verscheen eerst op "
-  },
-  {
    "zrodlo": "Przegląd Pożarniczy (KG PSP)",
    "kraj": "PL",
    "typ": "wiedza",
@@ -720,6 +630,69 @@
    "link": "https://www.ppoz.pl/czytelnia/historia-i-tradycje/Lekcja-odwagi-w-murach-Akademii-45-lat-pozniej/idn:3495",
    "data": "2026-12-15T10:18+00:00",
    "opis": "W Akademii Pożarniczej 25 listopada obchodziliśmy 45. rocznicę strajku podchorążych Wyższej Oficerskiej Szkoły Pożarniczej. Uroczystości, objęte honorowym patronatem Prezydenta RP, zgromadziły uczestników strajku, absolwentów, kadrę i"
+  },
+  {
+   "zrodlo": "Przegląd Pożarniczy (KG PSP)",
+   "kraj": "PL",
+   "typ": "wiedza",
+   "tytul": "Zagrożenia w służbie strażaków i systemowe sposoby ich ograniczania",
+   "link": "https://www.ppoz.pl/czytelnia/zdrowie/Zagrozenia-w-sluzbie-strazakow-i-systemowe-sposoby-ich-ograniczania/idn:3494",
+   "data": "2026-12-15T10:09+00:00",
+   "opis": "Ratować skutecznie oznacza ratować bezpiecznie. W służbie strażaka ryzyka nie da się całkowicie wyeliminować, ale można nim zarządzać przez dobre przygotowanie, właściwe dowodzenie, sprawny sprzęt, ochronę zdrowia, kontrolę"
+  },
+  {
+   "zrodlo": "Przegląd Pożarniczy (KG PSP)",
+   "kraj": "PL",
+   "typ": "wiedza",
+   "tytul": "Czujka, która daje czas. Zagraniczne doświadczenia",
+   "link": "https://www.ppoz.pl/czytelnia/za-granica/Czujka-ktora-daje-czas-Zagraniczne-doswiadczenia/idn:3493",
+   "data": "2026-12-15T10:01+00:00",
+   "opis": "Autonomiczne czujki dymu i tlenku węgla należą do najprostszych urządzeń wykorzystywanych w ochronie przeciwpożarowej budynków mieszkalnych. Ich zadanie wydaje się nieskomplikowane: wykryć zagrożenie i uruchomić alarm. Doświadczenia"
+  },
+  {
+   "zrodlo": "Przegląd Pożarniczy (KG PSP)",
+   "kraj": "PL",
+   "typ": "wiedza",
+   "tytul": "Strajk, który uratował tożsamość uczelni",
+   "link": "https://www.ppoz.pl/czytelnia/w-ogniu-pytan/Strajk-ktory-uratowal-tozsamosc-uczelni/idn:3492",
+   "data": "2026-12-14T11:39+00:00",
+   "opis": "Pomimo mijających lat, wciąż pamiętamy o jednym z najważniejszych wydarzeń w historii polskich służb mundurowych. Na przełomie listopada i grudnia 1981 r. odbył się głośny protest podchorążych. W tym roku przypada 45. rocznica strajku"
+  },
+  {
+   "zrodlo": "Przegląd Pożarniczy (KG PSP)",
+   "kraj": "PL",
+   "typ": "wiedza",
+   "tytul": "Polski Iceman. Zimno do walki ze stresem",
+   "link": "https://www.ppoz.pl/czytelnia/sport-i-rekreacja/Polski-Iceman-Zimno-do-walki-ze-stresem/idn:3490",
+   "data": "2026-11-30T10:22+00:00",
+   "opis": "W świecie pełnym rozpraszaczy oraz nieprzewidywalnych zagrożeń kontrola nad własnym ciałem i emocjami staje się jedną z najcenniejszych umiejętności. Dowodem na to jest funkcjonariusz Państwowej Straży Pożarnej, który traktuje"
+  },
+  {
+   "zrodlo": "Przegląd Pożarniczy (KG PSP)",
+   "kraj": "PL",
+   "typ": "wiedza",
+   "tytul": "Odnaleźć schronienie",
+   "link": "https://www.ppoz.pl/czytelnia/ratownictwo-i-ochrona-ludnosci/Odnalezc-schronienie/idn:3489",
+   "data": "2026-11-30T10:15+00:00",
+   "opis": "Współczesne zagrożenia dla ludności nie ograniczają się do klęsk żywiołowych i gwałtownych zjawisk pogodowych. Obejmują również zdarzenia o charakterze terrorystycznym oraz zagrożenia związane z działaniami wojennymi i użyciem"
+  },
+  {
+   "zrodlo": "Przegląd Pożarniczy (KG PSP)",
+   "kraj": "PL",
+   "typ": "wiedza",
+   "tytul": "Od sygnału alarmowego do świadomego działania",
+   "link": "https://www.ppoz.pl/czytelnia/ratownictwo-i-ochrona-ludnosci/Od-sygnalu-alarmowego-do-swiadomego-dzialania/idn:3488",
+   "data": "2026-11-30T10:04+00:00",
+   "opis": "Bezpieczeństwo zaczyna się od świadomości człowieka, ale sprawdzianem tej świadomości jest właściwe działanie w razie niebezpieczeństwa. Rozpoznawanie sygnałów alarmowych, umiejętność odczytywania komunikatów ostrzegawczych,"
+  },
+  {
+   "zrodlo": "Przegląd Pożarniczy (KG PSP)",
+   "kraj": "PL",
+   "typ": "wiedza",
+   "tytul": "Edukacja, która ratuje",
+   "link": "https://www.ppoz.pl/czytelnia/w-ogniu-pytan/Edukacja-ktora-ratuje/idn:3487",
+   "data": "2026-11-30T09:48+00:00",
+   "opis": "Ochrona ludności i obrona cywilna to obecnie priorytet. Ich elementem jest budowa odporności społeczeństwa na zagrożenia militarne i paramilitarne, a to odbywa się m.in. na drodze edukacji prowadzonej na różne sposoby. W tej sytuacji"
   }
  ],
  "bledy": [

@@ -1,5 +1,5 @@
 {
- "sprawdzono": "2026-12-18",
+ "sprawdzono": "2026-12-19",
  "ile_aktow": 24,
  "zmiany": [
   {
@@ -1072,107 +1072,6 @@
    "dla": "Przy obchodzie pytaj o moc paneli i pojemność magazynu energii. Gdy przekraczają progi, poproś o uzgodnienie i kopię zawiadomienia do PSP. Samo uzgodnienie robi rzeczoznawca, a nie inspektor.",
    "podsumowanie": "Zapamiętaj dwa progi: 6,5 kW dla paneli i 30 kWh dla magazynu energii.",
    "wazne": true
-  },
-  {
-   "id": "DU/2025/1818",
-   "rodzaj": "ZMIANA",
-   "data": "2025-12-18",
-   "od": "2026-01-02",
-   "tytul": "Ustawa z dnia 7 listopada 2025 r. o zmianie ustawy - Kodeks karny, ustawy - Kodeks wykroczeń oraz ustawy - Kodeks postępowania w sprawach o wykroczenia",
-   "dotyczy": [
-    {
-     "eli": "DU/1971/114",
-     "nazwa": "Kodeks wykroczeń (art. 82)",
-     "od": "2026-01-02"
-    },
-    {
-     "eli": "DU/2001/1148",
-     "nazwa": "Kodeks postępowania w sprawach o wykroczenia (mandaty)",
-     "od": "2026-01-02"
-    },
-    {
-     "eli": "DU/1997/553",
-     "nazwa": "Kodeks karny",
-     "od": "2026-01-02"
-    }
-   ],
-   "glowny": false,
-   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001818",
-   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2025/1818/text.pdf",
-   "wykryto": "2026-12-18",
-   "krotko": "Ochrona ratowników i funkcjonariuszy",
-   "co": "Mocniejsza ochrona osób, które niosą pomoc, oraz surowsze kary za zakłócanie spokoju w szpitalach i urzędach.",
-   "punkty": [
-    "Zaostrzono kary za naruszenie nietykalności funkcjonariusza, gdy naraża go to na utratę życia lub ciężki uszczerbek: od 3 miesięcy do 5 lat (art. 222 § 1a KK).",
-    "Podobny przepis dotyczy osób zaatakowanych za to, że interweniowały w obronie innych (art. 217a KK).",
-    "Za zakłócanie porządku w placówce medycznej, w trakcie akcji medycznej lub w urzędzie grozi grzywna co najmniej 1000 zł (art. 51 § 2a KW).",
-    "Mandat w takiej sprawie wynosi 1000 zł."
-   ],
-   "przyklad": "Agresywny świadek krzyczy i przeszkadza ratownikom medycznym podczas akcji. Za samo zakłócanie porządku może dostać 1000 zł mandatu.",
-   "dla": "Ważne na służbie, gdy ktoś atakuje ratowników albo przeszkadza im w pracy. Przy usługach inspektora bez znaczenia.",
-   "podsumowanie": "Atak na interweniującego funkcjonariusza może dziś kosztować sprawcę do 5 lat więzienia."
-  },
-  {
-   "id": "DU/2025/1814",
-   "rodzaj": "ZMIANA",
-   "data": "2025-12-18",
-   "od": "2026-01-02",
-   "tytul": "Ustawa z dnia 7 listopada 2025 r. o zmianie ustawy - Kodeks wykroczeń oraz ustawy - Kodeks postępowania w sprawach o wykroczenia",
-   "dotyczy": [
-    {
-     "eli": "DU/1971/114",
-     "nazwa": "Kodeks wykroczeń (art. 82)",
-     "od": "2026-01-02"
-    },
-    {
-     "eli": "DU/2001/1148",
-     "nazwa": "Kodeks postępowania w sprawach o wykroczenia (mandaty)",
-     "od": "2026-01-02"
-    }
-   ],
-   "glowny": false,
-   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001814",
-   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2025/1814/text.pdf",
-   "wykryto": "2026-12-18",
-   "krotko": "Wyższe kary za wykroczenia pożarowe (art. 82)",
-   "co": "Kary za wykroczenia pożarowe mocno wzrosły. Od 2.01.2026 mandat może sięgać 5000 zł, a grzywna z sądu 30 000 zł.",
-   "punkty": [
-    "Dotyczy wykroczeń z art. 82 § 1-3, 4 i 5 Kodeksu wykroczeń.",
-    "Mandat: do 5000 zł, a gdy jeden czyn narusza kilka przepisów, do 6000 zł. Wcześniej było to 500 i 1000 zł.",
-    "Grzywna w sądzie: do 30 000 zł. Wcześniej do 5000 zł.",
-    "Z tych wykroczeń zniknęła kara nagany. Zostały areszt, ograniczenie wolności albo grzywna.",
-    "Chodzi między innymi o zastawione wyjście ewakuacyjne, niesprawne gaśnice, brak instrukcji na wypadek pożaru, nieczyszczone kominy i wypalanie traw."
-   ],
-   "przyklad": "W pensjonacie wyjście ewakuacyjne jest zastawione łóżkami. To wykroczenie z art. 82 § 1. W 2025 r. mandat mógł wynieść najwyżej 500 zł, a teraz ustawa pozwala na 5000 zł.",
-   "dla": "Mów o tym klientom spokojnie i z podaniem przepisu, bez straszenia. Uwaga: taryfikator mandatów, stan na 18.12.2026, nadal podaje dla art. 82 kwoty 50-500 zł. Dlatego mówisz „ustawa pozwala do 5000 zł”, a nie „dostaniesz 5000 zł”.",
-   "podsumowanie": "Za to samo zaniedbanie górna granica mandatu jest dziś dziesięć razy wyższa niż w 2025 roku.",
-   "wazne": true
-  },
-  {
-   "id": "DU/2025/1812",
-   "rodzaj": "ZMIANA",
-   "data": "2025-12-18",
-   "od": "2025-12-31",
-   "tytul": "Ustawa z dnia 7 listopada 2025 r. o zmianie ustawy - Prawo ochrony środowiska oraz niektórych innych ustaw",
-   "dotyczy": [
-    {
-     "eli": "DU/2001/627",
-     "nazwa": "Prawo ochrony środowiska (poważne awarie)",
-     "od": "2025-12-31"
-    }
-   ],
-   "glowny": false,
-   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001812",
-   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2025/1812/text.pdf",
-   "wykryto": "2026-12-18",
-   "krotko": "Pozwolenia środowiskowe: terminy",
-   "co": "Przedłużono jeden z terminów dotyczących pozwoleń środowiskowych i ułatwiono testowanie nowych technologii.",
-   "punkty": [
-    "Termin z art. 193 ust. 1c przesunięto z 31.12.2025 na 31.12.2026.",
-    "Zakład badający nową technikę może dostać odstępstwo na najwyżej 30 miesięcy (art. 211a)."
-   ],
-   "dla": "Przepisy o poważnych awariach przemysłowych, czyli część ważna dla ochrony ppoż., nie są przedmiotem tej zmiany.",
-   "podsumowanie": "Dotyczy zakładów z pozwoleniami środowiskowymi."
   }
  ],
  "projekty": [
