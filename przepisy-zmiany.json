@@ -50,7 +50,8 @@
    ],
    "przyklad": "Właściciel pensjonatu chce postawić drewutnię przy ogrodzeniu, pod którym biegnie gazociąg. Najpierw ustala z operatorem ciśnienie i szerokość strefy.",
    "dla": "Przy obchodzie terenu zapytaj, czy przez działkę biegnie gazociąg. Jeśli w strefie stoi wiata, kontener albo skład materiałów, wpisz to do uwag i odeślij właściciela do operatora sieci.",
-   "podsumowanie": "Nad gazociągiem niczego się nie buduje i nie składuje, a przed kopaniem dzwoni się do operatora."
+   "podsumowanie": "Nad gazociągiem niczego się nie buduje i nie składuje, a przed kopaniem dzwoni się do operatora.",
+   "opowiedz": "Nad gazociągiem i tuż obok niego jest pas, w którym nie wolno budować ani niczego składować. Przy zwykłej sieci o ciśnieniu do 0,5 MPa ma on 1 metr szerokości, a przy wyższym ciśnieniu jest szerszy. Zanim ktoś zacznie tam kopać, musi uzgodnić prace z operatorem sieci. Przepis dotyczy rur w ziemi i stacji gazowych. Instalacji gazowej w domu nie obejmuje."
   },
   {
    "id": "DU/2026/1632",
@@ -129,7 +130,8 @@
    ],
    "przyklad": "Klient chce postawić magazyn energii 10 kWh na strychu domu. Nowe przepisy tego zabraniają. Może go umieścić na przykład w pomieszczeniu gospodarczym lub garażu na najwyżej dwa auta, jeśli spełni warunki wydzielenia i zamontuje czujki.",
    "dla": "Zanim powołasz się na paragraf, ustal, według których przepisów zaprojektowano budynek. Do spraw rozpoczętych przed 1.12.2026 stosuje się co do zasady stare WT (§ 394). W protokole zawsze podawaj numer Dziennika Ustaw.",
-   "podsumowanie": "Stary budynek oceniasz według starych przepisów, nowy według nowych. Najwięcej nowości dotyczy fotowoltaiki i magazynów energii."
+   "podsumowanie": "Stary budynek oceniasz według starych przepisów, nowy według nowych. Najwięcej nowości dotyczy fotowoltaiki i magazynów energii.",
+   "opowiedz": "Od 1 grudnia 2026 r. nowe budynki projektuje się według nowych przepisów. Stary budynek nadal ocenia się według tych, które obowiązywały, gdy powstawał. Najwięcej zmian dotyczy fotowoltaiki i magazynów energii. Strażacy muszą mieć wyłącznik, którym odetną prąd z paneli albo obniżą napięcie. Magazynu energii powyżej 2 kWh nie wolno postawić na strychu, a w pomieszczeniu z domowym magazynem muszą być czujka dymu i czujka czadu."
   },
   {
    "id": "DU/2026/1473",
@@ -345,7 +347,9 @@
    ],
    "przyklad": "W piwnicy szkoły wyznaczono punkt schronienia w sierpniu. Dyrektor zakłada jedną parę tabliczek na elewacji i dwie naklejki: na wejściu do szkoły i na drzwiach do piwnicy.",
    "dla": "Dopisz do obchodu pytanie: czy w budynku wyznaczono punkt schronienia? Jeśli tak, sprawdź tabliczki i naklejki. Przy najbliższej aktualizacji wpisz punkt także do instrukcji bezpieczeństwa pożarowego.",
-   "podsumowanie": "Nie każdy budynek ma punkt schronienia. Ten, który go ma, musi go oznakować do końca roku."
+   "podsumowanie": "Nie każdy budynek ma punkt schronienia. Ten, który go ma, musi go oznakować do końca roku.",
+   "opowiedz": "Punkt schronienia to miejsce, w którym ludzie mogą się na chwilę ukryć, na przykład piwnica szkoły. Jeśli straż wyznaczyła taki punkt w budynku, trzeba go oznakować. Na ścianie wisi niebieski trójkąt na pomarańczowym tle, a pod nim zielona tabliczka z napisem. Na drzwiach są mniejsze naklejki. Punkty wyznaczone przed 30 września 2026 r. muszą mieć oznakowanie najpóźniej 31 grudnia 2026 r.",
+   "krotko": "Oznakowanie punktów schronienia"
   },
   {
    "id": "DU/2002/690#uchylony",
@@ -403,7 +407,8 @@
    "przyklad": "Inwestor składa w styczniu 2027 r. wniosek o pozwolenie na mały pensjonat i dołącza oświadczenie. Cały budynek oceniasz wtedy według WT 2002.",
    "dla": "Przy nowym budynku zacznij od pytania: które przepisy wybrał inwestor i gdzie jest jego oświadczenie? Bez tego nie wiesz, z czym porównywać wymagania.",
    "podsumowanie": "Do wiosny 2028 r. obok siebie będą powstawać budynki według starych i nowych przepisów.",
-   "wazne": true
+   "wazne": true,
+   "opowiedz": "Do około 20 marca 2028 r. inwestor może wybrać, czy projektuje budynek według starych, czy nowych warunków technicznych. Jeśli wybiera stare, musi złożyć o tym oświadczenie w urzędzie. Wtedy cały projekt robi według starych przepisów i nie może ich mieszać z nowymi. Dlatego przy nowym budynku najpierw pytamy o to oświadczenie."
   },
   {
    "id": "DU/2026/1157",
@@ -452,7 +457,8 @@
    ],
    "przyklad": "Kemping na Jurze ma czas do połowy marca 2027. Przy okazji przeglądu wymagań właściciel sprawdza, czy ma aktualną instrukcję.",
    "dla": "Jeśli rozmawiasz z właścicielem kempingu, zapytaj o instrukcję bezpieczeństwa pożarowego i stan gaśnic. Przy hotelu ta zmiana niczego w ochronie ppoż. nie przestawia.",
-   "podsumowanie": "To przepisy o standardzie obiektu. Dla inspektora liczy się głównie wiersz o sprzęcie i instrukcji na kempingu."
+   "podsumowanie": "To przepisy o standardzie obiektu. Dla inspektora liczy się głównie wiersz o sprzęcie i instrukcji na kempingu.",
+   "opowiedz": "Zmieniły się wymagania, od których zależy liczba gwiazdek hotelu, motelu i kempingu. Obiekty, które mają już kategorię, dostały 6 miesięcy na dostosowanie, czyli do połowy marca 2027 r. Dla nas ważna jest jedna rzecz: kemping każdej kategorii musi mieć sprzęt przeciwpożarowy i instrukcję bezpieczeństwa pożarowego."
   },
   {
    "id": "DU/2026/1123",
@@ -479,7 +485,8 @@
     "Przełożony może sprawdzić oświadczenie strażaka w tej sprawie."
    ],
    "dla": "Sprawa kadrowa. Nie dotyczy usług inspektora.",
-   "podsumowanie": "Doprecyzowano, kiedy strażak może zająć się dzieckiem z powodu zamkniętej placówki."
+   "podsumowanie": "Doprecyzowano, kiedy strażak może zająć się dzieckiem z powodu zamkniętej placówki.",
+   "opowiedz": "Strażak może zostać z dzieckiem, gdy nagle zamkną żłobek, klub dziecięcy, przedszkole albo szkołę. Od 1 stycznia 2028 r. ustawa wymienia te miejsca dokładniej i dodaje chorobę niani zatrudnionej na umowę uaktywniającą. Przełożony może sprawdzić, czy placówka naprawdę była zamknięta."
   },
   {
    "id": "DU/2026/988",
@@ -606,7 +613,8 @@
     "Obejmuje też działania przy zagrożeniu biologicznym i zdarzeniu radiacyjnym."
    ],
    "dla": "To przepis na służbę. W pracy inspektora przydaje się, gdy tłumaczysz klientowi, jak wygląda dojazd i kto dowodzi na miejscu.",
-   "podsumowanie": "Właściciele budynków nie dostali tu nowych obowiązków. Pełny tekst masz w zakładce Przepisy."
+   "podsumowanie": "Właściciele budynków nie dostali tu nowych obowiązków. Pełny tekst masz w zakładce Przepisy.",
+   "opowiedz": "To podstawowe zasady, według których straż pożarna i inne służby ratownicze działają razem w powiecie, województwie i całym kraju. Rozporządzenie opisuje, jak wysyła się siły do akcji, kto nią dowodzi, skąd biorą się odwody i jakie dokumenty się prowadzi. Obowiązuje od 1 lipca 2026 r. Właściciel budynku nie ma z niego żadnych nowych obowiązków."
   },
   {
    "id": "DU/2026/847",
@@ -630,7 +638,8 @@
    ],
    "przyklad": "OSP ma dobry średni samochód i 14 ratowników, ale tylko 5 osób po kursie kwalifikowanej pierwszej pomocy. Do wymaganych 8 brakuje jej trzech.",
    "dla": "Przydatne na służbie i w rozmowach z OSP. W usługach dla firm i pensjonatów nic nie zmienia.",
-   "podsumowanie": "Liczy się nie tylko samochód. Bez przeszkolonych ludzi OSP nie wejdzie do systemu."
+   "podsumowanie": "Liczy się nie tylko samochód. Bez przeszkolonych ludzi OSP nie wejdzie do systemu.",
+   "opowiedz": "Żeby OSP weszła do krajowego systemu, sam samochód nie wystarczy. Potrzebuje średniego lub ciężkiego wozu, co najmniej 12 ratowników, torby R-1, AED, 4 aparatów powietrznych i narzędzi hydraulicznych. Musi też mieć 8 osób po kursie kwalifikowanej pierwszej pomocy, 4 kierowców, 3 osoby uprawnione do kierowania akcją i 2 do funkcji naczelnika. Takie zasady obowiązują od 1 lipca 2026 r."
   },
   {
    "id": "DU/2026/821",
@@ -659,7 +668,8 @@
    ],
    "przyklad": "Koszt studiów przekracza pięciokrotność płacy minimalnej. Strażak, który odejdzie przed upływem 5 lat od ich ukończenia, co do zasady zwraca część kosztów.",
    "dla": "Ważne dla Ciebie jako strażaka, gdy służba skieruje Cię na drogi kurs. Kurs opłacony samodzielnie to inna sytuacja.",
-   "podsumowanie": "Zanim zgodzisz się na drogie szkolenie na koszt PSP, sprawdź w umowie, ile lat musisz potem przepracować."
+   "podsumowanie": "Zanim zgodzisz się na drogie szkolenie na koszt PSP, sprawdź w umowie, ile lat musisz potem przepracować.",
+   "opowiedz": "Gdy PSP płaci za drogą szkołę lub kurs, strażak podpisuje umowę. Jeśli odejdzie ze służby za wcześnie, oddaje część pieniędzy. Im droższa nauka, tym dłużej trzeba potem służyć: 3, 5 albo 10 lat. Dotyczy to kosztów wyższych niż trzykrotność płacy minimalnej. Komendant Główny może zwolnić z oddania pieniędzy, gdy strażak jest w szczególnej sytuacji życiowej."
   },
   {
    "id": "DU/2026/815",
@@ -690,7 +700,9 @@
     "Ta sama ustawa przebudowała przepisy o zarządzaniu kryzysowym i zmieniła ustawę o ochronie ludności."
    ],
    "dla": "To zadanie dla służb i administracji. Artykuł 4, czyli obowiązki właściciela budynku, się nie zmienił.",
-   "podsumowanie": "Nowe brzmienie dotyczy planowania w służbach, a nie wymagań dla budynków."
+   "podsumowanie": "Nowe brzmienie dotyczy planowania w służbach, a nie wymagań dla budynków.",
+   "opowiedz": "Straż ma plany na wypadek katastrof, klęsk żywiołowych i zdarzeń z wieloma poszkodowanymi. Od 4 lipca 2026 r. te plany muszą być zgodne z planami, które na taki wypadek przygotowują urzędy. Ma to znaczenie dla służb i administracji. Właściciel budynku nie musi nic robić.",
+   "krotko": "Plany ratownicze na wypadek katastrof"
   },
   {
    "id": "DU/2026/646",
@@ -731,7 +743,8 @@
    "przyklad": "Komendant powiatowy wskazuje podziemny garaż jako punkt schronienia i zawiadamia zarządcę. Zarządca bloku nie buduje schronu, ale musi powiesić tabliczki i naklejki.",
    "dla": "Gdy klient pyta, czy jego piwnica jest punktem schronienia, odeślij go do komendy powiatowej PSP. Sposób oznakowania jest w rozporządzeniu Dz.U. 2026 poz. 1276.",
    "podsumowanie": "Ustawa mówi, czym jest punkt schronienia i kto go wyznacza. Rozporządzenie mówi, jak go oznakować.",
-   "wazne": true
+   "wazne": true,
+   "opowiedz": "Ustawa mówi, czym jest punkt schronienia: to miejsce do krótkiego ukrycia się przed gwałtowną pogodą albo odłamkami. Nie jest to schron. Takie miejsca wskazuje komendant powiatowy lub miejski PSP i zawiadamia o tym właściciela albo zarządcę. Właściciel nie musi nic budować, ale musi oznakować punkt."
   },
   {
    "id": "DU/2026/635",
@@ -842,7 +855,9 @@
    ],
    "przyklad": "Gmina zamawia samochód dla OSP z zabudową cięższą, niż przewidział producent podwozia. W dokumentach powinna być zgoda na taki pojazd.",
    "dla": "Przy sprawdzaniu gaśnic w obiekcie nic się nie zmienia. Punkt przyda się komuś, kto kupuje samochód dla straży.",
-   "podsumowanie": "Zmiana dotyczy samochodów strażackich, a nie sprzętu w budynkach."
+   "podsumowanie": "Zmiana dotyczy samochodów strażackich, a nie sprzętu w budynkach.",
+   "opowiedz": "Zmienił się tylko jeden punkt wykazu i dotyczy on samochodów strażackich. Jeśli zabudowa wozu przekracza to, na co pozwolił producent podwozia, taki samochód potrzebuje osobnego świadectwa dopuszczenia. Przepisy o gaśnicach, czujkach i hydrantach zostały takie same.",
+   "krotko": "Dopuszczenia samochodów strażackich"
   },
   {
    "id": "DU/2026/524",
@@ -949,7 +964,8 @@
     "Decyzję wydaje przełożony w ciągu 30 dni od ich rozpoczęcia."
    ],
    "dla": "Dotyczy wąskiej grupy w służbie. Nie ma związku z ochroną ppoż. budynków.",
-   "podsumowanie": "Zmiana płacowa dla strażackich informatyków."
+   "podsumowanie": "Zmiana płacowa dla strażackich informatyków.",
+   "opowiedz": "Strażacy, którzy zajmują się ochroną systemów komputerowych, dostają osobny dodatek do pensji. Przysługuje im tak długo, jak długo wykonują te zadania. Przełożony ma 30 dni na wydanie decyzji. Z ochroną ppoż. budynków nie ma to związku."
   },
   {
    "id": "DU/2026/176",
@@ -1071,7 +1087,8 @@
    "przyklad": "Pensjonat ma panele 12 kW i magazyn 20 kWh. Dla paneli szukasz uzgodnienia z rzeczoznawcą i zawiadomienia PSP. Magazyn mieści się w progu 30 kWh, ale nadal trzeba sprawdzić, gdzie i jak stoi.",
    "dla": "Przy obchodzie pytaj o moc paneli i pojemność magazynu energii. Gdy przekraczają progi, poproś o uzgodnienie i kopię zawiadomienia do PSP. Samo uzgodnienie robi rzeczoznawca, a nie inspektor.",
    "podsumowanie": "Zapamiętaj dwa progi: 6,5 kW dla paneli i 30 kWh dla magazynu energii.",
-   "wazne": true
+   "wazne": true,
+   "opowiedz": "Mały magazyn energii, do 30 kWh, można postawić bez pozwolenia i bez zgłoszenia. Większy trzeba zgłosić, uzgodnić z rzeczoznawcą ppoż. i po montażu zawiadomić straż pożarną. Z panelami jest podobnie: powyżej 6,5 kW potrzebne są uzgodnienie i zawiadomienie. Dzięki temu strażacy wiedzą przed akcją, co jest w budynku i gdzie to stoi."
   }
  ],
  "projekty": [
@@ -1096,7 +1113,8 @@
    ],
    "przyklad": "Gospodarz od lat wynajmuje 4 pokoje we własnym domu pod Ogrodzieńcem i jest wpisany do ewidencji w gminie. Opinię składa do 1.01.2030. Sąsiad, który za dwa lata wybuduje domek na wynajem, dołączy ją już do zgłoszenia.",
    "dla": "Opinię podpisuje osoba z kwalifikacjami z art. 4 ust. 2a ustawy o ochronie przeciwpożarowej, zwykle inżynier pożarnictwa. Samo uprawnienie inspektora nie wystarczy. Możesz jednak przygotować obiekt: obchód, lista braków, czujki, gaśnice, drogi wyjścia.",
-   "podsumowanie": "Właściciele mają czas, ale lista braków przyda im się dużo wcześniej niż w 2029 roku."
+   "podsumowanie": "Właściciele mają czas, ale lista braków przyda im się dużo wcześniej niż w 2029 roku.",
+   "opowiedz": "Kto wynajmuje pokój, mieszkanie albo domek na doby, będzie traktowany jak ktoś, kto prowadzi usługi hotelarskie. Musi zgłosić obiekt w gminie i dołączyć opinię ppoż. Kto już działa i jest w ewidencji, ma na opinię czas do 1 stycznia 2030 r. Nowy budynek potrzebuje jej od razu przy zgłoszeniu. Prezydent podpisał ustawę 11 grudnia 2026 r. Zacznie obowiązywać 14 dni po ogłoszeniu w Dzienniku Ustaw."
   }
  ]
 }
