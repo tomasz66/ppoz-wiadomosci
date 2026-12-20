@@ -1,5 +1,5 @@
 {
- "sprawdzono": "2026-12-19",
+ "sprawdzono": "2026-12-20",
  "ile_aktow": 24,
  "zmiany": [
   {
@@ -338,6 +338,7 @@
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001276",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1276/text.pdf",
    "wykryto": "2026-12-18",
+   "krotko": "Oznakowanie punktów schronienia",
    "co": "Właściciele, zarządcy i użytkownicy budynków mają nowy obowiązek: oznakować punkty schronienia. Nie dotyczy to domów jednorodzinnych. Dopisano go jako pkt 7 w § 4 ust. 2 rozporządzenia z 2010 r.",
    "punkty": [
     "Na budynku wisi tabliczka 200 × 200 mm: niebieski trójkąt na pomarańczowym tle.",
@@ -348,8 +349,7 @@
    "przyklad": "W piwnicy szkoły wyznaczono punkt schronienia w sierpniu. Dyrektor zakłada jedną parę tabliczek na elewacji i dwie naklejki: na wejściu do szkoły i na drzwiach do piwnicy.",
    "dla": "Dopisz do obchodu pytanie: czy w budynku wyznaczono punkt schronienia? Jeśli tak, sprawdź tabliczki i naklejki. Przy najbliższej aktualizacji wpisz punkt także do instrukcji bezpieczeństwa pożarowego.",
    "podsumowanie": "Nie każdy budynek ma punkt schronienia. Ten, który go ma, musi go oznakować do końca roku.",
-   "opowiedz": "Punkt schronienia to miejsce, w którym ludzie mogą się na chwilę ukryć, na przykład piwnica szkoły. Jeśli straż wyznaczyła taki punkt w budynku, trzeba go oznakować. Na ścianie wisi niebieski trójkąt na pomarańczowym tle, a pod nim zielona tabliczka z napisem. Na drzwiach są mniejsze naklejki. Punkty wyznaczone przed 30 września 2026 r. muszą mieć oznakowanie najpóźniej 31 grudnia 2026 r.",
-   "krotko": "Oznakowanie punktów schronienia"
+   "opowiedz": "Punkt schronienia to miejsce, w którym ludzie mogą się na chwilę ukryć, na przykład piwnica szkoły. Jeśli straż wyznaczyła taki punkt w budynku, trzeba go oznakować. Na ścianie wisi niebieski trójkąt na pomarańczowym tle, a pod nim zielona tabliczka z napisem. Na drzwiach są mniejsze naklejki. Punkty wyznaczone przed 30 września 2026 r. muszą mieć oznakowanie najpóźniej 31 grudnia 2026 r."
   },
   {
    "id": "DU/2002/690#uchylony",
@@ -407,8 +407,8 @@
    "przyklad": "Inwestor składa w styczniu 2027 r. wniosek o pozwolenie na mały pensjonat i dołącza oświadczenie. Cały budynek oceniasz wtedy według WT 2002.",
    "dla": "Przy nowym budynku zacznij od pytania: które przepisy wybrał inwestor i gdzie jest jego oświadczenie? Bez tego nie wiesz, z czym porównywać wymagania.",
    "podsumowanie": "Do wiosny 2028 r. obok siebie będą powstawać budynki według starych i nowych przepisów.",
-   "wazne": true,
-   "opowiedz": "Do około 20 marca 2028 r. inwestor może wybrać, czy projektuje budynek według starych, czy nowych warunków technicznych. Jeśli wybiera stare, musi złożyć o tym oświadczenie w urzędzie. Wtedy cały projekt robi według starych przepisów i nie może ich mieszać z nowymi. Dlatego przy nowym budynku najpierw pytamy o to oświadczenie."
+   "opowiedz": "Do około 20 marca 2028 r. inwestor może wybrać, czy projektuje budynek według starych, czy nowych warunków technicznych. Jeśli wybiera stare, musi złożyć o tym oświadczenie w urzędzie. Wtedy cały projekt robi według starych przepisów i nie może ich mieszać z nowymi. Dlatego przy nowym budynku najpierw pytamy o to oświadczenie.",
+   "wazne": true
   },
   {
    "id": "DU/2026/1157",
@@ -693,6 +693,7 @@
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000815",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/815/text.pdf",
    "wykryto": "2026-12-18",
+   "krotko": "Plany ratownicze na wypadek katastrof",
    "co": "W ustawie o ochronie przeciwpożarowej zmienił się jeden ustęp: art. 14fa ust. 3 o planach ratowniczych.",
    "punkty": [
     "Plany ratownicze na wypadek zdarzeń z wieloma poszkodowanymi, katastrof i klęsk mają być skorelowane z planami reagowania kryzysowego.",
@@ -701,8 +702,7 @@
    ],
    "dla": "To zadanie dla służb i administracji. Artykuł 4, czyli obowiązki właściciela budynku, się nie zmienił.",
    "podsumowanie": "Nowe brzmienie dotyczy planowania w służbach, a nie wymagań dla budynków.",
-   "opowiedz": "Straż ma plany na wypadek katastrof, klęsk żywiołowych i zdarzeń z wieloma poszkodowanymi. Od 4 lipca 2026 r. te plany muszą być zgodne z planami, które na taki wypadek przygotowują urzędy. Ma to znaczenie dla służb i administracji. Właściciel budynku nie musi nic robić.",
-   "krotko": "Plany ratownicze na wypadek katastrof"
+   "opowiedz": "Straż ma plany na wypadek katastrof, klęsk żywiołowych i zdarzeń z wieloma poszkodowanymi. Od 4 lipca 2026 r. te plany muszą być zgodne z planami, które na taki wypadek przygotowują urzędy. Ma to znaczenie dla służb i administracji. Właściciel budynku nie musi nic robić."
   },
   {
    "id": "DU/2026/646",
@@ -743,8 +743,8 @@
    "przyklad": "Komendant powiatowy wskazuje podziemny garaż jako punkt schronienia i zawiadamia zarządcę. Zarządca bloku nie buduje schronu, ale musi powiesić tabliczki i naklejki.",
    "dla": "Gdy klient pyta, czy jego piwnica jest punktem schronienia, odeślij go do komendy powiatowej PSP. Sposób oznakowania jest w rozporządzeniu Dz.U. 2026 poz. 1276.",
    "podsumowanie": "Ustawa mówi, czym jest punkt schronienia i kto go wyznacza. Rozporządzenie mówi, jak go oznakować.",
-   "wazne": true,
-   "opowiedz": "Ustawa mówi, czym jest punkt schronienia: to miejsce do krótkiego ukrycia się przed gwałtowną pogodą albo odłamkami. Nie jest to schron. Takie miejsca wskazuje komendant powiatowy lub miejski PSP i zawiadamia o tym właściciela albo zarządcę. Właściciel nie musi nic budować, ale musi oznakować punkt."
+   "opowiedz": "Ustawa mówi, czym jest punkt schronienia: to miejsce do krótkiego ukrycia się przed gwałtowną pogodą albo odłamkami. Nie jest to schron. Takie miejsca wskazuje komendant powiatowy lub miejski PSP i zawiadamia o tym właściciela albo zarządcę. Właściciel nie musi nic budować, ale musi oznakować punkt.",
+   "wazne": true
   },
   {
    "id": "DU/2026/635",
@@ -847,6 +847,7 @@
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000556",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/556/text.pdf",
    "wykryto": "2026-12-18",
+   "krotko": "Dopuszczenia samochodów strażackich",
    "co": "W wykazie wyrobów wymagających dopuszczenia zmienił się tylko punkt 4.2.1 o pojazdach pożarniczych.",
    "punkty": [
     "Pojazd ma spełniać warunki techniczne dla pojazdów specjalnych z przepisów Prawa o ruchu drogowym.",
@@ -856,8 +857,7 @@
    "przyklad": "Gmina zamawia samochód dla OSP z zabudową cięższą, niż przewidział producent podwozia. W dokumentach powinna być zgoda na taki pojazd.",
    "dla": "Przy sprawdzaniu gaśnic w obiekcie nic się nie zmienia. Punkt przyda się komuś, kto kupuje samochód dla straży.",
    "podsumowanie": "Zmiana dotyczy samochodów strażackich, a nie sprzętu w budynkach.",
-   "opowiedz": "Zmienił się tylko jeden punkt wykazu i dotyczy on samochodów strażackich. Jeśli zabudowa wozu przekracza to, na co pozwolił producent podwozia, taki samochód potrzebuje osobnego świadectwa dopuszczenia. Przepisy o gaśnicach, czujkach i hydrantach zostały takie same.",
-   "krotko": "Dopuszczenia samochodów strażackich"
+   "opowiedz": "Zmienił się tylko jeden punkt wykazu i dotyczy on samochodów strażackich. Jeśli zabudowa wozu przekracza to, na co pozwolił producent podwozia, taki samochód potrzebuje osobnego świadectwa dopuszczenia. Przepisy o gaśnicach, czujkach i hydrantach zostały takie same."
   },
   {
    "id": "DU/2026/524",
@@ -1087,8 +1087,8 @@
    "przyklad": "Pensjonat ma panele 12 kW i magazyn 20 kWh. Dla paneli szukasz uzgodnienia z rzeczoznawcą i zawiadomienia PSP. Magazyn mieści się w progu 30 kWh, ale nadal trzeba sprawdzić, gdzie i jak stoi.",
    "dla": "Przy obchodzie pytaj o moc paneli i pojemność magazynu energii. Gdy przekraczają progi, poproś o uzgodnienie i kopię zawiadomienia do PSP. Samo uzgodnienie robi rzeczoznawca, a nie inspektor.",
    "podsumowanie": "Zapamiętaj dwa progi: 6,5 kW dla paneli i 30 kWh dla magazynu energii.",
-   "wazne": true,
-   "opowiedz": "Mały magazyn energii, do 30 kWh, można postawić bez pozwolenia i bez zgłoszenia. Większy trzeba zgłosić, uzgodnić z rzeczoznawcą ppoż. i po montażu zawiadomić straż pożarną. Z panelami jest podobnie: powyżej 6,5 kW potrzebne są uzgodnienie i zawiadomienie. Dzięki temu strażacy wiedzą przed akcją, co jest w budynku i gdzie to stoi."
+   "opowiedz": "Mały magazyn energii, do 30 kWh, można postawić bez pozwolenia i bez zgłoszenia. Większy trzeba zgłosić, uzgodnić z rzeczoznawcą ppoż. i po montażu zawiadomić straż pożarną. Z panelami jest podobnie: powyżej 6,5 kW potrzebne są uzgodnienie i zawiadomienie. Dzięki temu strażacy wiedzą przed akcją, co jest w budynku i gdzie to stoi.",
+   "wazne": true
   }
  ],
  "projekty": [

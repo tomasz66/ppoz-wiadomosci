@@ -1,6 +1,15 @@
 {
- "aktualizacja": "2026-12-20T05:06+00:00",
+ "aktualizacja": "2026-12-20T10:20+00:00",
  "wpisy": [
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Nowe zasady organizacji Centralnego Odwodu Operacyjnego. Będą nowe plutony",
+   "link": "https://remiza.pl/nowe-zasady-organizacji-centralnego-odwodu-operacyjnego-beda-nowe-plutony/",
+   "data": "2026-12-20T09:29+00:00",
+   "opis": "Komenda Główna Państwowej Straży Pożarnej zaktualizowała zasady organizacji Centralnego Odwodu Operacyjnego KSRG. Wśród najważniejszych zmian znalazły się nowe rodzaje plutonów specjalnych oraz wyższe wymagania dotyczące wyposażenia pododdziałów gaśniczych."
+  },
   {
    "zrodlo": "Firefighter Close Calls",
    "kraj": "USA",
@@ -353,15 +362,6 @@
    "opis": "If we want to be good firefighters—the kind who think critically and act decisively in stressful situations—we have to persistently cultivate a sense of philosophical wonder, writes Ty Camp."
   },
   {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Siedem drabin tygodniowo. Magirus zwiększa produkcję",
-   "link": "https://remiza.pl/siedem-drabin-tygodniowo-magirus-zwieksza-produkcje/",
-   "data": "2026-12-18T10:50+00:00",
-   "opis": "Niemiecki Magirus zmierza do zakończenia 2026 roku z rekordową liczbą dostarczonych drabin mechanicznych. Producent skrócił również o połowę czas oczekiwania na nowe pojazdy."
-  },
-  {
    "zrodlo": "Fire & Safety Journal Americas",
    "kraj": "Świat",
    "typ": "technologie",
@@ -549,15 +549,6 @@
    "link": "https://cnbop.pl/komunikat-cnbop-pib-w-sprawie-mozliwosci-stosowania-roznych-torow-transmisji-alarmow-pozarowych/",
    "data": "2026-12-17T10:46+00:00",
    "opis": ""
-  },
-  {
-   "zrodlo": "Feuerwehr-Magazin",
-   "kraj": "DE",
-   "typ": "akcje",
-   "tytul": "Blaulicht im Bollerwagen-Format",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/blaulicht-im-bollerwagen-format-146397",
-   "data": "2026-12-17T05:33+00:00",
-   "opis": "Berkenthin (SH) – 17 Feuerwehrfahrzeuge im Kleinformat, jedes davon in Handarbeit entstanden, standen vor dem Feuerwehrhaus der FF Berkenthin im Kreis Herzogtum Lauenburg. Zum zweiten Mal fand dort das deutschlandweite Treffen der ..."
   },
   {
    "zrodlo": "Przegląd Pożarniczy (KG PSP)",
