@@ -1,6 +1,94 @@
 {
- "aktualizacja": "2026-12-19",
+ "aktualizacja": "2026-12-20",
  "wydarzenia": [
+  {
+   "id": "2026-12-20-czujki-daja-czas-przeglad-pozarniczy",
+   "data": "2026-12-20",
+   "kraj": "Polska",
+   "etykieta": "RAPORT",
+   "naglowek": "CZUJKI - PRZEGLĄD POŻARNICZY",
+   "tytul": "Czujka daje czas. Co pokazują dane NFPA i zalecenia USFA, opisane w Przeglądzie Pożarniczym",
+   "zajawka": "Artykuł w Przeglądzie Pożarniczym (KG PSP) przypomina: czujka nie gasi, ale kupuje minuty na wyjście. Sam montaż nic nie gwarantuje, liczy się też to, czy alarm ktoś usłyszy i zareaguje.",
+   "tresc": [
+    "Autor artykułu, opublikowanego 15 grudnia 2026 w Przeglądzie Pożarniczym, powołuje się na analizę NFPA pożarów w amerykańskich budynkach mieszkalnych z lat 2018-2022. W domach z działającymi czujkami dymu liczba ofiar śmiertelnych na 1000 pożarów była o około 60% niższa niż tam, gdzie czujek nie było albo nie zadziałały. Prawie trzy piąte ofiar pożarów domów odnotowano w budynkach bez czujek lub z czujkami, które nie zadziałały.",
+    "Wniosek z tych samych danych: w części zgonów mimo czujek urządzenie nie zaalarmowało mieszkańców, a w innych ktoś usłyszał alarm i nie zareagował. Amerykańska administracja pożarnicza USFA zaleca czujki dymu w każdej sypialni i na każdej kondygnacji, wzajemnie połączone, testowane co miesiąc i wymieniane po 10 latach od daty produkcji. Czujki tlenku węgla na każdej kondygnacji i przy korytarzu prowadzącym do sypialni. USFA zaznacza też, że po alarmie mieszkańcy mogą mieć mniej niż dwie minuty na wyjście."
+   ],
+   "wniosek": "Czujka działa tylko wtedy, gdy jest sprawna, słyszalna w sypialniach i gdy ludzie wiedzą, co robić po alarmie.",
+   "praktyka": "Przy klientach pytaj o datę produkcji czujek, połączenie ich w sieć i słyszalność alarmu przy zamkniętych drzwiach sypialni. Raz w miesiącu test przyciskiem.",
+   "tematy": [
+    "czujki",
+    "czad"
+   ],
+   "powiazane": [
+    "Czujki i SSP",
+    "Tlenek węgla (czad)",
+    "Ewakuacja"
+   ],
+   "zrodla": [
+    [
+     "Przegląd Pożarniczy (KG PSP) - Czujka, która daje czas",
+     "https://www.ppoz.pl/czytelnia/za-granica/Czujka-ktora-daje-czas-Zagraniczne-doswiadczenia/idn:3493"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-20-ohio-silo-zasypany-mezczyzna",
+   "data": "2026-12-20",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "OHIO - RATOWNICTWO W SILOSIE",
+   "tytul": "Ohio: dziewięć godzin akcji, by wyciągnąć mężczyznę zasypanego w silosie po szyję",
+   "zajawka": "W Painesville Township w silosie wysokości 70-80 stóp mężczyzna został zasypany po brodę. Był przytomny przez całą akcję, ratownicy pracowali około dziewięciu godzin.",
+   "tresc": [
+    "Według relacji Firefighter Nation z 19 grudnia 2026, w czwartek ratownicy z Lake County Technical Rescue Task Force pracowali około dziewięciu godzin, by uwolnić mężczyznę zasypanego w silosie po brodę. Straż z Painesville Township od razu poprosiła o pomoc grupę ratownictwa technicznego. Mężczyznę znaleziono blisko dna silosu, a materiał wokół niego miał konsystencję bardzo drobnego piasku.",
+    "Kilka służb połączyło siły i zaplanowało akcję. Użyto specjalistycznych systemów linowych. Poszkodowany był przez cały czas przytomny i trafił do szpitala. Nie podano adresu silosu, przyczyny uwięzienia ani jego stanu po akcji. Artykuł wspomina też wcześniejsze akcje w stanie: w kwietniu w Medina Township ratownicy użyli rękawa do ratownictwa w zbożu, by odgrodzić kukurydzę podczas odgarniania."
+   ],
+   "wniosek": "Zasypanie w silosie to akcja na godziny i wymaga sprzętu oraz ćwiczeń, których zwykła jednostka nie ma.",
+   "praktyka": "Nie wchodź do silosu po poszkodowanego bez zabezpieczenia i wezwij jednostkę ratownictwa technicznego od razu. Inspektor niech przy obiektach rolnych pyta o procedurę wejścia do silosów.",
+   "tematy": [
+    "silos",
+    "ratownictwo"
+   ],
+   "powiazane": [
+    "Lasy i żniwa",
+    "Pyły"
+   ],
+   "zrodla": [
+    [
+     "Firefighter Nation",
+     "https://www.firefighternation.com/firerescue/oh-firefighters-rescue-man-buried-up-to-his-chin-in-grain-silo/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-20-alamance-wybuchy-warsztat",
+   "data": "2026-12-20",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "KAROLINA PÓŁNOCNA - WYBUCHY W POŻARZE",
+   "tytul": "Karolina Północna: seria wybuchów w płonącym warsztacie wstrząsnęła domami w okolicy",
+   "zajawka": "Pożar warsztatu naprawy silników elektrycznych koło Elon. W trakcie ataku początkowego w budynku doszło do kilku wybuchów. Nikt nie został ranny, przyczyna pożaru jest badana.",
+   "tresc": [
+    "Według Fire Engineering pożar wybuchł w środę tuż przed godz. 23 w warsztacie Clayton Electric Motor Repair przy N.C. 87 w hrabstwie Alamance. Strażacy z prawie tuzina jednostek zastali ogień wychodzący przez dach. Jak podała straż w komunikacie z 17 grudnia, podczas początkowego ataku w budynku wystąpiło kilka wybuchów, słyszanych i czuć było je w okolicy.",
+    "Pożar opanowano w 45 minut, bez rannych. Przyczyna pozostaje w trakcie ustalania. Źródło nie podaje, co wybuchło, więc nie ma podstaw, by to zgadywać."
+   ],
+   "wniosek": "Wybuchy w trakcie ataku początkowego to sygnał, by trzymać załogę poza strefą zagrożenia, dopóki nie wiadomo, co jest w środku.",
+   "praktyka": "Przy obiektach warsztatowych miej aktualny wykaz magazynowanych substancji i butli i udostępnij go jednostce przy wezwaniu.",
+   "tematy": [
+    "wybuch",
+    "warsztat"
+   ],
+   "powiazane": [
+    "Strefy Ex i wybuch",
+    "Przyczyny pożarów"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering",
+     "https://www.fireengineering.com/firefighting/a-series-of-powerful-explosions-shook-homes-in-rural-nc-community-as-fire-raged/"
+    ]
+   ]
+  },
   {
    "id": "2026-12-19-berlin-skok-do-kosza-drehleiter",
    "data": "2026-12-19",
@@ -2699,39 +2787,6 @@
    ]
   },
   {
-   "id": "2026-11-19-robbins-osha",
-   "data": "2026-11-19",
-   "kraj": "USA",
-   "etykieta": "MEDIA",
-   "naglowek": "WYBUCH SILOSU Z PYŁEM DRZEWNYM",
-   "tytul": "Silos wybuchł po godzinie akcji. Zginęło dwóch strażaków - teraz kary dla tartaku i remiz",
-   "zajawka": "Po majowym wybuchu w tartaku Robbins Lumber w stanie Maine amerykański urząd BHP nałożył ponad 54 tys. dolarów kar. Stan ukarał też 11 jednostek straży - za brak ewidencji ludzi i błędy ze sprzętem ochrony.",
-   "tresc": [
-    "15 maja 2026 r. około 10:05 zapalił się obszar, gdzie wióry pakuje się w worki, ogień przeszedł na pobliski silos. Silos był wypełniony w ok. 20% trocinami i wiórami. Instalacja gaśnicza nie zadziałała, bo na górze silosu temperatura nie osiągnęła progu uruchomienia.",
-    "Strażacy lali wodę do silosu i do pomieszczenia u jego podstawy. Według śledztwa federalnego dodawało to tlenu i wzbijało pył - powstała mieszanka wybuchowa. Około 11:00 silos wybuchł bez ostrzeżenia, wyrzucając pracowników i strażaków. Zginęli strażak Andrew Cross (27 l.) i zastępca komendanta Wayne Woodbury oraz współwłaściciel tartaku Alden Robbins, co najmniej 10 osób zostało rannych. W akcji brało udział prawie 300 strażaków z 46 jednostek.",
-    "Federalny urząd OSHA wskazał 5 naruszeń i ponad 54 tys. dol. kar dla firmy - szczegółów jeszcze nie ujawnił. Stanowy program BHP ukarał sześć jednostek za brak śledzenia, gdzie są strażacy, a pięć za problemy ze sprzętem ochrony indywidualnej, w tym aparatami oddechowymi. Kary (ok. 108 tys. dol.) w większości umorzono, by remizy mogły wydać pieniądze na poprawę bezpieczeństwa."
-   ],
-   "wniosek": "Pył w zamkniętym silosie to bomba. Woda lana na ślepo potrafi wzbić pył i dodać tlenu - zamiast gasić, przygotowuje wybuch.",
-   "praktyka": "Zanim zaczniesz lać wodę do silosu, zasobnika czy młyna z pyłem - dowódca ocenia ryzyko wybuchu pyłu, wycofuje ludzi ze strefy rażenia i ustala sposób gaszenia z obsługą zakładu. Ewidencja strażaków w strefie zagrożenia nie jest formalnością.",
-   "tematy": [
-    "pył",
-    "wybuch",
-    "silos",
-    "ewidencja"
-   ],
-   "powiazane": [
-    "Pyły",
-    "Strefy Ex i wybuch",
-    "Przyczyny pożarów"
-   ],
-   "zrodla": [
-    [
-     "Fire Engineering (za Bangor Daily News)",
-     "https://www.fireengineering.com/fire-safety/me-lumber-company-faces-54k-in-fines-over-deadly-blast/"
-    ]
-   ]
-  },
-  {
    "id": "2026-11-20-ohio-bodycam",
    "data": "2026-11-20",
    "kraj": "USA",
@@ -2819,99 +2874,6 @@
      "Feuerwehr-Magazin",
      "https://www.feuerwehrmagazin.de/nachrichten/bereit-fuer-das-ungewoehnliche-145978"
     ]
-   ]
-  },
-  {
-   "id": "2026-11-19-wedel-sufit",
-   "data": "2026-11-19",
-   "kraj": "Niemcy",
-   "etykieta": "MEDIA",
-   "naglowek": "UKRYTY POŻAR",
-   "tytul": "Ogień schował się nad sufitem podwieszanym. Znalazł go dron",
-   "zajawka": "Strażacy w aparatach zdejmowali płyty sufitu od środka. Kamera termowizyjna z powietrza wskazała, gdzie szukać.",
-   "tresc": [
-    "Wedel (Szlezwik-Holsztyn), pusta hala 1800 m² w trakcie rozbiórki. Ogień przeszedł z przyczepy kempingowej na dach.",
-    "Zarzewia ukryły się nad sufitem podwieszanym - z zewnątrz nie dało się do nich dotrzeć. Dron z kamerą termowizyjną wskazał gorące miejsca, a strażacy zdejmowali sufit punktowo.",
-    "Ok. 90 osób, akcja od 3:14 do ok. 6:00, dach uratowany, nikt nie został ranny."
-   ],
-   "wniosek": "Przestrzeń nad sufitem podwieszanym to „drugie pomieszczenie”, którego nie widać z dołu.",
-   "praktyka": "Przy dogaszaniu zawsze kontrola termowizją przestrzeni nad sufitem i w ścianach. Dron pokazuje dach bez wchodzenia na osłabioną konstrukcję.",
-   "zrodla": [
-    [
-     "Feuerwehr-Magazin",
-     "https://www.feuerwehrmagazin.de/nachrichten/grossbrand-in-lagerhalle-glutnester-unter-abgehaengter-decke-145963"
-    ]
-   ],
-   "tematy": [
-    "ukryty pożar",
-    "termowizja",
-    "drony"
-   ],
-   "powiazane": [
-    "Oddymianie i drzwi ppoż.",
-    "Spalanie i pożar"
-   ]
-  },
-  {
-   "id": "2026-11-19-grand-canyon",
-   "data": "2026-11-19",
-   "kraj": "USA",
-   "etykieta": "RAPORT",
-   "naglowek": "RAPORT",
-   "tytul": "Zabytkowy hotel w Wielkim Kanionie spłonął, bo zawiodło dowodzenie",
-   "zajawka": "Federalny raport: „systemy istniały, ale ich nie stosowano”. Decyzji nie sprawdzono, gdy rosło ryzyko.",
-   "tresc": [
-    "Pożar Dragon Bravo (2025) w Parku Narodowym Wielkiego Kanionu najpierw postanowiono tylko „utrzymywać w granicach” zamiast gasić. Decyzję potwierdzano bez ponownej oceny mimo rosnącego zagrożenia.",
-    "Ogień przekroczył wyznaczoną granicę i spalił zabudowę North Rim, w tym historyczny Grand Canyon Lodge. Zgody na ciężki sprzęt i zrzuty środków gaśniczych przyszły z opóźnieniem.",
-    "Raport wskazuje 5 głównych ustaleń, m.in. kwalifikacje i obecność dowódców nieadekwatne do zdarzenia oraz niepełne włączenie partnerów w decyzje."
-   ],
-   "wniosek": "Decyzja raz podjęta musi być sprawdzana, gdy zmieniają się warunki.",
-   "praktyka": "Przy długich akcjach ustal z góry, co zmusza do zmiany taktyki (wiatr, tempo, odległość od zabudowy) - i trzymaj się tego.",
-   "zrodla": [
-    [
-     "Wildfire Today",
-     "https://wildfiretoday.com/devastating-grand-canyon-wildfire-worsened-by-leadership-issues-new-report/"
-    ],
-    [
-     "Fire Engineering",
-     "https://www.fireengineering.com/firefighting/wildland-firefighting/federal-review-faults-leadership-failures-in-grand-canyon-fire/"
-    ]
-   ],
-   "tematy": [
-    "dowodzenie",
-    "pożary lasów",
-    "raporty"
-   ],
-   "powiazane": [
-    "Lasy i żniwa"
-   ]
-  },
-  {
-   "id": "2026-11-19-garaz-remizy",
-   "data": "2026-11-19",
-   "kraj": "Polska",
-   "etykieta": "MEDIA",
-   "naglowek": "ZASTAWIONA REMIZA",
-   "tytul": "Auto zastawiło bramę remizy. Łódź ratownicza nie mogła wyjechać do tonącego",
-   "zajawka": "Kierowca poszedł na mszę, strażacy sami przesuwali samochód. Gmina Sękowa zapowiada zdecydowane działania.",
-   "tresc": [
-    "Zdarzenie z 31.08.2025, przypomniane przy apelu gminy Sękowa. Magnuszewo (Mazowsze): wezwanie do tonącego mężczyzny, a przed bramą garażu z łodzią stał zaparkowany samochód.",
-    "Strażacy musieli go przesunąć. 35-latka nie udało się uratować. Policja skierowała wniosek o ukaranie za nieprawidłowy postój. Autor zaznacza, że nie da się przesądzić, czy opóźnienie zdecydowało o śmierci."
-   ],
-   "wniosek": "Zastawiona brama remizy to realne ryzyko, nie drobne utrudnienie.",
-   "praktyka": "Oznakowanie i linie przed bramą, rozmowa z parafią i gminą przed mszami i festynami, numer telefonu na bramie.",
-   "zrodla": [
-    [
-     "Strazacki.pl",
-     "https://strazacki.pl/wiadomosci/garaz-strazakow-zablokowany-nie-mogli-wyjechac-poszkodowany-zmarl/"
-    ]
-   ],
-   "tematy": [
-    "OSP",
-    "dojazd"
-   ],
-   "powiazane": [
-    "Drogi pożarowe"
    ]
   }
  ],
@@ -3227,6 +3189,11 @@
  ],
  "czywiesz": [
   {
+   "tekst": "Zasypany w silosie po brodę, w materiale jak bardzo drobny piasek: ratownicy w Ohio uwalniali mężczyznę około dziewięciu godzin. Cały czas był przytomny.",
+   "zrodlo": "Firefighter Nation, 19.12.2026",
+   "link": "https://www.firefighternation.com/firerescue/oh-firefighters-rescue-man-buried-up-to-his-chin-in-grain-silo/"
+  },
+  {
    "tekst": "Nawet strażacy potrafią spać w remizie bez czujnika czadu. W Maryland stężenie CO przekroczyło 50 ppm, a obudził ich czujnik kupiony z własnych pieniędzy.",
    "zrodlo": "Firefighter Close Calls, 18.12.2026"
   },
@@ -3281,10 +3248,6 @@
   {
    "tekst": "W jednym biegu schodów może być najwyżej 17 stopni, a w budynku opieki zdrowotnej - 14.",
    "zrodlo": "§ 69 ust. 1 WT"
-  },
-  {
-   "tekst": "Z każdego miejsca w budynku do gaśnicy ma być najwyżej 30 m.",
-   "zrodlo": "§ 33 ust. 1 rozp. 2010"
   }
  ],
  "terminy": [
@@ -3474,6 +3437,16 @@
   }
  ],
  "pytania": [
+  {
+   "p": "Co zalecają USFA i NFPA w sprawie czujek dymu w domu?",
+   "o": "USFA: czujka w każdej sypialni i na każdej kondygnacji, połączone w sieć, test co miesiąc, wymiana po 10 latach od produkcji (za Przeglądem Pożarniczym).",
+   "data": "2026-12-20"
+  },
+  {
+   "p": "Co robić, gdy ktoś jest zasypany w silosie?",
+   "o": "Nie wchodzić samemu. Wezwać ratownictwo techniczne. W Ohio akcja zajęła około dziewięciu godzin.",
+   "data": "2026-12-20"
+  },
   {
    "p": "Po co w obiekcie z tryskaczami sprawdzać, czy producent nie odwołał zamontowanych głowic?",
    "o": "Bo odwołana głowica może zawieść w pożarze. Po Fall River NFPA wprowadza od 5.01.2027 coroczne sprawdzanie listy tryskaczy pod kątem odwołań i wymianę wadliwych.",
@@ -3753,56 +3726,6 @@
    "p": "Co zrobić, gdy w płonącym budynku gospodarczym słychać wybuchy?",
    "o": "Nie wchodzić. Wycofać ludzi, zamknąć strefę i gasić z dystansu - w środku może być amunicja lub butle.",
    "data": "2026-11-21"
-  },
-  {
-   "p": "Ile tlenku węgla zmierzyli strażacy w Bielsku-Białej już po przewietrzeniu mieszkania?",
-   "o": "100 ppm. Wietrzenie nie pomaga, gdy piec dalej produkuje czad.",
-   "data": "2026-11-19"
-  },
-  {
-   "p": "Czego dotyczy nowa grupa pożarów L?",
-   "o": "Pożarów ogniw i baterii litowo-jonowych (bez metalicznego litu - ten zostaje w grupie D).",
-   "data": "2026-11-19"
-  },
-  {
-   "p": "Dlaczego w Phuket ofiary były 3 piętra nad ogniskiem pożaru?",
-   "o": "Bo dym idzie klatką do góry szybciej, niż ludzie schodzą w dół. Otwarta klatka działa jak komin.",
-   "data": "2026-11-19"
-  },
-  {
-   "p": "Ile kanałów w skanowaniu radiotelefonu zaleca raport z pożaru Knowles?",
-   "o": "Najwyżej 16. Ocalałe radio skanowało 53 - łatwo przegapić wywołanie.",
-   "data": "2026-11-19"
-  },
-  {
-   "p": "Czym jest efekt rynny?",
-   "o": "Płomienie na pochyłej powierzchni (schody, rampa) kładą się wzdłuż niej i przyspieszają. Odkryty po pożarze King's Cross w 1987 r.",
-   "data": "2026-11-19"
-  },
-  {
-   "p": "Ile m² na osobę przyjmuje się w sklepie, gdy nie wiadomo, ilu będzie ludzi?",
-   "o": "4 m² na osobę (biuro - 5, hol - 1, archiwum - 7, magazyn - 30).",
-   "data": "2026-11-19"
-  },
-  {
-   "p": "Do kiedy trzeba oznakować punkty schronienia?",
-   "o": "Do 31.12.2026.",
-   "data": "2026-11-19"
-  },
-  {
-   "p": "Jak daleko najdalej może być do gaśnicy?",
-   "o": "30 m z każdego miejsca, w którym może być człowiek.",
-   "data": "2026-11-19"
-  },
-  {
-   "p": "Ile czasu minęło w Knowles Fire od „śmigłowiec nie wyląduje” do rozkładania namiotów ratunkowych?",
-   "o": "9 sekund. Decyzja o odwrocie musi zapaść długo wcześniej.",
-   "data": "2026-11-19"
-  },
-  {
-   "p": "Co zrobić, gdy czujesz gaz w mieszkaniu?",
-   "o": "Nie dotykać włączników, nie dzwonić w środku, zakręcić kurek, otworzyć okna, wyjść i zadzwonić z zewnątrz.",
-   "data": "2026-11-19"
   },
   {
    "p": "Co robi strażak wchodzący do piwnicy płonącego domu, zanim zacznie poszukiwania?",

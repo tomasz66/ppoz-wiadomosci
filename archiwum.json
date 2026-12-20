@@ -2,6 +2,132 @@
  "opis": "Baza wiedzy - wpisy przeniesione z wiadomosci.json. Nic stąd nie jest usuwane.",
  "wydarzenia": [
   {
+   "id": "2026-11-19-robbins-osha",
+   "data": "2026-11-19",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "WYBUCH SILOSU Z PYŁEM DRZEWNYM",
+   "tytul": "Silos wybuchł po godzinie akcji. Zginęło dwóch strażaków - teraz kary dla tartaku i remiz",
+   "zajawka": "Po majowym wybuchu w tartaku Robbins Lumber w stanie Maine amerykański urząd BHP nałożył ponad 54 tys. dolarów kar. Stan ukarał też 11 jednostek straży - za brak ewidencji ludzi i błędy ze sprzętem ochrony.",
+   "tresc": [
+    "15 maja 2026 r. około 10:05 zapalił się obszar, gdzie wióry pakuje się w worki, ogień przeszedł na pobliski silos. Silos był wypełniony w ok. 20% trocinami i wiórami. Instalacja gaśnicza nie zadziałała, bo na górze silosu temperatura nie osiągnęła progu uruchomienia.",
+    "Strażacy lali wodę do silosu i do pomieszczenia u jego podstawy. Według śledztwa federalnego dodawało to tlenu i wzbijało pył - powstała mieszanka wybuchowa. Około 11:00 silos wybuchł bez ostrzeżenia, wyrzucając pracowników i strażaków. Zginęli strażak Andrew Cross (27 l.) i zastępca komendanta Wayne Woodbury oraz współwłaściciel tartaku Alden Robbins, co najmniej 10 osób zostało rannych. W akcji brało udział prawie 300 strażaków z 46 jednostek.",
+    "Federalny urząd OSHA wskazał 5 naruszeń i ponad 54 tys. dol. kar dla firmy - szczegółów jeszcze nie ujawnił. Stanowy program BHP ukarał sześć jednostek za brak śledzenia, gdzie są strażacy, a pięć za problemy ze sprzętem ochrony indywidualnej, w tym aparatami oddechowymi. Kary (ok. 108 tys. dol.) w większości umorzono, by remizy mogły wydać pieniądze na poprawę bezpieczeństwa."
+   ],
+   "wniosek": "Pył w zamkniętym silosie to bomba. Woda lana na ślepo potrafi wzbić pył i dodać tlenu - zamiast gasić, przygotowuje wybuch.",
+   "praktyka": "Zanim zaczniesz lać wodę do silosu, zasobnika czy młyna z pyłem - dowódca ocenia ryzyko wybuchu pyłu, wycofuje ludzi ze strefy rażenia i ustala sposób gaszenia z obsługą zakładu. Ewidencja strażaków w strefie zagrożenia nie jest formalnością.",
+   "tematy": [
+    "pył",
+    "wybuch",
+    "silos",
+    "ewidencja"
+   ],
+   "powiazane": [
+    "Pyły",
+    "Strefy Ex i wybuch",
+    "Przyczyny pożarów"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (za Bangor Daily News)",
+     "https://www.fireengineering.com/fire-safety/me-lumber-company-faces-54k-in-fines-over-deadly-blast/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-11-19-wedel-sufit",
+   "data": "2026-11-19",
+   "kraj": "Niemcy",
+   "etykieta": "MEDIA",
+   "naglowek": "UKRYTY POŻAR",
+   "tytul": "Ogień schował się nad sufitem podwieszanym. Znalazł go dron",
+   "zajawka": "Strażacy w aparatach zdejmowali płyty sufitu od środka. Kamera termowizyjna z powietrza wskazała, gdzie szukać.",
+   "tresc": [
+    "Wedel (Szlezwik-Holsztyn), pusta hala 1800 m² w trakcie rozbiórki. Ogień przeszedł z przyczepy kempingowej na dach.",
+    "Zarzewia ukryły się nad sufitem podwieszanym - z zewnątrz nie dało się do nich dotrzeć. Dron z kamerą termowizyjną wskazał gorące miejsca, a strażacy zdejmowali sufit punktowo.",
+    "Ok. 90 osób, akcja od 3:14 do ok. 6:00, dach uratowany, nikt nie został ranny."
+   ],
+   "wniosek": "Przestrzeń nad sufitem podwieszanym to „drugie pomieszczenie”, którego nie widać z dołu.",
+   "praktyka": "Przy dogaszaniu zawsze kontrola termowizją przestrzeni nad sufitem i w ścianach. Dron pokazuje dach bez wchodzenia na osłabioną konstrukcję.",
+   "zrodla": [
+    [
+     "Feuerwehr-Magazin",
+     "https://www.feuerwehrmagazin.de/nachrichten/grossbrand-in-lagerhalle-glutnester-unter-abgehaengter-decke-145963"
+    ]
+   ],
+   "tematy": [
+    "ukryty pożar",
+    "termowizja",
+    "drony"
+   ],
+   "powiazane": [
+    "Oddymianie i drzwi ppoż.",
+    "Spalanie i pożar"
+   ]
+  },
+  {
+   "id": "2026-11-19-grand-canyon",
+   "data": "2026-11-19",
+   "kraj": "USA",
+   "etykieta": "RAPORT",
+   "naglowek": "RAPORT",
+   "tytul": "Zabytkowy hotel w Wielkim Kanionie spłonął, bo zawiodło dowodzenie",
+   "zajawka": "Federalny raport: „systemy istniały, ale ich nie stosowano”. Decyzji nie sprawdzono, gdy rosło ryzyko.",
+   "tresc": [
+    "Pożar Dragon Bravo (2025) w Parku Narodowym Wielkiego Kanionu najpierw postanowiono tylko „utrzymywać w granicach” zamiast gasić. Decyzję potwierdzano bez ponownej oceny mimo rosnącego zagrożenia.",
+    "Ogień przekroczył wyznaczoną granicę i spalił zabudowę North Rim, w tym historyczny Grand Canyon Lodge. Zgody na ciężki sprzęt i zrzuty środków gaśniczych przyszły z opóźnieniem.",
+    "Raport wskazuje 5 głównych ustaleń, m.in. kwalifikacje i obecność dowódców nieadekwatne do zdarzenia oraz niepełne włączenie partnerów w decyzje."
+   ],
+   "wniosek": "Decyzja raz podjęta musi być sprawdzana, gdy zmieniają się warunki.",
+   "praktyka": "Przy długich akcjach ustal z góry, co zmusza do zmiany taktyki (wiatr, tempo, odległość od zabudowy) - i trzymaj się tego.",
+   "zrodla": [
+    [
+     "Wildfire Today",
+     "https://wildfiretoday.com/devastating-grand-canyon-wildfire-worsened-by-leadership-issues-new-report/"
+    ],
+    [
+     "Fire Engineering",
+     "https://www.fireengineering.com/firefighting/wildland-firefighting/federal-review-faults-leadership-failures-in-grand-canyon-fire/"
+    ]
+   ],
+   "tematy": [
+    "dowodzenie",
+    "pożary lasów",
+    "raporty"
+   ],
+   "powiazane": [
+    "Lasy i żniwa"
+   ]
+  },
+  {
+   "id": "2026-11-19-garaz-remizy",
+   "data": "2026-11-19",
+   "kraj": "Polska",
+   "etykieta": "MEDIA",
+   "naglowek": "ZASTAWIONA REMIZA",
+   "tytul": "Auto zastawiło bramę remizy. Łódź ratownicza nie mogła wyjechać do tonącego",
+   "zajawka": "Kierowca poszedł na mszę, strażacy sami przesuwali samochód. Gmina Sękowa zapowiada zdecydowane działania.",
+   "tresc": [
+    "Zdarzenie z 31.08.2025, przypomniane przy apelu gminy Sękowa. Magnuszewo (Mazowsze): wezwanie do tonącego mężczyzny, a przed bramą garażu z łodzią stał zaparkowany samochód.",
+    "Strażacy musieli go przesunąć. 35-latka nie udało się uratować. Policja skierowała wniosek o ukaranie za nieprawidłowy postój. Autor zaznacza, że nie da się przesądzić, czy opóźnienie zdecydowało o śmierci."
+   ],
+   "wniosek": "Zastawiona brama remizy to realne ryzyko, nie drobne utrudnienie.",
+   "praktyka": "Oznakowanie i linie przed bramą, rozmowa z parafią i gminą przed mszami i festynami, numer telefonu na bramie.",
+   "zrodla": [
+    [
+     "Strazacki.pl",
+     "https://strazacki.pl/wiadomosci/garaz-strazakow-zablokowany-nie-mogli-wyjechac-poszkodowany-zmarl/"
+    ]
+   ],
+   "tematy": [
+    "OSP",
+    "dojazd"
+   ],
+   "powiazane": [
+    "Drogi pożarowe"
+   ]
+  },
+  {
    "id": "2026-11-18-bielsko-czad",
    "data": "2026-11-18",
    "kraj": "Polska",
@@ -299,7 +425,58 @@
    ]
   }
  ],
- "pytania": [],
+ "pytania": [
+  {
+   "p": "Ile tlenku węgla zmierzyli strażacy w Bielsku-Białej już po przewietrzeniu mieszkania?",
+   "o": "100 ppm. Wietrzenie nie pomaga, gdy piec dalej produkuje czad.",
+   "data": "2026-11-19"
+  },
+  {
+   "p": "Czego dotyczy nowa grupa pożarów L?",
+   "o": "Pożarów ogniw i baterii litowo-jonowych (bez metalicznego litu - ten zostaje w grupie D).",
+   "data": "2026-11-19"
+  },
+  {
+   "p": "Dlaczego w Phuket ofiary były 3 piętra nad ogniskiem pożaru?",
+   "o": "Bo dym idzie klatką do góry szybciej, niż ludzie schodzą w dół. Otwarta klatka działa jak komin.",
+   "data": "2026-11-19"
+  },
+  {
+   "p": "Ile kanałów w skanowaniu radiotelefonu zaleca raport z pożaru Knowles?",
+   "o": "Najwyżej 16. Ocalałe radio skanowało 53 - łatwo przegapić wywołanie.",
+   "data": "2026-11-19"
+  },
+  {
+   "p": "Czym jest efekt rynny?",
+   "o": "Płomienie na pochyłej powierzchni (schody, rampa) kładą się wzdłuż niej i przyspieszają. Odkryty po pożarze King's Cross w 1987 r.",
+   "data": "2026-11-19"
+  },
+  {
+   "p": "Ile m² na osobę przyjmuje się w sklepie, gdy nie wiadomo, ilu będzie ludzi?",
+   "o": "4 m² na osobę (biuro - 5, hol - 1, archiwum - 7, magazyn - 30).",
+   "data": "2026-11-19"
+  },
+  {
+   "p": "Do kiedy trzeba oznakować punkty schronienia?",
+   "o": "Do 31.12.2026.",
+   "data": "2026-11-19"
+  },
+  {
+   "p": "Jak daleko najdalej może być do gaśnicy?",
+   "o": "30 m z każdego miejsca, w którym może być człowiek.",
+   "data": "2026-11-19"
+  },
+  {
+   "p": "Ile czasu minęło w Knowles Fire od „śmigłowiec nie wyląduje” do rozkładania namiotów ratunkowych?",
+   "o": "9 sekund. Decyzja o odwrocie musi zapaść długo wcześniej.",
+   "data": "2026-11-19"
+  },
+  {
+   "p": "Co zrobić, gdy czujesz gaz w mieszkaniu?",
+   "o": "Nie dotykać włączników, nie dzwonić w środku, zakręcić kurek, otworzyć okna, wyjść i zadzwonić z zewnątrz.",
+   "data": "2026-11-19"
+  }
+ ],
  "tipy": [
   {
    "tytul": "Czad - mierz od wejścia",
@@ -350,6 +527,11 @@
   }
  ],
  "czywiesz": [
+  {
+   "tekst": "Z każdego miejsca w budynku do gaśnicy ma być najwyżej 30 m.",
+   "zrodlo": "§ 33 ust. 1 rozp. 2010",
+   "zarchiwizowano": "2026-12-20"
+  },
   {
    "tekst": "W Phuket najwięcej ofiar było 3 piętra nad ogniskiem pożaru. Dym idzie do góry szybciej, niż człowiek schodzi w dół.",
    "zrodlo": "",
