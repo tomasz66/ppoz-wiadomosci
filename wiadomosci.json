@@ -1,6 +1,99 @@
 {
- "aktualizacja": "2026-12-20",
+ "aktualizacja": "2026-12-21",
  "wydarzenia": [
+  {
+   "id": "2026-12-21-psp-zagrozenia-w-sluzbie-przeglad-pozarniczy",
+   "data": "2026-12-21",
+   "kraj": "Polska",
+   "etykieta": "RAPORT",
+   "naglowek": "BEZPIECZEŃSTWO STRAŻAKÓW - PRZEGLĄD POŻARNICZY",
+   "tytul": "1335 wypadków w PSP w 2025 roku. Co mówią liczby o bezpieczeństwie strażaków",
+   "zajawka": "Przegląd Pożarniczy podaje dane KG PSP za 2025 rok: najwięcej wypadków zdarzyło się na zajęciach sportowych i podczas akcji. Autor pokazuje, że ryzyko to także dym, spaliny w garażu i zmęczenie.",
+   "tresc": [
+    "Artykuł Tomasza Milczarczyka (Przegląd Pożarniczy, 15 grudnia 2026) przywołuje dane za 2025 rok. Strażacy PSP i strażacy ratownicy OSP uczestniczyli łącznie w 497 565 akcjach. W PSP odnotowano 1335 wypadków podczas służby i pracy (1337 poszkodowanych): jeden funkcjonariusz zginął, czterech doznało ciężkich obrażeń. W OSP było 232 wypadki (233 poszkodowanych), trzy osoby zginęły, dwie zostały ciężko ranne.",
+    "W PSP najwięcej wypadków zdarzyło się podczas zajęć sportowych (636) i akcji ratowniczych (310). Najczęściej strażacy doznawali obrażeń przez potknięcia, poślizgnięcia i upadki (499) oraz przeciążenie fizyczne (337). W OSP 177 wypadków, czyli 76,29%, miało miejsce podczas akcji. Przyczyny w PSP: nieprawidłowe zachowanie lub nieuwaga 48,25%, nagłe przypadki medyczne 28,45%, śliskie lub nierówne podłoże 17,22%.",
+    "Autor zwraca uwagę na zagrożenia długoterminowe. Według artykułu Międzynarodowa Agencja Badań nad Rakiem (IARC) w 2022 roku uznała narażenie zawodowe strażaka za rakotwórcze dla ludzi (grupa 1). Skażone ubranie, hełm i sprzęt mogą przenosić zanieczyszczenia do kabiny, garażu i domu, a spaliny diesla w strażnicy są kolejnym źródłem narażenia. NIOSH zaleca prawidłowe zdejmowanie, pakowanie i pranie odzieży oraz osobne przechowywanie skażonego sprzętu."
+   ],
+   "wniosek": "Wypadki to nie tylko ogień. Duża część urazów dzieje się na sporcie i przy zwykłych potknięciach, a zdrowie strażaka zależy też od tego, co dzieje się po akcji.",
+   "praktyka": "Zdejmuj i pakuj skażony sprzęt zgodnie z procedurą jeszcze na miejscu. Nie wnoś odzieży po akcji do kabiny i części mieszkalnej. Pilnuj odciągu spalin w garażu. Zgłaszaj zdarzenia potencjalnie wypadkowe, bo na nich uczy się cała jednostka. Używaj aparatu ochrony dróg oddechowych także przy dogaszaniu.",
+   "tematy": [
+    "bezpieczeństwo strażaków",
+    "dekontaminacja",
+    "statystyki"
+   ],
+   "powiazane": [
+    "Przyczyny pożarów",
+    "Szkolenia"
+   ],
+   "zrodla": [
+    [
+     "Przegląd Pożarniczy (KG PSP)",
+     "https://www.ppoz.pl/czytelnia/zdrowie/Zagrozenia-w-sluzbie-strazakow-i-systemowe-sposoby-ich-ograniczania/idn:3494"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-21-brzesc-kujawski-pozar-domu",
+   "data": "2026-12-21",
+   "kraj": "Polska",
+   "etykieta": "MEDIA",
+   "naglowek": "POŻAR DOMU - BRZEŚĆ KUJAWSKI",
+   "tytul": "Brześć Kujawski: w nocy spłonął dom, nie żyje dwoje seniorów",
+   "zajawka": "Pożar domu przy ulicy Krakowskiej w nocy z 17 na 18 grudnia. Strażacy zastali rozwinięty pożar. Przyczyna nie jest ustalona, policja prowadzi czynności pod nadzorem prokuratury.",
+   "tresc": [
+    "Zgłoszenie wpłynęło kilka minut po północy w nocy z czwartku na piątek (18 grudnia 2026). Na miejscu pracowało pięć zastępów: strażacy z Włocławka oraz OSP Machnacz, Kąkowa Wola i Brześć Kujawski. Rzecznik KM PSP we Włocławku, bryg. Mariusz Bladoszewski, powiedział, że po przybyciu strażacy zastali rozwinięty pożar budynku.",
+    "Z wnętrza domu ewakuowano 81-letniego mężczyznę i 77-letnią kobietę. Mimo akcji ratowniczej stwierdzono ich zgon. Według relacji Super Expressu przyczynę ustala policja pod nadzorem prokuratury. Gazeta Pomorska, przywołana przez ten portal, podaje, że przyczyną mogło być zwarcie instalacji elektrycznej. To hipoteza prasowa, nie ustalenie służb."
+   ],
+   "wniosek": "Rozwinięty pożar w nocy i starsi mieszkańcy to najgorszy układ. Czas na wyjście zależy od tego, kto i kiedy usłyszy alarm.",
+   "praktyka": "Czujka dymu w korytarzu przy sypialniach i w pokoju do spania, połączona w sieć, testowana co miesiąc. Przed zimą sprawdź instalację elektryczną i przedłużacze. Zapytaj starszych sąsiadów, czy mają sprawną czujkę.",
+   "tematy": [
+    "pożar domu",
+    "czujki",
+    "instalacja elektryczna"
+   ],
+   "powiazane": [
+    "Czujki i SSP",
+    "Elektryka i PWP",
+    "Przyczyny pożarów"
+   ],
+   "zrodla": [
+    [
+     "Super Express (Toruń)",
+     "https://www.se.pl/torun/dwie-osoby-zginely-tuz-przed-swietami-ogromna-tragedia-w-brzesciu-kujawskim-aa-TU6u-Ds8u-peD9.html"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-21-punkty-schronienia-przeglad-pozarniczy",
+   "data": "2026-12-21",
+   "kraj": "Polska",
+   "etykieta": "RAPORT",
+   "naglowek": "PUNKTY SCHRONIENIA - PRZEGLĄD POŻARNICZY",
+   "tytul": "Punkty schronienia: kto je wskazuje i co trzeba oznakować do końca roku",
+   "zajawka": "Przegląd Pożarniczy wyjaśnia, czym punkt schronienia różni się od schronu i kto odpowiada za oznakowanie. Dla punktów zidentyfikowanych przed 30 września 2026 termin mija 31 grudnia 2026.",
+   "tresc": [
+    "Według artykułu Marka Oficjalskiego punkty schronienia wprowadzono do polskiego porządku prawnego w kwietniu 2026 roku. Nie zastępują schronów, ukryć ani miejsc doraźnego schronienia. Dają podstawową ochronę przed nagłymi zjawiskami pogodowymi i skutkami konwencjonalnych środków rażenia, zwłaszcza odłamkami. Nie mają automatycznie wody, żywności ani filtrowentylacji i nie muszą być otwarte całą dobę.",
+    "Punkt wskazuje komendant powiatowy lub miejski PSP, a o jego identyfikacji informuje wójta, burmistrza lub prezydenta, starostę oraz właściciela lub zarządcę nieruchomości. Obowiązek oznakowania wprowadziło rozporządzenie MSWiA z 28 września 2026 r. zmieniające rozporządzenie w sprawie ochrony przeciwpożarowej budynków. Dla punktów zidentyfikowanych przed 30 września 2026 oznakowanie ma być wykonane niezwłocznie, nie później niż do 31 grudnia 2026 r.",
+    "Znak to niebieski trójkąt na pomarańczowym tle (międzynarodowy znak obrony cywilnej). Na elewacji pod znakiem umieszcza się zieloną tabliczkę z białym napisem PUNKT SCHRONIENIA. Oznaczenia są też na drzwiach wejściowych do budynku i na drzwiach prowadzących do punktu."
+   ],
+   "wniosek": "Oznakowanie dotyczy tylko punktów wskazanych wcześniej przez PSP. Właściciel nie wybiera ich sam.",
+   "praktyka": "Zapytaj klienta, czy dostał od komendanta PSP informację o punkcie schronienia w jego budynku. Jeśli tak, sprawdź znaki na elewacji i drzwiach przed 31 grudnia. Szczegóły i wzory oznaczeń weź z tekstu rozporządzenia.",
+   "tematy": [
+    "ochrona ludności",
+    "punkty schronienia",
+    "oznakowanie"
+   ],
+   "powiazane": [
+    "Znaki i oświetlenie",
+    "Obowiązki właściciela"
+   ],
+   "zrodla": [
+    [
+     "Przegląd Pożarniczy (KG PSP)",
+     "https://www.ppoz.pl/czytelnia/ratownictwo-i-ochrona-ludnosci/Odnalezc-schronienie/idn:3489"
+    ]
+   ]
+  },
   {
    "id": "2026-12-20-czujki-daja-czas-przeglad-pozarniczy",
    "data": "2026-12-20",
@@ -2785,96 +2878,6 @@
      "https://www.fireengineering.com/firefighting/massive-north-al-fire-contained-cause-under-investigation/"
     ]
    ]
-  },
-  {
-   "id": "2026-11-20-ohio-bodycam",
-   "data": "2026-11-20",
-   "kraj": "USA",
-   "etykieta": "MEDIA",
-   "naglowek": "ŚMIERĆ STRAŻAKA W PIWNICY",
-   "tytul": "Nagranie z kamery policjanta: strażacy uwięzieni w piwnicy płonącego domu",
-   "zajawka": "Nagranie z kamery noszonej przez policjanta pokazuje chaos po tym, jak w piwnicy domu w Ohio uwięzieni zostali dwaj strażacy. Jeden zginął.",
-   "tresc": [
-    "2 listopada w Ohio podczas pożaru domu zginął strażak Ryan Milligan z North Royalton, a strażak Andrew Protsman został poważnie ranny. Portal Firefighter Close Calls, powołując się na WKYC, opisał 19 listopada nagranie z kamery policjanta.",
-    "Na nagraniu słychać, jak właściciel domu ostrzega, że strop piwnicy znów wybuchł ogniem, a w środku są jeszcze dwaj strażacy. Policjanci pytają, czy da się podać prądownicę. Inny strażak - bez węża - wszedł szukać kolegów, ale wrócił, bo ich nie znalazł.",
-    "Według rozmów z nagrania strażacy byli przygnieceni gruzem po zawaleniu stropu piwnicy. Protsmana wydobyto jako pierwszego, potem Milligana. Milligan zmarł w szpitalu, Protsman był w stanie poważnym. Oficjalnych ustaleń co do przyczyn jeszcze nie ma - to relacja z nagrania."
-   ],
-   "wniosek": "Piwnica to pułapka: strop nad głową, ogień pod i nad strażakiem, a ratowanie zaczyna się od zera, gdy nikt nie ma linii gaśniczej.",
-   "praktyka": "Wchodząc do piwnicy - zawsze z linią gaśniczą i zapewnioną drogą odwrotu. Szybko meldować, gdzie jest zespół, żeby RIT wiedział, gdzie szukać.",
-   "tematy": [
-    "MAYDAY",
-    "piwnica",
-    "zawalenie"
-   ],
-   "powiazane": [
-    "Spalanie i pożar"
-   ],
-   "zrodla": [
-    [
-     "Firefighter Close Calls",
-     "https://www.firefighterclosecalls.com/bodycam-video-sheds-light-on-lodd-ohio/"
-    ]
-   ]
-  },
-  {
-   "id": "2026-11-20-essen-wypadek-wozu",
-   "data": "2026-11-20",
-   "kraj": "Niemcy",
-   "etykieta": "MEDIA",
-   "naglowek": "WYPADEK W DRODZE DO ZDARZENIA",
-   "tytul": "Wóz strażacki z włączonymi sygnałami zderzył się z osobówką. Kobieta uwięziona we wraku",
-   "zajawka": "W Essen zastęp jechał do pożaru komina. Na skrzyżowaniu doszło do zderzenia z autem osobowym, kierująca została poważnie ranna.",
-   "tresc": [
-    "16 listopada w Essen zastęp zawodowej straży jechał do zgłoszenia o pożarze komina. Wóz MAN jechał jako pojazd uprzywilejowany.",
-    "Na skrzyżowaniu zderzył się z samochodem osobowym. Uderzenie było mocne, osobówka została mocno uszkodzona, a kierująca - uwięziona we wraku. Strażacy udzielili jej pomocy, odsunęli własny wóz i użyli sprzętu hydraulicznego. Kobieta trafiła do szpitala z poważnymi obrażeniami. Strażacy nie ucierpieli.",
-    "Okoliczności wyjaśnia policja - nie ma jeszcze ustaleń co do przyczyn."
-   ],
-   "wniosek": "Najniebezpieczniejszy moment akcji bywa w drodze do niej. Sygnały nie dają pierwszeństwa - tylko prawo do ostrożnego jego wymuszania.",
-   "praktyka": "Na skrzyżowaniu zwolnij do prędkości pozwalającej zatrzymać się i upewnij, że inni kierowcy cię widzą i słyszą. Dowódca i kierowca - kontakt wzrokowy, nie założenie.",
-   "tematy": [
-    "wypadek wozu",
-    "jazda uprzywilejowana"
-   ],
-   "powiazane": [
-    "Drogi pożarowe"
-   ],
-   "zrodla": [
-    [
-     "Strazacki.pl",
-     "https://strazacki.pl/akcje/swiat/jechali-do-pozaru-i-mieli-wypadek/"
-    ]
-   ]
-  },
-  {
-   "id": "2026-11-20-essen-propan-baldeneysee",
-   "data": "2026-11-20",
-   "kraj": "Niemcy",
-   "etykieta": "MEDIA",
-   "naglowek": "PROPAN NA LEŚNEJ DRODZE",
-   "tytul": "Cysterna z 18 000 litrów propanu wisiała nad skarpą. Akcja trwała ponad 9 godzin",
-   "zajawka": "Straż w Essen opisała akcję, w której cysterna z propanem groziła stoczeniem się z wąskiej drogi leśnej nad jeziorem Baldeney.",
-   "tresc": [
-    "Feuerwehr-Magazin zapowiada w wydaniu 12/2026 relację z Essen: cysterna z 18 000 litrów propanu groziła zsunięciem się z wąskiej drogi leśnej nad jeziorem Baldeney.",
-    "Pozornie zwykłe zgłoszenie zamieniło się w złożoną akcję. Trwała ponad 9 godzin, a straż, urzędy i firmy holownicze musiały pracować ręka w rękę.",
-    "To tylko zapowiedź redakcji - pełny raport z akcji jest w płatnym wydaniu magazynu."
-   ],
-   "wniosek": "Rzadkie zdarzenia to te, do których nie ma rutyny. Gaz skroplony w pojeździe to gotowy scenariusz na współpracę wielu służb.",
-   "praktyka": "Przy cysternie z gazem na niestabilnym terenie: kontrola szczelności, strefa zagrożenia, wsparcie specjalistycznych firm do holowania i przeładunku - zanim ruszy cokolwiek.",
-   "tematy": [
-    "propan",
-    "cysterna",
-    "akcja specjalna"
-   ],
-   "powiazane": [
-    "Propan-butan",
-    "Strefy Ex i wybuch"
-   ],
-   "zrodla": [
-    [
-     "Feuerwehr-Magazin",
-     "https://www.feuerwehrmagazin.de/nachrichten/bereit-fuer-das-ungewoehnliche-145978"
-    ]
-   ]
   }
  ],
  "faktmit": [
@@ -3189,6 +3192,11 @@
  ],
  "czywiesz": [
   {
+   "tekst": "W 2025 roku strażacy PSP i OSP uczestniczyli w 497 565 akcjach. W PSP najwięcej wypadków przy pracy zdarzyło się nie w akcji, ale na zajęciach sportowych: 636 na 1335.",
+   "zrodlo": "Przegląd Pożarniczy (dane KG PSP), 15.12.2026",
+   "link": "https://www.ppoz.pl/czytelnia/zdrowie/Zagrozenia-w-sluzbie-strazakow-i-systemowe-sposoby-ich-ograniczania/idn:3494"
+  },
+  {
    "tekst": "Zasypany w silosie po brodę, w materiale jak bardzo drobny piasek: ratownicy w Ohio uwalniali mężczyznę około dziewięciu godzin. Cały czas był przytomny.",
    "zrodlo": "Firefighter Nation, 19.12.2026",
    "link": "https://www.firefighternation.com/firerescue/oh-firefighters-rescue-man-buried-up-to-his-chin-in-grain-silo/"
@@ -3244,10 +3252,6 @@
   {
    "tekst": "Gdy nie wiadomo, ile osób będzie w pomieszczeniu, przepisy każą liczyć: hol i sala konferencyjna - 1 m² na osobę, sklep - 4 m², biuro - 5 m², archiwum i biblioteka - 7 m², magazyn - 30 m².",
    "zrodlo": "§ 236 ust. 6 WT"
-  },
-  {
-   "tekst": "W jednym biegu schodów może być najwyżej 17 stopni, a w budynku opieki zdrowotnej - 14.",
-   "zrodlo": "§ 69 ust. 1 WT"
   }
  ],
  "terminy": [
@@ -3437,6 +3441,16 @@
   }
  ],
  "pytania": [
+  {
+   "p": "Jakie były główne przyczyny wypadków strażaków PSP w 2025 roku?",
+   "o": "48,25% to nieprawidłowe zachowanie lub nieuwaga, 28,45% nagłe przypadki medyczne, 17,22% śliskie lub nierówne podłoże (Przegląd Pożarniczy, dane KG PSP).",
+   "data": "2026-12-21"
+  },
+  {
+   "p": "Kto wskazuje punkt schronienia i kiedy trzeba go oznakować?",
+   "o": "Wskazuje go komendant powiatowy lub miejski PSP. Dla punktów zidentyfikowanych przed 30.09.2026 oznakowanie najpóźniej do 31.12.2026 (za Przeglądem Pożarniczym).",
+   "data": "2026-12-21"
+  },
   {
    "p": "Co zalecają USFA i NFPA w sprawie czujek dymu w domu?",
    "o": "USFA: czujka w każdej sypialni i na każdej kondygnacji, połączone w sieć, test co miesiąc, wymiana po 10 latach od produkcji (za Przeglądem Pożarniczym).",
@@ -3726,16 +3740,6 @@
    "p": "Co zrobić, gdy w płonącym budynku gospodarczym słychać wybuchy?",
    "o": "Nie wchodzić. Wycofać ludzi, zamknąć strefę i gasić z dystansu - w środku może być amunicja lub butle.",
    "data": "2026-11-21"
-  },
-  {
-   "p": "Co robi strażak wchodzący do piwnicy płonącego domu, zanim zacznie poszukiwania?",
-   "o": "Zabiera linię gaśniczą i zapewnia drogę odwrotu - bez węża nie ma jak się bronić przed ogniem pod stropem.",
-   "data": "2026-11-20"
-  },
-  {
-   "p": "Czy sygnały świetlne i dźwiękowe dają pierwszeństwo na skrzyżowaniu?",
-   "o": "Nie. Dają tylko możliwość jego uzyskania - po upewnieniu się, że inni kierowcy ustąpili.",
-   "data": "2026-11-20"
   }
  ],
  "raporty": [
@@ -4463,6 +4467,27 @@
  ],
  "przeglad_pigulka": [
   {
+   "numer": "12/2026",
+   "data": "2026-12-21",
+   "link": "https://www.ppoz.pl/aktualne-wydanie",
+   "artykuly": [
+    {
+     "tytul": "Zagrożenia w służbie strażaków i systemowe sposoby ich ograniczania",
+     "autor": "Tomasz Milczarczyk",
+     "link": "https://www.ppoz.pl/czytelnia/zdrowie/Zagrozenia-w-sluzbie-strazakow-i-systemowe-sposoby-ich-ograniczania/idn:3494",
+     "streszczenie": "Autor zestawia dane za 2025 rok (1335 wypadków w PSP, 232 w OSP) z zagrożeniami długoterminowymi: dymem rakotwórczym, spalinami diesla w garażu i zmęczeniem. Proponuje ochronę warstwową: ocena ryzyka, dowodzenie rotami, odciągi, dekontaminacja, regeneracja i uczenie się bez szukania winnego.",
+     "wniosek": "Sprzęt ochronny to ostatnia warstwa. Najpierw ogranicz narażenie i zadbaj o dekontaminację po akcji."
+    },
+    {
+     "tytul": "Czujka, która daje czas. Zagraniczne doświadczenia",
+     "autor": "Aleksandra Radlak",
+     "link": "https://www.ppoz.pl/czytelnia/za-granica/Czujka-ktora-daje-czas-Zagraniczne-doswiadczenia/idn:3493",
+     "streszczenie": "Dane NFPA z lat 2018-2022: w domach z działającymi czujkami zgonów na 1000 pożarów było o około 60% mniej. Sama czujka nie wystarcza, liczy się słyszalność alarmu i reakcja. Omówiono zalecenia USFA oraz przepisy Ontario o rozmieszczeniu czujek dymu i czadu.",
+     "wniosek": "Przy kontroli sprawdzaj nie tylko, czy czujka jest, ale czy będzie słyszana w sypialni i czy działa."
+    }
+   ]
+  },
+  {
    "numer": "11/2026",
    "data": "2026-12-02",
    "link": "https://www.ppoz.pl/aktualne-wydanie",
@@ -4528,6 +4553,19 @@
  ],
  "zlecenia": [],
  "post_tygodnia": [
+  {
+   "id": "post-2026-12-21",
+   "data": "2026-12-21",
+   "tytul": "Czujka dymu w sypialni. Sprawdź ją przed świętami",
+   "tresc": "Przegląd Pożarniczy opisał wyniki analizy amerykańskiego stowarzyszenia NFPA z lat 2018-2022: w domach z działającymi czujkami dymu było o około 60% mniej ofiar śmiertelnych na 1000 pożarów niż w domach bez czujek lub z czujkami, które nie zadziałały.\nSama czujka nie wystarczy. W części tragicznych przypadków urządzenie nie ostrzegło mieszkańców, w innych ktoś usłyszał alarm i nie zareagował. Amerykańska administracja pożarnicza USFA zaznacza, że po alarmie można mieć mniej niż dwie minuty na wyjście.\nCo sprawdzić dziś w domu lub w pensjonacie:\n1. Czy czujka dymu jest na korytarzu przy sypialniach i w pokojach do spania. USFA zaleca ją w każdej sypialni i na każdej kondygnacji.\n2. Czy działa. Naciśnij przycisk kontrolny, USFA zaleca test co miesiąc.\n3. Rok produkcji na obudowie. USFA zaleca wymianę czujki dymu po dziesięciu latach od daty produkcji.\n4. Czy alarm słychać przy zamkniętych drzwiach sypialni. Jeśli nie, rozważ czujki połączone w sieć.\n5. Czy w domu z piecem, kominkiem lub kotłem jest czujka tlenku węgla na korytarzu prowadzącym do sypialni.\nJeśli macie pytania o czujki, napiszcie w komentarzu. Odpowiem.",
+   "krotki": "Dane NFPA za lata 2018-2022: w domach z działającymi czujkami dymu było o około 60% mniej ofiar śmiertelnych na 1000 pożarów. Po alarmie można mieć mniej niż dwie minuty na wyjście. Sprawdź: czujka w sypialni i na korytarzu, test co miesiąc, wymiana po 10 latach, słyszalność przy zamkniętych drzwiach, czujka czadu przy piecu. #czujkadymu #ppoz #bezpieczeństwo #czad",
+   "zrodla": [
+    [
+     "Przegląd Pożarniczy (KG PSP)",
+     "https://www.ppoz.pl/czytelnia/za-granica/Czujka-ktora-daje-czas-Zagraniczne-doswiadczenia/idn:3493"
+    ]
+   ]
+  },
   {
    "id": "post-2026-12-14",
    "data": "2026-12-14",
