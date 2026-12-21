@@ -3,6 +3,18 @@
  "ile_aktow": 24,
  "zmiany": [
   {
+   "id": "DU/2026/1729",
+   "rodzaj": "ZMIANA",
+   "data": "2026-12-18",
+   "od": "2027-01-02",
+   "tytul": "Rozporządzenie Ministra Infrastruktury z dnia 14 grudnia 2026 r. zmieniające rozporządzenie w sprawie przygotowania lotnisk do sytuacji zagrożenia oraz lotniskowych służb ratowniczo-gaśniczych",
+   "dotyczy": [],
+   "glowny": true,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001729",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1729/text.pdf",
+   "wykryto": "2026-12-21"
+  },
+  {
    "id": "DU/2026/1709",
    "rodzaj": "ZMIANA",
    "data": "2026-12-16",
