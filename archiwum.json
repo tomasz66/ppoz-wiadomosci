@@ -2,6 +2,37 @@
  "opis": "Baza wiedzy - wpisy przeniesione z wiadomosci.json. Nic stąd nie jest usuwane.",
  "wydarzenia": [
   {
+   "id": "2026-11-21-palisades-wyrok",
+   "data": "2026-11-21",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "PALISADES - PODPALENIE, KTÓRE PRZETRWAŁO POD ZIEMIĄ",
+   "tytul": "Wyrok za Palisades: ogień z 1 stycznia tlił się w korzeniach i wrócił 7 stycznia",
+   "zajawka": "Federalna ława przysięgłych uznała mężczyznę za winnego podpalenia, które doprowadziło do pożaru Palisades. Zginęło 12 osób.",
+   "tresc": [
+    "Jonathan Rinderknecht (30 l.) został uznany za winnego dwóch zarzutów: zniszczenia mienia przez ogień i podpalenia. Według oskarżenia podpalił las 1 stycznia 2025 (pożar Lachman). Ogień przetrwał niezauważony głęboko w systemie korzeniowym i 7 stycznia rozwinął się w pożar Palisades. Pożar zabił 12 osób i zniszczył całe dzielnice Los Angeles i Malibu.",
+    "Pierwszy proces w czerwcu zakończył się brakiem jednomyślności (10 do 2 za uniewinnieniem). Drugi jury obradowało trzy dni. W dowodach były dane z telefonu, zdjęcia, kamery wykrywania pożarów i eksperci, którzy wykluczyli inne źródła zapłonu, np. fajerwerki. Obrona kwestionowała miejsce początku pożaru i zabezpieczenie terenu. Wyrok zapadnie 17 marca 2027, kara od 5 do 20 lat za każdy zarzut.",
+    "To relacja AP o wyroku pierwszej instancji; obrona zapowiada rozważenie wszystkich opcji, w tym odwołania."
+   ],
+   "wniosek": "Pożar leśny można uznać za ugaszony, a ogień nadal tli się pod ziemią w korzeniach i potrafi wrócić po kilku dniach, zwłaszcza przy wietrze.",
+   "praktyka": "Po pożarach terenów leśnych i trawiastych sprawdzaj pogorzelisko także pod ziemią i w korzeniach (kamera termowizyjna, ponowne obejścia). Zabezpieczaj miejsce, żeby dochodzenie mogło ustalić miejsce powstania.",
+   "tematy": [
+    "pożar lasu",
+    "dogaszanie",
+    "podpalenie"
+   ],
+   "powiazane": [
+    "Lasy i żniwa",
+    "Przyczyny pożarów"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (AP)",
+     "https://www.fireengineering.com/firefighting/wildland-firefighting/federal-jury-convicts-man-of-starting-deadly-2025-palisades-fire-in-los-angeles/"
+    ]
+   ]
+  },
+  {
    "id": "2026-11-20-ohio-bodycam",
    "data": "2026-11-20",
    "kraj": "USA",
@@ -516,6 +547,16 @@
   }
  ],
  "pytania": [
+  {
+   "p": "Dlaczego woda lana do silosu z pyłem drzewnym może doprowadzić do wybuchu?",
+   "o": "Wzbija pył w powietrze i dodaje tlenu - powstaje mieszanka wybuchowa. Tak było w Robbins Lumber w maju 2026 (według śledztwa federalnego).",
+   "data": "2026-11-21"
+  },
+  {
+   "p": "Co zrobić, gdy w płonącym budynku gospodarczym słychać wybuchy?",
+   "o": "Nie wchodzić. Wycofać ludzi, zamknąć strefę i gasić z dystansu - w środku może być amunicja lub butle.",
+   "data": "2026-11-21"
+  },
   {
    "p": "Co robi strażak wchodzący do piwnicy płonącego domu, zanim zacznie poszukiwania?",
    "o": "Zabiera linię gaśniczą i zapewnia drogę odwrotu - bez węża nie ma jak się bronić przed ogniem pod stropem.",

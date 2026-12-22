@@ -1,6 +1,100 @@
 {
- "aktualizacja": "2026-12-21",
+ "aktualizacja": "2026-12-22",
  "wydarzenia": [
+  {
+   "id": "2026-12-21-kielce-pozar-hurtowni",
+   "data": "2026-12-21",
+   "kraj": "Polska",
+   "etykieta": "MEDIA",
+   "naglowek": "POŻAR HALI - KIELCE",
+   "tytul": "Kielce: hala z hurtownią zniczy w ogniu, dach runął do środka",
+   "zajawka": "W nocy z niedzieli na poniedziałek pożar objął całą halę przy ulicy Łanowej. Do akcji zadysponowano 18 zastępów, opanowanie ognia zajęło około czterech godzin.",
+   "tresc": [
+    "Zgłoszenie o pożarze hali przy ulicy Łanowej w Kielcach wpłynęło w poniedziałek 21 grudnia około godziny 3.15. Gdy dotarły pierwsze zastępy, ogniem objęty był już cały budynek. Mieściła się w nim hurtownia zniczy i innych materiałów.",
+    "Strażacy prowadzili działania w natarciu na płonącą halę i w obronie przylegającej części socjalnej. W trakcie akcji dach hali zawalił się do środka. Według Komendy Wojewódzkiej PSP w Kielcach pożar opanowano około godziny 7.15, potem trwało dogaszanie pogorzeliska. Z powodu silnego zadymienia strażacy prosili okolicznych mieszkańców o zamknięcie okien i ograniczenie przebywania na zewnątrz. Przyczyna nie została podana."
+   ],
+   "wniosek": "Hala magazynowa objęta ogniem w całości, zanim przyjedzie pierwszy zastęp, to scenariusz, w którym liczy się już tylko ochrona sąsiednich obiektów. Zawalenie dachu do środka pokazuje, dlaczego nie wchodzi się pod konstrukcję płonącej hali.",
+   "praktyka": "W magazynach z towarem palnym (znicze, wosk, opakowania) sprawdź, czy hala ma podział na strefy pożarowe, czy część socjalna jest od niej oddzielona i czy instalacja wykrywania pożaru powiadamia straż w nocy. Przy ocenie obciążenia ogniowego uwzględnij zapasy sezonowe.",
+   "tematy": [
+    "pożar hali",
+    "magazyn",
+    "zawalenie dachu"
+   ],
+   "powiazane": [
+    "Obciążenie ogniowe",
+    "Strefy pożarowe",
+    "Czujki i SSP"
+   ],
+   "zrodla": [
+    [
+     "Remiza.pl",
+     "https://remiza.pl/nocny-pozar-hurtowni-w-kielcach-w-akcji-osiemnascie-zastepow/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-21-straszkow-pozar-tworzyw",
+   "data": "2026-12-21",
+   "kraj": "Polska",
+   "etykieta": "MEDIA",
+   "naglowek": "POŻAR ZAKŁADU - STRASZKÓW",
+   "tytul": "Straszków (pow. kolski): płoną hale zakładu przetwórstwa tworzyw sztucznych, w pobliżu szpital",
+   "zajawka": "Rano w poniedziałek 21 grudnia paliły się hale firmy przetwarzającej tworzywa sztuczne przy drodze krajowej nr 92. Na miejscu działało 15 zastępów, kolejne jechały.",
+   "tresc": [
+    "W poniedziałek 21 grudnia rano doszło do pożaru hal firmy zajmującej się przetwórstwem i recyklingiem tworzyw sztucznych w Straszkowie w powiecie kolskim, przy ulicy Księcia Józefa Poniatowskiego, w sąsiedztwie drogi krajowej nr 92.",
+    "Według KW PSP w Poznaniu na miejscu działało piętnaście zastępów, kolejne były w drodze. Zadysponowano także strażaków specjalizujących się w ratownictwie chemicznym z Poznania, którzy mieli przeprowadzić pomiary jakości powietrza. W pobliżu płonącego zakładu znajduje się szpital. Opis dotyczy stanu z porannej relacji, końcowy przebieg i przyczyna nie były w źródle podane."
+   ],
+   "wniosek": "Składowanie i przetwarzanie tworzyw to duża energia pożaru i gęsty, toksyczny dym. Przy zakładach blisko szpitali czy dróg krajowych dochodzą pomiary powietrza i ryzyko dla otoczenia.",
+   "praktyka": "Dla zakładów z odpadami i tworzywami sprawdź: wielkość i rozmieszczenie stosów składowych, odległości między nimi, drogi pożarowe, zaopatrzenie w wodę do gaszenia oraz plan postępowania na wypadek zadymienia okolicy.",
+   "tematy": [
+    "tworzywa sztuczne",
+    "recykling",
+    "pożar zakładu"
+   ],
+   "powiazane": [
+    "Obciążenie ogniowe",
+    "Woda do gaszenia",
+    "Drogi pożarowe",
+    "Odległości"
+   ],
+   "zrodla": [
+    [
+     "Remiza.pl",
+     "https://remiza.pl/wielkopolska-plona-hale-zakladu-przetworstwa-tworzyw-sztucznych/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-20-guerneville-wybuch-propanu",
+   "data": "2026-12-20",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "WYBUCH PROPANU - KALIFORNIA",
+   "tytul": "Kalifornia: wyciek propanu i papieros. Wybuch zniszczył zamieszkany domek",
+   "zajawka": "W sobotę 19 grudnia w Guerneville wybuch zniszczył domek na wspólnej posesji. Dwie osoby ranne, około 25 mieszkańców straciło dach nad głową.",
+   "tresc": [
+    "Wybuch w sobotę 19 grudnia około godziny 11 zniszczył zamieszkany domek przy First Street w Guerneville w hrabstwie Sonoma. Strażacy zastali ogień z otwartej linii propanowej podłączonej do budynku. Zamknęli instalację gazową i ugasili ogień w około godzinę.",
+    "Według straży mieszkaniec, nieświadomy wycieku, zapalił papierosa i to zapaliło gaz. Przyczynę ustalono na podstawie prześledzenia płomieni do linii propanowej i rozmów na miejscu. Poparzony mieszkaniec trafił do szpitala, druga osoba zatruła się dymem. Uszkodzone zostały 3-4 z 8 lokali na posesji, około 25 osób zostało bez mieszkań."
+   ],
+   "wniosek": "Propan jest cięższy od powietrza i gromadzi się nisko. Przy nieszczelnej instalacji wystarczy jedna iskra lub papieros.",
+   "praktyka": "Przy instalacjach gazu płynnego w domach i domkach sprawdzaj szczelność połączeń, daj czujkę gazu przy podłodze i naucz mieszkańców, że przy zapachu gazu nie pali się, nie włącza światła, tylko otwiera okna, zamyka zawór i wychodzi.",
+   "tematy": [
+    "propan",
+    "wybuch",
+    "gaz"
+   ],
+   "powiazane": [
+    "Butle LPG",
+    "Propan-butan",
+    "Strefy Ex i wybuch"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (Press Democrat)",
+     "https://www.fireengineering.com/firefighting/smoker-touched-off-propane-explosion-that-destroyed-russian-river-ca-cabin/"
+    ]
+   ]
+  },
   {
    "id": "2026-12-21-psp-zagrozenia-w-sluzbie-przeglad-pozarniczy",
    "data": "2026-12-21",
@@ -2727,37 +2821,6 @@
    ]
   },
   {
-   "id": "2026-11-21-palisades-wyrok",
-   "data": "2026-11-21",
-   "kraj": "USA",
-   "etykieta": "MEDIA",
-   "naglowek": "PALISADES - PODPALENIE, KTÓRE PRZETRWAŁO POD ZIEMIĄ",
-   "tytul": "Wyrok za Palisades: ogień z 1 stycznia tlił się w korzeniach i wrócił 7 stycznia",
-   "zajawka": "Federalna ława przysięgłych uznała mężczyznę za winnego podpalenia, które doprowadziło do pożaru Palisades. Zginęło 12 osób.",
-   "tresc": [
-    "Jonathan Rinderknecht (30 l.) został uznany za winnego dwóch zarzutów: zniszczenia mienia przez ogień i podpalenia. Według oskarżenia podpalił las 1 stycznia 2025 (pożar Lachman). Ogień przetrwał niezauważony głęboko w systemie korzeniowym i 7 stycznia rozwinął się w pożar Palisades. Pożar zabił 12 osób i zniszczył całe dzielnice Los Angeles i Malibu.",
-    "Pierwszy proces w czerwcu zakończył się brakiem jednomyślności (10 do 2 za uniewinnieniem). Drugi jury obradowało trzy dni. W dowodach były dane z telefonu, zdjęcia, kamery wykrywania pożarów i eksperci, którzy wykluczyli inne źródła zapłonu, np. fajerwerki. Obrona kwestionowała miejsce początku pożaru i zabezpieczenie terenu. Wyrok zapadnie 17 marca 2027, kara od 5 do 20 lat za każdy zarzut.",
-    "To relacja AP o wyroku pierwszej instancji; obrona zapowiada rozważenie wszystkich opcji, w tym odwołania."
-   ],
-   "wniosek": "Pożar leśny można uznać za ugaszony, a ogień nadal tli się pod ziemią w korzeniach i potrafi wrócić po kilku dniach, zwłaszcza przy wietrze.",
-   "praktyka": "Po pożarach terenów leśnych i trawiastych sprawdzaj pogorzelisko także pod ziemią i w korzeniach (kamera termowizyjna, ponowne obejścia). Zabezpieczaj miejsce, żeby dochodzenie mogło ustalić miejsce powstania.",
-   "tematy": [
-    "pożar lasu",
-    "dogaszanie",
-    "podpalenie"
-   ],
-   "powiazane": [
-    "Lasy i żniwa",
-    "Przyczyny pożarów"
-   ],
-   "zrodla": [
-    [
-     "Fire Engineering (AP)",
-     "https://www.fireengineering.com/firefighting/wildland-firefighting/federal-jury-convicts-man-of-starting-deadly-2025-palisades-fire-in-los-angeles/"
-    ]
-   ]
-  },
-  {
    "id": "2026-11-22-north-royalton-ratownicy",
    "data": "2026-11-22",
    "kraj": "USA",
@@ -3442,6 +3505,16 @@
  ],
  "pytania": [
   {
+   "p": "Co mogło zdecydować, że w Kielcach hala spłonęła w całości?",
+   "o": "Źródło podaje tylko, że gdy dotarły pierwsze zastępy, ogniem objęty był już cały budynek, a dach runął do środka. Przyczyny nie podano, więc nie ma podstaw do wniosków.",
+   "data": "2026-12-22"
+  },
+  {
+   "p": "Dlaczego przy wycieku propanu nie wolno palić ani włączać światła?",
+   "o": "Propan jest cięższy od powietrza i zbiera się nisko. Mieszanina z powietrzem może się zapalić od papierosa lub iskry, jak w Guerneville w Kalifornii 19 grudnia 2026.",
+   "data": "2026-12-22"
+  },
+  {
    "p": "Jakie były główne przyczyny wypadków strażaków PSP w 2025 roku?",
    "o": "48,25% to nieprawidłowe zachowanie lub nieuwaga, 28,45% nagłe przypadki medyczne, 17,22% śliskie lub nierówne podłoże (Przegląd Pożarniczy, dane KG PSP).",
    "data": "2026-12-21"
@@ -3730,16 +3803,6 @@
    "p": "Dlaczego po ugaszeniu pożaru trzeba pilnować zgliszczy?",
    "o": "Bo może dojść do wtórnego zapalenia, a osłabione kominy, ściany i schody mogą się zawalić. W Kentucky komin spadł na strażaka przy dogaszaniu.",
    "data": "2026-11-22"
-  },
-  {
-   "p": "Dlaczego woda lana do silosu z pyłem drzewnym może doprowadzić do wybuchu?",
-   "o": "Wzbija pył w powietrze i dodaje tlenu - powstaje mieszanka wybuchowa. Tak było w Robbins Lumber w maju 2026 (według śledztwa federalnego).",
-   "data": "2026-11-21"
-  },
-  {
-   "p": "Co zrobić, gdy w płonącym budynku gospodarczym słychać wybuchy?",
-   "o": "Nie wchodzić. Wycofać ludzi, zamknąć strefę i gasić z dystansu - w środku może być amunicja lub butle.",
-   "data": "2026-11-21"
   }
  ],
  "raporty": [

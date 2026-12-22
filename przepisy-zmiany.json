@@ -1,5 +1,5 @@
 {
- "sprawdzono": "2026-12-21",
+ "sprawdzono": "2026-12-22",
  "ile_aktow": 24,
  "zmiany": [
   {
@@ -12,7 +12,17 @@
    "glowny": true,
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001729",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1729/text.pdf",
-   "wykryto": "2026-12-21"
+   "wykryto": "2026-12-21",
+   "krotko": "Więcej strażaków na lotniskowej zmianie",
+   "co": "Rozporządzenie zmienia przepisy o przygotowaniu lotnisk do sytuacji zagrożenia i lotniskowych służbach ratowniczo-gaśniczych. Wchodzi w życie po upływie 14 dni od ogłoszenia, czyli 2 stycznia 2027.",
+   "punkty": [
+    "§ 3 rozporządzenia z 2022 r. dostał nowe brzmienie: wymagania dla lotnisk wskazują teraz pkt 2.1 lit. i, j, m, n załącznika VII do rozporządzenia 2018/1139/UE oraz ADR.OPS.B.005 i ADR.OPS.B.010 załącznika IV do rozporządzenia 139/2014.",
+    "Tabela 8 w załączniku nr 1 ma nowe brzmienie: minimalna liczba strażaków na zmianie to 3 (kategorie 1, 2, H1), 4 (3-5, H2, H3), 7 (6, 7), 11 (8) i 14 (9, 10).",
+    "Rozporządzenie wydał Minister Infrastruktury 14 grudnia 2026 r., ogłoszone 18 grudnia 2026 r. (Dz. U. poz. 1729)."
+   ],
+   "dla": "Dotyczy lotnisk i ich służb ratowniczo-gaśniczych, nie zwykłych obiektów. Inspektora obiektu budowlanego nie dotyczy, chyba że obsługuje lotnisko.",
+   "podsumowanie": "Zmieniła się tabela minimalnej obsady lotniskowej straży, od 2 stycznia 2027.",
+   "opowiedz": "Minister Infrastruktury zmienił przepisy o lotniskowych strażach pożarnych. Od 2 stycznia 2027 roku obowiązuje nowa tabela, ile strażaków musi być na zmianie. Na małych lotniskach to trzech strażaków, a na największych czternastu. Zmiana dotyczy tylko lotnisk i ich służb ratowniczych."
   },
   {
    "id": "DU/2026/1709",
