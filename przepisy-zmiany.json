@@ -1,5 +1,5 @@
 {
- "sprawdzono": "2026-12-23",
+ "sprawdzono": "2026-12-24",
  "ile_aktow": 24,
  "zmiany": [
   {
@@ -1078,39 +1078,6 @@
    ],
    "dla": "Przepisy o poważnych awariach przemysłowych, czyli część ważna dla ochrony ppoż., nie są przedmiotem tej zmiany.",
    "podsumowanie": "Zmiana techniczna, którą możesz pominąć."
-  },
-  {
-   "id": "DU/2025/1847",
-   "rodzaj": "ZMIANA",
-   "data": "2025-12-23",
-   "od": "2026-01-07",
-   "tytul": "Ustawa z dnia 4 grudnia 2025 r. o zmianie ustawy - Prawo budowlane oraz niektórych innych ustaw",
-   "dotyczy": [
-    {
-     "eli": "DU/1994/414",
-     "nazwa": "Prawo budowlane",
-     "od": "2026-01-07"
-    }
-   ],
-   "glowny": false,
-   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001847",
-   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2025/1847/text.pdf",
-   "wykryto": "2026-12-18",
-   "krotko": "Prawo budowlane: magazyny energii i pensjonaty",
-   "co": "Duża zmiana Prawa budowlanego. Dla ochrony ppoż. najważniejsze są magazyny energii i definicja budynku, do której należy pensjonat.",
-   "punkty": [
-    "Magazyn energii do 30 kWh, wolno stojący albo instalowany: bez pozwolenia i bez zgłoszenia.",
-    "Powyżej 30 do 300 kWh: potrzebne zgłoszenie, uzgodnienie pod względem ochrony ppoż. oraz zawiadomienie PSP po zakończeniu prac.",
-    "Wolno stojący powyżej 300 do 2000 kWh: projekt także uzgadnia się pod względem ppoż. i zawiadamia PSP.",
-    "Do zawiadomienia dołącza się plan dla ekip ratowniczych z lokalizacją magazynu.",
-    "Fotowoltaika powyżej 6,5 kW: nadal projekt uzgadnia rzeczoznawca do spraw zabezpieczeń przeciwpożarowych, a PSP dostaje zawiadomienie i plan.",
-    "Od 20.09.2026 ustawa wprost zalicza pensjonat, hotel i dom wypoczynkowy do budynków zamieszkania zbiorowego."
-   ],
-   "przyklad": "Pensjonat ma panele 12 kW i magazyn 20 kWh. Dla paneli szukasz uzgodnienia z rzeczoznawcą i zawiadomienia PSP. Magazyn mieści się w progu 30 kWh, ale nadal trzeba sprawdzić, gdzie i jak stoi.",
-   "dla": "Przy obchodzie pytaj o moc paneli i pojemność magazynu energii. Gdy przekraczają progi, poproś o uzgodnienie i kopię zawiadomienia do PSP. Samo uzgodnienie robi rzeczoznawca, a nie inspektor.",
-   "podsumowanie": "Zapamiętaj dwa progi: 6,5 kW dla paneli i 30 kWh dla magazynu energii.",
-   "opowiedz": "Mały magazyn energii, do 30 kWh, można postawić bez pozwolenia i bez zgłoszenia. Większy trzeba zgłosić, uzgodnić z rzeczoznawcą ppoż. i po montażu zawiadomić straż pożarną. Z panelami jest podobnie: powyżej 6,5 kW potrzebne są uzgodnienie i zawiadomienie. Dzięki temu strażacy wiedzą przed akcją, co jest w budynku i gdzie to stoi.",
-   "wazne": true
   }
  ],
  "projekty": [

@@ -2,6 +2,98 @@
  "opis": "Baza wiedzy - wpisy przeniesione z wiadomosci.json. Nic stąd nie jest usuwane.",
  "wydarzenia": [
   {
+   "id": "2026-11-26-kehl-czad-piec-ofiar",
+   "data": "2026-11-23",
+   "kraj": "Niemcy",
+   "etykieta": "MEDIA",
+   "naglowek": "KEHL - CZAD W MIESZKANIU",
+   "tytul": "Otworzyli drzwi, a czujniki czadu na ich ubraniach od razu zawyły. W mieszkaniu zginęło pięć osób",
+   "zajawka": "Strażacy z Kehl mieli wejść do mieszkania tylko na „otwarcie drzwi”. Osobiste czujniki CO zadziałały, zanim ktokolwiek zobaczył ofiary.",
+   "tresc": [
+    "W poniedziałek 23 listopada około 11:43 policja wezwała strażaków z Kehl (Badenia-Wirtembergia) do otwarcia drzwi w mieszkaniu w dzielnicy Sundheim. Powód: kilkoro dzieci nie przyszło do szkoły i nikt nie otwierał. Za drzwiami strażacy zobaczyli nieprzytomne osoby. Prawie jednocześnie zawyły ich osobiste czujniki tlenku węgla.",
+    "Ze względu na stężenie gazu ratownicy medyczni nie mogli od razu wejść. Strażacy najpierw udostępnili wnętrze, pomogli wynieść poszkodowanych i zamknęli teren. W akcji było 30 strażaków. Zginęło pięć osób: 46-letni ojciec, 74-letnia babcia i troje dzieci (10, 13 i 14 lat). Dwoje dzieci (11 i 12 lat) przewieziono w stanie krytycznym do specjalistycznych klinik. Policja i strażacy sprawdzili też pozostałe mieszkania w budynku.",
+    "Przyczyna nie jest oficjalnie ustalona. Komendant mówi o „założeniu” wycieku CO, resztę wyjaśniają policja, LKA i biegły. To doniesienie prasowe - nie wiadomo jeszcze, czy winny był piec, kominek czy inne źródło."
+   ],
+   "wniosek": "Zwykłe „otwarcie drzwi” może być akcją z czadem. Osobisty detektor CO przy pasie uratował tu strażaków i pozwolił od razu ocenić zagrożenie.",
+   "praktyka": "W szkoleniach: detektor CO (często razem z O2/LEL) nosimy także na „drobnych” zgłoszeniach - otwarcie drzwi, osoba nie odpowiada. Przy podejrzeniu CO: wietrzenie przed wejściem, aparat powietrzny, ewakuacja pozostałych mieszkań. W obiektach: czujka CO tam, gdzie jest piec, kominek lub kocioł na paliwo stałe i gaz.",
+   "tematy": [
+    "czad",
+    "detektor CO",
+    "drzwi"
+   ],
+   "powiazane": [
+    "Tlenek węgla (czad)",
+    "Czujki i SSP",
+    "Kominy i kotłownie"
+   ],
+   "zrodla": [
+    [
+     "Feuerwehr-Magazin",
+     "https://www.feuerwehrmagazin.de/nachrichten/fuenf-tote-in-wohnung-co-warnmelder-loesen-bereits-bei-tueroeffnung-aus-146034"
+    ]
+   ]
+  },
+  {
+   "id": "2026-11-24-gdansk-halda-zlomu",
+   "data": "2026-11-23",
+   "kraj": "Polska",
+   "etykieta": "MEDIA",
+   "naglowek": "GDAŃSK - POŻAR HAŁDY ZŁOMU",
+   "tytul": "Hałda złomu płonie w gdańskim porcie od soboty: ogień siedzi głęboko w środku",
+   "zajawka": "Akcja trwa od 21 listopada. Żurawie z chwytakami przerzucają złom warstwa po warstwie, żeby dobrać się do zarzewi.",
+   "tresc": [
+    "Zgłoszenie o pożarze hałdy złomu na placu między ulicami Handlową i Chodackiego strażacy dostali 21 listopada. Gasi PSP i Portowa Straż Pożarna, pomagają statki gaśnicze i Zakładowa Straż Pożarna ORLEN.",
+    "Zarzewia ognia są głęboko wewnątrz składowiska, więc woda z góry nie wystarcza. Obsługa portu podstawia specjalistyczne żurawie z chwytakami, które przerzucają kolejne warstwy złomu. W poniedziałek rano mieszkańcy dostali alert RCB: ograniczyć pobyt na zewnątrz i nie otwierać okien z powodu zadymienia. W dogaszaniu brało udział 23 zastępy i około 50 ratowników. Przyczyna pożaru nie została podana."
+   ],
+   "wniosek": "Pożar głęboko w hałdzie to praca dla ciężkiego sprzętu, nie dla samych prądów wody. Trzeba rozebrać składowisko, żeby dotrzeć do ognia.",
+   "praktyka": "Jeśli odpowiadasz za plac ze złomem lub odpadami: pilnuj wysokości i wielkości pryzm, odstępów między nimi i dojazdów dla sprzętu. Ustal z lokalną strażą, kto ma ciężki sprzęt do rozbierania pryzm.",
+   "tematy": [
+    "złom",
+    "dogaszanie",
+    "zadymienie",
+    "alert RCB"
+   ],
+   "powiazane": [
+    "Przyczyny pożarów",
+    "Drogi pożarowe"
+   ],
+   "zrodla": [
+    [
+     "Strażacki.pl",
+     "https://strazacki.pl/akcje/pozar-w-gdanskim-porcie-akcja-strazakow-trwa-od-soboty/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-11-24-st-louis-drabina-awaria",
+   "data": "2026-11-23",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "ST. LOUIS - AWARIA DRABINY",
+   "tytul": "Z drabiny mechanicznej odpadł zestaw z działkiem wodnym. Strażaka uratowała uprząż",
+   "zajawka": "Podczas pożaru pustego kościoła w St. Louis oderwał się zespół rurociągu wodnego i działko na szczycie drabiny.",
+   "tresc": [
+    "Strażak pracował na szczycie 125-stopowej drabiny Smeal z 2009 roku (jednostka rezerwowa), gdy zauważył, że zespół rurociągu wodnego i działka zaczyna się odrywać. Zawołał o natychmiastowe wyłączenie, ale zespół odpadł od drabiny.",
+    "Według komendanta straży Dennisa Jenkersona przed upadkiem uratowała go uprząż asekuracyjna. Pojazd niedawno przeszedł zewnętrzną inspekcję. Przyczyna awarii jest badana, może to potrwać od jednego do dwóch miesięcy."
+   ],
+   "wniosek": "Zaliczona inspekcja nie gwarantuje, że sprzęt wytrzyma pracę pod obciążeniem wody. Strażak na koszu jest ostatnią linią obrony.",
+   "praktyka": "Zawsze zakładaj uprząż asekuracyjną na drabinie, a po przeglądach rezerwowych pojazdów sprawdzaj połączenia nośne przed pierwszym użyciem. Komendę o wstrzymaniu pracy ćwicz tak, by działała bez dyskusji.",
+   "tematy": [
+    "drabina mechaniczna",
+    "sprzęt",
+    "asekuracja"
+   ],
+   "powiazane": [
+    "Prace niebezpieczne"
+   ],
+   "zrodla": [
+    [
+     "Fire Apparatus Magazine",
+     "https://www.fireapparatusmagazine.com/fire-apparatus/ladder-trucks/st-louis-investigates-failure-of-aerial-ladder-during-fire/"
+    ]
+   ]
+  },
+  {
    "id": "2026-11-24-indonezja-fabryka-cukierkow",
    "data": "2026-11-22",
    "kraj": "Indonezja",
@@ -761,6 +853,16 @@
  ],
  "pytania": [
   {
+   "p": "Dlaczego pożar lasu może wrócić po kilku dniach od ugaszenia?",
+   "o": "Bo ogień potrafi tlić się głęboko w korzeniach i ściółce, niewidoczny na powierzchni. Wiatr wznieca go na nowo. Według AP tak było z pożarem Palisades (1 i 7 stycznia 2025).",
+   "data": "2026-11-23"
+  },
+  {
+   "p": "Jakie są etapy działań przy zawaleniu budynku wg FDNY?",
+   "o": "Rozpoznanie, ratowanie z powierzchni, przeszukanie i podparcie pustek, selektywne usuwanie gruzu, ponowna ocena bezpieczeństwa.",
+   "data": "2026-11-23"
+  },
+  {
    "p": "Czy ratownik medyczny bez aparatu oddechowego może wejść do zadymionego budynku po poszkodowanego strażaka?",
    "o": "Nie powinien - bez ochrony dróg oddechowych sam staje się ofiarą. W Ohio taka akcja się udała, ale to ryzyko, nie wzór. Wchodzi RIT w aparatach.",
    "data": "2026-11-22"
@@ -891,6 +993,11 @@
   }
  ],
  "czywiesz": [
+  {
+   "tekst": "Gdy nie wiadomo, ile osób będzie w pomieszczeniu, przepisy każą liczyć: hol i sala konferencyjna - 1 m² na osobę, sklep - 4 m², biuro - 5 m², archiwum i biblioteka - 7 m², magazyn - 30 m².",
+   "zrodlo": "§ 236 ust. 6 WT",
+   "zarchiwizowano": "2026-12-24"
+  },
   {
    "tekst": "W jednym biegu schodów może być najwyżej 17 stopni, a w budynku opieki zdrowotnej - 14.",
    "zrodlo": "§ 69 ust. 1 WT",

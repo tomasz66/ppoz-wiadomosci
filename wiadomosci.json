@@ -1,6 +1,98 @@
 {
- "aktualizacja": "2026-12-23",
+ "aktualizacja": "2026-12-24",
  "wydarzenia": [
+  {
+   "id": "2026-12-23-raczki-wybuch-gazu",
+   "data": "2026-12-23",
+   "kraj": "Polska",
+   "etykieta": "MEDIA",
+   "naglowek": "WYBUCH GAZU - RACZKI",
+   "tytul": "Raczki: wybuch gazu w domu, nie żyje mężczyzna, kobieta w szpitalu",
+   "zajawka": "Rano 23 grudnia w domu przy ul. 1 Maja w Raczkach (pow. suwalski) doszło do wybuchu gazu. Zginął około 50-letni mężczyzna.",
+   "tresc": [
+    "Zgłoszenie o wybuchu gazu w budynku mieszkalnym służby przyjęły 23 grudnia o 8.16. W akcji brało udział sześć zastępów straży pożarnej.",
+    "W domu były trzy osoby. Życia około 50-letniego mężczyzny, mimo resuscytacji, nie udało się uratować. Kobieta w podobnym wieku z oparzeniami trafiła do szpitala. Obrażeń nie odniosło 14-letnie dziecko. Wstępne ustalenia: gaz mógł się nagromadzić w pomieszczeniu przez nieszczelność przewodu lub zaworu. Przyczyna nie jest oficjalnie potwierdzona."
+   ],
+   "wniosek": "Nieszczelna instalacja gazowa potrafi przez jakiś czas gromadzić gaz w zamkniętym pomieszczeniu, a pierwsza iskra robi resztę.",
+   "praktyka": "Inspektor i właściciel: regularne przeglądy instalacji gazowej, zawory i przewody w dobrym stanie. Przy zapachu gazu: otworzyć okna, nie włączać świateł ani urządzeń, wyjść i dzwonić pod 112 lub numer pogotowia gazowego 992.",
+   "tematy": [
+    "gaz",
+    "wybuch"
+   ],
+   "powiazane": [
+    "Gaz ziemny (metan)",
+    "Strefy Ex i wybuch",
+    "Przyczyny pożarów"
+   ],
+   "zrodla": [
+    [
+     "Remiza.pl",
+     "https://remiza.pl/wybuch-gazu-w-raczkach-nie-zyje-mezczyzna/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-23-nfpa-25-zalane-tryskacze",
+   "data": "2026-12-23",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "NORMA NFPA 25 - TRYSKACZE",
+   "tytul": "USA: po tragedii w Fall River NFPA zaostrza kontrolę wycofanych tryskaczy",
+   "zajawka": "Po pożarze domu opieki, w którym zginęło 10 osób, NFPA wydała poprawki do normy NFPA 25. Obowiązują od 5 stycznia 2027.",
+   "tresc": [
+    "13 lipca 2025 w domu opieki Gabriel House w Fall River (Massachusetts) wybuchł pożar. Zginęło 10 mieszkańców. W budynku znaleziono tryskacze wycofane przez producenta ponad dwadzieścia lat wcześniej z powodu korodującego uszczelnienia typu O-ring, które mogło blokować wypływ wody.",
+    "17 grudnia 2026 NFPA ogłosiła dwie poprawki do NFPA 25 (kontrola i testowanie tryskaczy). Od 5 stycznia 2027 wymagają one: corocznego sprawdzania listy zainstalowanych tryskaczy pod kątem wycofań producenta lub CPSC, wymiany wycofanych głowic, uznania instalacji z takimi głowicami za niesprawną oraz wymiany tryskaczy z dynamicznym uszczelnieniem O-ring, także niewycofanych. W USA poprawki zaczną działać w stanach i miastach dopiero po przyjęciu tej edycji. To norma amerykańska, nie polski przepis."
+   ],
+   "wniosek": "Tryskacz zainstalowany nie znaczy tryskacz sprawny. Wycofania producentów łatwo przeoczyć, jeśli nikt ich nie sprawdza.",
+   "praktyka": "Inspektor: przy okazji przeglądów tryskaczy zapytaj serwis o rok produkcji i typ głowic oraz czy producent nie wydał akcji serwisowej. Zapisz to w dokumentacji obiektu.",
+   "tematy": [
+    "tryskacze",
+    "norma",
+    "dom opieki"
+   ],
+   "powiazane": [
+    "Tryskacze",
+    "Obowiązki właściciela"
+   ],
+   "zrodla": [
+    [
+     "International Fire & Safety Journal",
+     "https://internationalfireandsafetyjournal.com/nfpa-amends-fire-sprinklers/"
+    ],
+    [
+     "Fire Engineering",
+     "https://www.fireengineering.com/fire-safety/ma-deadly-assisted-living-facility-fire-prompts-nationwide-sprinkler-safety-changes/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-22-polkowice-kominek-projektor",
+   "data": "2026-12-22",
+   "kraj": "Polska",
+   "etykieta": "MEDIA",
+   "naglowek": "ALARM FAŁSZYWY - POLKOWICE",
+   "tytul": "Polkowice: „płonący kominek” z YouTube zaalarmował sąsiadkę i strażaków",
+   "zajawka": "Trzy zastępy z drabiną jechały do pożaru mieszkania. Płomienie okazały się nagraniem wyświetlanym projektorem na ścianie.",
+   "tresc": [
+    "We wtorek 22 grudnia około 17.40 sąsiadka zobaczyła płomienie w mieszkaniu przy ul. 11 Lutego w Polkowicach i wezwała służby. Skierowano trzy zastępy z JRG Polkowice, w tym drabinę mechaniczną, oraz dwa patrole policji. W drodze były też OSP Sobin, OSP Sucha Górna i drabina z JRG Głogów.",
+    "Na miejscu okazało się, że płomienie to nagranie kominka z YouTube, które mieszkańcy wyświetlali projektorem, by stworzyć świąteczny nastrój. Zdarzenie zakwalifikowano jako alarm fałszywy w dobrej wierze. Podobny przypadek z Nowego Dworu Mazowieckiego opisywano w grudniu 2022."
+   ],
+   "wniosek": "Reakcja sąsiadki była dobra. Zgłoszenie w dobrej wierze to nie błąd, a lepiej sprawdzić raz za dużo.",
+   "praktyka": "Przy szkoleniach: przypominaj, że zgłaszamy, gdy widzimy ogień, i nie ma kary za alarm w dobrej wierze. Podaj dokładny adres i opisz, co widać.",
+   "tematy": [
+    "alarm fałszywy",
+    "zgłoszenie"
+   ],
+   "powiazane": [
+    "Przyczyny pożarów"
+   ],
+   "zrodla": [
+    [
+     "Remiza.pl",
+     "https://remiza.pl/polkowice-kominek-youtube-interwencja-strazakow/"
+    ]
+   ]
+  },
   {
    "id": "2026-12-23-zamosc-pozar-strop-urzadzenie-grzewcze",
    "data": "2026-12-23",
@@ -2637,38 +2729,6 @@
    ]
   },
   {
-   "id": "2026-11-26-kehl-czad-piec-ofiar",
-   "data": "2026-11-23",
-   "kraj": "Niemcy",
-   "etykieta": "MEDIA",
-   "naglowek": "KEHL - CZAD W MIESZKANIU",
-   "tytul": "Otworzyli drzwi, a czujniki czadu na ich ubraniach od razu zawyły. W mieszkaniu zginęło pięć osób",
-   "zajawka": "Strażacy z Kehl mieli wejść do mieszkania tylko na „otwarcie drzwi”. Osobiste czujniki CO zadziałały, zanim ktokolwiek zobaczył ofiary.",
-   "tresc": [
-    "W poniedziałek 23 listopada około 11:43 policja wezwała strażaków z Kehl (Badenia-Wirtembergia) do otwarcia drzwi w mieszkaniu w dzielnicy Sundheim. Powód: kilkoro dzieci nie przyszło do szkoły i nikt nie otwierał. Za drzwiami strażacy zobaczyli nieprzytomne osoby. Prawie jednocześnie zawyły ich osobiste czujniki tlenku węgla.",
-    "Ze względu na stężenie gazu ratownicy medyczni nie mogli od razu wejść. Strażacy najpierw udostępnili wnętrze, pomogli wynieść poszkodowanych i zamknęli teren. W akcji było 30 strażaków. Zginęło pięć osób: 46-letni ojciec, 74-letnia babcia i troje dzieci (10, 13 i 14 lat). Dwoje dzieci (11 i 12 lat) przewieziono w stanie krytycznym do specjalistycznych klinik. Policja i strażacy sprawdzili też pozostałe mieszkania w budynku.",
-    "Przyczyna nie jest oficjalnie ustalona. Komendant mówi o „założeniu” wycieku CO, resztę wyjaśniają policja, LKA i biegły. To doniesienie prasowe - nie wiadomo jeszcze, czy winny był piec, kominek czy inne źródło."
-   ],
-   "wniosek": "Zwykłe „otwarcie drzwi” może być akcją z czadem. Osobisty detektor CO przy pasie uratował tu strażaków i pozwolił od razu ocenić zagrożenie.",
-   "praktyka": "W szkoleniach: detektor CO (często razem z O2/LEL) nosimy także na „drobnych” zgłoszeniach - otwarcie drzwi, osoba nie odpowiada. Przy podejrzeniu CO: wietrzenie przed wejściem, aparat powietrzny, ewakuacja pozostałych mieszkań. W obiektach: czujka CO tam, gdzie jest piec, kominek lub kocioł na paliwo stałe i gaz.",
-   "tematy": [
-    "czad",
-    "detektor CO",
-    "drzwi"
-   ],
-   "powiazane": [
-    "Tlenek węgla (czad)",
-    "Czujki i SSP",
-    "Kominy i kotłownie"
-   ],
-   "zrodla": [
-    [
-     "Feuerwehr-Magazin",
-     "https://www.feuerwehrmagazin.de/nachrichten/fuenf-tote-in-wohnung-co-warnmelder-loesen-bereits-bei-tueroeffnung-aus-146034"
-    ]
-   ]
-  },
-  {
    "id": "2026-11-26-siekierki-komin-siatka",
    "data": "2026-11-25",
    "kraj": "Polska",
@@ -2759,66 +2819,6 @@
     [
      "Fire Engineering (AP)",
      "https://www.fireengineering.com/technical-rescue/firefighter-hazmat/army-detonates-us-stockpile-of-lead-azide-in-ia/"
-    ]
-   ]
-  },
-  {
-   "id": "2026-11-24-gdansk-halda-zlomu",
-   "data": "2026-11-23",
-   "kraj": "Polska",
-   "etykieta": "MEDIA",
-   "naglowek": "GDAŃSK - POŻAR HAŁDY ZŁOMU",
-   "tytul": "Hałda złomu płonie w gdańskim porcie od soboty: ogień siedzi głęboko w środku",
-   "zajawka": "Akcja trwa od 21 listopada. Żurawie z chwytakami przerzucają złom warstwa po warstwie, żeby dobrać się do zarzewi.",
-   "tresc": [
-    "Zgłoszenie o pożarze hałdy złomu na placu między ulicami Handlową i Chodackiego strażacy dostali 21 listopada. Gasi PSP i Portowa Straż Pożarna, pomagają statki gaśnicze i Zakładowa Straż Pożarna ORLEN.",
-    "Zarzewia ognia są głęboko wewnątrz składowiska, więc woda z góry nie wystarcza. Obsługa portu podstawia specjalistyczne żurawie z chwytakami, które przerzucają kolejne warstwy złomu. W poniedziałek rano mieszkańcy dostali alert RCB: ograniczyć pobyt na zewnątrz i nie otwierać okien z powodu zadymienia. W dogaszaniu brało udział 23 zastępy i około 50 ratowników. Przyczyna pożaru nie została podana."
-   ],
-   "wniosek": "Pożar głęboko w hałdzie to praca dla ciężkiego sprzętu, nie dla samych prądów wody. Trzeba rozebrać składowisko, żeby dotrzeć do ognia.",
-   "praktyka": "Jeśli odpowiadasz za plac ze złomem lub odpadami: pilnuj wysokości i wielkości pryzm, odstępów między nimi i dojazdów dla sprzętu. Ustal z lokalną strażą, kto ma ciężki sprzęt do rozbierania pryzm.",
-   "tematy": [
-    "złom",
-    "dogaszanie",
-    "zadymienie",
-    "alert RCB"
-   ],
-   "powiazane": [
-    "Przyczyny pożarów",
-    "Drogi pożarowe"
-   ],
-   "zrodla": [
-    [
-     "Strażacki.pl",
-     "https://strazacki.pl/akcje/pozar-w-gdanskim-porcie-akcja-strazakow-trwa-od-soboty/"
-    ]
-   ]
-  },
-  {
-   "id": "2026-11-24-st-louis-drabina-awaria",
-   "data": "2026-11-23",
-   "kraj": "USA",
-   "etykieta": "MEDIA",
-   "naglowek": "ST. LOUIS - AWARIA DRABINY",
-   "tytul": "Z drabiny mechanicznej odpadł zestaw z działkiem wodnym. Strażaka uratowała uprząż",
-   "zajawka": "Podczas pożaru pustego kościoła w St. Louis oderwał się zespół rurociągu wodnego i działko na szczycie drabiny.",
-   "tresc": [
-    "Strażak pracował na szczycie 125-stopowej drabiny Smeal z 2009 roku (jednostka rezerwowa), gdy zauważył, że zespół rurociągu wodnego i działka zaczyna się odrywać. Zawołał o natychmiastowe wyłączenie, ale zespół odpadł od drabiny.",
-    "Według komendanta straży Dennisa Jenkersona przed upadkiem uratowała go uprząż asekuracyjna. Pojazd niedawno przeszedł zewnętrzną inspekcję. Przyczyna awarii jest badana, może to potrwać od jednego do dwóch miesięcy."
-   ],
-   "wniosek": "Zaliczona inspekcja nie gwarantuje, że sprzęt wytrzyma pracę pod obciążeniem wody. Strażak na koszu jest ostatnią linią obrony.",
-   "praktyka": "Zawsze zakładaj uprząż asekuracyjną na drabinie, a po przeglądach rezerwowych pojazdów sprawdzaj połączenia nośne przed pierwszym użyciem. Komendę o wstrzymaniu pracy ćwicz tak, by działała bez dyskusji.",
-   "tematy": [
-    "drabina mechaniczna",
-    "sprzęt",
-    "asekuracja"
-   ],
-   "powiazane": [
-    "Prace niebezpieczne"
-   ],
-   "zrodla": [
-    [
-     "Fire Apparatus Magazine",
-     "https://www.fireapparatusmagazine.com/fire-apparatus/ladder-trucks/st-louis-investigates-failure-of-aerial-ladder-during-fire/"
     ]
    ]
   }
@@ -3135,6 +3135,11 @@
  ],
  "czywiesz": [
   {
+   "tekst": "Tryskacze wycofane przez producenta w 2000-tych latach wciąż wisiały w domu opieki w Fall River w 2025 roku. Uszczelnienie O-ring koroduje i może zablokować wypływ wody. Zginęło 10 osób.",
+   "zrodlo": "Fire Engineering, 23.12.2026",
+   "link": "https://www.fireengineering.com/fire-safety/ma-deadly-assisted-living-facility-fire-prompts-nationwide-sprinkler-safety-changes/"
+  },
+  {
    "tekst": "W 2025 roku strażacy PSP i OSP uczestniczyli w 497 565 akcjach. W PSP najwięcej wypadków przy pracy zdarzyło się nie w akcji, ale na zajęciach sportowych: 636 na 1335.",
    "zrodlo": "Przegląd Pożarniczy (dane KG PSP), 15.12.2026",
    "link": "https://www.ppoz.pl/czytelnia/zdrowie/Zagrozenia-w-sluzbie-strazakow-i-systemowe-sposoby-ich-ograniczania/idn:3494"
@@ -3191,10 +3196,6 @@
   {
    "tekst": "Tlenek węgla nie ma zapachu. Zapach spalin, który czujesz przy piecu, to inne gazy - czad może być w pomieszczeniu bez żadnego zapachu.",
    "zrodlo": ""
-  },
-  {
-   "tekst": "Gdy nie wiadomo, ile osób będzie w pomieszczeniu, przepisy każą liczyć: hol i sala konferencyjna - 1 m² na osobę, sklep - 4 m², biuro - 5 m², archiwum i biblioteka - 7 m², magazyn - 30 m².",
-   "zrodlo": "§ 236 ust. 6 WT"
   }
  ],
  "terminy": [
@@ -3384,6 +3385,16 @@
   }
  ],
  "pytania": [
+  {
+   "p": "Co robić, gdy w domu czuć gaz?",
+   "o": "Otworzyć okna, nie włączać świateł ani urządzeń elektrycznych, nie używać ognia. Wyjść z budynku i zadzwonić pod 112 lub 992.",
+   "data": "2026-12-24"
+  },
+  {
+   "p": "Co zrobić, gdy widzisz ogień w cudzym mieszkaniu, a nie masz pewności?",
+   "o": "Zgłosić pod 112 z dokładnym adresem i opisem tego, co widać. Alarm w dobrej wierze nie jest karany, nawet jeśli okaże się fałszywy.",
+   "data": "2026-12-24"
+  },
   {
    "p": "Dlaczego pożar dachu bloku może skończyć się zawaleniem stropu?",
    "o": "W Zamościu, gdy dotarły zastępy, palił się już cały dach, a w jednym mieszkaniu zawalił się strop. Po długim paleniu elementy nośne tracą wytrzymałość.",
@@ -3673,16 +3684,6 @@
    "p": "Co sprawdzić poza samą ewakuacją, żeby ćwiczenia ewakuacyjne miały sens?",
    "o": "Czy sygnał alarmowy faktycznie włącza się i jest słyszalny na każdym piętrze, np. w hali produkcyjnej.",
    "data": "2026-11-24"
-  },
-  {
-   "p": "Dlaczego pożar lasu może wrócić po kilku dniach od ugaszenia?",
-   "o": "Bo ogień potrafi tlić się głęboko w korzeniach i ściółce, niewidoczny na powierzchni. Wiatr wznieca go na nowo. Według AP tak było z pożarem Palisades (1 i 7 stycznia 2025).",
-   "data": "2026-11-23"
-  },
-  {
-   "p": "Jakie są etapy działań przy zawaleniu budynku wg FDNY?",
-   "o": "Rozpoznanie, ratowanie z powierzchni, przeszukanie i podparcie pustek, selektywne usuwanie gruzu, ponowna ocena bezpieczeństwa.",
-   "data": "2026-11-23"
   }
  ],
  "raporty": [
