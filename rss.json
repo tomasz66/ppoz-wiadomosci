@@ -1,6 +1,33 @@
 {
- "aktualizacja": "2026-12-25T05:06+00:00",
+ "aktualizacja": "2026-12-25T11:43+00:00",
  "wpisy": [
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Ile razy interweniuje straż pożarna w Nowym Jorku? Sprawdziliśmy!",
+   "link": "https://remiza.pl/ile-razy-interweniuje-straz-pozarna-w-nowym-jorku-sprawdzilismy/",
+   "data": "2026-12-25T11:35+00:00",
+   "opis": "Ponad 686 tys. zdarzeń i 1,13 mln wyjazdów zastępów rocznie. Sprawdziliśmy oficjalne statystyki straży pożarnej w Nowym Jorku."
+  },
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Tragiczny wypadek na DK94 w Boże Narodzenie. Nie żyją dwie osoby",
+   "link": "https://remiza.pl/tragiczny-wypadek-dk94-ujkow-nowy-dwie-osoby-nie-zyja/",
+   "data": "2026-12-25T10:17+00:00",
+   "opis": "Tragiczny wypadek na DK94 w Ujkowie Nowym. Kierowca BMW uderzył w słup sygnalizacji świetlnej. Dwóch mężczyzn zginęło, a dwie kobiety zostały ranne."
+  },
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Pożar hali w Bochni. Ogień obejmuje coraz większą powierzchnię",
+   "link": "https://remiza.pl/pozar-hali-w-bochni-ogien-obejmuje-coraz-wieksza-powierzchnie/",
+   "data": "2026-12-25T08:45+00:00",
+   "opis": "Około stu strażaków walczy z pożarem hali magazynowej przy ulicy Partyzantów w Bochni w województwie małopolskim. Ogień nadal się rozprzestrzenia, a straż pożarna przygotowuje się do długotrwałej akcji gaśniczej."
+  },
   {
    "zrodlo": "Fire Law Blog",
    "kraj": "USA",
@@ -128,15 +155,6 @@
    "opis": "A warehouse under construction near Laredo collapsed, killing three workers and injuring three others."
   },
   {
-   "zrodlo": "International Fire & Safety Journal",
-   "kraj": "Świat",
-   "typ": "technologie",
-   "tytul": "Chile’s Ñuble region deploys eight firefighting aircraft for 2026-2027 wildfire season",
-   "link": "https://internationalfireandsafetyjournal.com/chiles-aircraft-wildfire/",
-   "data": "2026-12-24T11:11+00:00",
-   "opis": "Chile’s National Forestry Corporation (CONAF) has presented the aerial fleet it will use to fight wildfires in the Ñuble Region during the 2026-2027 season, positioning aircraft across three provinces to reach fires in under 25 minutes. The presentation took p"
-  },
-  {
    "zrodlo": "Fire Engineering",
    "kraj": "USA",
    "typ": "taktyka",
@@ -225,15 +243,6 @@
    "link": "https://www.firefighternation.com/health-wellness/physical-health/fort-worth-tx-first-responders-called-out-citys-workers-comp/",
    "data": "2026-12-24T10:22+00:00",
    "opis": "Fort Worth first responders say the city’s workers’ compensation system delays care and denies claims."
-  },
-  {
-   "zrodlo": "Fire & Safety Journal Americas",
-   "kraj": "Świat",
-   "typ": "technologie",
-   "tytul": "EMBERPOINT unveils EIV-1 wildfire intelligence aircraft for fire response",
-   "link": "https://fireandsafetyjournalamericas.com/emberpoint-wildfire-aircraft/",
-   "data": "2026-12-24T09:18+00:00",
-   "opis": "EMBERPOINT has introduced EIV-1, a vertical takeoff and landing aircraft designed to deliver near-real-time wildfire intelligence to incident commanders and improve situational awareness during fire operations. Closing the intelligence gap Wildfire intelligenc"
   },
   {
    "zrodlo": "Remiza.pl",
@@ -335,15 +344,6 @@
    "opis": "Śmiertelny wypadek w Studzieńcu w powiecie płockim. Zginęli 46-letni kierowca forda i 38-letnia pasażerka. Droga wojewódzka nr 575 została zablokowana."
   },
   {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Nocny pożar tartaku w powiecie oleckim. Strażacy uratowali trzy psy",
-   "link": "https://remiza.pl/pozar-tartaku-w-powiecie-oleckim-strazacy-uratowali-trzy-psy/",
-   "data": "2026-12-23T14:03+00:00",
-   "opis": "Nocny pożar tartaku w powiecie oleckim. Z ogniem walczyło 26 strażaków. Z płonącego budynku uratowali trzy psy. Jednemu z nich podali tlen."
-  },
-  {
    "zrodlo": "Fire Apparatus Magazine",
    "kraj": "USA",
    "typ": "sprzet",
@@ -380,15 +380,6 @@
    "opis": "Five Firefighters Killed By Collapsing Wall During Hotel Fire – The Downey House Hotel Fire – Waynesburg, Pennsylvania – December 23, 1925 Submitted by Rick DeGroot On December 23, 1925, Waynesburg Pennsylvania Volunteer Firemen James Thurman Long, William Fin"
   },
   {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Wybuch gazu w Raczkach. Nie żyje jedna osoba",
-   "link": "https://remiza.pl/wybuch-gazu-w-raczkach-nie-zyje-mezczyzna/",
-   "data": "2026-12-23T12:46+00:00",
-   "opis": "Tragiczny wybuch gazu w Raczkach na Podlasiu. Zginął około 50-letni mężczyzna, a kobieta trafiła do szpitala. Interweniowało sześć zastępów straży pożarnej."
-  },
-  {
    "zrodlo": "Fire Apparatus Magazine",
    "kraj": "USA",
    "typ": "sprzet",
@@ -407,15 +398,6 @@
    "opis": "The Arvada Fire Protection District will close one fire station after voters rejected a sales tax increase to fund operations."
   },
   {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Kominek z YouTube’a postawił na nogi strażaków w Polkowicach",
-   "link": "https://remiza.pl/polkowice-kominek-youtube-interwencja-strazakow/",
-   "data": "2026-12-23T10:58+00:00",
-   "opis": "Nietypowa interwencja strażaków w Polkowicach. Sąsiadka zgłosiła pożar mieszkania. Okazało się, że płomienie pochodziły z nagrania na YouTube."
-  },
-  {
    "zrodlo": "Akademia Pożarnicza",
    "kraj": "PL",
    "typ": "badania",
@@ -425,15 +407,6 @@
    "opis": "Z okazji Świąt Bożego Narodzenia życzę spokoju, wytchnienia od codziennych obowiązków oraz radosnych chwil spędzonych w gronie najbliższych. Niech nadchodzący nowy rok 2027 będzie czasem pomyślności, dobrego zdrowia oraz satysfakcji z realizacji zamierzeń &#82"
   },
   {
-   "zrodlo": "Fire & Safety Journal Americas",
-   "kraj": "Świat",
-   "typ": "technologie",
-   "tytul": "Chile uses firebreaks and goats to cut wildfire risk at prison",
-   "link": "https://fireandsafetyjournalamericas.com/chile-firebreaks-goats-wildfire/",
-   "data": "2026-12-23T09:00+00:00",
-   "opis": "The National Forestry Corporation (CONAF) and the Chilean Gendarmerie are carrying out wildfire prevention work at the Biobío Penitentiary Complex, known as El Manzano prison, in the commune of Concepción. The collaboration aims to reduce the risk of forest fi"
-  },
-  {
    "zrodlo": "Akademia Pożarnicza",
    "kraj": "PL",
    "typ": "badania",
@@ -441,15 +414,6 @@
    "link": "https://apoz.edu.pl/x-mas-project-k-26/",
    "data": "2026-12-23T08:32+00:00",
    "opis": "Serdeczne życzenia Wesołych Świąt od Kompanii K-26! Artykuł X-Mas Project K-26 pochodzi z serwisu APoż ."
-  },
-  {
-   "zrodlo": "International Fire & Safety Journal",
-   "kraj": "Świat",
-   "typ": "technologie",
-   "tytul": "Disaster aid to Minnesota halted putting emergency preparedness grants on hold",
-   "link": "https://internationalfireandsafetyjournal.com/disaster-aid-to-minnesota/",
-   "data": "2026-12-23T08:28+00:00",
-   "opis": "The Trump administration has frozen all Federal Emergency Management Agency (FEMA) disaster aid for Minnesota, the latest escalation in a months-long conflict between the federal government and the state. Gov. Tim Walz said Minnesota has received no explanatio"
   },
   {
    "zrodlo": "NIPV - holenderski instytut bezpieczeństwa",
@@ -477,51 +441,6 @@
    "link": "https://www.firefighterclosecalls.com/firefighter-history-firefighter-killed-in-collapse-of-steel-truss-roof-during-three-alarm-church-fire-rose-of-sharon-church-fire-chicago-illinois-december-22-1989/",
    "data": "2026-12-22T13:45+00:00",
    "opis": "Firefighter Killed in Collapse of Steel Truss Roof During Three-Alarm Fire in Church – Rose of Sharon Church Fire – Chicago, Illinois – December 22, 1989 Submitted by Rick DeGroot On December 22, 1989, Chicago Fire Department Firefighter Kelvin Anderson of Eng"
-  },
-  {
-   "zrodlo": "International Fire & Safety Journal",
-   "kraj": "Świat",
-   "typ": "technologie",
-   "tytul": "NFPA amends NFPA 25 to address recalled and defective fire sprinklers",
-   "link": "https://internationalfireandsafetyjournal.com/nfpa-amends-fire-sprinklers/",
-   "data": "2026-12-22T10:26+00:00",
-   "opis": "The National Fire Protection Association (NFPA) has issued two Tentative Interim Amendments (TIAs) to the 2026 edition of NFPA 25, Standard for the Inspection, Testing, and Maintenance of Water-Based Fire Protection Systems, targeting recalled fire sprinklers "
-  },
-  {
-   "zrodlo": "NIPV - holenderski instytut bezpieczeństwa",
-   "kraj": "NL",
-   "typ": "badania",
-   "tytul": "Evaluatie bevestigt meerwaarde Landelijke Faciliteit Meldkamer en Verbindingen",
-   "link": "https://nipv.nl/nieuws/evaluatie-bevestigt-meerwaarde-landelijke-faciliteit-meldkamer-en-verbindingen",
-   "data": "2026-12-22T09:37+00:00",
-   "opis": "Het NIPV heeft onderzocht in hoeverre de Landelijke Faciliteit Meldkamer en Verbindingen haar doelstellingen realiseert en wat er nodig is om de organisatie toekomstbestendig te maken. Het bericht Evaluatie bevestigt meerwaarde Landelijke Faciliteit Meldkamer "
-  },
-  {
-   "zrodlo": "Fire & Safety Journal Americas",
-   "kraj": "Świat",
-   "typ": "technologie",
-   "tytul": "Tenmat and Laminators complete NFPA 285 test for rainscreen assembly",
-   "link": "https://fireandsafetyjournalamericas.com/tenmat-nfpa-285-test/",
-   "data": "2026-12-22T09:15+00:00",
-   "opis": "Tenmat USA and Laminators Incorporated have completed NFPA 285 testing of an exterior wall assembly combining AdaptaClad RS rainscreen cladding with intumescent fireblocking technology, supporting compliance with New York City’s updated exterior wall fire safe"
-  },
-  {
-   "zrodlo": "Fire & Safety Journal Americas",
-   "kraj": "Świat",
-   "typ": "technologie",
-   "tytul": "St. Louis fire captain invents device that lets crews use damaged hydrants",
-   "link": "https://fireandsafetyjournalamericas.com/st-louis-device-damaged-hydrants/",
-   "data": "2026-12-22T09:00+00:00",
-   "opis": "A St. Louis Fire Department captain has developed a device that allows firefighters to connect supply lines to damaged hydrants, days after a massive warehouse fire. Capt. Bradley Trower, the department&#8217;s operational logistics captain, created the tool, "
-  },
-  {
-   "zrodlo": "International Fire & Safety Journal",
-   "kraj": "Świat",
-   "typ": "technologie",
-   "tytul": "Third-Party Certification at Gateway 2 and 3",
-   "link": "https://internationalfireandsafetyjournal.com/certification-gateway-2-3/",
-   "data": "2026-12-22T07:05+00:00",
-   "opis": "Ross Newman, Regulatory Analyst at Element Materials Technology, explains how third-party certification gives dutyholders independent evidence to support product specification, installation and traceability as projects move from Gateway 2 to Gateway 3 Specific"
   },
   {
    "zrodlo": "Przegląd Pożarniczy (KG PSP)",
@@ -598,6 +517,8 @@
  ],
  "bledy": [
   "Strazacki.pl: HTTPError",
-  "Pożarnik (YouTube): HTTPError"
+  "International Fire & Safety Journal: ParseError",
+  "Fire & Safety Journal Americas: ParseError",
+  "Edufire: ParseError"
  ]
 }
