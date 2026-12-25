@@ -853,6 +853,16 @@
  ],
  "pytania": [
   {
+   "p": "Co zrobić, gdy ogień siedzi głęboko w hałdzie złomu lub odpadów?",
+   "o": "Rozebrać składowisko ciężkim sprzętem (żurawie z chwytakami, koparki) i dogaszać warstwami. Sama woda z góry nie dociera do zarzewi.",
+   "data": "2026-11-24"
+  },
+  {
+   "p": "Co sprawdzić poza samą ewakuacją, żeby ćwiczenia ewakuacyjne miały sens?",
+   "o": "Czy sygnał alarmowy faktycznie włącza się i jest słyszalny na każdym piętrze, np. w hali produkcyjnej.",
+   "data": "2026-11-24"
+  },
+  {
    "p": "Dlaczego pożar lasu może wrócić po kilku dniach od ugaszenia?",
    "o": "Bo ogień potrafi tlić się głęboko w korzeniach i ściółce, niewidoczny na powierzchni. Wiatr wznieca go na nowo. Według AP tak było z pożarem Palisades (1 i 7 stycznia 2025).",
    "data": "2026-11-23"
@@ -993,6 +1003,11 @@
   }
  ],
  "czywiesz": [
+  {
+   "tekst": "Tlenek węgla nie ma zapachu. Zapach spalin, który czujesz przy piecu, to inne gazy - czad może być w pomieszczeniu bez żadnego zapachu.",
+   "zrodlo": "",
+   "zarchiwizowano": "2026-12-25"
+  },
   {
    "tekst": "Gdy nie wiadomo, ile osób będzie w pomieszczeniu, przepisy każą liczyć: hol i sala konferencyjna - 1 m² na osobę, sklep - 4 m², biuro - 5 m², archiwum i biblioteka - 7 m², magazyn - 30 m².",
    "zrodlo": "§ 236 ust. 6 WT",

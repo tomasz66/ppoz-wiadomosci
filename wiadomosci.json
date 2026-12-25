@@ -1,6 +1,95 @@
 {
- "aktualizacja": "2026-12-24",
+ "aktualizacja": "2026-12-25",
  "wydarzenia": [
+  {
+   "id": "2026-12-24-wschowa-elektrosmieci",
+   "data": "2026-12-24",
+   "kraj": "Polska",
+   "etykieta": "MEDIA",
+   "naglowek": "POŻAR ELEKTROODPADÓW - WSCHOWA",
+   "tytul": "Wschowa: w Wigilię płonęły hałdy elektrośmieci, w akcji ponad 45 zastępów",
+   "zajawka": "Zgłoszenie przyszło 24 grudnia o 4.02. Ogień objął trzy hałdy elektroodpadów w zakładzie recyklingu, a odpady wciąż się samozapalały.",
+   "tresc": [
+    "Straż pożarna dostała zgłoszenie o pożarze na terenie zakładu Stena Recycling we Wschowie (woj. lubuskie) o godzinie 4.02. Paliły się trzy hałdy elektrośmieci o łącznej powierzchni około 300 metrów kwadratowych.",
+    "Gaszenie utrudniały powtarzające się samozapłony odpadów. Według portalu zw.pl o 8.50 pracowało ponad 45 zastępów. Około 10.00 zastępca komendanta powiatowego PSP przekazał, że pożar jest opanowany i się nie rozprzestrzenia. W działaniach było wtedy 20 zastępów. Przyczyna nie została podana."
+   ],
+   "wniosek": "Hałdy elektroodpadów to trudny pożar: ogień potrafi wracać nawet po opanowaniu.",
+   "praktyka": "Inspektor w zakładach składujących odpady: sprawdź podział hałd na mniejsze pryzmy, odległości między nimi, dojazd dla straży i dostęp do wody. Ustal, jak zakład kontroluje temperaturę w składowanych odpadach i co robi z uszkodzonymi bateriami.",
+   "tematy": [
+    "odpady",
+    "baterie"
+   ],
+   "powiazane": [
+    "Przyczyny pożarów",
+    "Odległości",
+    "Akumulatory i baterie"
+   ],
+   "zrodla": [
+    [
+     "Remiza.pl",
+     "https://remiza.pl/duzy-pozar-elektrosmieci-we-wschowie-strazacy-opanowali-ogien/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-23-anaheim-16-strazakow-szpital",
+   "data": "2026-12-23",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "DYM Z ELEKTRONIKI - ANAHEIM",
+   "tytul": "Anaheim: mały pożar w firmie audio-wideo, 16 strażaków w szpitalu",
+   "zajawka": "Pożar był niewielki i szybko opanowany. Po akcji część strażaków skarżyła się na duszność, pieczenie skóry i oczu.",
+   "tresc": [
+    "23 grudnia 2026 tuż przed 14.00 strażacy z Anaheim w Kalifornii gasili pożar w firmie Extron, która produkuje elektronikę audio-wideo. Ogień był w niewielkim, wydzielonym miejscu, gdzie firma trzyma elektronikę.",
+    "Chwilę później kilku strażaków miało kłopoty z oddychaniem, pieczenie skóry i podrażnienie oczu. Objawy były niewielkie, ale 16 strażaków (12 z Anaheim Fire Department i 4 z Orange County Fire Authority) trafiło do szpitala zapobiegawczo. Podobne objawy miało kilku pracowników firmy, lżejsze, bo byli dalej od ognia. Zespół hazmat szukał substancji, która mogła je wywołać. Przyczyna pożaru nie była znana."
+   ],
+   "wniosek": "Nawet mały pożar elektroniki może uwolnić drażniące substancje, a skażenie dotyka też ludzi dalej od ognia.",
+   "praktyka": "Strażak: aparat ochronny i dekontaminacja także przy małych pożarach elektroniki, do czasu pomiarów. Inspektor: w pomieszczeniach z elektroniką opisz w instrukcji, kiedy wyprowadzić ludzi i że wejście bez ochrony dróg oddechowych jest zabronione.",
+   "tematy": [
+    "dym",
+    "hazmat"
+   ],
+   "powiazane": [
+    "Przyczyny pożarów",
+    "Spalanie i pożar",
+    "Obowiązki właściciela"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (za Orange County Register)",
+     "https://www.fireengineering.com/technical-rescue/firefighter-hazmat/16-firefighters-hospitalized-after-ca-chemical-fire/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-23-detroit-czad-kociol",
+   "data": "2026-12-23",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "CZAD W BLOKU - DETROIT",
+   "tytul": "Detroit: czujki czadu ostrzegły mieszkańców, 57 osób opuściło budynek",
+   "zajawka": "Alarm czujek o 6.26 rano. Mieszkańcy już wychodzili, gdy przyjechała straż. Podejrzenie pada na kocioł.",
+   "tresc": [
+    "23 grudnia 2026 o 6.26 straż w Detroit dostała zgłoszenie o alarmie czujki czadu w dwukondygnacyjnym budynku wielorodzinnym przy Anglin Street. Mieszkańcy już się ewakuowali. Strażacy zmierzyli podwyższone stężenie tlenku węgla i wezwali zespół hazmat oraz gazownię.",
+    "Miasto podstawiło ogrzewane autobusy. Według Fire Engineering wysiedlono 57 osób. Przyczyna wycieku była badana, strażacy podejrzewali system kotłowy, który wyłączono do czasu przeglądu."
+   ],
+   "wniosek": "Czujki czadu zadziałały i ludzie wyszli sami, zanim przyjechała straż.",
+   "praktyka": "Inspektor: sprawdź, czy w budynkach z kotłownią lub piecami są czujki czadu i czy mieszkańcy wiedzą, co robić po alarmie: wyjść i zadzwonić pod 112. Kocioł po awarii wraca do pracy dopiero po przeglądzie.",
+   "tematy": [
+    "czad"
+   ],
+   "powiazane": [
+    "Tlenek węgla (czad)",
+    "Czujki i SSP",
+    "Kominy i kotłownie"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (za Detroit News)",
+     "https://www.fireengineering.com/firefighting/residents-evacuated-from-mi-apartments-after-carbon-monoxide-leak/"
+    ]
+   ]
+  },
   {
    "id": "2026-12-23-raczki-wybuch-gazu",
    "data": "2026-12-23",
@@ -3135,6 +3224,11 @@
  ],
  "czywiesz": [
   {
+   "tekst": "Dawniej choinki oświetlano świeczkami. Stanowy komisarz pożarowy Illinois Walter Bennett ostrzegał w 1914 roku, że przystrojona choinka to „gigantyczna pochodnia”: papierowe girlandy i suche liście zapalają się błyskawicznie, a celuloidowe prezenty wybuchają od ciepła. Wata udająca śnieg pod drzewkiem też się paliła.",
+   "zrodlo": "Fire Engineering (The Telegraph, Alton), 24.12.2026",
+   "link": "https://www.fireengineering.com/fire-safety/before-electric-lights-christmas-tree-candles-fire-safety-challenges/"
+  },
+  {
    "tekst": "Tryskacze wycofane przez producenta w 2000-tych latach wciąż wisiały w domu opieki w Fall River w 2025 roku. Uszczelnienie O-ring koroduje i może zablokować wypływ wody. Zginęło 10 osób.",
    "zrodlo": "Fire Engineering, 23.12.2026",
    "link": "https://www.fireengineering.com/fire-safety/ma-deadly-assisted-living-facility-fire-prompts-nationwide-sprinkler-safety-changes/"
@@ -3191,10 +3285,6 @@
   },
   {
    "tekst": "Zwykła piana nie ugasi alkoholu, acetonu ani wielu rozpuszczalników - te ciecze mieszają się z wodą i niszczą pianę. Do nich jest piana AR (odporna na alkohol), oznaczana np. AFFF-AR. W lakierni czy magazynie chemii zapytaj, czy gaśnice pianowe są w wersji AR.",
-   "zrodlo": ""
-  },
-  {
-   "tekst": "Tlenek węgla nie ma zapachu. Zapach spalin, który czujesz przy piecu, to inne gazy - czad może być w pomieszczeniu bez żadnego zapachu.",
    "zrodlo": ""
   }
  ],
@@ -3385,6 +3475,16 @@
   }
  ],
  "pytania": [
+  {
+   "p": "Co zrobić, gdy zadziała czujka czadu w bloku?",
+   "o": "Wyjść z mieszkania, nie szukać źródła, zadzwonić pod 112 i ostrzec sąsiadów. Wrócić dopiero po pomiarach straży.",
+   "data": "2026-12-25"
+  },
+  {
+   "p": "Dlaczego pożar hałdy elektrośmieci potrafi wracać po opanowaniu?",
+   "o": "Uszkodzone urządzenia i baterie mogą się samozapalać w głębi hałdy. We Wschowie strażacy mieli do czynienia z powtarzającymi się samozapłonami odpadów.",
+   "data": "2026-12-25"
+  },
   {
    "p": "Co robić, gdy w domu czuć gaz?",
    "o": "Otworzyć okna, nie włączać świateł ani urządzeń elektrycznych, nie używać ognia. Wyjść z budynku i zadzwonić pod 112 lub 992.",
@@ -3674,16 +3774,6 @@
    "p": "Dlaczego dowódca może zrezygnować z gaszenia pożaru na szczycie wysokiego komina?",
    "o": "Gdy ogień jest ponad zasięgiem sprzętu, a atak naraziłby strażaków. W Siekierkach woda sięgała 68 m, a siatka na wyższych partiach dopaliła się pod nadzorem.",
    "data": "2026-11-26"
-  },
-  {
-   "p": "Co zrobić, gdy ogień siedzi głęboko w hałdzie złomu lub odpadów?",
-   "o": "Rozebrać składowisko ciężkim sprzętem (żurawie z chwytakami, koparki) i dogaszać warstwami. Sama woda z góry nie dociera do zarzewi.",
-   "data": "2026-11-24"
-  },
-  {
-   "p": "Co sprawdzić poza samą ewakuacją, żeby ćwiczenia ewakuacyjne miały sens?",
-   "o": "Czy sygnał alarmowy faktycznie włącza się i jest słyszalny na każdym piętrze, np. w hali produkcyjnej.",
-   "data": "2026-11-24"
   }
  ],
  "raporty": [
