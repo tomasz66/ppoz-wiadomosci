@@ -1,6 +1,24 @@
 {
- "aktualizacja": "2026-12-26T05:06+00:00",
+ "aktualizacja": "2026-12-26T11:13+00:00",
  "wpisy": [
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Pożar w Skierdach. Ogień przeniósł się na sąsiednie budynki",
+   "link": "https://remiza.pl/pozar-w-skierdach-ogien-przeniosl-sie-na-sasiednie-budynki/",
+   "data": "2026-12-26T10:28+00:00",
+   "opis": "Pożar domu w Skierdach w gminie Jabłonna. Ogień przeniósł się na sąsiednie budynki. Do akcji skierowano dziewięć zastępów straży pożarnej."
+  },
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Pożar hali w Bochni opanowany. Trwa dogaszanie",
+   "link": "https://remiza.pl/pozar-hali-w-bochni-opanowany-trwa-dogaszanie/",
+   "data": "2026-12-26T09:13+00:00",
+   "opis": "Strażacy opanowali pożar hali produkcyjnej Contimax w Bochni. W dogaszaniu pogorzeliska uczestniczy 223 strażaków i 72 pojazdy."
+  },
   {
    "zrodlo": "Firefighter Close Calls",
    "kraj": "USA",
@@ -155,15 +173,6 @@
    "opis": "Tragiczny wypadek na DK94 w Ujkowie Nowym. Kierowca BMW uderzył w słup sygnalizacji świetlnej. Dwóch mężczyzn zginęło, a dwie kobiety zostały ranne."
   },
   {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Pożar hali w Bochni. Ogień obejmuje coraz większą powierzchnię",
-   "link": "https://remiza.pl/pozar-hali-w-bochni-ogien-obejmuje-coraz-wieksza-powierzchnie/",
-   "data": "2026-12-25T08:45+00:00",
-   "opis": "Około stu strażaków walczy z pożarem hali magazynowej przy ulicy Partyzantów w Bochni w województwie małopolskim. Ogień nadal się rozprzestrzenia, a straż pożarna przygotowuje się do długotrwałej akcji gaśniczej."
-  },
-  {
    "zrodlo": "Fire Law Blog",
    "kraj": "USA",
    "typ": "prawo",
@@ -252,15 +261,6 @@
    "link": "https://nipv.nl/nieuws/samenwerking-nipv-en-rode-kruis-krijgt-verdere-impuls-in-2026",
    "data": "2026-12-24T12:39+00:00",
    "opis": "In 2026 hebben het NIPV en het Rode Kruis hun samenwerking verdiept. Zowel vanuit kennis en onderzoek als vanuit de operationele praktijk. Het bericht Samenwerking NIPV en Rode Kruis krijgt verdere impuls in 2026 verscheen eerst op Nederlands Instituut Publiek"
-  },
-  {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Wigilia w strażnicy. Ponad 5 tysięcy strażaków PSP na służbie",
-   "link": "https://remiza.pl/wigilia-w-straznicy-ponad-5-tysiecy-strazakow-psp-na-sluzbie/",
-   "data": "2026-12-24T12:20+00:00",
-   "opis": "Ponad 5 tysięcy strażaków PSP spędza Wigilię na służbie. W gotowości pozostają również strażacy OSP, wojskowi, lotniskowi i zakładowi."
   },
   {
    "zrodlo": "Fire Engineering",
@@ -425,51 +425,6 @@
    "opis": "A Clark County Fire District 10 fire engine rolled on a snow-covered road returning from a call; no injuries occurred."
   },
   {
-   "zrodlo": "Akademia Pożarnicza",
-   "kraj": "PL",
-   "typ": "badania",
-   "tytul": "Życzenia Rektora-Komendanta Akademii Pożarniczej",
-   "link": "https://apoz.edu.pl/zyczenia-rektora-komendanta-akademii-pozarniczej/",
-   "data": "2026-12-23T09:08+00:00",
-   "opis": "Z okazji Świąt Bożego Narodzenia życzę spokoju, wytchnienia od codziennych obowiązków oraz radosnych chwil spędzonych w gronie najbliższych. Niech nadchodzący nowy rok 2027 będzie czasem pomyślności, dobrego zdrowia oraz satysfakcji z realizacji zamierzeń &#82"
-  },
-  {
-   "zrodlo": "Fire & Safety Journal Americas",
-   "kraj": "Świat",
-   "typ": "technologie",
-   "tytul": "Chile uses firebreaks and goats to cut wildfire risk at prison",
-   "link": "https://fireandsafetyjournalamericas.com/chile-firebreaks-goats-wildfire/",
-   "data": "2026-12-23T09:00+00:00",
-   "opis": "The National Forestry Corporation (CONAF) and the Chilean Gendarmerie are carrying out wildfire prevention work at the Biobío Penitentiary Complex, known as El Manzano prison, in the commune of Concepción. The collaboration aims to reduce the risk of forest fi"
-  },
-  {
-   "zrodlo": "Akademia Pożarnicza",
-   "kraj": "PL",
-   "typ": "badania",
-   "tytul": "X-Mas Project K-26",
-   "link": "https://apoz.edu.pl/x-mas-project-k-26/",
-   "data": "2026-12-23T08:32+00:00",
-   "opis": "Serdeczne życzenia Wesołych Świąt od Kompanii K-26! Artykuł X-Mas Project K-26 pochodzi z serwisu APoż ."
-  },
-  {
-   "zrodlo": "International Fire & Safety Journal",
-   "kraj": "Świat",
-   "typ": "technologie",
-   "tytul": "Disaster aid to Minnesota halted putting emergency preparedness grants on hold",
-   "link": "https://internationalfireandsafetyjournal.com/disaster-aid-to-minnesota/",
-   "data": "2026-12-23T08:28+00:00",
-   "opis": "The Trump administration has frozen all Federal Emergency Management Agency (FEMA) disaster aid for Minnesota, the latest escalation in a months-long conflict between the federal government and the state. Gov. Tim Walz said Minnesota has received no explanatio"
-  },
-  {
-   "zrodlo": "NIPV - holenderski instytut bezpieczeństwa",
-   "kraj": "NL",
-   "typ": "badania",
-   "tytul": "Onderwijs Onderweg: waar staan we en wat volgt?",
-   "link": "https://nipv.nl/nieuws/onderwijs-onderweg-waar-staan-we-en-wat-volgt",
-   "data": "2026-12-23T07:33+00:00",
-   "opis": "De zesde editie van het online magazine (swipezine) van het programma Onderwijs Onderweg is uit! Met een terugblik op de stappen die de afgelopen maanden zijn gezet, actuele vraagstukken en een vooruitblik op de plannen voor 2027. Het bericht Onderwijs Onderwe"
-  },
-  {
    "zrodlo": "Przegląd Pożarniczy (KG PSP)",
    "kraj": "PL",
    "typ": "wiedza",
@@ -543,7 +498,6 @@
   }
  ],
  "bledy": [
-  "Strazacki.pl: HTTPError",
-  "Pożarnik (YouTube): HTTPError"
+  "Strazacki.pl: HTTPError"
  ]
 }
