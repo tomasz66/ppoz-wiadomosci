@@ -2,6 +2,217 @@
  "opis": "Baza wiedzy - wpisy przeniesione z wiadomosci.json. Nic stąd nie jest usuwane.",
  "wydarzenia": [
   {
+   "id": "2026-11-29-karlsruhe-chili-migdaly",
+   "data": "2026-11-26",
+   "kraj": "Niemcy",
+   "etykieta": "MEDIA",
+   "naglowek": "KARLSRUHE - DRAŻNIĄCY ZAPACH",
+   "tytul": "Jarmark świąteczny: akcja straży po skargach na drażnienie dróg oddechowych. Winne były migdały z chili",
+   "zajawka": "Kilku gości jarmarku w Karlsruhe skarżyło się na podrażnione drogi oddechowe. Na miejsce pojechały straż, pogotowie i policja.",
+   "tresc": [
+    "W czwartek rano ok. godz. 10 do policji zaczęły spływać zgłoszenia z odcinka między piramidą na rynku a Kaiserstraße. Przyczyna była nieznana, a początkowo podejrzewano użycie gazu pieprzowego, dlatego zadysponowano większe siły.",
+    "Na miejscu okazało się, że źródłem był wyciąg powietrza przy stoisku, gdzie robi się również ostrą odmianę prażonych migdałów z chili. Po wyjaśnieniu siły jeszcze raz sprawdziły powietrze. Nikt nie został ranny, nikt nie wymagał pomocy medycznej."
+   ],
+   "wniosek": "Przy niejasnych zgłoszeniach o drażnieniu dróg oddechowych w tłumie źródłem bywa banalna rzecz, ale na początku trzeba traktować je jak potencjalne zagrożenie.",
+   "praktyka": "Na szkoleniach pokaż schemat: najpierw ocena zagrożenia i pomiary, potem wnioski. Przy imprezach plenerowych sprawdzaj, gdzie wyciągi stoisk wypuszczają powietrze (frytki, smażalnie, chili).",
+   "tematy": [
+    "rozpoznanie",
+    "imprezy masowe"
+   ],
+   "powiazane": [
+    "Ewakuacja",
+    "Szkolenia"
+   ],
+   "zrodla": [
+    [
+     "Feuerwehr-Magazin",
+     "https://www.feuerwehrmagazin.de/nachrichten/feuerwehr-grosseinsatz-wegen-chili-mandeln-146087"
+    ]
+   ]
+  },
+  {
+   "id": "2026-11-28-hofkirchen-balkony",
+   "data": "2026-11-26",
+   "kraj": "Austria",
+   "etykieta": "MEDIA",
+   "naglowek": "HOFKIRCHEN - PŁONĄCE BALKONY",
+   "tytul": "Pożar z balkonu wyrzucił z domów 60 osób. Wszystkie 29 mieszkań do remontu",
+   "zajawka": "W nocy na czwartek w Hofkirchen im Traunkreis ogień z jednego balkonu przeszedł po drewnianej konstrukcji na sąsiednie mieszkania i dach. Straż ewakuowała około 60 osób.",
+   "tresc": [
+    "Alarm przyszedł o 2:19 w nocy z hasłem „Brand in mehrstöckigem Gebäude”. Pierwsi strażacy zastali mieszkańców na zadymionych balkonach, w panice. Dach był już w pełnym ogniu. Ogień zaczął się prawdopodobnie na balkonie w pierwszym piętrze od strony dziedzińca, potem poszedł po drewnianej konstrukcji balkonów na sąsiednie lokale i do więźby dachowej.",
+    "Alarmowano 14 jednostek, w akcji było 118 osób. Straż wyprowadziła i wyniosła około 60 mieszkańców, kilka osób trafiło do szpitali z podejrzeniem zatrucia dymem. Wszystkie 29 mieszkań uznano na razie za niezdatne do zamieszkania, a straty to totalny pożar budynku. Śledztwo prowadzi Landeskriminalamt Oberösterreich, przyczyna nie jest potwierdzona."
+   ],
+   "wniosek": "Palne balkony to drabina dla ognia: z jednego mieszkania pożar wchodzi na elewację, w inne lokale i pod dach.",
+   "praktyka": "Przy kontroli budynków wielorodzinnych patrz na balkony i loggie: czym są zabudowane, co na nich składowane (meble, grille, butle), czy nie ma drewnianych okładzin łączących kondygnacje. Przy ćwiczeniach: pożar z balkonu przechodzący na dach, ratowanie ludzi z zadymionych balkonów.",
+   "tematy": [
+    "balkony",
+    "ewakuacja",
+    "dach"
+   ],
+   "powiazane": [
+    "Ewakuacja",
+    "Materiały budowlane",
+    "Przyczyny pożarów"
+   ],
+   "zrodla": [
+    [
+     "Feuerwehr-Magazin",
+     "https://www.feuerwehrmagazin.de/nachrichten/balkonbrand-macht-ganze-wohnanlage-unbewohnbar-146102"
+    ]
+   ]
+  },
+  {
+   "id": "2026-11-28-weymouth-wywrotka-wozu",
+   "data": "2026-11-26",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "WEYMOUTH - WÓZ NA DACHU",
+   "tytul": "Jechali do pożaru i przewrócił się wóz. Czterech strażaków w szpitalu",
+   "zajawka": "W Weymouth (Massachusetts) wóz strażacki jadący do pożaru domu przewrócił się na bok. Dwóch z czterech rannych strażaków jest w ciężkim, ale stabilnym stanie.",
+   "tresc": [
+    "W czwartek 26 listopada tuż przed 10:00 straż z Weymouth jechała do pożaru trzeciego stopnia alarmu przy Babcock Avenue. Na Commercial Street wóz się przewrócił. Czterech strażaków z kabiny trafiło do szpitala, dwóch z poważnymi obrażeniami. Według komendanta ich stan jest stabilny.",
+    "Przyczyny wypadku ani pożaru nie ustalono, sprawa jest badana. Pożar domu spowodował zawalenie budynku, jedna osoba była w środku i trafiła do szpitala dla bezpieczeństwa."
+   ],
+   "wniosek": "Najgroźniejszy odcinek akcji to często dojazd. Wypadki wozów w drodze do zdarzenia to stały temat statystyk strażaków.",
+   "praktyka": "Na szkoleniu z kierowcami: prędkość dostosowana do warunków mimo „pali się”, pasy zapięte, zakręty i wjazdy na skrzyżowania z jazdą na sygnale. Przypomnij, że nie dojedzie ten, kto nie dojedzie.",
+   "tematy": [
+    "wypadek wozu",
+    "dojazd"
+   ],
+   "powiazane": [],
+   "zrodla": [
+    [
+     "Fire Engineering",
+     "https://www.fireengineering.com/firefighting/four-injured-after-fire-engine-crashes-on-way-to-house-fire-in-ma/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-11-27-essen-wentylacja-dym",
+   "data": "2026-11-26",
+   "kraj": "Niemcy",
+   "etykieta": "MEDIA",
+   "naglowek": "ESSEN - DYM PRZEZ WENTYLACJĘ",
+   "tytul": "Mały pożar w bramie, a dym poszedł przez wentylację na cały dom. Czterech lokatorów odcięło od wyjścia",
+   "zajawka": "W Essen pożar w przejeździe bramowym wciągnęła instalacja wentylacyjna i rozniosła dym po budynku. Strażacy zdejmowali ludzi drabiną i wyprowadzali w kapturach ucieczkowych.",
+   "tresc": [
+    "W czwartek 26 listopada o 5:04 straż z Essen (Nadrenia Północna-Westfalia) pojechała do kamienicy przy Wächtlerstraße. Na miejscu zastała silne zadymienie: instalacja wentylacyjna budynku rozprowadziła dym z pożaru w przejeździe bramowym po dużej części domu. Klatka schodowa i kilka mieszkań były mocno zadymione.",
+    "Część lokatorów wyszła sama przed przyjazdem straży. Czterech zostało odciętych od drogi ucieczki. Dwie osoby zdjęto przez drabinę mechaniczną, dwie kolejne wyprowadził zastęp w aparatach ochrony dróg oddechowych, w kapturach ucieczkowych. Równolegle gaszono pożar prądem gaśniczym z przejazdu i ugaszono go w krótkim czasie. Potem sprawdzono wszystkie mieszkania pomiarami.",
+    "Dotknięte skutkami było osiem osób, nikt nie trafił do szpitala. Uszkodzony został rozdzielnik elektryczny, więc cały budynek odłączono od prądu. Przyczynę ustala policja kryminalna - to doniesienie prasowe, przyczyna niepotwierdzona."
+   ],
+   "wniosek": "Dym nie potrzebuje klatki schodowej. Wentylacja, kanały i szachty mogą go rozwieźć po całym budynku, nawet gdy ogień jest daleko od mieszkań.",
+   "praktyka": "W obiekcie z wentylacją mechaniczną sprawdź, czy instalacja wyłącza się po wykryciu pożaru i czy przejścia przez granice stref mają przepusty z klapami odcinającymi. W akcji: sprawdzaj kanały wentylacyjne jako drogę rozprzestrzeniania dymu, miej kaptury ucieczkowe w pierwszym zastępie.",
+   "tematy": [
+    "wentylacja",
+    "dym",
+    "ewakuacja",
+    "kaptury ucieczkowe"
+   ],
+   "powiazane": [
+    "Ewakuacja",
+    "Oddymianie i drzwi ppoż.",
+    "Strefy pożarowe"
+   ],
+   "zrodla": [
+    [
+     "Feuerwehr-Magazin",
+     "https://www.feuerwehrmagazin.de/nachrichten/lueftungsanlage-verteilt-brandrauch-vier-menschen-gerettet-146084"
+    ]
+   ]
+  },
+  {
+   "id": "2026-11-27-kair-cysterna-ring-road",
+   "data": "2026-11-26",
+   "kraj": "Egipt",
+   "etykieta": "MEDIA",
+   "naglowek": "KAIR - CYSTERNA NA OBWODNICY",
+   "tytul": "Cysterna z paliwem zapaliła się w korku na obwodnicy Kairu. Co najmniej 31 zmarłych",
+   "zajawka": "Zderzenie z udziałem cysterny z paliwem wywołało ogromny pożar na Ring Road. Ogień objął ponad dwa tuziny aut i motocykli stojących w korku.",
+   "tresc": [
+    "W środę 25 listopada na obwodnicy Kairu (Ring Road) w dzielnicy Waraq w Gizie doszło do zderzenia z udziałem cysterny z paliwem. Według egipskiego Ministerstwa Zdrowia (dane za agencją AP) zginęło co najmniej 31 osób, a 21 zostało rannych. Bilans jest wstępny.",
+    "Droga była zablokowana, więc samochody stały w korku tuż obok palącej się cysterny. Ogień objął ponad dwa tuziny aut i motocykli. Świadek mówił, że „samochody sklejone ogniem” nie pozwalały ludziom uciec. Ratownicy wyciągali ludzi z płonących pojazdów, strażacy gasili ogień rozprzestrzeniający się między autami. Prokuratura zapowiedziała badania DNA do identyfikacji ofiar.",
+    "Przyczyny wypadku nie podano - to wstępne doniesienia agencyjne."
+   ],
+   "wniosek": "Rozlane paliwo w korku to pułapka: ogień przeskakuje z auta na auto szybciej, niż ludzie zdążą wysiąść i uciec.",
+   "praktyka": "Przy zdarzeniu z cysterną: strefa zagrożenia z dużym zapasem, ewakuacja ludzi z pojazdów pod wiatr i w górę terenu, kontrola wycieku i spływu paliwa, pianę przygotuj przed wejściem do akcji. Do szkoleń dla kierowców przewożących ADR - zasada „wysiadaj i uciekaj od cysterny, nie czekaj w aucie”.",
+   "tematy": [
+    "ADR",
+    "cysterna",
+    "paliwo",
+    "wypadek drogowy"
+   ],
+   "powiazane": [
+    "Benzyna i ciecze palne",
+    "Przyczyny pożarów"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (AP)",
+     "https://www.fireengineering.com/firefighting/fuel-tanker-crash-ignites-fire-on-highway-in-egypt-at-least-31-dead/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-11-27-firegen-gdansk",
+   "data": "2026-11-26",
+   "kraj": "Polska",
+   "etykieta": "BADANIE",
+   "naglowek": "FIREGEN - ZDROWIE STRAŻAKÓW",
+   "tytul": "Ponad 1200 próbek od strażaków do analizy. Gdańsk bada, co dym robi z organizmem",
+   "zajawka": "Pierwszy etap projektu FIREGEN za nami. Strażacy z Gdańska oddali materiał do badań toksykologicznych, a wyniki mają zamienić się w procedury ochrony zdrowia.",
+   "tresc": [
+    "KW PSP w Gdańsku podsumowała pierwszy etap projektu badawczo-edukacyjnego FIREGEN. Cel: ocena wpływu szkodliwych czynników środowiska pracy na organizm strażaków i wypracowanie standardów profilaktyki zdrowotnej.",
+    "Badania poligonowe odbyły się 9 i 10 listopada 2026 r. w Ośrodku Szkolenia Portowej Straży Pożarnej FLORIAN w Gdańsku. Wzięło w nich udział 28 funkcjonariuszy z gdańskich JRG i sześciu instruktorów. Zabezpieczono ponad 1200 próbek materiału biologicznego. Analizy medyczno-toksykologiczne będą prowadzone pod nadzorem dr. hab. inż. Andrzeja R. Reindla z Zakładu Toksykologii Środowiskowej Gdańskiego Uniwersytetu Medycznego.",
+    "Kierownikiem operacyjnym jest st. kpt. Kamil Pająk, który omówił też zasady dekontaminacji. Wyników jeszcze nie ma - to na razie etap zbierania próbek."
+   ],
+   "wniosek": "Zdrowie strażaka po akcji to temat tak samo ważny jak sama akcja. Dane z polskich badań dopiero powstają.",
+   "praktyka": "Nie czekaj na wyniki: po każdym pożarze dekontaminacja sprzętu i ubrania, mycie szyi, twarzy i rąk, ubranie bojowe nie wraca do samochodu ani domu w brudnym stanie. Na szkoleniach dodaj blok o dekontaminacji.",
+   "tematy": [
+    "zdrowie strażaków",
+    "dekontaminacja",
+    "badania"
+   ],
+   "powiazane": [
+    "Szkolenia"
+   ],
+   "zrodla": [
+    [
+     "Remiza.pl",
+     "https://remiza.pl/ponad-1200-probek-do-analizy-podsumowano-pierwszy-etap-badan-strazakow-w-projekcie-firegen/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-11-27-zakopianka-korytarz-zycia",
+   "data": "2026-11-26",
+   "kraj": "Polska",
+   "etykieta": "MEDIA",
+   "naglowek": "ZAKOPIANKA - KORYTARZ ŻYCIA",
+   "tytul": "Kierowcy zrobili korytarz życia, a laweta z niego skorzystała i zablokowała karetkę",
+   "zajawka": "Na zakopiance w Rdzawce kierowcy w korku wzorowo zrobili miejsce dla służb. Wjechał w nie kierowca pomocy drogowej i utrudniał dojazd przez ok. 1,5 km.",
+   "tresc": [
+    "W czwartek 26 listopada rano na zakopiance w rejonie Rdzawki (powiat nowotarski) zderzyły się trzy samochody. Dwie osoby zostały ranne i wymagały pilnego transportu do szpitala. Droga była całkowicie zablokowana, a zator miał około trzech kilometrów.",
+    "Kierowcy w korku od razu utworzyli korytarz życia. W wolną przestrzeń między pasami wjechał jednak kierowca pojazdu pomocy drogowej i przez ok. 1,5 km utrudniał przejazd policji i zespołowi ratownictwa medycznego, a w końcu zablokował im drogę.",
+    "36-letni kierowca tłumaczył, że dostał zlecenie i się spieszył. Odmówił przyjęcia mandatu, więc sprawa trafi do Sądu Rejonowego w Nowym Targu."
+   ],
+   "wniosek": "Korytarz życia działa tylko wtedy, gdy nikt inny z niego nie korzysta. Jeden egoista potrafi zablokować całą drogę ratunkową.",
+   "praktyka": "Na szkoleniach i w kampaniach powtarzaj: zostaw wolny pas, nie jedź za karetką, nie wjeżdżaj w korytarz. Kierowcy pomocy drogowej też.",
+   "tematy": [
+    "korytarz życia",
+    "wypadek drogowy",
+    "dojazd służb"
+   ],
+   "powiazane": [
+    "Drogi pożarowe"
+   ],
+   "zrodla": [
+    [
+     "Remiza.pl",
+     "https://remiza.pl/jechal-laweta-korytarzem-zycia-utrudnil-dojazd-sluzbom/"
+    ]
+   ]
+  },
+  {
    "id": "2026-11-26-siekierki-komin-siatka",
    "data": "2026-11-25",
    "kraj": "Polska",
@@ -946,6 +1157,16 @@
   }
  ],
  "pytania": [
+  {
+   "p": "Co robi strażak z osobistym detektorem CO na zgłoszeniu „otwarcie drzwi”?",
+   "o": "Pomiar od razu przy drzwiach. W Kehl czujniki zadziałały w chwili otwarcia drzwi i pokazały wyciek CO, zanim ktoś wszedł. Przy alarmie: wietrzenie, aparat powietrzny, ewakuacja sąsiadów.",
+   "data": "2026-11-26"
+  },
+  {
+   "p": "Dlaczego dowódca może zrezygnować z gaszenia pożaru na szczycie wysokiego komina?",
+   "o": "Gdy ogień jest ponad zasięgiem sprzętu, a atak naraziłby strażaków. W Siekierkach woda sięgała 68 m, a siatka na wyższych partiach dopaliła się pod nadzorem.",
+   "data": "2026-11-26"
+  },
   {
    "p": "Co zrobić, gdy ogień siedzi głęboko w hałdzie złomu lub odpadów?",
    "o": "Rozebrać składowisko ciężkim sprzętem (żurawie z chwytakami, koparki) i dogaszać warstwami. Sama woda z góry nie dociera do zarzewi.",
