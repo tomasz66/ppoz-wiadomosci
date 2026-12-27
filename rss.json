@@ -1,6 +1,15 @@
 {
- "aktualizacja": "2026-12-27T05:06+00:00",
+ "aktualizacja": "2026-12-27T11:22+00:00",
  "wpisy": [
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Boeing 737 wypadł z pasa w Balicach. Jest raport PKBWL",
+   "link": "https://remiza.pl/boeing-737-wypadl-z-pasa-w-balicach-jest-raport-pkbwl/",
+   "data": "2026-12-27T11:01+00:00",
+   "opis": "PKBWL ustaliła przyczyny wypadnięcia Boeinga 737 z pasa w Balicach. Piloci popełnili szereg błędów. Wydobycie samolotu trwało osiem godzin."
+  },
   {
    "zrodlo": "Remiza.pl",
    "kraj": "PL",
@@ -173,15 +182,6 @@
    "opis": "Dwie osoby zginęły, a jedna została ranna w wypadku, do którego doszło w pierwszy dzień świąt Bożego Narodzenia na autostradzie A1 w województwie kujawsko-pomorskim."
   },
   {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Pożar hali w Bochni. Z ogniem walczy już 270 strażaków",
-   "link": "https://remiza.pl/pozar-hali-w-bochni-z-ogniem-walczy-juz-270-strazakow/",
-   "data": "2026-12-25T17:09+00:00",
-   "opis": "270 strażaków i 70 pojazdów ratowniczych bierze udział w gaszeniu pożaru hali w Bochni. Wewnątrz obiektu płonie zbiornik z olejem."
-  },
-  {
    "zrodlo": "Fire Engineering",
    "kraj": "USA",
    "typ": "taktyka",
@@ -335,69 +335,6 @@
    "opis": "Marin County may issue $150M in certificates of participation to fund fire projects."
   },
   {
-   "zrodlo": "Fire Engineering",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "Three Killed, Three Injured in TX Warehouse Collapse",
-   "link": "https://www.fireengineering.com/technical-rescue/structural-collapse/three-killed-thee-injured-in-tx-warehouse-collapse/",
-   "data": "2026-12-24T11:16+00:00",
-   "opis": "A warehouse under construction near Laredo collapsed, killing three workers and injuring three others."
-  },
-  {
-   "zrodlo": "International Fire & Safety Journal",
-   "kraj": "Świat",
-   "typ": "technologie",
-   "tytul": "Chile’s Ñuble region deploys eight firefighting aircraft for 2026-2027 wildfire season",
-   "link": "https://internationalfireandsafetyjournal.com/chiles-aircraft-wildfire/",
-   "data": "2026-12-24T11:11+00:00",
-   "opis": "Chile’s National Forestry Corporation (CONAF) has presented the aerial fleet it will use to fight wildfires in the Ñuble Region during the 2026-2027 season, positioning aircraft across three provinces to reach fires in under 25 minutes. The presentation took p"
-  },
-  {
-   "zrodlo": "Fire Engineering",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "16 Firefighters Hospitalized After CA Chemical Fire",
-   "link": "https://www.fireengineering.com/technical-rescue/firefighter-hazmat/16-firefighters-hospitalized-after-ca-chemical-fire/",
-   "data": "2026-12-24T11:07+00:00",
-   "opis": "Sixteen firefighters were hospitalized as a precaution after a fire at Extron, an audiovisual company in Anaheim."
-  },
-  {
-   "zrodlo": "Fire Apparatus Magazine",
-   "kraj": "USA",
-   "typ": "sprzet",
-   "tytul": "Carjacked Vehicle Slams into MI Ambulance During Police Chase",
-   "link": "https://www.fireapparatusmagazine.com/fire-apparatus/ambulances/carjacked-vehicle-slams-into-mi-ambulance-during-police-chase/",
-   "data": "2026-12-24T10:48+00:00",
-   "opis": "A Kalamazoo man was arrested after allegedly fleeing police in a carjacked vehicle and colliding with an ambulance."
-  },
-  {
-   "zrodlo": "Fire Apparatus Magazine",
-   "kraj": "USA",
-   "typ": "sprzet",
-   "tytul": "Three Sent to Hospital After Crash Involving East Hartford (CT) Fire Vehicle Responding to Fire",
-   "link": "https://www.fireapparatusmagazine.com/fire-apparatus/three-sent-to-hospital-after-crash-involving-east-hartford-ct-fire-vehicle-responding-to-fire/",
-   "data": "2026-12-24T10:44+00:00",
-   "opis": "Three people were hospitalized after a crash between a car and an East Hartford Fire Department vehicle responding to a fire."
-  },
-  {
-   "zrodlo": "Fire & Safety Journal Americas",
-   "kraj": "Świat",
-   "typ": "technologie",
-   "tytul": "EMBERPOINT unveils EIV-1 wildfire intelligence aircraft for fire response",
-   "link": "https://fireandsafetyjournalamericas.com/emberpoint-wildfire-aircraft/",
-   "data": "2026-12-24T09:18+00:00",
-   "opis": "EMBERPOINT has introduced EIV-1, a vertical takeoff and landing aircraft designed to deliver near-real-time wildfire intelligence to incident commanders and improve situational awareness during fire operations. Closing the intelligence gap Wildfire intelligenc"
-  },
-  {
-   "zrodlo": "Feuerwehr-Magazin",
-   "kraj": "DE",
-   "typ": "akcje",
-   "tytul": "Frohe Weihnachten vom Feuerwehr-Magazin!",
-   "link": "https://www.feuerwehrmagazin.de/nachrichten/frohe-weihnachten-vom-feuerwehr-magazin-146409",
-   "data": "2026-12-24T06:00+00:00",
-   "opis": "Ulm (BW) – Heiligabend ist da und 2026 fast geschafft. Zeit, den Melder für einen Moment gedanklich beiseitezulegen und Danke zu sagen. Hinter uns liegt ein ereignisreiches Feuerwehrjahr. Die Interschutz brachte im Juni die Feuerwehrwelt in ..."
-  },
-  {
    "zrodlo": "Przegląd Pożarniczy (KG PSP)",
    "kraj": "PL",
    "typ": "wiedza",
@@ -471,7 +408,6 @@
   }
  ],
  "bledy": [
-  "Strazacki.pl: HTTPError",
-  "Pożarnik (YouTube): HTTPError"
+  "Strazacki.pl: HTTPError"
  ]
 }
