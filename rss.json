@@ -1,6 +1,42 @@
 {
- "aktualizacja": "2026-12-28T05:06+00:00",
+ "aktualizacja": "2026-12-28T13:35+00:00",
  "wpisy": [
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Nowa ciężka Scania w OSP Ocypel. Zastąpi 52-letniego Mercedesa",
+   "link": "https://remiza.pl/nowa-ciezka-scania-w-osp-ocypel-zastapi-52-letniego-mercedesa/",
+   "data": "2026-12-28T12:57+00:00",
+   "opis": "Ochotnicza Straż Pożarna w Ocyplu w powiecie starogardzkim wzbogaciła się o nowy ciężki samochód ratowniczo-gaśniczy. Po wprowadzeniu do podziału bojowego zastąpi Mercedesa z 1974 roku."
+  },
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Koniec akcji gaśniczej w Bochni. W akcji setki strażaków",
+   "link": "https://remiza.pl/koniec-akcji-gasniczej-w-bochni-w-akcji-setki-strazakow/",
+   "data": "2026-12-28T11:13+00:00",
+   "opis": "Strażacy zakończyli działania po pożarze hali Contimax w Bochni. Akcja trwała 79 godzin i uczestniczyło w niej łącznie 836 strażaków."
+  },
+  {
+   "zrodlo": "Fire & Safety Journal Americas",
+   "kraj": "Świat",
+   "typ": "technologie",
+   "tytul": "Authorities launch Forest Fire Protection Plan for the Los Lagos Region",
+   "link": "https://fireandsafetyjournalamericas.com/forest-fire-protection-plan/",
+   "data": "2026-12-28T09:00+00:00",
+   "opis": "At the La Paloma airfield in Puerto Montt, CONAF presented its firefighting resources to face the summer period. With a strong call for shared responsibility and prevention, authorities launched the Forest Fire Protection Plan for the Los Lagos Region at the L"
+  },
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Strażacy podsumowali święta. W pożarach zginęło pięć osób",
+   "link": "https://remiza.pl/strazacy-podsumowali-swieta-bozego-narodzenia-2026/",
+   "data": "2026-12-28T08:55+00:00",
+   "opis": "W okresie świątecznym strażacy interweniowali 3668 razy. Odnotowano 769 pożarów, w których zginęło pięć osób, a 45 zostało rannych."
+  },
   {
    "zrodlo": "Fire Law Blog",
    "kraj": "USA",
@@ -209,24 +245,6 @@
    "opis": "A Christmas morning fire in Hemet displaced about 40 residents from eight apartments; no injuries were reported. Investigators found no signs of foul play and have not determined the cause."
   },
   {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Miał im wystarczyć 46-letni Star. OSP Gaszyn ma już Volvo za pół miliona",
-   "link": "https://remiza.pl/mial-im-wystarczyc-46-letni-star-osp-gaszyn-ma-juz-volvo-za-pol-miliona/",
-   "data": "2026-12-26T15:22+00:00",
-   "opis": "Gmina wycofała się ze wsparcia, ale strażacy nie zrezygnowali. Dzięki pomocy ponad 4300 darczyńców OSP Gaszyn pozyskała Volvo za 520 tys. zł."
-  },
-  {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Trzecia ofiara wypadku na A1. Zginęła trzyosobowa rodzina",
-   "link": "https://remiza.pl/trzecia-ofiara-wypadku-na-a1-zginela-trzyosobowa-rodzina/",
-   "data": "2026-12-26T14:05+00:00",
-   "opis": "W szpitalu zmarł 35-letni kierowca fiata. To trzecia ofiara wypadku na A1 pod Toruniem. Na miejscu zginęli 36-letnia kobieta i 10-letni chłopiec."
-  },
-  {
    "zrodlo": "Firefighter Close Calls",
    "kraj": "USA",
    "typ": "akcje",
@@ -261,15 +279,6 @@
    "link": "https://www.firefighterclosecalls.com/firefighter-history-three-firefighters-killed-in-wall-collapse-while-operating-water-tower-at-multiple-alarm-factory-fire-arbuckle-brothers-coffee-sugar-factory-fire-brooklyn-new-york-decem/",
    "data": "2026-12-26T13:00+00:00",
    "opis": "Three Firefighters Killed in Wall Collapse While Operating Water Tower at Multiple Alarm Factory Fire – Arbuckle Brothers Coffee &#38; Sugar Factory Fire – Brooklyn, New York – December 26, 1902 Submitted by Rick DeGroot On December 26, 1902, FDNY Battalion Ch"
-  },
-  {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Ciężka zmiana w OSP Kawęczynek. Scania za Mercedesa",
-   "link": "https://remiza.pl/ciezka-zmiana-w-osp-kaweczynek-scania-za-mercedesa/",
-   "data": "2026-12-26T11:37+00:00",
-   "opis": "Ochotnicza Straż Pożarna w Kawęczynku na początku grudnia wprowadziła do podziału ‘nowy’ ciężki wóz."
   },
   {
    "zrodlo": "Fire Engineering",
@@ -390,6 +399,7 @@
   }
  ],
  "bledy": [
-  "Strazacki.pl: HTTPError"
+  "Strazacki.pl: HTTPError",
+  "Wildfire Today: ParseError"
  ]
 }

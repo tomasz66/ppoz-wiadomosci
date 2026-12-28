@@ -3,6 +3,18 @@
  "ile_aktow": 24,
  "zmiany": [
   {
+   "id": "DU/2026/1775",
+   "rodzaj": "NOWY AKT",
+   "data": "2026-12-23",
+   "od": "2027-01-07",
+   "tytul": "Ustawa z dnia 19 listopada 2026 r. o zmianie ustawy o usługach hotelarskich oraz usługach pilotów wycieczek i przewodników turystycznych oraz niektórych innych ustaw",
+   "dotyczy": [],
+   "glowny": true,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001775",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1775/text.pdf",
+   "wykryto": "2026-12-28"
+  },
+  {
    "id": "DU/2026/1729",
    "rodzaj": "ZMIANA",
    "data": "2026-12-18",
