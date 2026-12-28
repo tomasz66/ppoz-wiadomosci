@@ -1,6 +1,91 @@
 {
- "aktualizacja": "2026-12-27",
+ "aktualizacja": "2026-12-28",
  "wydarzenia": [
+  {
+   "id": "2026-12-27-porto-belo-dom-seniora",
+   "data": "2026-12-27",
+   "kraj": "Brazylia",
+   "etykieta": "MEDIA",
+   "naglowek": "POŻAR DOMU SENIORA - BRAZYLIA",
+   "tytul": "Porto Belo (Brazylia): pożar domu opieki, 14 osób nie żyje, większość miała ograniczoną ruchomość",
+   "zajawka": "Ogień wybuchł w piątek około 19:30 w domu dla osób starszych w południowej Brazylii. Według straży ogień rozwijał się bardzo szybko, a większość mieszkańców nie mogła poruszać się samodzielnie.",
+   "tresc": [
+    "Według agencji AP pożar wybuchł w piątek 26 grudnia około 19:30 czasu lokalnego w domu opieki Lirios do Campo w mieście Porto Belo (stan Santa Catarina). Zginęło 14 osób, siedmiu ocalałych trafiło do szpitali. Budynek stał w gęsto zabudowanej okolicy, a nagrania w mediach społecznościowych pokazywały gęsty słup dymu.",
+    "Kapitan Wagner Cardeal ze straży pożarnej stanu Santa Catarina powiedział, że większość mieszkańców miała ograniczoną ruchomość, a ogień rozwijał się bardzo szybko. Przyczyna nie jest ustalona, śledztwo trwa. Prezydent Lula da Silva zapowiedział w transmisji, że domy opieki w całym kraju powinny zostać skontrolowane pod kątem przepisów bezpieczeństwa."
+   ],
+   "wniosek": "W obiektach, gdzie mieszkańcy nie ewakuują się sami, liczy się czas. Wczesne wykrycie i ograniczenie rozwoju ognia decydują o tym, ilu ludzi personel zdąży wynieść.",
+   "praktyka": "Inspektor w domu opieki lub pensjonacie dla seniorów: sprawdź, ilu mieszkańców wymaga pomocy przy ewakuacji i czy personel w nocy jest w stanie ich wyprowadzić. Zapytaj o ćwiczenia z udziałem osób leżących, o instalację wykrywania i alarmowania oraz o tryskacze. Przyczyny tego pożaru nie znamy.",
+   "tematy": [
+    "dom opieki",
+    "ewakuacja",
+    "seniorzy"
+   ],
+   "powiazane": [
+    "Ewakuacja",
+    "Czujki i SSP",
+    "Tryskacze"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (AP) - Fire at Retirement Home in Brazil Kills 14",
+     "https://www.fireengineering.com/fire-safety/fire-at-retirement-home-in-brazil-kills-14-officials-say/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-25-camden-county-przewrocony-woz",
+   "data": "2026-12-27",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "WÓZ NA DRODZE DO POŻARU - MISSOURI",
+   "tytul": "Missouri: wóz strażacki dwa razy zjechał z drogi i przewrócił się w drodze do pożaru domu",
+   "zajawka": "W Boże Narodzenie wóz ochotniczej straży dojeżdżał do pożaru domu. Dwóch strażaków trafiło do szpitala, kierowca nie miał zapiętych pasów.",
+   "tresc": [
+    "Według Firefighter Close Calls pożar domu w rejonie Edwards w hrabstwie Camden (Missouri) wybuchł w Boże Narodzenie. Pierwsze jednostki zastały dom w około 50 procentach objęty ogniem i zajęły się gaszeniem oraz ochroną sąsiednich budynków.",
+    "W tym czasie wóz z Deer Creek Volunteer District zjechał z drogi FF koło Whittier Drive, wrócił na jezdnię, przeciął oś drogi, znów zjechał i przewrócił się. 47-letni kierowca nie miał zapiętych pasów, 20-letni pasażer był zapięty. Obaj z umiarkowanymi obrażeniami trafili do szpitala. Przy pożarze domu nikt nie został ranny, przyczyny pożaru nie podano."
+   ],
+   "wniosek": "Dojazd do akcji to jedna z groźniejszych faz służby. Pasy są najprostszym zabezpieczeniem, a w tym zdarzeniu tylko jedna z dwóch osób je miała.",
+   "praktyka": "Strażak i szkoleniowiec: przed każdym wyjazdem pasy zapięte u wszystkich w kabinie, kierowca jedzie z prędkością dostosowaną do nawierzchni, zimą szczególnie. Źródło nie podaje przyczyny wypadku, więc nie wnioskuj o niej.",
+   "tematy": [
+    "wypadek wozu",
+    "pasy",
+    "dojazd"
+   ],
+   "powiazane": [],
+   "zrodla": [
+    [
+     "Firefighter Close Calls - Christmas Day rollover, Missouri",
+     "https://www.firefighterclosecalls.com/christmas-day-rollover-fire-apparatus-crash-sends-two-firefighters-to-hospital-missouri/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-27-balice-boeing-raport-pkbwl",
+   "data": "2026-12-27",
+   "kraj": "Polska",
+   "etykieta": "RAPORT",
+   "naglowek": "RATOWNICTWO LOTNISKOWE - BALICE",
+   "tytul": "Balice: raport PKBWL o Boeingu, który wypadł z pasa. Wydobycie samolotu trwało osiem godzin",
+   "zajawka": "PKBWL opublikowała raport końcowy o wypadnięciu Boeinga 737-800 z pasa w Krakowie. Komisja oceniła działania ratowników jako prawidłowe.",
+   "tresc": [
+    "Według Remiza.pl raport końcowy PKBWL dotyczy zdarzenia z 14 września 2025 roku. Boeing 737-800 słowackiej linii AirExplore, lecący z Antalyi, po lądowaniu wypadł z pasa i ugrzązł w grząskim terenie. Na pokładzie było 198 pasażerów i sześciu członków załogi, nikt nie został poszkodowany. Komisja wskazała błędy pilotów: koła zetknęły się z nawierzchnią 441 metrów od progu, system hamowania przez pierwsze sześć sekund był nieaktywny, a odwracacze ciągu wykorzystano za późno i w mniej niż połowie.",
+    "Zadysponowano pięć zastępów Lotniskowej Służby Ratowniczo-Gaśniczej, pomagała Specjalistyczna Grupa Ratownictwa Technicznego Kraków i strażacy z lotniska w Ostrawie. Wypompowano paliwo, odkopano podwozie, czescy ratownicy unieśli dziób niskociśnieniowymi poduszkami pneumatycznymi, a ogon stabilizowano pasami zamocowanymi do ciężkich wozów. Operacja trwała około ośmiu godzin. Odwołano 97 rejsów, 47 przekierowano. PKBWL uznała działania służb za prawidłowe i zgodne z procedurami."
+   ],
+   "wniosek": "Zdarzenie bez ofiar i bez pożaru też jest trudnym zadaniem dla ratowników: paliwo, grunt i masa maszyny. Współpraca ponad granicami zadziałała.",
+   "praktyka": "Strażak szkolący z ratownictwa technicznego: omów przykład wydobycia ciężkiego pojazdu z podłoża, kolejność działań (paliwo, odkopanie, stabilizacja, unoszenie) i współpracę specjalistycznych grup. Raport PKBWL znamy tylko z relacji Remiza.pl.",
+   "tematy": [
+    "lotnisko",
+    "ratownictwo techniczne",
+    "raport"
+   ],
+   "powiazane": [],
+   "zrodla": [
+    [
+     "Remiza.pl - Boeing 737 wypadł z pasa w Balicach",
+     "https://remiza.pl/boeing-737-wypadl-z-pasa-w-balicach-jest-raport-pkbwl/"
+    ]
+   ]
+  },
   {
    "id": "2026-12-26-skierdy-bliznak",
    "data": "2026-12-26",
@@ -2554,38 +2639,6 @@
    ]
   },
   {
-   "id": "2026-12-01-dortmund-flexifoam",
-   "data": "2026-11-27",
-   "kraj": "Niemcy",
-   "etykieta": "MEDIA",
-   "naglowek": "DORTMUND - PIANA ZAMIAST WEJŚCIA DO ŚRODKA",
-   "tytul": "Dortmund: dom szkieletowy zalany pianą z podnośnika, bez wchodzenia do budynku",
-   "zajawka": "Po zawaleniu dachu strażacy użyli systemu Flexifoam z drabiny mechanicznej, żeby dogasić ukryte gniazda żaru.",
-   "tresc": [
-    "27 listopada 2026 o 13:05 straż w Dortmundzie pojechała do pożaru przy Asselner Hellweg. Ogień objął więźbę dachową i kondygnację poniżej, więc od razu dosłano siły. Budynek przeszukano - nikogo w środku nie było. Gaszono prądami z ręki i z dwóch drabin mechanicznych; w trakcie akcji dach się zawalił. Do dwóch sąsiednich domów zbudowano linię obrony przed przeniesieniem ognia.",
-    "Później dojechała specjalna jednostka Sonderlöschtechnik z systemem Flexifoam: pianę podano do wnętrza przez wąż poprowadzony po drabinie mechanicznej, by dobić gniazda żaru i zapobiec ponownemu rozgorzeniu - bez wchodzenia do budynku. Silnie osłabione kominy trzeba było częściowo rozebrać, a stan konstrukcji oceniali doradcy budowlani z THW i straży. Akcja mocno obciążyła ochotników, bo część stałych posterunków zabezpieczali strażacy ochotnicy. Przyczynę bada policja kryminalna."
-   ],
-   "wniosek": "Gdy konstrukcja jest osłabiona, a pod stropem tlą się gniazda żaru, lepiej zalać ją pianą z zewnątrz, niż wysyłać ludzi do środka.",
-   "praktyka": "Strażaku: przy starych budynkach szkieletowych i poddaszach planuj gaszenie z drabiny mechanicznej i wczesną ocenę konstrukcji. Pytaj, kto w regionie ma piankę o dużej ekspansji lub podobny system. Inspektorze: przy zabytkowych, drewnianych budynkach pamiętaj o ukrytych pustkach w stropach i dachu.",
-   "tematy": [
-    "piana",
-    "dach",
-    "zawalenie",
-    "drabina mechaniczna"
-   ],
-   "powiazane": [
-    "Materiały budowlane",
-    "Obciążenie ogniowe",
-    "Strefy pożarowe"
-   ],
-   "zrodla": [
-    [
-     "Feuerwehr-Magazin",
-     "https://www.feuerwehrmagazin.de/nachrichten/feuerwehr-flutet-fachwerkhaus-ueber-drehleiter-mit-schaum-146119"
-    ]
-   ]
-  },
-  {
    "id": "2026-12-01-coventry-propan-rv",
    "data": "2026-11-28",
    "kraj": "USA",
@@ -2765,35 +2818,6 @@
     [
      "Remiza.pl",
      "https://remiza.pl/elektryczno-hybrydowy-woz-strazacki-po-rocznych-testach-w-londynie/"
-    ]
-   ]
-  },
-  {
-   "id": "2026-11-29-polska-awaria-map-112",
-   "data": "2026-11-27",
-   "kraj": "Polska",
-   "etykieta": "MEDIA",
-   "naglowek": "112 - AWARIA MAP",
-   "tytul": "Przez ponad dwie godziny operatorzy 112 nie widzieli na mapie, skąd dzwoni zgłaszający",
-   "zajawka": "W piątek 27 listopada od ok. godz. 17 do kilku minut po 19 nie działały mapy z lokalizacją dzwoniących. MSWiA zapewnia, że zgłoszenia przyjmowano bez opóźnień.",
-   "tresc": [
-    "Według informacji Wirtualnej Polski, przytoczonych przez Remiza.pl, usterka trwała ponad dwie godziny. Operatorzy nie widzieli na ekranach punktu, z którego dzwoni osoba potrzebująca pomocy.",
-    "Rzeczniczka MSWiA Karolina Gałecka wyjaśniła, że dyspozytorzy mają alternatywne narzędzie: platforma lokalizacyjno-informacyjna cały czas podawała dokładne współrzędne. Według resortu nie odnotowano żadnych opóźnień. To stanowisko ministerstwa - niezależnie nie zostało zweryfikowane."
-   ],
-   "wniosek": "Mapa to wygoda, ale system musi mieć zapasową drogę ustalenia miejsca zdarzenia. Warto o tym pamiętać, ucząc zgłaszania pożaru.",
-   "praktyka": "Na szkoleniach uczul ludzi, by przy zgłoszeniu 112 podawali dokładny adres i punkt orientacyjny, nie tylko liczyli na lokalizację telefonu. Sprawdź też, czy procedury alarmowe w obiekcie zawierają dokładny adres do podania.",
-   "tematy": [
-    "112",
-    "zgłoszenie pożaru"
-   ],
-   "powiazane": [
-    "Ewakuacja",
-    "Szkolenia"
-   ],
-   "zrodla": [
-    [
-     "Remiza.pl",
-     "https://remiza.pl/awaria-map-wykorzystywanych-przez-operatorow-112/"
     ]
    ]
   }
@@ -3110,6 +3134,11 @@
  ],
  "czywiesz": [
   {
+   "tekst": "Gdy w Balicach Boeing 737 ugrzązł poza pasem, czescy strażacy z lotniska w Ostrawie unieśli jego dziób niskociśnieniowymi poduszkami pneumatycznymi, a ogon zabezpieczono pasami przymocowanymi do ciężkich wozów lotniskowych. Cała operacja wydobycia trwała około ośmiu godzin.",
+   "zrodlo": "Remiza.pl, 27.12.2026",
+   "link": "https://remiza.pl/boeing-737-wypadl-z-pasa-w-balicach-jest-raport-pkbwl/"
+  },
+  {
    "tekst": "Gdy w 1980 roku płonął hotel MGM Grand w Las Vegas, budynek nie miał tryskaczy. Zgodnie z ówczesnym prawem strefy czynne całą dobę mogły się bez nich obejść. Według autora Fire Engineering koszt tryskaczy to ok. 192 tys. dol. przy inwestycji za ok. 106 mln dol. W pożarze zginęło 85 osób.",
    "zrodlo": "Fire Engineering, 24.12.2026",
    "link": "https://www.fireengineering.com/fire-safety/fire-suppression-systems/mgm-grand-fire-a-story-of-unheeded-warnings/"
@@ -3169,10 +3198,6 @@
   {
    "tekst": "W Namur (Belgia) strażakowi na kark spadła metalowa belka - pożar ratusza w remoncie, noc z 28 na 29 listopada 2026. Hełm nie chroni przed wszystkim: przy akcjach w obiektach w remoncie i konstrukcjach częściowo zdemontowanych liczy się też ocena stropów i dachu przed wejściem.",
    "zrodlo": "https://www.firefighterclosecalls.com/firefighter-seriously-injured-at-town-hall-fire-brussels-belgium/"
-  },
-  {
-   "tekst": "Osobisty detektor CO strażaka potrafi zadziałać już przy otwarciu drzwi. W listopadzie 2026 w Kehl (Niemcy) alarmy zawyły od razu po otwarciu mieszkania, w którym zginęło pięć osób. Nosimy je także na „drobnych” zgłoszeniach.",
-   "zrodlo": "https://www.feuerwehrmagazin.de/nachrichten/fuenf-tote-in-wohnung-co-warnmelder-loesen-bereits-bei-tueroeffnung-aus-146034"
   }
  ],
  "terminy": [
@@ -3362,6 +3387,16 @@
   }
  ],
  "pytania": [
+  {
+   "p": "Dlaczego w domach opieki ewakuacja jest trudniejsza niż w zwykłym budynku?",
+   "o": "Wielu mieszkańców nie przemieści się sama. W Porto Belo (Brazylia) większość z 14 ofiar miała ograniczoną ruchomość, a ogień rozwijał się bardzo szybko. Liczy się liczba personelu w nocy i wczesne wykrycie.",
+   "data": "2026-12-28"
+  },
+  {
+   "p": "Ile godzin służby zalicza się strażakowi PSP wezwanemu z dnia wolnego do zabezpieczenia akcji?",
+   "o": "Według stanowiska KG PSP opisanego przez Remiza.pl co najmniej osiem godzin, także gdy zadania trwały krócej.",
+   "data": "2026-12-28"
+  },
   {
    "p": "Dlaczego w domach bliźniaczych pożar tak łatwo przechodzi do sąsiada?",
    "o": "Oba domy dzielą ścianę i często dach. W Skierdach ogień z jednego domu w nocy objął łącznie trzy budynki. Ważne są czujki w sypialniach i szczelna ściana rozdzielająca.",
@@ -3661,16 +3696,6 @@
    "p": "Jaki jest najgroźniejszy moment akcji, który często pomijamy w szkoleniu?",
    "o": "Dojazd. W Weymouth (USA) wóz przewrócił się w drodze do pożaru, czterech strażaków trafiło do szpitala.",
    "data": "2026-11-28"
-  },
-  {
-   "p": "Jak dym może rozejść się po budynku, jeśli pożar jest tylko w bramie?",
-   "o": "Przez instalację wentylacyjną. W Essen wentylacja rozwiozła dym z przejazdu bramowego po całym domu i odcięła czterech lokatorów od wyjścia. Ważne: klapy odcinające i wyłączanie wentylacji po wykryciu pożaru.",
-   "data": "2026-11-27"
-  },
-  {
-   "p": "Czego dotyczy projekt FIREGEN w PSP?",
-   "o": "Badania wpływu szkodliwych czynników pracy na organizm strażaków i ochrony zdrowia. W Gdańsku zebrano ponad 1200 próbek od 28 strażaków i 6 instruktorów, wyniki będą analizowane w GUMed.",
-   "data": "2026-11-27"
   }
  ],
  "raporty": [
@@ -4484,6 +4509,19 @@
  ],
  "zlecenia": [],
  "post_tygodnia": [
+  {
+   "id": "post-2026-12-28",
+   "data": "2026-12-28",
+   "tytul": "Dom bliźniaczy i szeregowy. Co sprawdzić, zanim zajmie się ogniem sąsiad",
+   "tresc": "W sobotę 26 grudnia około trzeciej w nocy w miejscowości Skierdy w powiecie legionowskim zapalił się parterowy dom w zabudowie bliźniaczej. Ogień przeszedł na sąsiednie zabudowania i objął w sumie trzy budynki mieszkalne. Do akcji zadysponowano dziewięć zastępów. Nikt nie został ranny, przyczyna pożaru nie jest znana.\nW zabudowie bliźniaczej i szeregowej pożar jednego domu zagraża sąsiadom, a w nocy wszyscy śpią. Czas na reakcję jest wtedy najkrótszy.\nCo sprawdzić u siebie:\n1. Czy czujka dymu jest na korytarzu przy sypialniach i w każdym pokoju do spania.\n2. Czy czujka działa. Naciśnij przycisk kontrolny.\n3. Czy ściana oddzielająca domy nie ma dziur po przewodach i rurach. Jeśli są, poproś fachowca o ocenę.\n4. Czy na strychu i w garażu nie leży dużo palnych rzeczy przy ścianie sąsiada.\n5. Czy wszyscy domownicy wiedzą, którędy wyjść, gdy główne drzwi są zablokowane.\nJeśli macie pytania, napiszcie w komentarzu. Odpowiem.",
+   "krotki": "26 grudnia w Skierdach pożar jednego domu bliźniaczego w nocy objął trzy budynki, w akcji było dziewięć zastępów. Sprawdź: czujki w sypialniach, ich działanie, szczelność ściany od sąsiada, palne rzeczy przy ścianie, drugą drogę wyjścia. #ppoz #czujkadymu #bezpieczeństwo #dom",
+   "zrodla": [
+    [
+     "Remiza.pl - Pożar w Skierdach",
+     "https://remiza.pl/pozar-w-skierdach-ogien-przeniosl-sie-na-sasiednie-budynki/"
+    ]
+   ]
+  },
   {
    "id": "post-2026-12-21",
    "data": "2026-12-21",

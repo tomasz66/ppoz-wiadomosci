@@ -2,6 +2,67 @@
  "opis": "Baza wiedzy - wpisy przeniesione z wiadomosci.json. Nic stąd nie jest usuwane.",
  "wydarzenia": [
   {
+   "id": "2026-12-01-dortmund-flexifoam",
+   "data": "2026-11-27",
+   "kraj": "Niemcy",
+   "etykieta": "MEDIA",
+   "naglowek": "DORTMUND - PIANA ZAMIAST WEJŚCIA DO ŚRODKA",
+   "tytul": "Dortmund: dom szkieletowy zalany pianą z podnośnika, bez wchodzenia do budynku",
+   "zajawka": "Po zawaleniu dachu strażacy użyli systemu Flexifoam z drabiny mechanicznej, żeby dogasić ukryte gniazda żaru.",
+   "tresc": [
+    "27 listopada 2026 o 13:05 straż w Dortmundzie pojechała do pożaru przy Asselner Hellweg. Ogień objął więźbę dachową i kondygnację poniżej, więc od razu dosłano siły. Budynek przeszukano - nikogo w środku nie było. Gaszono prądami z ręki i z dwóch drabin mechanicznych; w trakcie akcji dach się zawalił. Do dwóch sąsiednich domów zbudowano linię obrony przed przeniesieniem ognia.",
+    "Później dojechała specjalna jednostka Sonderlöschtechnik z systemem Flexifoam: pianę podano do wnętrza przez wąż poprowadzony po drabinie mechanicznej, by dobić gniazda żaru i zapobiec ponownemu rozgorzeniu - bez wchodzenia do budynku. Silnie osłabione kominy trzeba było częściowo rozebrać, a stan konstrukcji oceniali doradcy budowlani z THW i straży. Akcja mocno obciążyła ochotników, bo część stałych posterunków zabezpieczali strażacy ochotnicy. Przyczynę bada policja kryminalna."
+   ],
+   "wniosek": "Gdy konstrukcja jest osłabiona, a pod stropem tlą się gniazda żaru, lepiej zalać ją pianą z zewnątrz, niż wysyłać ludzi do środka.",
+   "praktyka": "Strażaku: przy starych budynkach szkieletowych i poddaszach planuj gaszenie z drabiny mechanicznej i wczesną ocenę konstrukcji. Pytaj, kto w regionie ma piankę o dużej ekspansji lub podobny system. Inspektorze: przy zabytkowych, drewnianych budynkach pamiętaj o ukrytych pustkach w stropach i dachu.",
+   "tematy": [
+    "piana",
+    "dach",
+    "zawalenie",
+    "drabina mechaniczna"
+   ],
+   "powiazane": [
+    "Materiały budowlane",
+    "Obciążenie ogniowe",
+    "Strefy pożarowe"
+   ],
+   "zrodla": [
+    [
+     "Feuerwehr-Magazin",
+     "https://www.feuerwehrmagazin.de/nachrichten/feuerwehr-flutet-fachwerkhaus-ueber-drehleiter-mit-schaum-146119"
+    ]
+   ]
+  },
+  {
+   "id": "2026-11-29-polska-awaria-map-112",
+   "data": "2026-11-27",
+   "kraj": "Polska",
+   "etykieta": "MEDIA",
+   "naglowek": "112 - AWARIA MAP",
+   "tytul": "Przez ponad dwie godziny operatorzy 112 nie widzieli na mapie, skąd dzwoni zgłaszający",
+   "zajawka": "W piątek 27 listopada od ok. godz. 17 do kilku minut po 19 nie działały mapy z lokalizacją dzwoniących. MSWiA zapewnia, że zgłoszenia przyjmowano bez opóźnień.",
+   "tresc": [
+    "Według informacji Wirtualnej Polski, przytoczonych przez Remiza.pl, usterka trwała ponad dwie godziny. Operatorzy nie widzieli na ekranach punktu, z którego dzwoni osoba potrzebująca pomocy.",
+    "Rzeczniczka MSWiA Karolina Gałecka wyjaśniła, że dyspozytorzy mają alternatywne narzędzie: platforma lokalizacyjno-informacyjna cały czas podawała dokładne współrzędne. Według resortu nie odnotowano żadnych opóźnień. To stanowisko ministerstwa - niezależnie nie zostało zweryfikowane."
+   ],
+   "wniosek": "Mapa to wygoda, ale system musi mieć zapasową drogę ustalenia miejsca zdarzenia. Warto o tym pamiętać, ucząc zgłaszania pożaru.",
+   "praktyka": "Na szkoleniach uczul ludzi, by przy zgłoszeniu 112 podawali dokładny adres i punkt orientacyjny, nie tylko liczyli na lokalizację telefonu. Sprawdź też, czy procedury alarmowe w obiekcie zawierają dokładny adres do podania.",
+   "tematy": [
+    "112",
+    "zgłoszenie pożaru"
+   ],
+   "powiazane": [
+    "Ewakuacja",
+    "Szkolenia"
+   ],
+   "zrodla": [
+    [
+     "Remiza.pl",
+     "https://remiza.pl/awaria-map-wykorzystywanych-przez-operatorow-112/"
+    ]
+   ]
+  },
+  {
    "id": "2026-11-29-karlsruhe-chili-migdaly",
    "data": "2026-11-26",
    "kraj": "Niemcy",
@@ -1158,6 +1219,16 @@
  ],
  "pytania": [
   {
+   "p": "Jak dym może rozejść się po budynku, jeśli pożar jest tylko w bramie?",
+   "o": "Przez instalację wentylacyjną. W Essen wentylacja rozwiozła dym z przejazdu bramowego po całym domu i odcięła czterech lokatorów od wyjścia. Ważne: klapy odcinające i wyłączanie wentylacji po wykryciu pożaru.",
+   "data": "2026-11-27"
+  },
+  {
+   "p": "Czego dotyczy projekt FIREGEN w PSP?",
+   "o": "Badania wpływu szkodliwych czynników pracy na organizm strażaków i ochrony zdrowia. W Gdańsku zebrano ponad 1200 próbek od 28 strażaków i 6 instruktorów, wyniki będą analizowane w GUMed.",
+   "data": "2026-11-27"
+  },
+  {
    "p": "Co robi strażak z osobistym detektorem CO na zgłoszeniu „otwarcie drzwi”?",
    "o": "Pomiar od razu przy drzwiach. W Kehl czujniki zadziałały w chwili otwarcia drzwi i pokazały wyciek CO, zanim ktoś wszedł. Przy alarmie: wietrzenie, aparat powietrzny, ewakuacja sąsiadów.",
    "data": "2026-11-26"
@@ -1318,6 +1389,11 @@
   }
  ],
  "czywiesz": [
+  {
+   "tekst": "Osobisty detektor CO strażaka potrafi zadziałać już przy otwarciu drzwi. W listopadzie 2026 w Kehl (Niemcy) alarmy zawyły od razu po otwarciu mieszkania, w którym zginęło pięć osób. Nosimy je także na „drobnych” zgłoszeniach.",
+   "zrodlo": "https://www.feuerwehrmagazin.de/nachrichten/fuenf-tote-in-wohnung-co-warnmelder-loesen-bereits-bei-tueroeffnung-aus-146034",
+   "zarchiwizowano": "2026-12-28"
+  },
   {
    "tekst": "Zwykła piana nie ugasi alkoholu, acetonu ani wielu rozpuszczalników - te ciecze mieszają się z wodą i niszczą pianę. Do nich jest piana AR (odporna na alkohol), oznaczana np. AFFF-AR. W lakierni czy magazynie chemii zapytaj, czy gaśnice pianowe są w wersji AR.",
    "zrodlo": "",
