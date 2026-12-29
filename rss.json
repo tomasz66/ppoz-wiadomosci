@@ -1,6 +1,87 @@
 {
- "aktualizacja": "2026-12-29T05:06+00:00",
+ "aktualizacja": "2026-12-29T12:57+00:00",
  "wpisy": [
+  {
+   "zrodlo": "CNBOP-PIB",
+   "kraj": "PL",
+   "typ": "badania",
+   "tytul": "Nowa publikacja CNBOP-PIB – ostrzeganie i alarmowanie ludności",
+   "link": "https://cnbop.pl/nowa-publikacja-cnbop-pib-ostrzeganie-i-alarmowanie-ludnosci/",
+   "data": "2026-12-29T12:53+00:00",
+   "opis": ""
+  },
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Wypadek na przejeździe niedaleko Płocka. Jedna osoba nie żyje",
+   "link": "https://remiza.pl/wypadek-na-przejezdzie-niedaleko-plocka-jedna-osoba-nie-zyje/",
+   "data": "2026-12-29T12:09+00:00",
+   "opis": "Jedna osoba zginęła w wypadku, do którego doszło we wtorek rano na przejeździe kolejowym niedaleko Płocka. Zdarzenie miało miejsce po godzinie siódmej w miejscowości Bronowo-Zalesie. Według wstępnych ustaleń płockich policjantów, kierujący cysterną prawdopodob"
+  },
+  {
+   "zrodlo": "International Fire & Safety Journal",
+   "kraj": "Świat",
+   "typ": "technologie",
+   "tytul": "10 fire appliances attend residential fire in Brighton",
+   "link": "https://internationalfireandsafetyjournal.com/10-fire-appliances-brighton/",
+   "data": "2026-12-29T11:12+00:00",
+   "opis": "Multiple fire appliances required for Boxing Day fire Ten fire appliances attended a residential fire at Belgrave Place in Brighton after firefighters were called to the incident shortly after midnight. Fire crews were called at 00:14, with ten appliances in a"
+  },
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Szczęśniak odpowiada Ukraińcom. Spór o wozy strażackie",
+   "link": "https://remiza.pl/szczesniak-odpowiada-ukraincom-wozy-strazackie/",
+   "data": "2026-12-29T10:50+00:00",
+   "opis": "Szczęśniak Pojazdy Specjalne odpowiada na zarzuty ukraińskiej firmy Pozhmashina dotyczące dostawy 31 polskich samochodów ratowniczo-gaśniczych."
+  },
+  {
+   "zrodlo": "CNBOP-PIB",
+   "kraj": "PL",
+   "typ": "badania",
+   "tytul": "Laboratorium Bezpieczeństwa #16: Higiena operacyjna strażaka. Niewidoczne zagrożenia i ochrona zdrowia",
+   "link": "https://cnbop.pl/laboratorium-bezpieczenstwa-16-higiena-operacyjna-strazaka-niewidoczne-zagrozenia-i-ochrona-zdrowia/",
+   "data": "2026-12-29T09:56+00:00",
+   "opis": ""
+  },
+  {
+   "zrodlo": "Fire & Safety Journal Americas",
+   "kraj": "Świat",
+   "typ": "technologie",
+   "tytul": "US Wildland Fire Service unveils technology roadmap to modernize wildfire response",
+   "link": "https://fireandsafetyjournalamericas.com/us-wildland-fire-service-roadmap/",
+   "data": "2026-12-29T09:15+00:00",
+   "opis": "The US Wildland Fire Service has unveiled its long-awaited roadmap for integrating emerging technologies into the nation&#8217;s wildfire response capabilities, outlining a strategy officials say will help modernize operations and improve outcomes for firefigh"
+  },
+  {
+   "zrodlo": "Fire & Safety Journal Americas",
+   "kraj": "Świat",
+   "typ": "technologie",
+   "tytul": "Petaluma Fire Chief Jeff Schach to retire after 26 years with department",
+   "link": "https://fireandsafetyjournalamericas.com/petaluma-fire-chief-retires/",
+   "data": "2026-12-29T09:00+00:00",
+   "opis": "Petaluma Fire Department Chief Jeff Schach is set to retire at the end of the year, following more than 26 years with the California department and four years as its chief. City Manager Peggy Flynn announced Schach’s retirement on December 2, with city officia"
+  },
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Dlaczego polskie wojsko nie zestrzeliwuje rosyjskich rakiet i dronów? Generał wyjaśnia",
+   "link": "https://remiza.pl/dlaczego-polskie-wojsko-nie-zestrzeliwuje-rosyjskich-rakiet-i-dronow/",
+   "data": "2026-12-29T08:39+00:00",
+   "opis": "Rosyjskie rakiety i bezzałogowce naruszają polską przestrzeń powietrzną, a część z nich spada na terytorium naszego kraju. Dlaczego pomimo zaangażowania polskich i sojuszniczych sił zbrojnych nie udaje się ich zneutralizować? O przyczynach, ograniczeniach i pr"
+  },
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Kadimex nowym dystrybutorem WEBER RESCUE SYSTEMS w Polsce",
+   "link": "https://remiza.pl/kadimex-nowym-dystrybutorem-weber-rescue-systems-w-polsce/",
+   "data": "2026-12-29T07:06+00:00",
+   "opis": "Od grudnia br. warszawska firma Kadimex jest głównym importerem i generalnym dystrybutorem hydraulicznych oraz akumulatorowych narzędzi ratowniczych marki WEBER RESCUE SYSTEMS w Polsce. W magazynie firmy znajduje się już kilkadziesiąt kompletnych zestawów z wa"
+  },
   {
    "zrodlo": "Firefighter Close Calls",
    "kraj": "USA",
@@ -41,7 +122,7 @@
    "zrodlo": "Firefighter Close Calls",
    "kraj": "USA",
    "typ": "akcje",
-   "tytul": "21 YEARS LATER – FORMER DISPATCHER RECALLS CHAOS OF CORSS PLAINS FIRE",
+   "tytul": "21 YEARS LATER – FORMER DISPATCHER RECALLS CHAOS OF CROSS PLAINS FIRE",
    "link": "https://www.firefighterclosecalls.com/21-years-later-former-dispatcher-recalls-chaos-of-corss-plains-fire/",
    "data": "2026-12-28T21:59+00:00",
    "opis": "CROSS PLAINS, Texas (KTAB/KRBC) — 21 years after a fire tore through Cross Plains, the memories of that day remain vivid for those who worked behind the scenes to help protect the community. On December 27, 2005, a wildfire fueled by strong winds spread rapidl"
@@ -182,15 +263,6 @@
    "opis": "At the La Paloma airfield in Puerto Montt, CONAF presented its firefighting resources to face the summer period. With a strong call for shared responsibility and prevention, authorities launched the Forest Fire Protection Plan for the Los Lagos Region at the L"
   },
   {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Strażacy podsumowali święta. W pożarach zginęło pięć osób",
-   "link": "https://remiza.pl/strazacy-podsumowali-swieta-bozego-narodzenia-2026/",
-   "data": "2026-12-28T08:55+00:00",
-   "opis": "W okresie świątecznym strażacy interweniowali 3668 razy. Odnotowano 769 pożarów, w których zginęło pięć osób, a 45 zostało rannych."
-  },
-  {
    "zrodlo": "Fire Law Blog",
    "kraj": "USA",
    "typ": "prawo",
@@ -216,15 +288,6 @@
    "link": "https://www.firefighternation.com/fire-leadership/mifflinburg-pa-fire-chief-stepping-down-after-nearly-40-years-of-service/",
    "data": "2026-12-27T16:45+00:00",
    "opis": "Mifflinburg fire chief Steve Walter is stepping down after 10 years leading the department, ending nearly 40 years of volunteer service. Assistant Chief Wayne Bierly will succeed him."
-  },
-  {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Strażacy wezwani z dnia wolnego. KG PSP doprecyzowała zasady rozliczania czasu służby",
-   "link": "https://remiza.pl/rozliczanie-czasu-sluzby-strazakow-psp-wezwanie-z-wolnego/",
-   "data": "2026-12-27T16:43+00:00",
-   "opis": "KG PSP doprecyzowała zasady rozliczania czasu służby strażaków wzywanych z dnia wolnego do zabezpieczenia działań ratowniczych."
   },
   {
    "zrodlo": "Firefighter Nation",
@@ -261,24 +324,6 @@
    "link": "https://www.fireengineering.com/firefighting/four-hospitalized-after-residents-rescued-from-burning-ca-home/",
    "data": "2026-12-27T15:25+00:00",
    "opis": "A fire in a Citrus Heights home early Saturday led to four hospitalizations, including two with severe injuries. Firefighters rescued three people inside. An investigation is ongoing."
-  },
-  {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Nowy MAN TGE dla OSP Zbuczyn. Będzie służył grupie dronowej",
-   "link": "https://remiza.pl/nowy-man-tge-dla-osp-zbuczyn-bedzie-sluzyl-grupie-dronowej/",
-   "data": "2026-12-27T14:30+00:00",
-   "opis": "Ochotnicza Straż Pożarna w Zbuczynie otrzymała nowy lekki samochód ratowniczo-gaśniczy, który przystosowany jest do działań gaśniczych i obsługi grupy dronowej."
-  },
-  {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Finał sprawy laboratoriów dla PSP za 24 mln zł. Prokuratura umorzyła śledztwo",
-   "link": "https://remiza.pl/final-sprawy-laboratoriow-dla-psp-za-24-mln-zl-prokuratura-umorzyla-sledztwo/",
-   "data": "2026-12-27T12:46+00:00",
-   "opis": "Prokuratura umorzyła śledztwo w sprawie zakupu dwóch mobilnych laboratoriów dla PSP za blisko 24 mln zł. Decyzja jest prawomocna. Znamy szczegóły."
   },
   {
    "zrodlo": "Fire Engineering",
@@ -418,7 +463,6 @@
  ],
  "bledy": [
   "Strazacki.pl: HTTPError",
-  "Safety & Fire Technology (CNBOP): URLError",
-  "Pożarnik (YouTube): HTTPError"
+  "Safety & Fire Technology (CNBOP): URLError"
  ]
 }
