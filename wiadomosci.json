@@ -1,6 +1,95 @@
 {
- "aktualizacja": "2026-12-28",
+ "aktualizacja": "2026-12-29",
  "wydarzenia": [
+  {
+   "id": "2026-12-28-psp-podsumowanie-swiat",
+   "data": "2026-12-28",
+   "kraj": "Polska",
+   "etykieta": "MEDIA",
+   "naglowek": "ŚWIĘTA 2026 - STATYSTYKA PSP",
+   "tytul": "Święta 2026: 769 pożarów, pięć ofiar śmiertelnych i 53 interwencje przy czadzie",
+   "zajawka": "Od 24 do 27 grudnia strażacy w całej Polsce wyjeżdżali 3668 razy. W pożarach zginęło pięć osób, a 45 zostało rannych.",
+   "tresc": [
+    "Według informacji PSP przekazanej przez Remiza.pl w dniach 24-27 grudnia 2026 strażacy interweniowali 3668 razy: do 769 pożarów, 2369 miejscowych zagrożeń i 530 alarmów fałszywych. Ponad połowę pożarów stanowiły pożary obiektów mieszkalnych, czyli 393.",
+    "W pożarach zginęło pięć osób, a 45 zostało rannych. Strażacy mieli też 53 interwencje związane z tlenkiem węgla, w których poszkodowanych zostało 24 osoby. Na drogach odnotowano 159 wypadków, w których zginęło 18 osób."
+   ],
+   "wniosek": "Święta to czas, gdy więcej gotujemy, palimy w piecach i kominkach i dłużej przebywamy w domu. Najwięcej pożarów to mieszkania i domy, a czad wraca co roku.",
+   "praktyka": "Przy szkoleniach i kontrolach: czujka dymu w korytarzu przy sypialniach i czujka czadu tam, gdzie jest piec, kominek lub kocioł. Sprawdź, czy działają i czy ich słychać przy zamkniętych drzwiach.",
+   "tematy": [
+    "statystyki",
+    "święta",
+    "czad"
+   ],
+   "powiazane": [
+    "Czujki i SSP",
+    "Tlenek węgla (czad)",
+    "Kominy i kotłownie"
+   ],
+   "zrodla": [
+    [
+     "Remiza.pl - Strażacy podsumowali święta",
+     "https://remiza.pl/strazacy-podsumowali-swieta-bozego-narodzenia-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-28-bristol-pa-gotowanie",
+   "data": "2026-12-28",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "POŻAR KUCHNI - PENSYLWANIA",
+   "tytul": "Bristol (Pensylwania): pozostawione gotowanie, mężczyzna ratowany drabiną z okna piętra",
+   "zajawka": "Pożar zaczął się w kuchni, ogień poszedł po klatce schodowej na piętro. Mieszkaniec czekał w oknie, a strażak trafił do szpitala z podejrzeniem zatrucia dymem.",
+   "tresc": [
+    "Według Firefighter Close Calls pożar wybuchł przed 0:30 w niedzielę 27 grudnia w domu przy Lafayette Street w Bristol Borough. Pierwsi strażacy zobaczyli mężczyznę w oknie na drugiej kondygnacji i zdjęli go drabiną. Dwa psy wyszły z domu bez szwanku.",
+    "Mieszkaniec z poparzeniami trafił do szpitala, a potem do centrum oparzeń w Filadelfii. Strażak został zbadany z powodu zadymienia. Ogień rozszedł się z parteru na piętro przy wewnętrznych schodach i po zewnętrznej ścianie przy oknach. Śledztwo ustaliło, że przyczyną było pozostawione bez nadzoru gotowanie, a pożar był przypadkowy."
+   ],
+   "wniosek": "Klatka schodowa w domu działa jak komin. Gdy ogień zacznie się na parterze, droga w dół szybko znika i ludzie zostają w oknach.",
+   "praktyka": "W szkoleniu dla mieszkańców: nie zostawiaj gotowania bez nadzoru, miej czujkę dymu na parterze i przy sypialniach, ustal drugą drogę ucieczki z piętra.",
+   "tematy": [
+    "gotowanie",
+    "ewakuacja",
+    "czujki"
+   ],
+   "powiazane": [
+    "Przyczyny pożarów",
+    "Czujki i SSP",
+    "Ewakuacja"
+   ],
+   "zrodla": [
+    [
+     "Firefighter Close Calls - Bristol, Pennsylvania",
+     "https://www.firefighterclosecalls.com/firefighter-suffers-smoke-inhalation-at-fire-pennslyvania/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-28-naugatuck-mayday-piwnica",
+   "data": "2026-12-28",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "MAYDAY - CONNECTICUT",
+   "tytul": "Naugatuck: strażak wpadł przez podłogę do piwnicy, 3 m w dół, wywołał mayday",
+   "zajawka": "Po pożarze osiedla apartamentów ogień wrócił po kilku godzinach. Idąc na piętro, strażak przebił się przez podłogę.",
+   "tresc": [
+    "Według Firefighter Close Calls pożar w kompleksie apartamentów przy Wooster Street w Naugatuck wybuchł w niedzielę około 22:00. Ugaszono go około 2:00, ale ogień odnowił się około 5:30. Poszkodowany strażak szedł na drugie piętro i spadł przez podłogę do piwnicy, około 10 stóp, czyli około 3 m.",
+    "Wywołał mayday, a dwóch innych strażaków mu pomogło. Trafił do szpitala z niewielkimi obrażeniami. Dotknięte zostało pięć lokali, osiem osób straciło dach nad głową, zginął kot."
+   ],
+   "wniosek": "Po ugaszeniu ogień potrafi tlić się w konstrukcji i wrócić. Osłabione stropy i podłogi nad pożarem to pułapka także w fazie dogaszania.",
+   "praktyka": "Przy dogaszaniu: sprawdzaj nośność podłogi sondą i kamerą termowizyjną, zostaw dozór po akcji, wejście na piętro tylko sprawdzoną drogą. Mayday wywołany od razu skrócił pomoc do minimum.",
+   "tematy": [
+    "MAYDAY",
+    "dogaszanie",
+    "stropy"
+   ],
+   "powiazane": [],
+   "zrodla": [
+    [
+     "Firefighter Close Calls - Naugatuck, Connecticut",
+     "https://www.firefighterclosecalls.com/firefighter-suffers-10-fall-into-basement-at-fire-connecticut/"
+    ]
+   ]
+  },
   {
    "id": "2026-12-27-porto-belo-dom-seniora",
    "data": "2026-12-27",
@@ -2639,37 +2728,6 @@
    ]
   },
   {
-   "id": "2026-12-01-coventry-propan-rv",
-   "data": "2026-11-28",
-   "kraj": "USA",
-   "etykieta": "MEDIA",
-   "naglowek": "COVENTRY - PROPAN W POŻARZE KAMPERA",
-   "tytul": "Pożar kampera: dwie butle z propanem odpuszczały przez zawory, strażacy chłodzili z dystansu",
-   "zajawka": "Dojazd, chłodzenie wodą z bezpiecznej odległości i dopiero potem gaszenie - akcja zakończona w ok. 20 minut.",
-   "tresc": [
-    "W sobotę 28 listopada 2026 ok. 18:30 straż w Coventry (Connecticut) została wezwana do pożaru kampera. Po przyjeździe dwie butle z propanem odpuszczały gaz przez zawory bezpieczeństwa. Dowódca opisał, że strażacy zastosowali podejście powolne i metodyczne: najpierw chłodzili kampera wodą z bezpiecznej odległości, żeby zmniejszyć zagrożenie, a dopiero potem przystąpili do gaszenia.",
-    "Pożar ugaszono ok. 20 minut po przybyciu pierwszego zastępu, dogaszanie skończono ok. 19:40. W środku nikogo nie znaleziono, kamper uznano za całkowicie zniszczony. Według oficjalnych informacji pożar wygląda na przypadkowy, ale miejsce jego powstania nadal badano."
-   ],
-   "wniosek": "Butla z propanem w ogniu to zagrożenie, które daje się opanować spokojnym chłodzeniem z dystansu - bez pośpiechu.",
-   "praktyka": "Strażaku: przy pożarze z butlami LPG najpierw ustal, ile ich jest i czy zawory odpuszczają, chłodź wodą z osłony i trzymaj ludzi poza osią zaworu. Inspektorze: przy kamperach, przyczepach i wiatach z butlami pytaj o miejsce ich składowania i odległość od źródeł ognia.",
-   "tematy": [
-    "propan",
-    "butle LPG",
-    "kamper"
-   ],
-   "powiazane": [
-    "Butle LPG",
-    "Propan-butan",
-    "Spalanie i pożar"
-   ],
-   "zrodla": [
-    [
-     "Fire Engineering (CT Insider)",
-     "https://www.fireengineering.com/firefighting/rv-destroyed-in-ct-fire-after-propane-tanks-begin-venting/"
-    ]
-   ]
-  },
-  {
    "id": "2026-11-30-radom-hala-rolety",
    "data": "2026-11-29",
    "kraj": "Polska",
@@ -2730,96 +2788,6 @@
      "https://www.firefighterclosecalls.com/firefighter-seriously-injured-at-town-hall-fire-brussels-belgium/"
     ]
    ]
-  },
-  {
-   "id": "2026-11-30-lawrence-szpital-noworodki",
-   "data": "2026-11-28",
-   "kraj": "USA",
-   "etykieta": "MEDIA",
-   "naglowek": "LAWRENCE (MASSACHUSETTS) - SZPITAL",
-   "tytul": "Dym na oddziale położniczym: ewakuacja 15 matek i 15 niemowląt",
-   "zajawka": "Pożar w pokoju na drugim piętrze szpitala w Lawrence. Wyprowadzono 30 osób, wśród nich pięcioro noworodków z oddziału neonatologii. Nikt nie został ranny.",
-   "tresc": [
-    "W sobotę 28 listopada 2026 około 11:53 straż w Lawrence dostała zgłoszenie o silnym zadymieniu w budynku Russell w szpitalu Lawrence General Hospital. Zadziałał też alarm pożarowy szpitala. Na miejscu strażacy znaleźli zadymiony pokój na drugim piętrze i przy pomocy kamery termowizyjnej odnaleźli źródło pożaru.",
-    "Ze względu na jego położenie ewakuowano 15 matek i 15 niemowląt, w tym pięcioro z oddziału noworodkowego. Ewakuację prowadzili pracownicy szpitala wspólnie ze strażakami. Pożar ugaszono z pomocą jednostek z trzech sąsiednich miejscowości. Według szefa straży nikt nie odniósł obrażeń, a część budynku pozostanie wyłączona co najmniej 24 godziny na czyszczenie po zadymieniu."
-   ],
-   "wniosek": "W szpitalu nie ewakuuje się wszystkich naraz - ewakuacja pacjentów niesamodzielnych to zadanie personelu wraz ze strażą i trzeba to wcześniej przećwiczyć.",
-   "praktyka": "Inspektorze: sprawdź, czy instrukcja bezpieczeństwa pożarowego szpitala opisuje ewakuację noworodków i pacjentów leżących oraz czy personel ćwiczył to z jednostką PSP. Dym rozchodzi się szybciej niż ogień, więc liczy się wczesne wykrycie i podział na strefy.",
-   "tematy": [
-    "szpital",
-    "ewakuacja",
-    "noworodki"
-   ],
-   "powiazane": [
-    "Ewakuacja",
-    "Czujki i SSP",
-    "Strefy pożarowe"
-   ],
-   "zrodla": [
-    [
-     "Fire Engineering (za masslive.com)",
-     "https://www.fireengineering.com/firefighting/30-infants-and-mothers-evacuated-after-fire-at-ma-hospital/"
-    ]
-   ]
-  },
-  {
-   "id": "2026-11-30-forney-ratunek-przez-okno",
-   "data": "2026-11-28",
-   "kraj": "USA",
-   "etykieta": "MEDIA",
-   "naglowek": "FORNEY (TEKSAS) - RATUNEK Z ŁAZIENKI",
-   "tytul": "Wyciągnęli mieszkańca przez okno łazienki, strażak stracił przytomność po akcji",
-   "zajawka": "Dom w ogniu, lokator zamknięty w łazience. Ratownicy wyprowadzili go przez okno, a jeden ze strażaków po ewakuacji ofiary zasłabł i trafił do szpitala.",
-   "tresc": [
-    "W sobotę 28 listopada 2026 około 14:01 straż w Forney (Teksas) dojechała do parterowego domu, który był w gęstym dymie i ogniu. Po informacji, że w środku jest mieszkaniec, rozpoczęto poszukiwanie i gaszenie jednocześnie.",
-    "Ratownicy znaleźli mężczyznę zamkniętego w łazience i wyciągnęli go przez okno. Dostał natychmiastową pomoc i trafił do szpitala. Jeden ze strażaków uczestniczących w ratunku stracił przytomność krótko po akcji i został przewieziony śmigłowcem do szpitala. Według straży został już wypisany i odpoczywa w domu. Przyczynę pożaru bada Fire Marshal's Office."
-   ],
-   "wniosek": "Po wyczerpującej akcji ratunkowej strażak też jest poszkodowanym - przegrzanie, dym i wysiłek mogą dać skutek po kilku minutach.",
-   "praktyka": "Po akcji w ogniu zadbaj o szybką rotację, odpoczynek i obserwację zespołu. Zalecenie ogólne - przy objawach zasłabnięcia, zawrotów głowy czy bólu głowy traktuj to jak podejrzenie zatrucia dymem i wezwij ZRM.",
-   "tematy": [
-    "ratowanie",
-    "strażak poszkodowany",
-    "dym"
-   ],
-   "powiazane": [
-    "Spalanie i pożar",
-    "Tlenek węgla (czad)"
-   ],
-   "zrodla": [
-    [
-     "Firefighter Close Calls",
-     "https://www.firefighterclosecalls.com/firefighter-goes-unconscious-after-making-rescue-texas/"
-    ]
-   ]
-  },
-  {
-   "id": "2026-11-29-london-zepa01-elektryczny-woz",
-   "data": "2026-11-28",
-   "kraj": "Wielka Brytania",
-   "etykieta": "MEDIA",
-   "naglowek": "LONDYN - WÓZ BEZ SPALIN",
-   "tytul": "Rok testów elektryczno-hybrydowego wozu gaśniczego: 1500 wyjazdów bez uruchomienia silnika",
-   "zajawka": "London Fire Brigade zakończyła 12-miesięczną próbę wozu ZEPA01. Wyjeżdżał do pożarów i miejscowych zagrożeń, w tym do dużej akcji w magazynie.",
-   "tresc": [
-    "ZEPA01 (Zero Emission Pumping Appliance) trafił do jednostki Hammersmith w październiku 2025 roku. Przez rok pojechał do ponad 1500 zdarzeń, w tym do 141 pożarów i 393 miejscowych zagrożeń. Brał udział w pożarze magazynu w dzielnicy Brent, gdzie pracowało 25 zastępów. Według LFB każdy wyjazd obsłużono wyłącznie z akumulatorów, bez uruchamiania silnika spalinowego. Zasięg to około 320 km, a ciągłe podawanie wody może trwać do 4 godzin.",
-    "Wóz zbudowano z firmami Emergency One i Babcock Critical Services. Kolejny krok to pojazd ZEPAV2V, który ma doładowywać wóz pracujący na miejscu z innego pojazdu (vehicle-to-vehicle), bo problemem są wielogodzinne akcje. Źródło podaje oszczędność około 17 ton CO2 względem wozu z dieslem."
-   ],
-   "wniosek": "Napęd elektryczny sprawdził się w mieście, ale otwarte pytanie to zasilanie przy długich akcjach - dlatego Londyn robi doładowanie między pojazdami.",
-   "praktyka": "Przy planowaniu zaopatrzenia wodnego i ćwiczeń pamiętaj, że to nowy typ sprzętu: pytaj, jak długo wóz pracuje na pompie i jak go bezpiecznie zasilić. Dane z jednego miasta nie przenoszą się 1:1 na nasze warunki.",
-   "tematy": [
-    "technika",
-    "wozy"
-   ],
-   "powiazane": [
-    "Woda do gaszenia",
-    "Akumulatory i baterie"
-   ],
-   "zrodla": [
-    [
-     "Remiza.pl",
-     "https://remiza.pl/elektryczno-hybrydowy-woz-strazacki-po-rocznych-testach-w-londynie/"
-    ]
-   ]
   }
  ],
  "faktmit": [
@@ -2872,6 +2840,18 @@
   }
  ],
  "przepisy": [
+  {
+   "status": "WAŻNE",
+   "tytul": "Najem krótkoterminowy: opinia ppoż. do zgłoszenia obiektu (ustawa z 19.11.2026, Dz.U. poz. 1775)",
+   "tresc": "Ustawa o zmianie ustawy o usługach hotelarskich ogłoszona 23.12.2026 wchodzi w życie 7.01.2027 (większość przepisów). Do zgłoszenia obiektu do ewidencji wójta (burmistrza) trzeba dołączyć oświadczenie o spełnieniu wymagań oraz opinię osoby uprawnionej do czynności z zakresu ochrony ppoż. (art. 4 ust. 2a ustawy o ochronie ppoż.), potwierdzającą wymagania przeciwpożarowe. Dla obiektów oddanych do użytkowania przed wejściem ustawy w życie, wpisanych do ewidencji lub zgłoszonych do 1.01.2029, oświadczenie i opinię składa się do 1.01.2030. Art. 35 ust. 2a: wymagania ppoż. uznaje się za spełnione, gdy usługi są w nie więcej niż 6 lokalach, do 30 miejsc noclegowych (w domu jednorodzinnym do 15 w nie więcej niż 6 pokojach), do 25 m wysokości, i budynek, strefa oraz drogi ewakuacyjne spełniają przepisy, a ewakuacja jest szybka i bezpieczna.",
+   "opowiedz": "Od 7 stycznia 2027 roku obowiązuje nowa ustawa o najmie krótkoterminowym. Kto chce wynajmować pokoje lub mieszkania turystom, musi zgłosić obiekt do gminy i dołączyć opinię osoby uprawnionej do czynności z zakresu ochrony przeciwpożarowej. Obiekty już działające mają czas na te dokumenty do 1 stycznia 2030 roku, jeśli zgłoszą się do 1 stycznia 2029. Do tego czasu w pokojach mają być czujki dymu, a w każdym lokalu gaśnice.",
+   "zrodla": [
+    [
+     "Dz.U. 2026 poz. 1775",
+     "https://api.sejm.gov.pl/eli/acts/DU/2026/1775/text.pdf"
+    ]
+   ]
+  },
   {
    "status": "WAŻNE",
    "tytul": "Nowe warunki techniczne budynków obowiązują od 1.12.2026",
@@ -3134,6 +3114,11 @@
  ],
  "czywiesz": [
   {
+   "tekst": "W angielskim Telford sprawca wsunął przez otwór na listy w drzwiach łatwopalną ciecz i podpalił wejście do domu, w którym spała pięcioosobowa rodzina. Około czwartej nad ranem alarm czujki obudził jedną z mieszkanek. Korytarz był zadymiony, więc rodzina uciekła tylnymi drzwiami, a zamknięte drzwi wewnętrzne ograniczyły rozchodzenie się dymu.",
+   "zrodlo": "Przegląd Pożarniczy 12/2026, A. Radlak",
+   "link": "https://www.ppoz.pl/czytelnia/za-granica/Czujka-ktora-daje-czas-Zagraniczne-doswiadczenia/idn:3493"
+  },
+  {
    "tekst": "Gdy w Balicach Boeing 737 ugrzązł poza pasem, czescy strażacy z lotniska w Ostrawie unieśli jego dziób niskociśnieniowymi poduszkami pneumatycznymi, a ogon zabezpieczono pasami przymocowanymi do ciężkich wozów lotniskowych. Cała operacja wydobycia trwała około ośmiu godzin.",
    "zrodlo": "Remiza.pl, 27.12.2026",
    "link": "https://remiza.pl/boeing-737-wypadl-z-pasa-w-balicach-jest-raport-pkbwl/"
@@ -3194,10 +3179,6 @@
   {
    "tekst": "Elektryki palą się w Polsce rzadziej, niż się wydaje: w 9 miesięcy 2026 r. było 44 pożary aut elektrycznych przy ponad 7400 pożarów spalinowych. W większości przypadków nie paliła się nawet bateria.",
    "zrodlo": "https://remiza.pl/pozary-aut-elektrycznych-w-polsce-wskaznik-spadl-o-blisko-26-procent/"
-  },
-  {
-   "tekst": "W Namur (Belgia) strażakowi na kark spadła metalowa belka - pożar ratusza w remoncie, noc z 28 na 29 listopada 2026. Hełm nie chroni przed wszystkim: przy akcjach w obiektach w remoncie i konstrukcjach częściowo zdemontowanych liczy się też ocena stropów i dachu przed wejściem.",
-   "zrodlo": "https://www.firefighterclosecalls.com/firefighter-seriously-injured-at-town-hall-fire-brussels-belgium/"
   }
  ],
  "terminy": [
@@ -3226,6 +3207,19 @@
     ]
    ],
    "opowiedz": "Od 31 grudnia 2026 r. nowe sklepy, szkoły, biura i inne budynki niemieszkalne powyżej 250 m² mają mieć panele albo kolektory słoneczne. Istniejące powyżej 500 m² dostają ten obowiązek dopiero przy większym remoncie. Jeśli się to technicznie nie da albo nie zwróci w 15 lat, wymogu nie ma. Dla straży oznacza to więcej budynków z panelami na dachu."
+  },
+  {
+   "data": "2027-01-07",
+   "tytul": "Najem krótkoterminowy: nowe zasady, opinia ppoż.",
+   "opis": "Wchodzi w życie ustawa zmieniająca ustawę o usługach hotelarskich (Dz.U. 2026 poz. 1775).",
+   "wiecej": "Do zgłoszenia obiektu do ewidencji gminy dołącza się opinię osoby uprawnionej do czynności z zakresu ochrony ppoż. Obiekty już istniejące mają czas do 1.01.2030 na oświadczenie i opinię, jeśli są wpisane lub zgłoszone do 1.01.2029. Część przepisów (m.in. strefy bez najmu i uchwały wspólnot) wchodzi w życie 1.01.2028.",
+   "opowiedz": "Od 7 stycznia 2027 roku zmieniają się zasady wynajmu pokoi i mieszkań turystom. Właściciel zgłasza obiekt do gminy i dołącza opinię osoby uprawnionej do spraw ochrony przeciwpożarowej. Kto już wynajmuje, ma na te dokumenty czas do 1 stycznia 2030 roku, jeśli zgłosi się do 1 stycznia 2029.",
+   "zrodla": [
+    [
+     "Dz.U. 2026 poz. 1775",
+     "https://api.sejm.gov.pl/eli/acts/DU/2026/1775/text.pdf"
+    ]
+   ]
   },
   {
    "data": "2027-01-26",
@@ -3387,6 +3381,16 @@
   }
  ],
  "pytania": [
+  {
+   "p": "Co pokazują statystyki PSP z tegorocznych świąt?",
+   "o": "W dniach 24-27 grudnia 2026 było 769 pożarów, w których zginęło pięć osób, oraz 53 interwencje przy tlenku węgla z 24 poszkodowanymi.",
+   "data": "2026-12-29"
+  },
+  {
+   "p": "Dlaczego po ugaszeniu pożaru nie wolno lekceważyć dogaszania?",
+   "o": "W Naugatuck ogień wrócił po kilku godzinach, a strażak wpadł przez osłabioną podłogę do piwnicy. Sprawdzaj nośność i zostaw dozór.",
+   "data": "2026-12-29"
+  },
   {
    "p": "Dlaczego w domach opieki ewakuacja jest trudniejsza niż w zwykłym budynku?",
    "o": "Wielu mieszkańców nie przemieści się sama. W Porto Belo (Brazylia) większość z 14 ofiar miała ograniczoną ruchomość, a ogień rozwijał się bardzo szybko. Liczy się liczba personelu w nocy i wczesne wykrycie.",
@@ -3686,16 +3690,6 @@
    "p": "Czy elektryczny wóz gaśniczy da radę w prawdziwych akcjach?",
    "o": "W Londynie ZEPA01 przez rok pojechał do ponad 1500 zdarzeń, w tym 141 pożarów, wyłącznie na akumulatorach. Wyzwanie to długie akcje - pracują nad doładowaniem wozu z drugiego pojazdu.",
    "data": "2026-11-29"
-  },
-  {
-   "p": "Czemu balkony z drewna są groźne w domu wielorodzinnym?",
-   "o": "Ogień z jednego balkonu przechodzi po konstrukcji na sąsiednie lokale i pod dach. W Hofkirchen (Austria) w ten sposób stanęło 29 mieszkań, ewakuowano około 60 osób.",
-   "data": "2026-11-28"
-  },
-  {
-   "p": "Jaki jest najgroźniejszy moment akcji, który często pomijamy w szkoleniu?",
-   "o": "Dojazd. W Weymouth (USA) wóz przewrócił się w drodze do pożaru, czterech strażaków trafiło do szpitala.",
-   "data": "2026-11-28"
   }
  ],
  "raporty": [
@@ -4026,6 +4020,12 @@
  },
  "tipy": [
   {
+   "tytul": "Zamknięte drzwi na noc ograniczają dym",
+   "tresc": "W opisanym w Przeglądzie Pożarniczym pożarze w Telford rodzinie pomogły dwie rzeczy: czujka, która obudziła domownika, i zamknięte drzwi wewnętrzne, które spowolniły dym. Sprawdzaj przy kontroli, czy alarm czujki jest słyszalny w sypialniach przy zamkniętych drzwiach.",
+   "przepis": "",
+   "dla": "inspektor"
+  },
+  {
    "tytul": "Przy rozpoznaniu źródeł promieniowania: odległość, czas, osłona",
    "tresc": "Na przesyłce z żółtym znakiem klasy 7 lub przy piszczącym dozymetrze kieruj się trzema zasadami: trzymaj dystans, skracaj czas przebywania, używaj osłony. Przy dwukrotnie mniejszej odległości dawka rośnie czterokrotnie. Maska z filtrem FFP3 chroni przed pyłem z cząstkami alfa.",
    "przepis": "",
@@ -4109,13 +4109,6 @@
    "tresc": "Strona wejścia, piętro, najbliższe okno. W MAYDAY to pierwsze, o co zapyta dowódca - w Buffalo strażak nie wiedział, gdzie jest.",
    "przepis": "",
    "dla": "strażak"
-  },
-  {
-   "tytul": "MAYDAY z położeniem",
-   "tresc": "Ćwicz meldunek: piętro, strona budynku, przy czym jestem. Przed wejściem zapamiętaj stronę wejścia.",
-   "przepis": "",
-   "dla": "strażak",
-   "zrodlo": "Buffalo, 16.11.2026"
   }
  ],
  "baterie": [

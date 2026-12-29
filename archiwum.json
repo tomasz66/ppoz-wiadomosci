@@ -2,6 +2,127 @@
  "opis": "Baza wiedzy - wpisy przeniesione z wiadomosci.json. Nic stąd nie jest usuwane.",
  "wydarzenia": [
   {
+   "id": "2026-12-01-coventry-propan-rv",
+   "data": "2026-11-28",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "COVENTRY - PROPAN W POŻARZE KAMPERA",
+   "tytul": "Pożar kampera: dwie butle z propanem odpuszczały przez zawory, strażacy chłodzili z dystansu",
+   "zajawka": "Dojazd, chłodzenie wodą z bezpiecznej odległości i dopiero potem gaszenie - akcja zakończona w ok. 20 minut.",
+   "tresc": [
+    "W sobotę 28 listopada 2026 ok. 18:30 straż w Coventry (Connecticut) została wezwana do pożaru kampera. Po przyjeździe dwie butle z propanem odpuszczały gaz przez zawory bezpieczeństwa. Dowódca opisał, że strażacy zastosowali podejście powolne i metodyczne: najpierw chłodzili kampera wodą z bezpiecznej odległości, żeby zmniejszyć zagrożenie, a dopiero potem przystąpili do gaszenia.",
+    "Pożar ugaszono ok. 20 minut po przybyciu pierwszego zastępu, dogaszanie skończono ok. 19:40. W środku nikogo nie znaleziono, kamper uznano za całkowicie zniszczony. Według oficjalnych informacji pożar wygląda na przypadkowy, ale miejsce jego powstania nadal badano."
+   ],
+   "wniosek": "Butla z propanem w ogniu to zagrożenie, które daje się opanować spokojnym chłodzeniem z dystansu - bez pośpiechu.",
+   "praktyka": "Strażaku: przy pożarze z butlami LPG najpierw ustal, ile ich jest i czy zawory odpuszczają, chłodź wodą z osłony i trzymaj ludzi poza osią zaworu. Inspektorze: przy kamperach, przyczepach i wiatach z butlami pytaj o miejsce ich składowania i odległość od źródeł ognia.",
+   "tematy": [
+    "propan",
+    "butle LPG",
+    "kamper"
+   ],
+   "powiazane": [
+    "Butle LPG",
+    "Propan-butan",
+    "Spalanie i pożar"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (CT Insider)",
+     "https://www.fireengineering.com/firefighting/rv-destroyed-in-ct-fire-after-propane-tanks-begin-venting/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-11-30-lawrence-szpital-noworodki",
+   "data": "2026-11-28",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "LAWRENCE (MASSACHUSETTS) - SZPITAL",
+   "tytul": "Dym na oddziale położniczym: ewakuacja 15 matek i 15 niemowląt",
+   "zajawka": "Pożar w pokoju na drugim piętrze szpitala w Lawrence. Wyprowadzono 30 osób, wśród nich pięcioro noworodków z oddziału neonatologii. Nikt nie został ranny.",
+   "tresc": [
+    "W sobotę 28 listopada 2026 około 11:53 straż w Lawrence dostała zgłoszenie o silnym zadymieniu w budynku Russell w szpitalu Lawrence General Hospital. Zadziałał też alarm pożarowy szpitala. Na miejscu strażacy znaleźli zadymiony pokój na drugim piętrze i przy pomocy kamery termowizyjnej odnaleźli źródło pożaru.",
+    "Ze względu na jego położenie ewakuowano 15 matek i 15 niemowląt, w tym pięcioro z oddziału noworodkowego. Ewakuację prowadzili pracownicy szpitala wspólnie ze strażakami. Pożar ugaszono z pomocą jednostek z trzech sąsiednich miejscowości. Według szefa straży nikt nie odniósł obrażeń, a część budynku pozostanie wyłączona co najmniej 24 godziny na czyszczenie po zadymieniu."
+   ],
+   "wniosek": "W szpitalu nie ewakuuje się wszystkich naraz - ewakuacja pacjentów niesamodzielnych to zadanie personelu wraz ze strażą i trzeba to wcześniej przećwiczyć.",
+   "praktyka": "Inspektorze: sprawdź, czy instrukcja bezpieczeństwa pożarowego szpitala opisuje ewakuację noworodków i pacjentów leżących oraz czy personel ćwiczył to z jednostką PSP. Dym rozchodzi się szybciej niż ogień, więc liczy się wczesne wykrycie i podział na strefy.",
+   "tematy": [
+    "szpital",
+    "ewakuacja",
+    "noworodki"
+   ],
+   "powiazane": [
+    "Ewakuacja",
+    "Czujki i SSP",
+    "Strefy pożarowe"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (za masslive.com)",
+     "https://www.fireengineering.com/firefighting/30-infants-and-mothers-evacuated-after-fire-at-ma-hospital/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-11-30-forney-ratunek-przez-okno",
+   "data": "2026-11-28",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "FORNEY (TEKSAS) - RATUNEK Z ŁAZIENKI",
+   "tytul": "Wyciągnęli mieszkańca przez okno łazienki, strażak stracił przytomność po akcji",
+   "zajawka": "Dom w ogniu, lokator zamknięty w łazience. Ratownicy wyprowadzili go przez okno, a jeden ze strażaków po ewakuacji ofiary zasłabł i trafił do szpitala.",
+   "tresc": [
+    "W sobotę 28 listopada 2026 około 14:01 straż w Forney (Teksas) dojechała do parterowego domu, który był w gęstym dymie i ogniu. Po informacji, że w środku jest mieszkaniec, rozpoczęto poszukiwanie i gaszenie jednocześnie.",
+    "Ratownicy znaleźli mężczyznę zamkniętego w łazience i wyciągnęli go przez okno. Dostał natychmiastową pomoc i trafił do szpitala. Jeden ze strażaków uczestniczących w ratunku stracił przytomność krótko po akcji i został przewieziony śmigłowcem do szpitala. Według straży został już wypisany i odpoczywa w domu. Przyczynę pożaru bada Fire Marshal's Office."
+   ],
+   "wniosek": "Po wyczerpującej akcji ratunkowej strażak też jest poszkodowanym - przegrzanie, dym i wysiłek mogą dać skutek po kilku minutach.",
+   "praktyka": "Po akcji w ogniu zadbaj o szybką rotację, odpoczynek i obserwację zespołu. Zalecenie ogólne - przy objawach zasłabnięcia, zawrotów głowy czy bólu głowy traktuj to jak podejrzenie zatrucia dymem i wezwij ZRM.",
+   "tematy": [
+    "ratowanie",
+    "strażak poszkodowany",
+    "dym"
+   ],
+   "powiazane": [
+    "Spalanie i pożar",
+    "Tlenek węgla (czad)"
+   ],
+   "zrodla": [
+    [
+     "Firefighter Close Calls",
+     "https://www.firefighterclosecalls.com/firefighter-goes-unconscious-after-making-rescue-texas/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-11-29-london-zepa01-elektryczny-woz",
+   "data": "2026-11-28",
+   "kraj": "Wielka Brytania",
+   "etykieta": "MEDIA",
+   "naglowek": "LONDYN - WÓZ BEZ SPALIN",
+   "tytul": "Rok testów elektryczno-hybrydowego wozu gaśniczego: 1500 wyjazdów bez uruchomienia silnika",
+   "zajawka": "London Fire Brigade zakończyła 12-miesięczną próbę wozu ZEPA01. Wyjeżdżał do pożarów i miejscowych zagrożeń, w tym do dużej akcji w magazynie.",
+   "tresc": [
+    "ZEPA01 (Zero Emission Pumping Appliance) trafił do jednostki Hammersmith w październiku 2025 roku. Przez rok pojechał do ponad 1500 zdarzeń, w tym do 141 pożarów i 393 miejscowych zagrożeń. Brał udział w pożarze magazynu w dzielnicy Brent, gdzie pracowało 25 zastępów. Według LFB każdy wyjazd obsłużono wyłącznie z akumulatorów, bez uruchamiania silnika spalinowego. Zasięg to około 320 km, a ciągłe podawanie wody może trwać do 4 godzin.",
+    "Wóz zbudowano z firmami Emergency One i Babcock Critical Services. Kolejny krok to pojazd ZEPAV2V, który ma doładowywać wóz pracujący na miejscu z innego pojazdu (vehicle-to-vehicle), bo problemem są wielogodzinne akcje. Źródło podaje oszczędność około 17 ton CO2 względem wozu z dieslem."
+   ],
+   "wniosek": "Napęd elektryczny sprawdził się w mieście, ale otwarte pytanie to zasilanie przy długich akcjach - dlatego Londyn robi doładowanie między pojazdami.",
+   "praktyka": "Przy planowaniu zaopatrzenia wodnego i ćwiczeń pamiętaj, że to nowy typ sprzętu: pytaj, jak długo wóz pracuje na pompie i jak go bezpiecznie zasilić. Dane z jednego miasta nie przenoszą się 1:1 na nasze warunki.",
+   "tematy": [
+    "technika",
+    "wozy"
+   ],
+   "powiazane": [
+    "Woda do gaszenia",
+    "Akumulatory i baterie"
+   ],
+   "zrodla": [
+    [
+     "Remiza.pl",
+     "https://remiza.pl/elektryczno-hybrydowy-woz-strazacki-po-rocznych-testach-w-londynie/"
+    ]
+   ]
+  },
+  {
    "id": "2026-12-01-dortmund-flexifoam",
    "data": "2026-11-27",
    "kraj": "Niemcy",
@@ -1219,6 +1340,16 @@
  ],
  "pytania": [
   {
+   "p": "Czemu balkony z drewna są groźne w domu wielorodzinnym?",
+   "o": "Ogień z jednego balkonu przechodzi po konstrukcji na sąsiednie lokale i pod dach. W Hofkirchen (Austria) w ten sposób stanęło 29 mieszkań, ewakuowano około 60 osób.",
+   "data": "2026-11-28"
+  },
+  {
+   "p": "Jaki jest najgroźniejszy moment akcji, który często pomijamy w szkoleniu?",
+   "o": "Dojazd. W Weymouth (USA) wóz przewrócił się w drodze do pożaru, czterech strażaków trafiło do szpitala.",
+   "data": "2026-11-28"
+  },
+  {
    "p": "Jak dym może rozejść się po budynku, jeśli pożar jest tylko w bramie?",
    "o": "Przez instalację wentylacyjną. W Essen wentylacja rozwiozła dym z przejazdu bramowego po całym domu i odcięła czterech lokatorów od wyjścia. Ważne: klapy odcinające i wyłączanie wentylacji po wykryciu pożaru.",
    "data": "2026-11-27"
@@ -1341,6 +1472,14 @@
  ],
  "tipy": [
   {
+   "tytul": "MAYDAY z położeniem",
+   "tresc": "Ćwicz meldunek: piętro, strona budynku, przy czym jestem. Przed wejściem zapamiętaj stronę wejścia.",
+   "przepis": "",
+   "dla": "strażak",
+   "zrodlo": "Buffalo, 16.11.2026",
+   "zarchiwizowano": "2026-12-29"
+  },
+  {
    "tytul": "Czad - mierz od wejścia",
    "tresc": "Przy wezwaniu do osoby nieprzytomnej w łazience - detektor wielogazowy od progu, zanim zdejmiecie maski.",
    "przepis": "",
@@ -1389,6 +1528,11 @@
   }
  ],
  "czywiesz": [
+  {
+   "tekst": "W Namur (Belgia) strażakowi na kark spadła metalowa belka - pożar ratusza w remoncie, noc z 28 na 29 listopada 2026. Hełm nie chroni przed wszystkim: przy akcjach w obiektach w remoncie i konstrukcjach częściowo zdemontowanych liczy się też ocena stropów i dachu przed wejściem.",
+   "zrodlo": "https://www.firefighterclosecalls.com/firefighter-seriously-injured-at-town-hall-fire-brussels-belgium/",
+   "zarchiwizowano": "2026-12-29"
+  },
   {
    "tekst": "Osobisty detektor CO strażaka potrafi zadziałać już przy otwarciu drzwi. W listopadzie 2026 w Kehl (Niemcy) alarmy zawyły od razu po otwarciu mieszkania, w którym zginęło pięć osób. Nosimy je także na „drobnych” zgłoszeniach.",
    "zrodlo": "https://www.feuerwehrmagazin.de/nachrichten/fuenf-tote-in-wohnung-co-warnmelder-loesen-bereits-bei-tueroeffnung-aus-146034",

@@ -1,18 +1,44 @@
 {
- "sprawdzono": "2026-12-28",
+ "sprawdzono": "2026-12-29",
  "ile_aktow": 24,
  "zmiany": [
   {
    "id": "DU/2026/1775",
-   "rodzaj": "NOWY AKT",
+   "rodzaj": "ZMIANA",
    "data": "2026-12-23",
    "od": "2027-01-07",
    "tytul": "Ustawa z dnia 19 listopada 2026 r. o zmianie ustawy o usługach hotelarskich oraz usługach pilotów wycieczek i przewodników turystycznych oraz niektórych innych ustaw",
-   "dotyczy": [],
+   "dotyczy": [
+    {
+     "eli": "DU/1971/114",
+     "nazwa": "Kodeks wykroczeń (art. 82)",
+     "od": "2027-01-07"
+    },
+    {
+     "eli": "DU/1997/884",
+     "nazwa": "Usługi hotelarskie (najem krótkoterminowy)",
+     "od": "2027-01-07"
+    }
+   ],
    "glowny": true,
    "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001775",
    "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1775/text.pdf",
-   "wykryto": "2026-12-28"
+   "wykryto": "2026-12-28",
+   "krotko": "Najem krótkoterminowy: opinia ppoż.",
+   "co": "Ustawa zmienia ustawę o usługach hotelarskich. Większość przepisów wchodzi w życie po 14 dniach od ogłoszenia, czyli 7 stycznia 2027. Część (art. 1 pkt 5, 6 w zakresie art. 40 ust. 4d pkt 1 i ust. 4e, pkt 10 w zakresie art. 44b oraz art. 3) wchodzi 1 stycznia 2028.",
+   "punkty": [
+    "Art. 39 ust. 3: do zgłoszenia obiektu do ewidencji wójta (burmistrza) dołącza się m.in. oświadczenie o spełnieniu wymagań oraz opinię osoby uprawnionej do czynności z zakresu ochrony ppoż. (art. 4 ust. 2a ustawy o ochronie ppoż.).",
+    "Art. 35 ust. 2a: wymagania ppoż. uznaje się za spełnione, gdy usługi są w nie więcej niż 6 lokalach, do 30 miejsc noclegowych (dom jednorodzinny: do 15 w nie więcej niż 6 pokojach), na kondygnacjach do 25 m, a budynek, strefa i drogi ewakuacyjne spełniają przepisy i umożliwiają szybką ewakuację.",
+    "Art. 6 ust. 4 ustawy zmieniającej: obiekty oddane przed wejściem ustawy, wpisane do ewidencji albo zgłoszone do 1.01.2029, składają oświadczenie i opinię do 1.01.2030.",
+    "Art. 6 ust. 5: do tego czasu limity z art. 35 ust. 2a pkt 1 nie obowiązują, jeśli drogi ewakuacyjne i pokoje z kuchniami mają autonomiczne czujki dymu lub SSP, a każdy lokal gaśnice, najdłużej do 1.01.2030.",
+    "Art. 40 ust. 4a-4c: kontrole mogą wszcząć zgłoszenia sąsiadów lub wspólnoty. Obiekt, który nie spełnia wymagań ppoż., wójt wykreśla z ewidencji.",
+    "Art. 44 ust. 3: regulamin porządkowy obiektu z m.in. numerem ID i telefonem do osoby odpowiedzialnej, wywieszony w widocznym miejscu."
+   ],
+   "przyklad": "Właścicielka trzech apartamentów w kamienicy zgłasza je do gminy po 7 stycznia 2027. Do zgłoszenia dołącza opinię osoby uprawnionej do czynności z zakresu ochrony przeciwpożarowej oraz oświadczenie.",
+   "dla": "To nowe źródło zleceń: opinie ppoż. dla właścicieli lokali na wynajem. Zapytaj klienta, ile ma lokali i miejsc noclegowych, czy ma czujki i gaśnice oraz jak wygląda droga ewakuacyjna. Przed wystawieniem opinii sprawdź wymagania w rozporządzeniu wydanym na podstawie art. 45 pkt 4 ustawy.",
+   "podsumowanie": "Od 7 stycznia 2027 zgłoszenie obiektu do wynajmu krótkoterminowego wymaga opinii ppoż., a istniejące obiekty mają czas do 1.01.2030.",
+   "opowiedz": "Od 7 stycznia 2027 roku zmieniają się zasady krótkiego wynajmu pokoi i mieszkań dla turystów. Kto zgłasza obiekt do gminy, musi dołączyć opinię osoby uprawnionej do spraw ochrony przeciwpożarowej oraz oświadczenie o spełnieniu wymagań. Kto już wynajmuje i jest wpisany do ewidencji albo zgłosi się do 1 stycznia 2029, ma czas na te dokumenty do 1 stycznia 2030 roku. Do tego czasu w pokojach mają być czujki dymu, a w każdym lokalu gaśnice.",
+   "wazne": true
   },
   {
    "id": "DU/2026/1729",
