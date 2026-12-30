@@ -1,6 +1,51 @@
 {
- "aktualizacja": "2026-12-30T05:06+00:00",
+ "aktualizacja": "2026-12-30T12:09+00:00",
  "wpisy": [
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "90 tysięcy punktów schronienia. Ale czy w razie alarmu ktoś otworzy nam drzwi?",
+   "link": "https://remiza.pl/90-tysiecy-punktow-schronienia-ale-czy-w-razie-alarmu-ktos-otworzy-nam-drzwi/",
+   "data": "2026-12-30T12:06+00:00",
+   "opis": "Jutro upływa termin oznakowania punktów schronienia wyznaczonych przed 30 września. Jeszcze dwa tygodnie temu wiceminister Wiesław Leśniakiewicz mówił, że sukcesem byłoby oznakowanie połowy obiektów. Zajrzałem więc do wykazu Państwowej Straży Pożarnej. Spośród"
+  },
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Spór o polskie wozy strażackie. Ukraińska DSNS odpowiada na zarzuty",
+   "link": "https://remiza.pl/spor-o-polskie-wozy-strazackie-ukrainska-dsns-odpowiada-na-zarzuty/",
+   "data": "2026-12-30T11:35+00:00",
+   "opis": "Ukraińska DSNS odpowiada na zarzuty firmy Pozhmashina w sprawie polskich wozów strażackich i ujawnia dane dotyczące zamówień."
+  },
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Janów Podlaski. Strażacy przyszli rozmawiać, gmina przyszła po podpis",
+   "link": "https://remiza.pl/janow-podlaski-strazacy-przyszli-rozmawiac-gmina-przyszla-po-podpis/",
+   "data": "2026-12-30T09:10+00:00",
+   "opis": "Gmina Janów Podlaski poinformowała o sześciu podpisanych umowach z OSP. Jak przebiegało spotkanie z jedyną jednostką, z którą nie zawarto umowy? Strażacy chcieli rozmawiać o konkretnych zapisach, urząd pozostał przy swoim wzorze."
+  },
+  {
+   "zrodlo": "Fire & Safety Journal Americas",
+   "kraj": "Świat",
+   "typ": "technologie",
+   "tytul": "CONAF deploys 700 workers for wildfire prevention across Chile’s Ñuble Region",
+   "link": "https://fireandsafetyjournalamericas.com/conaf-wildfire-prevention/",
+   "data": "2026-12-30T09:00+00:00",
+   "opis": "Chile&#8217;s National Forestry Corporation (CONAF) is deploying crews through its Emergency Employment Program (PEE) to reduce wildfire risks in rural communities, including the commune of Cobquecura. The work forms part of a wider wildfire prevention plan ru"
+  },
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Pożar zakładu Contimax w Bochni. Biegli wskazali prawdopodobną przyczynę",
+   "link": "https://remiza.pl/pozar-contimax-bochnia-przyczyna-ustalenia-bieglych/",
+   "data": "2026-12-30T08:37+00:00",
+   "opis": "Śledczy przedstawili nowe ustalenia dotyczące pożaru zakładu Contimax w Bochni. Biegli wskazali najbardziej prawdopodobną przyczynę zdarzenia."
+  },
   {
    "zrodlo": "Fire Law Blog",
    "kraj": "USA",
@@ -137,15 +182,6 @@
    "opis": "How do you prepare firefighters and company officers to make decisions under pressure when the conditions are anything but predictable?"
   },
   {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Wypadek na przejeździe niedaleko Płocka. Jedna osoba nie żyje",
-   "link": "https://remiza.pl/wypadek-na-przejezdzie-niedaleko-plocka-jedna-osoba-nie-zyje/",
-   "data": "2026-12-29T12:09+00:00",
-   "opis": "Jedna osoba zginęła w wypadku, do którego doszło we wtorek rano na przejeździe kolejowym niedaleko Płocka. Zdarzenie miało miejsce po godzinie siódmej w miejscowości Bronowo-Zalesie. Według wstępnych ustaleń płockich policjantów, kierujący cysterną prawdopodob"
-  },
-  {
    "zrodlo": "International Fire & Safety Journal",
    "kraj": "Świat",
    "typ": "technologie",
@@ -153,15 +189,6 @@
    "link": "https://internationalfireandsafetyjournal.com/10-fire-appliances-brighton/",
    "data": "2026-12-29T11:12+00:00",
    "opis": "Multiple fire appliances required for Boxing Day fire Ten fire appliances attended a residential fire at Belgrave Place in Brighton after firefighters were called to the incident shortly after midnight. Fire crews were called at 00:14, with ten appliances in a"
-  },
-  {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Szczęśniak odpowiada Ukraińcom. Spór o wozy strażackie",
-   "link": "https://remiza.pl/szczesniak-odpowiada-ukraincom-wozy-strazackie/",
-   "data": "2026-12-29T10:50+00:00",
-   "opis": "Szczęśniak Pojazdy Specjalne odpowiada na zarzuty ukraińskiej firmy Pozhmashina dotyczące dostawy 31 polskich samochodów ratowniczo-gaśniczych."
   },
   {
    "zrodlo": "CNBOP-PIB",
@@ -189,24 +216,6 @@
    "link": "https://fireandsafetyjournalamericas.com/petaluma-fire-chief-retires/",
    "data": "2026-12-29T09:00+00:00",
    "opis": "Petaluma Fire Department Chief Jeff Schach is set to retire at the end of the year, following more than 26 years with the California department and four years as its chief. City Manager Peggy Flynn announced Schach’s retirement on December 2, with city officia"
-  },
-  {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Dlaczego polskie wojsko nie zestrzeliwuje rosyjskich rakiet i dronów? Generał wyjaśnia",
-   "link": "https://remiza.pl/dlaczego-polskie-wojsko-nie-zestrzeliwuje-rosyjskich-rakiet-i-dronow/",
-   "data": "2026-12-29T08:39+00:00",
-   "opis": "Rosyjskie rakiety i bezzałogowce naruszają polską przestrzeń powietrzną, a część z nich spada na terytorium naszego kraju. Dlaczego pomimo zaangażowania polskich i sojuszniczych sił zbrojnych nie udaje się ich zneutralizować? O przyczynach, ograniczeniach i pr"
-  },
-  {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Kadimex nowym dystrybutorem WEBER RESCUE SYSTEMS w Polsce",
-   "link": "https://remiza.pl/kadimex-nowym-dystrybutorem-weber-rescue-systems-w-polsce/",
-   "data": "2026-12-29T07:06+00:00",
-   "opis": "Od grudnia br. warszawska firma Kadimex jest głównym importerem i generalnym dystrybutorem hydraulicznych oraz akumulatorowych narzędzi ratowniczych marki WEBER RESCUE SYSTEMS w Polsce. W magazynie firmy znajduje się już kilkadziesiąt kompletnych zestawów z wa"
   },
   {
    "zrodlo": "Fire Engineering",
@@ -463,7 +472,6 @@
  ],
  "bledy": [
   "Strazacki.pl: HTTPError",
-  "Safety & Fire Technology (CNBOP): URLError",
-  "Pożarnik (YouTube): HTTPError"
+  "Safety & Fire Technology (CNBOP): URLError"
  ]
 }
