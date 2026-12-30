@@ -1,5 +1,5 @@
 {
- "sprawdzono": "2026-12-29",
+ "sprawdzono": "2026-12-30",
  "ile_aktow": 24,
  "zmiany": [
   {
@@ -1049,70 +1049,6 @@
    "punkty": [
     "Uchylono ust. 1 i usunięto z kolejnych ustępów słowo „imienne”.",
     "Wynika to ze zmian w Kodeksie spółek handlowych."
-   ],
-   "dla": "Przepisy o poważnych awariach przemysłowych, czyli część ważna dla ochrony ppoż., nie są przedmiotem tej zmiany.",
-   "podsumowanie": "Zmiana techniczna, którą możesz pominąć."
-  },
-  {
-   "id": "DU/2025/1872",
-   "rodzaj": "ZMIANA",
-   "data": "2025-12-29",
-   "od": "2026-01-29",
-   "tytul": "Ustawa z dnia 4 grudnia 2025 r. o zmianie niektórych ustaw w celu poprawy bezpieczeństwa ruchu drogowego",
-   "dotyczy": [
-    {
-     "eli": "DU/1971/114",
-     "nazwa": "Kodeks wykroczeń (art. 82)",
-     "od": "2026-01-29"
-    },
-    {
-     "eli": "DU/2001/1148",
-     "nazwa": "Kodeks postępowania w sprawach o wykroczenia (mandaty)",
-     "od": "2026-01-29"
-    },
-    {
-     "eli": "DU/1997/553",
-     "nazwa": "Kodeks karny",
-     "od": "2026-01-29"
-    }
-   ],
-   "glowny": false,
-   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001872",
-   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2025/1872/text.pdf",
-   "wykryto": "2026-12-18",
-   "krotko": "Nielegalne wyścigi i zloty samochodowe",
-   "co": "Pakiet przeciwko nielegalnym wyścigom i najgroźniejszym kierowcom. Obowiązuje od 29.01.2026.",
-   "punkty": [
-    "Nowe wykroczenie: organizowanie zlotu samochodowego bez wymaganego zawiadomienia, z grzywną co najmniej 2000 zł (art. 52aa KW).",
-    "Karany jest też udział w takim zlocie i oglądanie nielegalnego wyścigu.",
-    "Rozszerzono obowiązkowe zakazy prowadzenia pojazdów.",
-    "Pokrzywdzony może zostać zawiadomiony, że sprawca dostał prawomocny mandat."
-   ],
-   "dla": "Art. 82, czyli wykroczenia pożarowe, tu się nie zmienił.",
-   "podsumowanie": "Zmiana drogowa. Warto o niej wiedzieć na służbie, ale nie wpływa na pracę inspektora."
-  },
-  {
-   "id": "DU/2025/1863",
-   "rodzaj": "ZMIANA",
-   "data": "2025-12-29",
-   "od": "2026-01-13",
-   "tytul": "Ustawa z dnia 21 listopada 2025 r. o zmianie ustawy o systemie zarządzania emisjami gazów cieplarnianych i innych substancji oraz niektórych innych ustaw",
-   "dotyczy": [
-    {
-     "eli": "DU/2001/627",
-     "nazwa": "Prawo ochrony środowiska (poważne awarie)",
-     "od": "2026-01-13"
-    }
-   ],
-   "glowny": false,
-   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001863",
-   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2025/1863/text.pdf",
-   "wykryto": "2026-12-18",
-   "krotko": "Finansowanie ochrony środowiska",
-   "co": "Poprawiono odwołania w przepisach o finansowaniu ochrony środowiska.",
-   "punkty": [
-    "Zmieniono art. 400b ust. 1 i uchylono art. 401d ust. 3.",
-    "Nie ma tu nowych obowiązków dla właścicieli budynków."
    ],
    "dla": "Przepisy o poważnych awariach przemysłowych, czyli część ważna dla ochrony ppoż., nie są przedmiotem tej zmiany.",
    "podsumowanie": "Zmiana techniczna, którą możesz pominąć."

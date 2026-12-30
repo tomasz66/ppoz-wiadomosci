@@ -1,6 +1,98 @@
 {
- "aktualizacja": "2026-12-29",
+ "aktualizacja": "2026-12-30",
  "wydarzenia": [
+  {
+   "id": "2026-12-29-witowice-hala",
+   "data": "2026-12-29",
+   "kraj": "Polska",
+   "etykieta": "MEDIA",
+   "naglowek": "POŻAR HALI - MAŁOPOLSKA",
+   "tytul": "Witowice: 14 zastępów przy hali z ciężarówkami, oponami i olejami, zablokowana droga 783",
+   "zajawka": "We wtorek po południu zapaliła się hala magazynowo-garażowa w powiecie miechowskim. W środku stały samochody ciężarowe, opony i oleje.",
+   "tresc": [
+    "Według Remiza.pl pożar wybuchł we wtorek 29 grudnia około godz. 15.56 w Witowicach w powiecie miechowskim. Rzecznik małopolskiej PSP kpt. Hubert Ciepły przekazał, że ogniem objęta jest hala o wymiarach około 25 na 20 metrów. W środku były m.in. samochody ciężarowe, opony, wózek widłowy i oleje.",
+    "Do gaszenia skierowano 14 zastępów. Droga wojewódzka nr 783 była zablokowana. Strażacy wyciągnęli na zewnątrz jeden samochód ciężarowy, drugi został w płonącej hali. W chwili publikacji działania trwały, przyczyny nie podano."
+   ],
+   "wniosek": "Hala z pojazdami, oponami i olejami łączy kilka paliw w jednym miejscu. Pożar rozwija się szybko, a dym i rozlane oleje utrudniają dostęp.",
+   "praktyka": "Przy kontroli garaży i hal: oddziel opony i oleje od miejsca parkowania pojazdów, zadbaj o dojazd dla straży i o możliwość szybkiego wyprowadzenia pojazdów. Informacja prasowa, przyczyna niepotwierdzona.",
+   "tematy": [
+    "hala",
+    "garaż",
+    "opony"
+   ],
+   "powiazane": [
+    "Garaże",
+    "Obciążenie ogniowe",
+    "Drogi pożarowe"
+   ],
+   "zrodla": [
+    [
+     "Remiza.pl - Pożar hali w Witowicach",
+     "https://remiza.pl/pozar-hali-witowice-powiat-miechowski/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-29-naugatuck-ponowny-zaplon",
+   "data": "2026-12-29",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "PONOWNY ZAPŁON - CONNECTICUT",
+   "tytul": "Naugatuck: dym na strychu dwie godziny po zakończeniu akcji, strażacy wrócili do bloku",
+   "zajawka": "Pożar ośmiu mieszkań ugaszono, ale po wycofaniu głównych sił ogień rozwinął się na strychu. Wartownik zauważył dym i ściągnął ekipy z powrotem.",
+   "tresc": [
+    "Jak podaje Fire Engineering za Journal Inquirer, pożar w ośmiolokalowym budynku przy Wooster Street w Naugatuck zgłoszono w niedzielę 27 grudnia o 22.20. Ekipy opuściły miejsce o 2.30 w poniedziałek. Przed budynkiem została załoga dyżurna.",
+    "O 4.45 załoga zauważyła dym. Komendant Ken Hanks powiedział, że ogień dostał się na strych i spowodował dodatkowe szkody. Osiem osób zostało bez mieszkań. Jeden strażak spadł podczas działań, według komendanta nic mu nie jest."
+   ],
+   "wniosek": "Ugaszony pożar budynku wielorodzinnego może wrócić na strychu. Wartownik po akcji zadziałał dokładnie po to, żeby to wychwycić.",
+   "praktyka": "Po pożarze: kontrola kamerą termowizyjną przestrzeni stropowych i strychów, wartownik, a przy dużych budynkach ponowna kontrola. Inspektorowi to argument za przegrodami na strychach.",
+   "tematy": [
+    "ponowny zapłon",
+    "strych",
+    "wartownik"
+   ],
+   "powiazane": [
+    "Strefy pożarowe",
+    "Przyczyny pożarów"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering - Naugatuck",
+     "https://www.fireengineering.com/firefighting/eight-displaced-after-naugatuck-condo-fire-prompts-crews-to-return-hours-later/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-28-bochnia-koniec-akcji",
+   "data": "2026-12-28",
+   "kraj": "Polska",
+   "etykieta": "MEDIA",
+   "naglowek": "BOCHNIA - 79 GODZIN AKCJI",
+   "tytul": "Bochnia: akcja przy Contimax trwała 79 godzin, uczestniczyło 836 strażaków i 298 pojazdów",
+   "zajawka": "Zakończyła się akcja po pożarze hali w Bochni. Ogień objął 5500 m kw., obroniono kolejne 3500 m kw. Sprzęt ściągnięto z dziewięciu powiatów.",
+   "tresc": [
+    "Według Remiza.pl działania zakończono w poniedziałek 28 grudnia o 9.35. Rzecznik małopolskiej PSP kpt. Hubert Ciepły podał, że zgłoszenie wpłynęło 25 grudnia o 1.58, a pożar objął 5500 m kw. hali przy ul. Partyzantów. Obroniono 3500 m kw. obiektu.",
+    "W akcji brało udział 836 strażaków PSP i OSP oraz 298 pojazdów z dziewięciu powiatów. Użyto m.in. mobilnego laboratorium, samochodu z zapasem sprzętu ochrony układu oddechowego, drabin mechanicznych, dronów, koparek i robota gaśniczego. Po opanowaniu ognia rozbierano konstrukcje i usuwano materiały palne, a pogorzelisko przelewano wodą, żeby uniknąć ponownego zapłonu. Teren przekazano policji i prokuraturze."
+   ],
+   "wniosek": "Duży pożar hali to kilkudniowa operacja logistyczna. Obronione 3500 m kw. pokazują, że o wyniku decyduje także podział obiektu.",
+   "praktyka": "Przy obiektach produkcyjnych: pytaj o strefy pożarowe, ściany oddzielenia i dojazdy dla dużych sił. Przyczyny pożaru nie podano.",
+   "tematy": [
+    "hala",
+    "duży pożar",
+    "logistyka"
+   ],
+   "powiazane": [
+    "Strefy pożarowe",
+    "Drogi pożarowe",
+    "Obciążenie ogniowe"
+   ],
+   "zrodla": [
+    [
+     "Remiza.pl - Koniec akcji w Bochni",
+     "https://remiza.pl/koniec-akcji-gasniczej-w-bochni-w-akcji-setki-strazakow/"
+    ]
+   ]
+  },
   {
    "id": "2026-12-28-psp-podsumowanie-swiat",
    "data": "2026-12-28",
@@ -2574,37 +2666,6 @@
    ]
   },
   {
-   "id": "2026-12-02-bad-salzuflen-kosciol",
-   "data": "2026-11-29",
-   "kraj": "Niemcy",
-   "etykieta": "MEDIA",
-   "naglowek": "BAD SALZUFLEN - POŻAR KOŚCIOŁA",
-   "tytul": "Kościół w pełnym pożarze: dach runął, strażacy wycofali się z wnętrza i gasili z drabin",
-   "zajawka": "W Bad Salzuflen paliła się nawa kościoła. Po zawaleniu dachu atak z wnętrza przerwano, a wodę doprowadzano z dużej odległości.",
-   "tresc": [
-    "W niedzielę 29 listopada 2026 ok. 18:00 w ewangelickim kościele w dzielnicy Wüsten stała w ogniu nawa. Straż podniosła stopień alarmu z „Feuer 3” do „Feuer 4” i zebrała ok. 160 osób. Rannych nie było. Pierwszy atak prowadził zespół w aparatach powietrznych, ale dach nawy się zawalił i strażacy musieli się wycofać - wewnątrz, zwłaszcza z tyłu kościoła, panowały ekstremalne temperatury.",
-    "Dalej gaszono z zewnątrz, z dwóch drabin. Zajął się też dzwonnik, aż po szczyt. Wodę podano po długiej linii, by nie obciążać lokalnej sieci. Po 22:00 dołączył podnośnik teleskopowy z Herford, a do oceny stanu konstrukcji wezwano doradców z THW. W poniedziałek rano pożar był opanowany, a dogaszanie trwało. Przyczyna i wysokość strat nie są znane."
-   ],
-   "wniosek": "Duże, otwarte przestrzenie pod wysokim dachem są bardzo niebezpieczne dla wchodzących. Dach może runąć bez ostrzeżenia, więc plan B (gaszenie z zewnątrz) musi być gotowy od początku.",
-   "praktyka": "Strażaku: przy kościołach i halach o dużej kubaturze oceniaj stan konstrukcji dachu przed wejściem i wyznacz strefę zawalenia. Inspektorze: przy obiektach zabytkowych sprawdź dojazdy i źródła wody - tu trzeba było ciągnąć wodę z daleka.",
-   "tematy": [
-    "konstrukcja",
-    "zawalenie",
-    "obiekt sakralny"
-   ],
-   "powiazane": [
-    "Woda do gaszenia",
-    "Drogi pożarowe",
-    "Spalanie i pożar"
-   ],
-   "zrodla": [
-    [
-     "Feuerwehr-Magazin",
-     "https://www.feuerwehrmagazin.de/nachrichten/kirchenschiff-brennt-vollstaendig-aus-146126"
-    ]
-   ]
-  },
-  {
    "id": "2026-12-02-detroit-wybuch-gazu",
    "data": "2026-11-30",
    "kraj": "USA",
@@ -2631,36 +2692,6 @@
     [
      "Fire Engineering (Detroit News)",
      "https://www.fireengineering.com/firefighting/officials-probe-explosion-fire-at-detroit-building/"
-    ]
-   ]
-  },
-  {
-   "id": "2026-12-02-ulster-gimnazjum-bess",
-   "data": "2026-11-29",
-   "kraj": "USA",
-   "etykieta": "MEDIA",
-   "naglowek": "ULSTER (NY) - DUŻY OBIEKT, PLAN AKCJI",
-   "tytul": "Pożar w opuszczonej szkole, gdzie ma powstać magazyn energii: szybko ugaszony, ale potrzebna była pomoc sąsiadów",
-   "zajawka": "Ogień w sali gimnastycznej dawnego liceum ugaszono szybko, ale ze względu na wielkość obiektu wezwano drugi alarm i wsparcie wielu jednostek.",
-   "tresc": [
-    "W niedzielę 29 listopada 2026 o 15:58 straż z Spring Lake i Hurley została wezwana do pożaru w sali gimnastycznej dawnego liceum, zamkniętego w 2019 r. Zespół poszukiwawczy znalazł ogień na podłodze sali i szybko go ugasił. Dla wsparcia przy poszukiwaniach i wentylacji, a także dostępu na dach, ogłoszono drugi alarm i ściągnięto sprzęt specjalistyczny z sąsiednich straży. Teren opuszczono po ok. 1 godz. 52 min.",
-    "Przyczyna i skala strat nie zostały podane. Budynek ma być rozebrany pod projekt magazynu energii litowo-jonowego o mocy 250 MW, a obawa o pożary jest jednym z głównych argumentów przeciwników. Straż podkreśliła znaczenie planowania przedakcyjnego i współpracy między jednostkami przy dużych, złożonych obiektach. Pożar nie miał związku z magazynem - ten jeszcze nie powstał."
-   ],
-   "wniosek": "Nawet szybko ugaszony pożar dużego, pustego obiektu pochłania mnóstwo sił. Bez planu przedakcyjnego i pomocy sąsiadów byłby chaos.",
-   "praktyka": "Strażaku: dla dużych i opuszczonych obiektów miej plan akcji i znaj dojście na dach. Inspektorze: opuszczone budynki to ryzyko podpaleń - zabezpiecz wejścia i pilnuj dostępu.",
-   "tematy": [
-    "pustostan",
-    "plan przedakcyjny",
-    "magazyn energii"
-   ],
-   "powiazane": [
-    "Obowiązki właściciela",
-    "Akumulatory i baterie"
-   ],
-   "zrodla": [
-    [
-     "Fire Engineering (Daily Freeman)",
-     "https://www.fireengineering.com/fire-safety/fire-occurs-at-vacant-ny-high-school-site-of-proposed-battery-storage-project/"
     ]
    ]
   },
@@ -2692,100 +2723,6 @@
     [
      "Remiza.pl",
      "https://remiza.pl/pozary-aut-elektrycznych-w-polsce-wskaznik-spadl-o-blisko-26-procent/"
-    ]
-   ]
-  },
-  {
-   "id": "2026-12-01-staten-island-schody",
-   "data": "2026-11-29",
-   "kraj": "USA",
-   "etykieta": "MEDIA",
-   "naglowek": "STATEN ISLAND - ZAWALENIE SCHODÓW",
-   "tytul": "Staten Island: w płonącym domu zawaliła się klatka schodowa, siedmiu strażaków rannych",
-   "zajawka": "Pożar domu drewnianego rozwijał się w ścianach i pustkach. Przy gaszeniu zawaliły się schody - sześć lekkich urazów i jeden średni.",
-   "tresc": [
-    "W niedzielę 29 listopada 2026 ok. 15:15 FDNY został wezwany do pożaru dwupiętrowego domu w konstrukcji drewnianej przy Post Ave. na Staten Island. Ogień zajął pierwszą kondygnację, drugą i poddasze. Trzeci alarm ogłoszono o 15:40 z powodu dużego obciążenia ogniowego - według dowódcy pożar był uparty i rozchodził się w ścianach i pustkach.",
-    "W akcji uczestniczyło co najmniej 63 jednostek i 192 osoby z FDNY. Podczas gaszenia zawaliła się klatka schodowa, ranni zostali siedmiu strażaków: sześciu lekko, jeden umiarkowanie. Wszyscy trafili do szpitali. Nikt z cywilów nie ucierpiał. Ogień opanowano ok. 17:09. Przyczyna jest badana - wstępnie pożar mógł zacząć się na zewnątrz budynku."
-   ],
-   "wniosek": "Pożar w ścianach i pustkach drewnianego domu osłabia konstrukcję tam, gdzie jej nie widać - także schody, którymi się wchodzi i wychodzi.",
-   "praktyka": "Strażaku: przy pożarach w pustkach i ścianach sprawdzaj stan schodów, zanim obciążysz je całym zespołem, i miej drugą drogę odwrotu. Inspektorze: pustki i przestrzenie ukryte w budynkach drewnianych to miejsce, gdzie pożar rozwija się niezauważony - pytaj o przegrody w pustkach.",
-   "tematy": [
-    "zawalenie",
-    "schody",
-    "konstrukcja drewniana",
-    "ranni strażacy"
-   ],
-   "powiazane": [
-    "Strefy pożarowe",
-    "Materiały budowlane",
-    "Klasy odporności pożarowej"
-   ],
-   "zrodla": [
-    [
-     "Fire Engineering (Staten Island Advance)",
-     "https://www.fireengineering.com/firefighting/fdny-seven-firefighters-injured-in-three-alarm-house-fire/"
-    ]
-   ]
-  },
-  {
-   "id": "2026-11-30-radom-hala-rolety",
-   "data": "2026-11-29",
-   "kraj": "Polska",
-   "etykieta": "MEDIA",
-   "naglowek": "RADOM - HALA Z MATERIAŁAMI DO ROLET",
-   "tytul": "Radom: 26 zastępów w szczycie, dach hali zapadł się do środka",
-   "zajawka": "Pożar hali magazynowej z materiałami do produkcji rolet i żaluzji. Gdy dojechały pierwsze zastępy, ogień obejmował już konstrukcję dachu.",
-   "tresc": [
-    "Zgłoszenie wpłynęło do radomskiej straży po północy z soboty na niedzielę (28/29 listopada 2026). W hali składowano materiały do produkcji rolet i żaluzji. Według relacji Remiza.pl ogień był już mocno rozwinięty, gdy dojechały pierwsze jednostki, a konstrukcja dachu, uszkodzona wysoką temperaturą, zapadła się do wnętrza budynku.",
-    "W szczytowym momencie pracowało 26 zastępów PSP i OSP. Rzecznik KM PSP w Radomiu mówił o długiej akcji polegającej na sukcesywnym opanowywaniu ognia i dogaszaniu pogorzeliska. Na miejsce skierowano też grupę ratownictwa chemicznego z Warszawy, która monitorowała jakość powietrza. Przyczyny i wysokość strat są ustalane."
-   ],
-   "wniosek": "Zawalony dach i rozwinięty pożar od pierwszej minuty to akcja w trybie obronnym - skupiamy się na ochronie sąsiednich obiektów i dogaszaniu, nie na wchodzeniu do środka.",
-   "praktyka": "Inspektorze: przy magazynach pytaj o ilość i rodzaj składowanych materiałów (tworzywa, tkaniny) oraz o to, jak długo konstrukcja dachu wytrzyma pożar. Strażaku: przy hali z rozwiniętym pożarem dachu zaplanuj strefę zawalenia i monitoring dymu.",
-   "tematy": [
-    "magazyn",
-    "zawalenie dachu",
-    "dym"
-   ],
-   "powiazane": [
-    "Obciążenie ogniowe",
-    "Klasy odporności pożarowej",
-    "ZL i kategorie"
-   ],
-   "zrodla": [
-    [
-     "Remiza.pl",
-     "https://remiza.pl/duzy-pozar-hali-magazynowej-w-radomiu-w-akcji-blisko-30-zastepow/"
-    ]
-   ]
-  },
-  {
-   "id": "2026-11-30-namur-ratusz",
-   "data": "2026-11-29",
-   "kraj": "Belgia",
-   "etykieta": "MEDIA",
-   "naglowek": "NAMUR - POŻAR RATUSZA W REMONCIE",
-   "tytul": "Namur: ratusz w remoncie spłonął, belka spadła strażakowi na kark",
-   "zajawka": "Pożar ratusza w belgijskim Namur zniszczył dwa z trzech skrzydeł. Strażak z poważnym urazem szyi, ale jego stan opisano jako uspokajający.",
-   "tresc": [
-    "Strażacy ze strefy NAGE dostali zgłoszenie około 23:55 (noc z soboty na niedzielę, 28/29 listopada 2026). Gdy dojechali, ogień był już mocno rozwinięty w skrzydle frontowym. Użyto ok. 60 strażaków i ok. 20 pojazdów, w tym sprzętu z drabinami, z sąsiednich stref.",
-    "Podczas akcji metalowa belka spadła strażakowi na kark. Dowódca strefy opisał złamania lub mikropęknięcia kręgów szyjnych i uraz pleców, a najnowsze informacje nazwał uspokajającymi. Dwa z trzech skrzydeł zostały całkowicie zniszczone, ocalała najstarsza część. Miejsce powstania pożaru trudno ustalić, bo ogień był już rozwinięty. Śledztwo nie wyklucza związku z trwającym od 2024 roku remontem termomodernizacyjnym - nie ma jednak wniosków."
-   ],
-   "wniosek": "Obiekty w remoncie palą się inaczej: rusztowania, otwarte przestrzenie i zdemontowane zabezpieczenia ułatwiają rozwój pożaru, a elementy konstrukcji spadają bez ostrzeżenia.",
-   "praktyka": "Inspektorze: na czas prac budowlanych w obiekcie użyteczności publicznej sprawdź, czy działa dozór, czy są prace gorące z zezwoleniem i czy SSP nie wyłączono na czas remontu. Strażaku: podczas akcji w obiekcie zabytkowym pamiętaj o spadających elementach stropów i dachu.",
-   "tematy": [
-    "remont",
-    "zabytek",
-    "uraz strażaka"
-   ],
-   "powiazane": [
-    "Prace niebezpieczne",
-    "Czujki i SSP",
-    "Przyczyny pożarów"
-   ],
-   "zrodla": [
-    [
-     "Firefighter Close Calls",
-     "https://www.firefighterclosecalls.com/firefighter-seriously-injured-at-town-hall-fire-brussels-belgium/"
     ]
    ]
   }
@@ -2913,6 +2850,26 @@
   }
  ],
  "nowosci": [
+  {
+   "tytul": "CNBOP-PIB: monografia o ostrzeganiu i alarmowaniu ludności syrenami",
+   "tresc": "W Czytelni CNBOP-PIB jest nowa monografia o ostrzeganiu i alarmowaniu ludności oraz jednostek ochrony przeciwpożarowej syrenami i innymi urządzeniami nagłaśniającymi (red. dr inż. Tomasz Popielarczyk, mgr inż. Paweł Stępień). Recenzenci zwracają uwagę na potrzebę interoperacyjności systemów, m.in. połączenia dźwiękowych systemów ostrzegawczych ze stanowiskami kierowania PSP.",
+   "zrodla": [
+    [
+     "CNBOP-PIB",
+     "https://cnbop.pl/nowa-publikacja-cnbop-pib-ostrzeganie-i-alarmowanie-ludnosci/"
+    ]
+   ]
+  },
+  {
+   "tytul": "CNBOP-PIB: podcast o higienie operacyjnej strażaka",
+   "tresc": "Odcinek #16 podcastu „Laboratorium Bezpieczeństwa” dotyczy dekontaminacji po akcji i czyszczenia odzieży ochronnej, także ditlenkiem węgla. Gość, bryg. w st. spocz. Tomasz Krasowski, zwraca uwagę, że substancje z dymu zostają na odzieży i sprzęcie i trafiają do pojazdów, strażnic, a nawet domów strażaków.",
+   "zrodla": [
+    [
+     "CNBOP-PIB",
+     "https://cnbop.pl/laboratorium-bezpieczenstwa-16-higiena-operacyjna-strazaka-niewidoczne-zagrozenia-i-ochrona-zdrowia/"
+    ]
+   ]
+  },
   {
    "tytul": "CNBOP-PIB: różne tory transmisji alarmów pożarowych (GSM, światłowód)",
    "tresc": "Instytut dopuszcza różne tory transmisji alarmów, ale do dopuszczenia lub KOT potrzebne są badania zgodne z PN-EN 54-21 i pkt 10.4 załącznika do rozporządzenia MSWiA. Przy GSM operator monitoringu musi mieć pozwolenie radiowe na wyłączność. Każdy przypadek CNBOP rozpatruje indywidualnie.",
@@ -3114,6 +3071,11 @@
  ],
  "czywiesz": [
   {
+   "tekst": "Czterech strażaków z Kansas City w stanie Kansas wpadło do piwnicy, gdy zawaliła się podłoga w pustostanie. Raport NIOSH opisuje, że dom stał pusty 18 miesięcy, a belki stropu miały dziwne przeróbki: łączone nakładki, belki o różnych wymiarach. Pożar zaczął się w piwnicy i uznano go za podpalenie. Dwaj poszkodowani wyszli ze szpitala od razu, jeden został w stanie stabilnym.",
+   "zrodlo": "NIOSH F2026-01 (za Firefighter Close Calls)",
+   "link": "https://www.firefighterclosecalls.com/firefighter-history-four-firefighters-injured-in-floor-collapse-while-operating-duirng-arson-fire-in-abandoned-residential-structure-kanasa-city-kansas-decemebr-29-2025-niosh-firefighter-serio/"
+  },
+  {
    "tekst": "W angielskim Telford sprawca wsunął przez otwór na listy w drzwiach łatwopalną ciecz i podpalił wejście do domu, w którym spała pięcioosobowa rodzina. Około czwartej nad ranem alarm czujki obudził jedną z mieszkanek. Korytarz był zadymiony, więc rodzina uciekła tylnymi drzwiami, a zamknięte drzwi wewnętrzne ograniczyły rozchodzenie się dymu.",
    "zrodlo": "Przegląd Pożarniczy 12/2026, A. Radlak",
    "link": "https://www.ppoz.pl/czytelnia/za-granica/Czujka-ktora-daje-czas-Zagraniczne-doswiadczenia/idn:3493"
@@ -3175,10 +3137,6 @@
   {
    "tekst": "W Hamburgu uszkodzony w wykopie gazociąg został zamknięty uszczelką po odkopaniu rury z dwóch stron. Dopiero wtedy ogień zgasł - płonący gaz gasi się przez odcięcie dopływu.",
    "zrodlo": "https://www.feuerwehrmagazin.de/nachrichten/baugrubenbrand-feuerwache-muss-auf-notstrom-umstellen-146164"
-  },
-  {
-   "tekst": "Elektryki palą się w Polsce rzadziej, niż się wydaje: w 9 miesięcy 2026 r. było 44 pożary aut elektrycznych przy ponad 7400 pożarów spalinowych. W większości przypadków nie paliła się nawet bateria.",
-   "zrodlo": "https://remiza.pl/pozary-aut-elektrycznych-w-polsce-wskaznik-spadl-o-blisko-26-procent/"
   }
  ],
  "terminy": [
@@ -3381,6 +3339,16 @@
   }
  ],
  "pytania": [
+  {
+   "p": "Dlaczego po ugaszeniu pożaru zostawia się wartownika?",
+   "o": "W Naugatuck dym na strychu pojawił się po dwóch godzinach od zakończenia akcji. Wartownik to zauważył i ekipy wróciły.",
+   "data": "2026-12-30"
+  },
+  {
+   "p": "Jak długo może trwać akcja przy dużej hali?",
+   "o": "W Bochni od zgłoszenia 25 grudnia do zakończenia 28 grudnia minęło 79 godzin, uczestniczyło 836 strażaków.",
+   "data": "2026-12-30"
+  },
   {
    "p": "Co pokazują statystyki PSP z tegorocznych świąt?",
    "o": "W dniach 24-27 grudnia 2026 było 769 pożarów, w których zginęło pięć osób, oraz 53 interwencje przy tlenku węgla z 24 poszkodowanymi.",
@@ -3680,16 +3648,6 @@
    "p": "Co zwykle oznacza zapadnięcie się dachu hali w pożarze?",
    "o": "Że w środku nie ma już bezpiecznego miejsca dla ratowników. Przy rozwiniętym pożarze, jak w Radomiu 29 listopada 2026, akcja przechodzi w tryb obronny: chronimy sąsiednie obiekty i dogaszamy z zewnątrz.",
    "data": "2026-11-30"
-  },
-  {
-   "p": "Co zrobić, gdy dzwonisz na 112, a nie wiesz dokładnie, gdzie jesteś?",
-   "o": "Podaj adres lub punkt orientacyjny (skrzyżowanie, nazwa obiektu, numer słupa). Nie polegaj wyłącznie na lokalizacji telefonu - 27 listopada 2026 przez ponad 2 godziny operatorzy nie widzieli mapy z pozycją dzwoniących.",
-   "data": "2026-11-29"
-  },
-  {
-   "p": "Czy elektryczny wóz gaśniczy da radę w prawdziwych akcjach?",
-   "o": "W Londynie ZEPA01 przez rok pojechał do ponad 1500 zdarzeń, w tym 141 pożarów, wyłącznie na akumulatorach. Wyzwanie to długie akcje - pracują nad doładowaniem wozu z drugiego pojazdu.",
-   "data": "2026-11-29"
   }
  ],
  "raporty": [
