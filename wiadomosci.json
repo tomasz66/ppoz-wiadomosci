@@ -1,6 +1,131 @@
 {
- "aktualizacja": "2026-12-30",
+ "aktualizacja": "2026-12-31",
  "wydarzenia": [
+  {
+   "id": "2026-12-30-bochnia-przyczyna",
+   "data": "2026-12-30",
+   "kraj": "Polska",
+   "etykieta": "MEDIA",
+   "naglowek": "BOCHNIA - PRZYCZYNA POŻARU",
+   "tytul": "Bochnia: biegli wskazują zwarcie przy rozdzielni, monitoring zarejestrował wyładowania o 1.54",
+   "zajawka": "Śledczy podali najbardziej prawdopodobną przyczynę pożaru zakładu Contimax. Ogień zaczął się w rejonie rozdzielni niskiego napięcia i transformatorni.",
+   "tresc": [
+    "Według Remiza.pl biegli po oględzinach pogorzeliska i analizie zabezpieczonych materiałów uznali za najbardziej prawdopodobną przyczynę zwarcie instalacji elektrycznej. Nie wykluczono, że do uszkodzenia przewodów mogły przyczynić się gryzonie. To na razie hipoteza biegłych, a nie ostateczne ustalenie.",
+    "Ogień pojawił się w rejonie rozdzielni niskiego napięcia i transformatorni, a potem przeszedł na halę produkcyjno-magazynową. Kamery monitoringu o 1.54 zarejestrowały błyski i wyładowania elektryczne. Zgłoszenie do straży wpłynęło o 1.58. Udział osób trzecich śledczy praktycznie wykluczyli. Nadal ustalają, co dokładnie doprowadziło do zwarcia. Sprawę prowadzi Prokuratura Rejonowa w Bochni."
+   ],
+   "wniosek": "Pożar zaczął się tam, gdzie zbiegają się prąd i duże obciążeniem ogniowym hali. Cztery minuty między pierwszymi wyładowaniami a zgłoszeniem to czas, w którym o wszystkim decydują automatyczne wykrywanie i podział na strefy.",
+   "praktyka": "Przy obiektach przemysłowych: pytaj, czy rozdzielnie i transformatorownie są oddzielone od hali, czy mają wykrywanie pożaru i kiedy robiono pomiary i przeglądy instalacji. Sprawdź ochronę przed gryzoniami w pomieszczeniach z kablami.",
+   "tematy": [
+    "hala",
+    "elektryka",
+    "przyczyna"
+   ],
+   "powiazane": [
+    "Elektryka i PWP",
+    "Strefy pożarowe",
+    "Przyczyny pożarów"
+   ],
+   "zrodla": [
+    [
+     "Remiza.pl",
+     "https://remiza.pl/pozar-contimax-bochnia-przyczyna-ustalenia-bieglych/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-30-punkty-schronienia-wykaz",
+   "data": "2026-12-30",
+   "kraj": "Polska",
+   "etykieta": "MEDIA",
+   "naglowek": "PUNKTY SCHRONIENIA - TERMIN MINĄŁ",
+   "tytul": "Punkty schronienia: termin oznakowania 31 grudnia, a w wykazie KG PSP tylko co piąty punkt jest całodobowy",
+   "zajawka": "Remiza.pl przeanalizowała publiczny wykaz KG PSP: 90 147 punktów, z czego 19 515 oznaczono jako dostępne całą dobę. Resort zapowiada egzekwowanie po pierwszym kwartale 2027.",
+   "tresc": [
+    "Według analizy Remiza.pl (dane z publicznego wykazu KG PSP pobrane 30.12.2026, plik z 28 grudnia) w wykazie jest 90 147 punktów schronienia. Całodobowo dostępnych jest 19 515 (21,6%), w określonych godzinach 7 975 (8,8%), a na żądanie 62 657 (69,5%). Wykaz nie podaje pojemności punktów.",
+    "Rozporządzenie (Dz.U. 2026 poz. 1276, § 2) nakazuje oznakować punkty zidentyfikowane przed 30 września niezwłocznie, najpóźniej do 31 grudnia 2026 r. Wiceminister MSWiA Wiesław Leśniakiewicz mówił 15 grudnia w Radiu RMF24, że oznakowano niespełna 22 tys. z blisko 89 tys. punktów, a egzekwowanie obowiązku ma ruszyć po pierwszym kwartale 2027. Wcześniej możliwe są upomnienia. Według TVP Szczecin (cytowanej przez Remizę) na Pomorzu Zachodnim oznakowano ok. trzy czwarte wytypowanych obiektów."
+   ],
+   "wniosek": "Sam wpis w wykazie nie mówi mieszkańcowi, jak wejść do budynku. Dla zarządcy ważne jest też, czy ktoś ma klucze, gdy alarm ogłoszą w nocy.",
+   "praktyka": "Przy obiektach klienta: sprawdź w wykazie PSP, czy budynek jest punktem schronienia, czy ma tabliczki i kto ma dostęp do pomieszczeń poza godzinami pracy. Przypomnij o tym zarządcy jeszcze dziś.",
+   "tematy": [
+    "ochrona ludności",
+    "punkty schronienia"
+   ],
+   "powiazane": [
+    "Obowiązki właściciela",
+    "Znaki i oświetlenie",
+    "Ewakuacja"
+   ],
+   "zrodla": [
+    [
+     "Remiza.pl",
+     "https://remiza.pl/90-tysiecy-punktow-schronienia-ale-czy-w-razie-alarmu-ktos-otworzy-nam-drzwi/"
+    ],
+    [
+     "Dz.U. 2026 poz. 1276",
+     "https://eli.gov.pl/eli/DU/2026/1276/ogl/pol/pdf"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-30-lake-jackson-hydrant",
+   "data": "2026-12-30",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "HYDRANT BEZ OZNACZENIA",
+   "tytul": "Teksas: sąd oddalił pozew po pożarze, w którym strażacy próbowali podłączyć się do niesprawnego hydrantu",
+   "zajawka": "Dwie osoby zginęły w pożarze domu w Lake Jackson. Rodzina twierdziła, że miasto 10 tygodni wiedziało o awarii hydrantu i go nie oznaczyło. Sąd apelacyjny oddalił pozew z powodów prawnych.",
+   "tresc": [
+    "Według Fire Law Blog Dorothy i Robert Gilliam jr zginęli 18 marca 2025 r. w pożarze domu w Lake Jackson w Teksasie. Z pozwu wynika, że hydrant przy rogu Post Oak Court i Post Oak Street 3 stycznia 2025 r. uznano za wadliwy, ale nie oznaczono go fizycznie. Rodzina twierdzi, że strażacy wielokrotnie próbowali go podłączyć, a cysterna z sąsiedniego Clute przyjechała za późno. To zarzuty z pozwu, nie ustalenia sądu.",
+    "Texas First Court of Appeals uznał, że nawet przy przyjęciu twierdzeń rodziny za prawdziwe związek między stanem hydrantu a śmiercią jest zbyt odległy, i oddalił pozew z braku jurysdykcji (immunitet państwowy). Sąd nie badał, czy zarzuty są zasadne co do faktów."
+   ],
+   "wniosek": "Wyrok dotyczy immunitetu, nie bezpieczeństwa. Praktyczna lekcja jest inna: informacja o niesprawnym hydrancie musi dotrzeć do straży i być widoczna na miejscu.",
+   "praktyka": "Przy przeglądach hydrantów: oznaczaj niesprawny hydrant i zgłaszaj to straży. Zarządca sieci powinien mieć procedurę, kto i w jaki czas informuje PSP.",
+   "tematy": [
+    "hydranty",
+    "woda do gaszenia"
+   ],
+   "powiazane": [
+    "Hydranty",
+    "Woda do gaszenia",
+    "Obowiązki właściciela"
+   ],
+   "zrodla": [
+    [
+     "Fire Law Blog",
+     "https://firelawblog.com/2026/12/30/texas-appeals-court-dismisses-wrongful-death-suit-over-inoperable-fire-hydrant/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-30-woodsboro-md",
+   "data": "2026-12-30",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "DZIECKO ZMARŁO PO POŻARZE",
+   "tytul": "Woodsboro (Maryland): dziecko zmarło po pożarze domu, nie ustalono, czy czujki działały",
+   "zajawka": "Zgłoszenie o 4.59, pierwsze jednostki po około sześciu minutach. Dziecko znaleziono nieprzytomne w domu.",
+   "tresc": [
+    "Według Fire Engineering (za Frederick News-Post) pożar w niedzielę rano w Woodsboro zgłoszono o ok. 4.59. Gdy dojechały pierwsze jednostki, około sześć minut później, czworo osób było na zewnątrz, a jedno dziecko w środku. Strażacy je wynieśli, dziecko trafiło do szpitala i zmarło, o czym biuro szeryfa poinformowało we wtorek.",
+    "Śledczy ustalili, że ogień zaczął się w salonie z przodu domu, gdzie było kilka potencjalnych źródeł zapalenia. Pożar uznano za przypadkowy, przyczyny nie ustalono. Znaleziono fragmenty czujek dymu, ale nie dało się stwierdzić, czy działały."
+   ],
+   "wniosek": "Pożar w nocy, gdy wszyscy śpią, daje bardzo mało czasu. Nawet fragmenty czujek nie rozstrzygają, czy ktoś dostał ostrzeżenie.",
+   "praktyka": "Przy pensjonatach i domach: sprawdzaj czujki testem i datą wymiany oraz słyszalność alarmu w sypialniach. Ustal z klientem, kto wychodzi pierwszy i gdzie zbiórka.",
+   "tematy": [
+    "czujki",
+    "dom",
+    "noc"
+   ],
+   "powiazane": [
+    "Czujki i SSP",
+    "Ewakuacja"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering",
+     "https://www.fireengineering.com/firefighting/child-dies-after-md-house-fire/"
+    ]
+   ]
+  },
   {
    "id": "2026-12-29-witowice-hala",
    "data": "2026-12-29",
@@ -2481,39 +2606,6 @@
    ]
   },
   {
-   "id": "2026-12-04-lacey-stodola-propan",
-   "data": "2026-11-30",
-   "kraj": "USA",
-   "etykieta": "MEDIA",
-   "naglowek": "WASHINGTON - STODOŁA I BUTLE PROPANU",
-   "tytul": "Wiatr przewrócił nagrzewnicę na propan - stodoła spłonęła, butle wybuchały",
-   "zajawka": "W stanie Waszyngton foliowa płachta przewróciła nagrzewnicę gazową w stodole. Pożar zniszczył budynek, a straż musiała dowozić wodę cysternami.",
-   "tresc": [
-    "W poniedziałek około 14:00 straż w Lacey (stan Waszyngton) została wezwana do pożaru stodoły na farmie. Według oficera straży pożar zaczął się, gdy wiatr poderwał plastikową płachtę i przewrócił nagrzewnicę na propan. Próba użycia gaśnicy przyszła za późno - ogień już się rozprzestrzenił.",
-    "W pożarze wybuchały butle z propanem. Strażacy gasili defensywnie, by uratować sąsiednie obiekty. Większy budynek, oddalony o ok. 17 stóp (ok. 5 m), skończył z wybitymi szybami i spęcherzoną farbą.",
-    "Na tym terenie nie ma hydrantów, więc zadysponowano m.in. siedem cystern. Nikt nie został ranny."
-   ],
-   "wniosek": "Mobilne nagrzewnice gazowe w pomieszczeniach z palnymi materiałami i przeciągiem to ryzyko, a butle w pożarze zmieniają taktykę na defensywną.",
-   "praktyka": "Nagrzewnice stawiaj stabilnie, z dala od materiałów palnych i płacht. Na terenach bez hydrantów zaplanuj zaopatrzenie wodne.",
-   "tematy": [
-    "propan",
-    "nagrzewnica",
-    "brak hydrantów"
-   ],
-   "powiazane": [
-    "Butle LPG",
-    "Propan-butan",
-    "Hydranty",
-    "Woda do gaszenia"
-   ],
-   "zrodla": [
-    [
-     "Fire Engineering (The Olympian)",
-     "https://www.fireengineering.com/firefighting/propane-tanks-explode-in-major-wa-barn-fire/"
-    ]
-   ]
-  },
-  {
    "id": "2026-12-03-hamburg-baugrube-gaz",
    "data": "2026-12-02",
    "kraj": "Niemcy",
@@ -2630,99 +2722,6 @@
     [
      "Fire Engineering",
      "https://www.fireengineering.com/firefighting/woman-dies-after-burning-tree-set-ca-house-on-fire/"
-    ]
-   ]
-  },
-  {
-   "id": "2026-12-02-folsom-ebike-garaz",
-   "data": "2026-11-30",
-   "kraj": "USA",
-   "etykieta": "MEDIA",
-   "naglowek": "FOLSOM - E-ROWER W GARAŻU",
-   "tytul": "Akumulator e-roweru ładował się całą noc. Garaż spłonął, dom uratowały tryskacze",
-   "zajawka": "Pożar garażu w Kalifornii wywołał akumulator litowo-jonowy ładowany bez nadzoru. Dom ocalał dzięki tryskaczom, nikt nie ucierpiał.",
-   "tresc": [
-    "W poniedziałek 30 listopada 2026 o 4:58 straż w Folsom (Kalifornia) dostała zgłoszenie o pożarze domu. Zastępy dotarły w niecałe pięć minut i szybko ugasiły ogień, który ograniczył się do garażu. Śledczy ustalili, że przyczyną był akumulator litowo-jonowy e-roweru, zostawiony na noc na ładowaniu bez nadzoru.",
-    "Dowódca zmiany powiedział, że dom mógłby spłonąć, gdyby nie automatyczne tryskacze. Nikt nie został ranny - strażacy zawdzięczają to szybkiemu dojazdowi, sprawnym czujkom dymu i tryskaczom. Dodał, że większość domów w Folsom tryskaczy nie ma, a w regionie rośnie liczba pożarów akumulatorów litowo-jonowych. Latem strażak z Folsom doznał zatrucia dymem przy takim pożarze."
-   ],
-   "wniosek": "Ładowanie akumulatora bez nadzoru, w garażu, na noc - to klasyczny przepis na pożar. Czujka i tryskacz decydują, czy skończy się na garażu, czy na całym domu.",
-   "praktyka": "Inspektorze i strażaku: w rozmowach z mieszkańcami powtarzaj trzy zasady ze straży z Folsom - sprzęt z certyfikatem (UL), oryginalna ładowarka, odłączenie po naładowaniu i żadnego ładowania bez nadzoru, zwłaszcza w nocy.",
-   "tematy": [
-    "akumulatory",
-    "e-rower",
-    "garaż"
-   ],
-   "powiazane": [
-    "Akumulatory i baterie",
-    "Garaże",
-    "Czujki i SSP",
-    "Tryskacze"
-   ],
-   "zrodla": [
-    [
-     "Fire Engineering (Sacramento Bee)",
-     "https://www.fireengineering.com/firefighting/e-bike-charging-overnight-sparks-ca-garage-fire/"
-    ]
-   ]
-  },
-  {
-   "id": "2026-12-02-detroit-wybuch-gazu",
-   "data": "2026-11-30",
-   "kraj": "USA",
-   "etykieta": "MEDIA",
-   "naglowek": "DETROIT - WYBUCH W PUSTOSTANIE",
-   "tytul": "Detroit: wybuch i pożar w pustym bliźniaku. Wyrwało tylną część budynku",
-   "zajawka": "Wybuch wyrwał tylny lokal dwulokalowego budynku. Straż bada możliwy wybuch gazu ziemnego, nikogo w środku nie było.",
-   "tresc": [
-    "W poniedziałek 30 listopada 2026 ok. 8:49 straż w Detroit dostała zgłoszenie o pożarze przy Maiden Street. Zastępy były na miejscu po 5 min 41 s. Potwierdzono, że w budynku doszło do wybuchu - tylny lokal dwulokalowego domu został wyrwany. Strażacy ugasili ogień i przeszukali budynek, nikogo nie znaleźli. Sąsiedzi mówili, że budynek był pusty.",
-    "Straż bada zdarzenie jako możliwy wybuch gazu ziemnego, ale przyczyna nie jest ustalona. Na miejscu pracowali także przedstawiciele dostawcy gazu i prądu. Straż przypomina, by przy zapachu gazu od razu dzwonić pod numer alarmowy."
-   ],
-   "wniosek": "Pustostan z podłączonym gazem to ukryte zagrożenie wybuchem. Gaz zbiera się w zamkniętym pomieszczeniu, aż wystarczy iskra.",
-   "praktyka": "Strażaku: przy zapachu gazu nie włączaj światła ani dzwonka, mierz stężenie z progu i odcinaj dopływ. Inspektorze: przy obiektach nieużytkowanych sprawdź, czy instalacja gazowa jest odcięta.",
-   "tematy": [
-    "gaz ziemny",
-    "wybuch",
-    "pustostan"
-   ],
-   "powiazane": [
-    "Gaz ziemny (metan)",
-    "Strefy Ex i wybuch"
-   ],
-   "zrodla": [
-    [
-     "Fire Engineering (Detroit News)",
-     "https://www.fireengineering.com/firefighting/officials-probe-explosion-fire-at-detroit-building/"
-    ]
-   ]
-  },
-  {
-   "id": "2026-12-01-pl-auta-elektryczne-statystyka",
-   "data": "2026-11-30",
-   "kraj": "Polska",
-   "etykieta": "RAPORT",
-   "naglowek": "POŻARY AUT ELEKTRYCZNYCH - DANE PSP",
-   "tytul": "44 pożary aut elektrycznych w 9 miesięcy. Flota urosła o 47 proc., a wskaźnik pożarów spadł",
-   "zajawka": "Strażacy gasili w tym czasie ponad 7400 pożarów aut spalinowych. Elektryki palą się rzadziej w przeliczeniu na liczbę aut, ale takie akcje trwają dłużej.",
-   "tresc": [
-    "W pierwszych dziewięciu miesiącach 2026 roku straż pożarna odnotowała 44 pożary samochodów całkowicie elektrycznych (BEV). Rok wcześniej w tym samym okresie było ich 40. Liczba aut objętych pożarem wzrosła więc o 10 proc., a flota osobowych i dostawczych BEV - o 47 proc. Wskaźnik spadł z 0,356 do 0,264 pożaru na tysiąc zarejestrowanych aut (-25,8 proc.). Do tego 93 pożary hybryd i dwa pożary pojazdów wodorowych. Aut spalinowych paliło się ponad 7400.",
-    "Według st. bryg. Tomasza Jonio z KG PSP średni czas działań przy pożarze BEV to 3 godziny 5 minut. Najkrótsze interwencje (14 i 30 minut) dotyczyły awarii układu hamulcowego, najdłuższa - przy elektrycznym pickupie - trwała 15 godzin 34 minuty. Wstępne przyczyny: awarie lub usterki 40,9 proc., przyczyny nieznane lub inne 36,4 proc., podpalenia i przeniesienie ognia 18,2 proc., wypadki drogowe 4,5 proc. W większości przypadków akumulator nie zajął się ogniem. Dane pochodzą z „Raportu Bezpieczeństwa Pożarowego EV” firmy F5A (współpraca z PSP i PSNM), publikowanego co kwartał."
-   ],
-   "wniosek": "Elektryki nie palą się częściej niż spalinówki, ale gdy już płonie bateria, akcja jest długa i angażuje zastępy na wiele godzin.",
-   "praktyka": "Na szkoleniu: używaj liczb zamiast strachu - 44 pożary BEV wobec ponad 7400 spalinowych. Inspektorze: przy garażach i parkingach z ładowarkami pytaj o plan działania dla długiej akcji i o miejsce na odstawienie auta po gaszeniu. Strażaku: planuj zmiany załóg i zaopatrzenie w wodę na wielogodzinną akcję.",
-   "tematy": [
-    "auta elektryczne",
-    "baterie",
-    "statystyki"
-   ],
-   "powiazane": [
-    "Akumulatory i baterie",
-    "Garaże",
-    "Przyczyny pożarów"
-   ],
-   "zrodla": [
-    [
-     "Remiza.pl",
-     "https://remiza.pl/pozary-aut-elektrycznych-w-polsce-wskaznik-spadl-o-blisko-26-procent/"
     ]
    ]
   }
@@ -3071,6 +3070,11 @@
  ],
  "czywiesz": [
   {
+   "tekst": "W Bochni kamery zakładu zarejestrowały o 1.54 błyski i wyładowania elektryczne w rejonie rozdzielni, a zgłoszenie do straży wpłynęło o 1.58. Według biegłych to może potwierdzać hipotezę o zwarciu. Pożar trwał potem 79 godzin i objął 5500 m kw.",
+   "zrodlo": "Remiza.pl",
+   "link": "https://remiza.pl/pozar-contimax-bochnia-przyczyna-ustalenia-bieglych/"
+  },
+  {
    "tekst": "Czterech strażaków z Kansas City w stanie Kansas wpadło do piwnicy, gdy zawaliła się podłoga w pustostanie. Raport NIOSH opisuje, że dom stał pusty 18 miesięcy, a belki stropu miały dziwne przeróbki: łączone nakładki, belki o różnych wymiarach. Pożar zaczął się w piwnicy i uznano go za podpalenie. Dwaj poszkodowani wyszli ze szpitala od razu, jeden został w stanie stabilnym.",
    "zrodlo": "NIOSH F2026-01 (za Firefighter Close Calls)",
    "link": "https://www.firefighterclosecalls.com/firefighter-history-four-firefighters-injured-in-floor-collapse-while-operating-duirng-arson-fire-in-abandoned-residential-structure-kanasa-city-kansas-decemebr-29-2025-niosh-firefighter-serio/"
@@ -3133,10 +3137,6 @@
   {
    "tekst": "W pożarze w Southington (USA) strażacy słyszeli uwięzionego mężczyznę, ale gęsty dym nie pozwolił wejść do jego pokoju. Zamknięte drzwi i czujki dają cenne minuty - to dobry przykład na szkolenia.",
    "zrodlo": "https://www.fireengineering.com/firefighting/dispatch-recordings-capture-attempts-to-save-man-killed-in-ct-fire/"
-  },
-  {
-   "tekst": "W Hamburgu uszkodzony w wykopie gazociąg został zamknięty uszczelką po odkopaniu rury z dwóch stron. Dopiero wtedy ogień zgasł - płonący gaz gasi się przez odcięcie dopływu.",
-   "zrodlo": "https://www.feuerwehrmagazin.de/nachrichten/baugrubenbrand-feuerwache-muss-auf-notstrom-umstellen-146164"
   }
  ],
  "terminy": [
@@ -3246,6 +3246,17 @@
  ],
  "obserwuje": [
   {
+   "tytul": "Bochnia (Contimax) - przyczyna pożaru",
+   "stan": "Biegli wskazali jako najbardziej prawdopodobną zwarcie instalacji elektrycznej przy rozdzielni, nie wykluczono udziału gryzoni. Śledztwo prowadzi Prokuratura Rejonowa w Bochni, ustalenia nie są ostateczne.",
+   "ostatnio": "2026-12-30",
+   "zrodla": [
+    [
+     "Remiza.pl",
+     "https://remiza.pl/pozar-contimax-bochnia-przyczyna-ustalenia-bieglych/"
+    ]
+   ]
+  },
+  {
    "tytul": "Fall River (Massachusetts) - akt oskarżenia po pożarze Gabriel House",
    "stan": "Firma, właściciel i jedna osoba oskarżeni o nieumyślne spowodowanie śmierci 9 osób. Obrona zapowiada walkę, zarzuty nie są wyrokiem.",
    "ostatnio": "2026-12-18",
@@ -3325,20 +3336,19 @@
      "https://www.feuerwehrmagazin.de/nachrichten/fuenf-tote-in-wohnung-co-warnmelder-loesen-bereits-bei-tueroeffnung-aus-146034"
     ]
    ]
-  },
-  {
-   "tytul": "Indonezja - pożar fabryki cukierków (Banten)",
-   "stan": "34 osoby zaginione, 26 worków ze szczątkami do identyfikacji. Pracownicy mówią, że alarm nie zadziałał. Przyczyna nieustalona, związki chcą audytu BHP.",
-   "ostatnio": "2026-11-23",
-   "zrodla": [
-    [
-     "Fire Engineering (AP)",
-     "https://www.fireengineering.com/firefighting/indonesian-rescuers-race-to-find-34-missing-workers-after-a-deadly-candy-factory-fire/"
-    ]
-   ]
   }
  ],
  "pytania": [
+  {
+   "p": "Co mówią biegli o przyczynie pożaru w Bochni i czemu to ważne dla hal?",
+   "o": "Najbardziej prawdopodobne jest zwarcie instalacji przy rozdzielni, a monitoring pokazał wyładowania cztery minuty przed zgłoszeniem. Stąd pytania o oddzielenie rozdzielni od hali i wykrywanie pożaru.",
+   "data": "2026-12-31"
+  },
+  {
+   "p": "Czy niesprawny hydrant trzeba oznaczyć?",
+   "o": "W praktyce tak. Strażacy nie mogą tracić czasu na podłączanie się do hydrantu bez wody, więc awarię trzeba oznaczyć na miejscu i zgłosić straży. Teksańska sprawa z Lake Jackson pokazuje, jak taki zarzut wygląda w pozwie.",
+   "data": "2026-12-31"
+  },
   {
    "p": "Dlaczego po ugaszeniu pożaru zostawia się wartownika?",
    "o": "W Naugatuck dym na strychu pojawił się po dwóch godzinach od zakończenia akcji. Wartownik to zauważył i ekipy wróciły.",
@@ -3638,16 +3648,6 @@
    "p": "Co robić, gdy w pożarze butle z propanem odpuszczają przez zawory?",
    "o": "Chłodzić wodą z bezpiecznej odległości i trzymać ludzi poza osią zaworów. Dopiero potem gasić - jak w Coventry (CT).",
    "data": "2026-12-01"
-  },
-  {
-   "p": "Dlaczego w szpitalu ewakuacja noworodków wymaga osobnego planu?",
-   "o": "Noworodki nie wyjdą same i nie można ich ewakuować jak dorosłych. W Lawrence (USA) 28 listopada 2026 wyprowadzono 15 matek i 15 niemowląt, także z oddziału neonatologii - w instrukcji bezpieczeństwa pożarowego warto opisać, kto, którędy i czym.",
-   "data": "2026-11-30"
-  },
-  {
-   "p": "Co zwykle oznacza zapadnięcie się dachu hali w pożarze?",
-   "o": "Że w środku nie ma już bezpiecznego miejsca dla ratowników. Przy rozwiniętym pożarze, jak w Radomiu 29 listopada 2026, akcja przechodzi w tryb obronny: chronimy sąsiednie obiekty i dogaszamy z zewnątrz.",
-   "data": "2026-11-30"
   }
  ],
  "raporty": [

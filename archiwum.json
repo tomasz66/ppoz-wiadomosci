@@ -2,6 +2,132 @@
  "opis": "Baza wiedzy - wpisy przeniesione z wiadomosci.json. Nic stąd nie jest usuwane.",
  "wydarzenia": [
   {
+   "id": "2026-12-04-lacey-stodola-propan",
+   "data": "2026-11-30",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "WASHINGTON - STODOŁA I BUTLE PROPANU",
+   "tytul": "Wiatr przewrócił nagrzewnicę na propan - stodoła spłonęła, butle wybuchały",
+   "zajawka": "W stanie Waszyngton foliowa płachta przewróciła nagrzewnicę gazową w stodole. Pożar zniszczył budynek, a straż musiała dowozić wodę cysternami.",
+   "tresc": [
+    "W poniedziałek około 14:00 straż w Lacey (stan Waszyngton) została wezwana do pożaru stodoły na farmie. Według oficera straży pożar zaczął się, gdy wiatr poderwał plastikową płachtę i przewrócił nagrzewnicę na propan. Próba użycia gaśnicy przyszła za późno - ogień już się rozprzestrzenił.",
+    "W pożarze wybuchały butle z propanem. Strażacy gasili defensywnie, by uratować sąsiednie obiekty. Większy budynek, oddalony o ok. 17 stóp (ok. 5 m), skończył z wybitymi szybami i spęcherzoną farbą.",
+    "Na tym terenie nie ma hydrantów, więc zadysponowano m.in. siedem cystern. Nikt nie został ranny."
+   ],
+   "wniosek": "Mobilne nagrzewnice gazowe w pomieszczeniach z palnymi materiałami i przeciągiem to ryzyko, a butle w pożarze zmieniają taktykę na defensywną.",
+   "praktyka": "Nagrzewnice stawiaj stabilnie, z dala od materiałów palnych i płacht. Na terenach bez hydrantów zaplanuj zaopatrzenie wodne.",
+   "tematy": [
+    "propan",
+    "nagrzewnica",
+    "brak hydrantów"
+   ],
+   "powiazane": [
+    "Butle LPG",
+    "Propan-butan",
+    "Hydranty",
+    "Woda do gaszenia"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (The Olympian)",
+     "https://www.fireengineering.com/firefighting/propane-tanks-explode-in-major-wa-barn-fire/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-02-folsom-ebike-garaz",
+   "data": "2026-11-30",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "FOLSOM - E-ROWER W GARAŻU",
+   "tytul": "Akumulator e-roweru ładował się całą noc. Garaż spłonął, dom uratowały tryskacze",
+   "zajawka": "Pożar garażu w Kalifornii wywołał akumulator litowo-jonowy ładowany bez nadzoru. Dom ocalał dzięki tryskaczom, nikt nie ucierpiał.",
+   "tresc": [
+    "W poniedziałek 30 listopada 2026 o 4:58 straż w Folsom (Kalifornia) dostała zgłoszenie o pożarze domu. Zastępy dotarły w niecałe pięć minut i szybko ugasiły ogień, który ograniczył się do garażu. Śledczy ustalili, że przyczyną był akumulator litowo-jonowy e-roweru, zostawiony na noc na ładowaniu bez nadzoru.",
+    "Dowódca zmiany powiedział, że dom mógłby spłonąć, gdyby nie automatyczne tryskacze. Nikt nie został ranny - strażacy zawdzięczają to szybkiemu dojazdowi, sprawnym czujkom dymu i tryskaczom. Dodał, że większość domów w Folsom tryskaczy nie ma, a w regionie rośnie liczba pożarów akumulatorów litowo-jonowych. Latem strażak z Folsom doznał zatrucia dymem przy takim pożarze."
+   ],
+   "wniosek": "Ładowanie akumulatora bez nadzoru, w garażu, na noc - to klasyczny przepis na pożar. Czujka i tryskacz decydują, czy skończy się na garażu, czy na całym domu.",
+   "praktyka": "Inspektorze i strażaku: w rozmowach z mieszkańcami powtarzaj trzy zasady ze straży z Folsom - sprzęt z certyfikatem (UL), oryginalna ładowarka, odłączenie po naładowaniu i żadnego ładowania bez nadzoru, zwłaszcza w nocy.",
+   "tematy": [
+    "akumulatory",
+    "e-rower",
+    "garaż"
+   ],
+   "powiazane": [
+    "Akumulatory i baterie",
+    "Garaże",
+    "Czujki i SSP",
+    "Tryskacze"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (Sacramento Bee)",
+     "https://www.fireengineering.com/firefighting/e-bike-charging-overnight-sparks-ca-garage-fire/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-02-detroit-wybuch-gazu",
+   "data": "2026-11-30",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "DETROIT - WYBUCH W PUSTOSTANIE",
+   "tytul": "Detroit: wybuch i pożar w pustym bliźniaku. Wyrwało tylną część budynku",
+   "zajawka": "Wybuch wyrwał tylny lokal dwulokalowego budynku. Straż bada możliwy wybuch gazu ziemnego, nikogo w środku nie było.",
+   "tresc": [
+    "W poniedziałek 30 listopada 2026 ok. 8:49 straż w Detroit dostała zgłoszenie o pożarze przy Maiden Street. Zastępy były na miejscu po 5 min 41 s. Potwierdzono, że w budynku doszło do wybuchu - tylny lokal dwulokalowego domu został wyrwany. Strażacy ugasili ogień i przeszukali budynek, nikogo nie znaleźli. Sąsiedzi mówili, że budynek był pusty.",
+    "Straż bada zdarzenie jako możliwy wybuch gazu ziemnego, ale przyczyna nie jest ustalona. Na miejscu pracowali także przedstawiciele dostawcy gazu i prądu. Straż przypomina, by przy zapachu gazu od razu dzwonić pod numer alarmowy."
+   ],
+   "wniosek": "Pustostan z podłączonym gazem to ukryte zagrożenie wybuchem. Gaz zbiera się w zamkniętym pomieszczeniu, aż wystarczy iskra.",
+   "praktyka": "Strażaku: przy zapachu gazu nie włączaj światła ani dzwonka, mierz stężenie z progu i odcinaj dopływ. Inspektorze: przy obiektach nieużytkowanych sprawdź, czy instalacja gazowa jest odcięta.",
+   "tematy": [
+    "gaz ziemny",
+    "wybuch",
+    "pustostan"
+   ],
+   "powiazane": [
+    "Gaz ziemny (metan)",
+    "Strefy Ex i wybuch"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (Detroit News)",
+     "https://www.fireengineering.com/firefighting/officials-probe-explosion-fire-at-detroit-building/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-01-pl-auta-elektryczne-statystyka",
+   "data": "2026-11-30",
+   "kraj": "Polska",
+   "etykieta": "RAPORT",
+   "naglowek": "POŻARY AUT ELEKTRYCZNYCH - DANE PSP",
+   "tytul": "44 pożary aut elektrycznych w 9 miesięcy. Flota urosła o 47 proc., a wskaźnik pożarów spadł",
+   "zajawka": "Strażacy gasili w tym czasie ponad 7400 pożarów aut spalinowych. Elektryki palą się rzadziej w przeliczeniu na liczbę aut, ale takie akcje trwają dłużej.",
+   "tresc": [
+    "W pierwszych dziewięciu miesiącach 2026 roku straż pożarna odnotowała 44 pożary samochodów całkowicie elektrycznych (BEV). Rok wcześniej w tym samym okresie było ich 40. Liczba aut objętych pożarem wzrosła więc o 10 proc., a flota osobowych i dostawczych BEV - o 47 proc. Wskaźnik spadł z 0,356 do 0,264 pożaru na tysiąc zarejestrowanych aut (-25,8 proc.). Do tego 93 pożary hybryd i dwa pożary pojazdów wodorowych. Aut spalinowych paliło się ponad 7400.",
+    "Według st. bryg. Tomasza Jonio z KG PSP średni czas działań przy pożarze BEV to 3 godziny 5 minut. Najkrótsze interwencje (14 i 30 minut) dotyczyły awarii układu hamulcowego, najdłuższa - przy elektrycznym pickupie - trwała 15 godzin 34 minuty. Wstępne przyczyny: awarie lub usterki 40,9 proc., przyczyny nieznane lub inne 36,4 proc., podpalenia i przeniesienie ognia 18,2 proc., wypadki drogowe 4,5 proc. W większości przypadków akumulator nie zajął się ogniem. Dane pochodzą z „Raportu Bezpieczeństwa Pożarowego EV” firmy F5A (współpraca z PSP i PSNM), publikowanego co kwartał."
+   ],
+   "wniosek": "Elektryki nie palą się częściej niż spalinówki, ale gdy już płonie bateria, akcja jest długa i angażuje zastępy na wiele godzin.",
+   "praktyka": "Na szkoleniu: używaj liczb zamiast strachu - 44 pożary BEV wobec ponad 7400 spalinowych. Inspektorze: przy garażach i parkingach z ładowarkami pytaj o plan działania dla długiej akcji i o miejsce na odstawienie auta po gaszeniu. Strażaku: planuj zmiany załóg i zaopatrzenie w wodę na wielogodzinną akcję.",
+   "tematy": [
+    "auta elektryczne",
+    "baterie",
+    "statystyki"
+   ],
+   "powiazane": [
+    "Akumulatory i baterie",
+    "Garaże",
+    "Przyczyny pożarów"
+   ],
+   "zrodla": [
+    [
+     "Remiza.pl",
+     "https://remiza.pl/pozary-aut-elektrycznych-w-polsce-wskaznik-spadl-o-blisko-26-procent/"
+    ]
+   ]
+  },
+  {
    "id": "2026-12-02-bad-salzuflen-kosciol",
    "data": "2026-11-29",
    "kraj": "Niemcy",
@@ -1495,6 +1621,16 @@
  ],
  "pytania": [
   {
+   "p": "Dlaczego w szpitalu ewakuacja noworodków wymaga osobnego planu?",
+   "o": "Noworodki nie wyjdą same i nie można ich ewakuować jak dorosłych. W Lawrence (USA) 28 listopada 2026 wyprowadzono 15 matek i 15 niemowląt, także z oddziału neonatologii - w instrukcji bezpieczeństwa pożarowego warto opisać, kto, którędy i czym.",
+   "data": "2026-11-30"
+  },
+  {
+   "p": "Co zwykle oznacza zapadnięcie się dachu hali w pożarze?",
+   "o": "Że w środku nie ma już bezpiecznego miejsca dla ratowników. Przy rozwiniętym pożarze, jak w Radomiu 29 listopada 2026, akcja przechodzi w tryb obronny: chronimy sąsiednie obiekty i dogaszamy z zewnątrz.",
+   "data": "2026-11-30"
+  },
+  {
    "p": "Co zrobić, gdy dzwonisz na 112, a nie wiesz dokładnie, gdzie jesteś?",
    "o": "Podaj adres lub punkt orientacyjny (skrzyżowanie, nazwa obiektu, numer słupa). Nie polegaj wyłącznie na lokalizacji telefonu - 27 listopada 2026 przez ponad 2 godziny operatorzy nie widzieli mapy z pozycją dzwoniących.",
    "data": "2026-11-29",
@@ -1696,6 +1832,11 @@
  ],
  "czywiesz": [
   {
+   "tekst": "W Hamburgu uszkodzony w wykopie gazociąg został zamknięty uszczelką po odkopaniu rury z dwóch stron. Dopiero wtedy ogień zgasł - płonący gaz gasi się przez odcięcie dopływu.",
+   "zrodlo": "https://www.feuerwehrmagazin.de/nachrichten/baugrubenbrand-feuerwache-muss-auf-notstrom-umstellen-146164",
+   "zarchiwizowano": "2026-12-31"
+  },
+  {
    "tekst": "Elektryki palą się w Polsce rzadziej, niż się wydaje: w 9 miesięcy 2026 r. było 44 pożary aut elektrycznych przy ponad 7400 pożarów spalinowych. W większości przypadków nie paliła się nawet bateria.",
    "zrodlo": "https://remiza.pl/pozary-aut-elektrycznych-w-polsce-wskaznik-spadl-o-blisko-26-procent/",
    "zarchiwizowano": "2026-12-30"
@@ -1768,6 +1909,18 @@
  "badania": [],
  "baterie": [],
  "obserwuje": [
+  {
+   "tytul": "Indonezja - pożar fabryki cukierków (Banten)",
+   "stan": "34 osoby zaginione, 26 worków ze szczątkami do identyfikacji. Pracownicy mówią, że alarm nie zadziałał. Przyczyna nieustalona, związki chcą audytu BHP.",
+   "ostatnio": "2026-11-23",
+   "zrodla": [
+    [
+     "Fire Engineering (AP)",
+     "https://www.fireengineering.com/firefighting/indonesian-rescuers-race-to-find-34-missing-workers-after-a-deadly-candy-factory-fire/"
+    ]
+   ],
+   "zarchiwizowano": "2026-12-31"
+  },
   {
    "tytul": "North Royalton (Ohio) - śmierć strażaka Ryana Milligana",
    "stan": "Pożar 2.11.2026, MAYDAY w piwnicy. Raporty strażaków z Seven Hills (4.12) opisują brak jasnego dowodzenia; szef Broadview Heights wskazuje na zerwaną linię energetyczną. Pożar uznano za wypadek, czekamy na raport NIOSH i stanowego marszałka pożarowego.",

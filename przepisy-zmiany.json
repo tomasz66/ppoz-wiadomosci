@@ -1,7 +1,25 @@
 {
- "sprawdzono": "2026-12-30",
+ "sprawdzono": "2026-12-31",
  "ile_aktow": 24,
  "zmiany": [
+  {
+   "id": "DU/2026/1797",
+   "rodzaj": "ZMIANA",
+   "data": "2026-12-29",
+   "od": "2027-01-13",
+   "tytul": "Ustawa z dnia 19 listopada 2026 r. o zmianie ustawy - Prawo ochrony środowiska",
+   "dotyczy": [
+    {
+     "eli": "DU/2001/627",
+     "nazwa": "Prawo ochrony środowiska (poważne awarie)",
+     "od": "2027-01-13"
+    }
+   ],
+   "glowny": false,
+   "link": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001797",
+   "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2026/1797/text.pdf",
+   "wykryto": "2026-12-31"
+  },
   {
    "id": "DU/2026/1775",
    "rodzaj": "ZMIANA",
