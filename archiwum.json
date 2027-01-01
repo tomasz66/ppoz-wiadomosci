@@ -2,6 +2,64 @@
  "opis": "Baza wiedzy - wpisy przeniesione z wiadomosci.json. Nic stąd nie jest usuwane.",
  "wydarzenia": [
   {
+   "id": "2026-12-03-wichita-dzwig-linia",
+   "data": "2026-12-01",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "LINIE ENERGETYCZNE - ZGON",
+   "tytul": "Dwa podnośniki dotknęły linii energetycznej: jeden zgon, pożar pojazdu",
+   "zajawka": "Wichita (Kansas): wezwanie do płonącego pojazdu z uwięzionymi ludźmi okazało się zdarzeniem z przewodami pod napięciem.",
+   "tresc": [
+    "We wtorek wieczorem straż w Wichita dostała zgłoszenie o płonącym pojeździe z uwięzionymi ludźmi. Pierwsze siły dotarły w minutę od przyjęcia zgłoszenia. Na miejscu okazało się, że dwa podnośniki mogły dotknąć linii energetycznej.",
+    "Jeden mężczyzna wypadł z podnośnika i trafił do szpitala, drugi zginął na miejscu. Bez prądu zostało prawie 2000 osób, światła uliczne nie działały do ok. 21:40. Według szefa straży żaden strażak nie ucierpiał."
+   ],
+   "wniosek": "Zgłoszenie „pożar pojazdu” może ukrywać zdarzenie elektryczne. Przewody mogą być pod napięciem mimo ciemnej okolicy.",
+   "praktyka": "Do czasu potwierdzenia od zakładu energetycznego traktuj linie jako czynne i zachowaj bezpieczną odległość. Przy pracach przy liniach - wyłączenie napięcia i nadzór, nie tylko „ostrożność”.",
+   "tematy": [
+    "elektryka",
+    "prace niebezpieczne"
+   ],
+   "powiazane": [
+    "Elektryka i PWP",
+    "Prace niebezpieczne"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering",
+     "https://www.fireengineering.com/firefighting/fire-ems/one-dead-one-injured-in-ks-electrical-accident/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-03-oakland-drzewo-dom",
+   "data": "2026-12-01",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "OAKLAND - Z DRZEWA NA DOM",
+   "tytul": "Zgłoszenie „płonie drzewo”: ogień przeszedł na dom, kobieta znaleziona przy drugim przeszukaniu",
+   "zajawka": "Pożar zaczął się od drzewa, a skończył tragicznie w domu jednorodzinnym. Pierwsze przeszukanie nikogo nie wykryło.",
+   "tresc": [
+    "W poniedziałek ok. 17:20 służby z Oakland dostały zgłoszenie o płonącym drzewie. Gdy strażacy dojechali, ogień przeszedł już na dwupiętrowy dom jednorodzinny. Opanowanie pożaru zajęło ok. 20 minut.",
+    "Sąsiedzi mówili, że w domu mieszka kobieta, ale na początku jej nie znaleziono. Dopiero przy drugim przeszukaniu po ugaszeniu pożaru ratownicy znaleźli zwłoki 70-letniej kobiety. Jeden strażak doznał lekkich oparzeń."
+   ],
+   "wniosek": "Mała informacja w zgłoszeniu nie oznacza małego zagrożenia: drzewo przy domu może być drogą pożaru do budynku. Informacje od sąsiadów o lokatorach są kluczowe.",
+   "praktyka": "Przy zgłoszeniu zewnętrznym zawsze zapytaj, czy ktoś jest w budynku, i potwierdź to na miejscu. Jako inspektor dbaj o strefę wolną od roślin palnych przy budynkach.",
+   "tematy": [
+    "przyczyny pożarów",
+    "poszukiwanie"
+   ],
+   "powiazane": [
+    "Przyczyny pożarów",
+    "Odległości"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering",
+     "https://www.fireengineering.com/firefighting/woman-dies-after-burning-tree-set-ca-house-on-fire/"
+    ]
+   ]
+  },
+  {
    "id": "2026-12-04-lacey-stodola-propan",
    "data": "2026-11-30",
    "kraj": "USA",
@@ -1621,6 +1679,16 @@
  ],
  "pytania": [
   {
+   "p": "Czy auta elektryczne palą się częściej niż spalinowe?",
+   "o": "Wg danych straży za 9 miesięcy 2026: 44 pożary BEV (0,264 na tys. aut, -25,8 proc. r/r) wobec ponad 7400 pożarów aut spalinowych. Ale pożar BEV trwa średnio 3 h 5 min.",
+   "data": "2026-12-01"
+  },
+  {
+   "p": "Co robić, gdy w pożarze butle z propanem odpuszczają przez zawory?",
+   "o": "Chłodzić wodą z bezpiecznej odległości i trzymać ludzi poza osią zaworów. Dopiero potem gasić - jak w Coventry (CT).",
+   "data": "2026-12-01"
+  },
+  {
    "p": "Dlaczego w szpitalu ewakuacja noworodków wymaga osobnego planu?",
    "o": "Noworodki nie wyjdą same i nie można ich ewakuować jak dorosłych. W Lawrence (USA) 28 listopada 2026 wyprowadzono 15 matek i 15 niemowląt, także z oddziału neonatologii - w instrukcji bezpieczeństwa pożarowego warto opisać, kto, którędy i czym.",
    "data": "2026-11-30"
@@ -1832,6 +1900,11 @@
  ],
  "czywiesz": [
   {
+   "tekst": "W pożarze w Southington (USA) strażacy słyszeli uwięzionego mężczyznę, ale gęsty dym nie pozwolił wejść do jego pokoju. Zamknięte drzwi i czujki dają cenne minuty - to dobry przykład na szkolenia.",
+   "zrodlo": "https://www.fireengineering.com/firefighting/dispatch-recordings-capture-attempts-to-save-man-killed-in-ct-fire/",
+   "zarchiwizowano": "2027-01-01"
+  },
+  {
    "tekst": "W Hamburgu uszkodzony w wykopie gazociąg został zamknięty uszczelką po odkopaniu rury z dwóch stron. Dopiero wtedy ogień zgasł - płonący gaz gasi się przez odcięcie dopływu.",
    "zrodlo": "https://www.feuerwehrmagazin.de/nachrichten/baugrubenbrand-feuerwache-muss-auf-notstrom-umstellen-146164",
    "zarchiwizowano": "2026-12-31"
@@ -2022,7 +2095,34 @@
    "zarchiwizowano": "2026-11-24"
   }
  ],
- "terminy": [],
+ "terminy": [
+  {
+   "data": "2026-12-31",
+   "tytul": "Oznakowanie punktów schronienia",
+   "opis": "Szkoły, urzędy i inne budynki wskazane jako punkty schronienia muszą mieć tabliczki: niebieski trójkąt na pomarańczowym tle i zieloną tabliczkę „PUNKT SCHRONIENIA”.",
+   "zrodla": [
+    [
+     "Dz.U. 2026 poz. 1276",
+     "https://eli.gov.pl/eli/DU/2026/1276/ogl/pol/pdf"
+    ]
+   ],
+   "wiecej": "Punkt schronienia to miejsce, w którym ludzie mogą przeczekać zagrożenie, np. piwnica szkoły czy urzędu. Listę punktów ustala się na podstawie ustawy o ochronie ludności i obronie cywilnej (art. 84a). Wzór oznakowania jest w załączniku 1a do rozporządzenia o ochronie ppoż. budynków. Na inspekcji: zapytaj, czy budynek jest na liście i czy ma tabliczki.",
+   "opowiedz": "Punkt schronienia to miejsce, w którym ludzie mogą się na chwilę ukryć, na przykład piwnica szkoły. Jeśli straż wyznaczyła taki punkt w budynku, trzeba go oznakować. Na ścianie wisi niebieski trójkąt na pomarańczowym tle, a pod nim zielona tabliczka z napisem. Na drzwiach są mniejsze naklejki. Punkty wyznaczone przed 30 września 2026 r. muszą mieć oznakowanie najpóźniej 31 grudnia 2026 r."
+  },
+  {
+   "data": "2026-12-31",
+   "tytul": "Fotowoltaika w większych budynkach niemieszkalnych",
+   "opis": "Nowe warunki techniczne wymagają paneli lub kolektorów słonecznych w budynkach niemieszkalnych: nowych powyżej 250 m² i użytkowanych powyżej 500 m² przy większym remoncie.",
+   "wiecej": "Chodzi o § 358 ust. 2 i 4. W budynku użytkowanym obowiązek powstaje dopiero przy robotach, które wymagają pozwolenia na budowę, albo przy robotach z art. 5 ust. 2b Prawa budowlanego. Wymóg stosuje się tylko wtedy, gdy jest to możliwe technicznie i zwróci się w ciągu 15 lat. Budynki mieszkalne dostały termin do 31.12.2029.",
+   "zrodla": [
+    [
+     "Dz.U. 2026 poz. 1579",
+     "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001579"
+    ]
+   ],
+   "opowiedz": "Od 31 grudnia 2026 r. nowe sklepy, szkoły, biura i inne budynki niemieszkalne powyżej 250 m² mają mieć panele albo kolektory słoneczne. Istniejące powyżej 500 m² dostają ten obowiązek dopiero przy większym remoncie. Jeśli się to technicznie nie da albo nie zwróci w 15 lat, wymogu nie ma. Dla straży oznacza to więcej budynków z panelami na dachu."
+  }
+ ],
  "przeglad_pigulka": [],
  "zlecenia": [],
  "post_tygodnia": []

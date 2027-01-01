@@ -1,6 +1,124 @@
 {
- "aktualizacja": "2026-12-31",
+ "aktualizacja": "2027-01-01",
  "wydarzenia": [
+  {
+   "id": "2027-01-01-legnica-podpalenie-klubu",
+   "data": "2026-12-31",
+   "kraj": "Polska",
+   "etykieta": "MEDIA",
+   "naglowek": "LEGNICA - PODPALENIE KLUBU",
+   "tytul": "Legnica: podpalenie klubu, ewakuowano około 400 osób, policja zatrzymała 33-latka",
+   "zajawka": "Policja ustaliła, że pożar w klubie Seven Heaven nie był przypadkowy. Nikt nie został ranny.",
+   "tresc": [
+    "Według Remiza.pl, powołującej się na komunikat policji z 31 grudnia, z legnickiego klubu Seven Heaven ewakuowano około 400 osób. Policja informuje, że pożar nie był przypadkowy, a nikt nie odniósł obrażeń.",
+    "Legniccy kryminalni wspólnie z funkcjonariuszami komendy wojewódzkiej ustalili tożsamość podejrzanego i zatrzymali 33-latka w powiecie lubańskim. Ma usłyszeć zarzut sprowadzenia niebezpieczeństwa dla wielu osób lub mienia w wielkich rozmiarach. W warunkach recydywy grozi mu do 15 lat więzienia. To stan na komunikat policji, zarzuty i wniosek o areszt dopiero przed nim."
+   ],
+   "wniosek": "Przy pełnym lokalu liczy się to, jak szybko ludzie wyjdą. Tu ewakuacja zadziałała.",
+   "praktyka": "W lokalach rozrywkowych sprawdź drożność i oznakowanie dróg ewakuacyjnych, działanie alarmu i to, czy obsługa wie, kto i jak zarządza ewakuacją przy pełnej sali. Nie zastawiaj wyjść nocą.",
+   "tematy": [
+    "ewakuacja",
+    "podpalenie",
+    "klub"
+   ],
+   "powiazane": [
+    "Ewakuacja",
+    "Przyczyny pożarów",
+    "Znaki i oświetlenie"
+   ],
+   "zrodla": [
+    [
+     "Remiza.pl - Podpalenie klubu w Legnicy",
+     "https://remiza.pl/podpalenie-klubu-w-legnicy-policja-zatrzymala-33-latka/"
+    ]
+   ]
+  },
+  {
+   "id": "2027-01-01-sylwester-pierwsza-godzina",
+   "data": "2027-01-01",
+   "kraj": "Polska",
+   "etykieta": "MEDIA",
+   "naglowek": "PIERWSZA GODZINA 2027",
+   "tytul": "Pierwsza godzina 2027: płonące opakowania po fajerwerkach, balkon, choinka w Nowej Hucie",
+   "zajawka": "Remiza.pl zebrała zgłoszenia z pierwszej godziny nowego roku. Oficjalnego podsumowania jeszcze nie ma.",
+   "tresc": [
+    "Według Remiza.pl przed północą w powiecie wałbrzyskim paliły się dwa samochody. Po północy strażacy jechali m.in. do pożaru balkonu w rybnickich Boguszowicach, choinki na placu Centralnym w Nowej Hucie w Krakowie i miejskiej ozdoby na rynku w Zbąszyniu.",
+    "W wielu miejscach płonęły śmietniki i opakowania po fajerwerkach, m.in. w powiecie tarnowskim i w Opalenicy. W Borui Kościelnej zgłoszenie o pożarze lasu dotyczyło opakowań po fajerwerkach. Redakcja czekała jeszcze na szczegóły pożaru domu w rejonie Tarnobrzega i Nowej Dęby oraz pustostanu w Katowicach. To meldunki z pierwszej godziny, bez podsumowania PSP."
+   ],
+   "wniosek": "Po fajerwerkach palą się śmietniki, balkony i ozdoby. Zwykle to drobne zdarzenia, ale jest ich dużo.",
+   "praktyka": "Doradzaj zarządcom: po sylwestrze sprawdzić śmietniki, balkony i klatki, nie trzymać worków z odpadami przy budynku, a zużyte fajerwerki zalewać wodą przed wyrzuceniem.",
+   "tematy": [
+    "sylwester",
+    "fajerwerki"
+   ],
+   "powiazane": [
+    "Przyczyny pożarów",
+    "Obowiązki właściciela"
+   ],
+   "zrodla": [
+    [
+     "Remiza.pl - Chwilę po północy",
+     "https://remiza.pl/chwile-po-polnocy-strazacy-maja-pelne-rece-roboty/"
+    ]
+   ]
+  },
+  {
+   "id": "2027-01-01-berlin-bruksela-sylwester",
+   "data": "2026-12-31",
+   "kraj": "Niemcy, Belgia",
+   "etykieta": "MEDIA",
+   "naglowek": "BERLIN I BRUKSELA - SYLWESTER",
+   "tytul": "Berlin i Bruksela: strażacy w noc sylwestrową z eskortą policji i kamerami nasobnymi",
+   "zajawka": "Berlin skieruje do działań ponad 1500 osób, dwa razy więcej niż zwykle. W groźnych rejonach strażakom towarzyszy policja.",
+   "tresc": [
+    "Według Remiza.pl berlińska straż w noc sylwestrową ma do dyspozycji ponad 1500 osób, w tym około 560 ochotników. To ponad dwa razy więcej niż w zwykłą noc. Od około 19.00 obowiązuje tryb specjalny ze wzmocnioną obsadą stanowiska kierowania. W poprzednią noc sylwestrową (2025/2026) Berlin miał 1830 interwencji, w tym 643 pożarowe i 971 medycznych.",
+    "Po wcześniejszych atakach na ratowników w rejonach uznanych za niebezpieczne strażakom towarzyszy policja, a strażacy mają kamery nasobne. Podobnie w Brukseli: wybrane interwencje odbywają się w asyście policji, działa regionalne centrum kryzysowe, a prywatne fajerwerki są zakazane. Rok wcześniej w Brukseli odnotowano 10 przypadków przemocy wobec osób pełniących funkcje publiczne."
+   ],
+   "wniosek": "Bezpieczeństwo ratowników to część planu akcji, nie dodatek.",
+   "praktyka": "Przy zabezpieczeniu imprez masowych i planowaniu ewakuacji uwzględnij dojazd służb i sytuację, w której ratownicy wchodzą do tłumu pod osłoną policji.",
+   "tematy": [
+    "sylwester",
+    "bezpieczeństwo ratowników"
+   ],
+   "powiazane": [
+    "Ewakuacja"
+   ],
+   "zrodla": [
+    [
+     "Remiza.pl - Sylwester w Berlinie i Brukseli",
+     "https://remiza.pl/sylwester-w-berlinie-i-brukseli-strazacy-z-eskorta-policji/"
+    ]
+   ]
+  },
+  {
+   "id": "2027-01-01-homer-1998-dach-kosciola",
+   "data": "2026-12-31",
+   "kraj": "USA",
+   "etykieta": "RAPORT",
+   "naglowek": "HISTORIA - ZAWALENIE DACHU KOŚCIOŁA",
+   "tytul": "Homer (Georgia), 31 grudnia 1998: zawalił się dach płonącego kościoła, zginął kapitan straży",
+   "zajawka": "Raport NIOSH F99-04 opisuje pożar podpalonego drewnianego kościoła. Dach zawalił się bez ostrzeżenia, gdy kapitan sprawdzał strych.",
+   "tresc": [
+    "Firefighter Close Calls przypomniał w rocznicę raport NIOSH F99-04. Zdarzenie z 31 grudnia 1998 to pożar drewnianego kościoła z około 1850 roku w Homer w stanie Georgia. Kapitan Kennon Loy Williams zginął, gdy zawalił się płonący dach. Później potwierdzono, że był to pożar podłożony przez seryjnego podpalacza działającego w całych Stanach.",
+    "Według opisu strażacy zaczęli od ataku z zewnątrz, potem weszli do środka. Przed wentylacją dachu kazano znaleźć właz na strych i sprawdzić, czy ogień już tam dotarł. Gdy strażak uniósł płytę podwieszonego sufitu, kilka płyt zassało na strych i wystrzelił płomień. Zaraz potem cały dach runął, uwięził kapitana i prawie dwóch kolejnych strażaków. Dalsze próby ratunku przerwano z powodu żaru. Opis dotyczy zdarzenia sprzed lat, opublikowanego jako przypomnienie historyczne."
+   ],
+   "wniosek": "Ukryty strych nad podwieszonym sufitem to miejsce, gdzie ogień rozwija się niewidocznie i konstrukcja traci nośność bez ostrzeżenia.",
+   "praktyka": "Uczyć: w starych drewnianych obiektach z podwieszonymi sufitami zakładaj ogień nad sufitem, nie wchodź pod strop bez rozpoznania, pilnuj czasu pracy i dopływu powietrza. Inspektor: pytaj o przestrzenie stropowe i ich oddzielenie.",
+   "tematy": [
+    "zawalenie",
+    "strych",
+    "NIOSH"
+   ],
+   "powiazane": [
+    "Klasy odporności pożarowej",
+    "Materiały budowlane"
+   ],
+   "zrodla": [
+    [
+     "Firefighter Close Calls - Homer, Georgia 1998 (NIOSH F99-04)",
+     "https://www.firefighterclosecalls.com/firefighter-history-roof-collapse-during-church-arson-fire-claims-life-of-firefighter-homer-georgia-december-31-1998-niosh-firefighter-fatality-report-f99-04/"
+    ]
+   ]
+  },
   {
    "id": "2026-12-30-bochnia-przyczyna",
    "data": "2026-12-30",
@@ -2666,64 +2784,6 @@
      "https://www.fireengineering.com/news/ford-recalling-more-than-704k-vehicles-carbon-monoxide-leak/"
     ]
    ]
-  },
-  {
-   "id": "2026-12-03-wichita-dzwig-linia",
-   "data": "2026-12-01",
-   "kraj": "USA",
-   "etykieta": "MEDIA",
-   "naglowek": "LINIE ENERGETYCZNE - ZGON",
-   "tytul": "Dwa podnośniki dotknęły linii energetycznej: jeden zgon, pożar pojazdu",
-   "zajawka": "Wichita (Kansas): wezwanie do płonącego pojazdu z uwięzionymi ludźmi okazało się zdarzeniem z przewodami pod napięciem.",
-   "tresc": [
-    "We wtorek wieczorem straż w Wichita dostała zgłoszenie o płonącym pojeździe z uwięzionymi ludźmi. Pierwsze siły dotarły w minutę od przyjęcia zgłoszenia. Na miejscu okazało się, że dwa podnośniki mogły dotknąć linii energetycznej.",
-    "Jeden mężczyzna wypadł z podnośnika i trafił do szpitala, drugi zginął na miejscu. Bez prądu zostało prawie 2000 osób, światła uliczne nie działały do ok. 21:40. Według szefa straży żaden strażak nie ucierpiał."
-   ],
-   "wniosek": "Zgłoszenie „pożar pojazdu” może ukrywać zdarzenie elektryczne. Przewody mogą być pod napięciem mimo ciemnej okolicy.",
-   "praktyka": "Do czasu potwierdzenia od zakładu energetycznego traktuj linie jako czynne i zachowaj bezpieczną odległość. Przy pracach przy liniach - wyłączenie napięcia i nadzór, nie tylko „ostrożność”.",
-   "tematy": [
-    "elektryka",
-    "prace niebezpieczne"
-   ],
-   "powiazane": [
-    "Elektryka i PWP",
-    "Prace niebezpieczne"
-   ],
-   "zrodla": [
-    [
-     "Fire Engineering",
-     "https://www.fireengineering.com/firefighting/fire-ems/one-dead-one-injured-in-ks-electrical-accident/"
-    ]
-   ]
-  },
-  {
-   "id": "2026-12-03-oakland-drzewo-dom",
-   "data": "2026-12-01",
-   "kraj": "USA",
-   "etykieta": "MEDIA",
-   "naglowek": "OAKLAND - Z DRZEWA NA DOM",
-   "tytul": "Zgłoszenie „płonie drzewo”: ogień przeszedł na dom, kobieta znaleziona przy drugim przeszukaniu",
-   "zajawka": "Pożar zaczął się od drzewa, a skończył tragicznie w domu jednorodzinnym. Pierwsze przeszukanie nikogo nie wykryło.",
-   "tresc": [
-    "W poniedziałek ok. 17:20 służby z Oakland dostały zgłoszenie o płonącym drzewie. Gdy strażacy dojechali, ogień przeszedł już na dwupiętrowy dom jednorodzinny. Opanowanie pożaru zajęło ok. 20 minut.",
-    "Sąsiedzi mówili, że w domu mieszka kobieta, ale na początku jej nie znaleziono. Dopiero przy drugim przeszukaniu po ugaszeniu pożaru ratownicy znaleźli zwłoki 70-letniej kobiety. Jeden strażak doznał lekkich oparzeń."
-   ],
-   "wniosek": "Mała informacja w zgłoszeniu nie oznacza małego zagrożenia: drzewo przy domu może być drogą pożaru do budynku. Informacje od sąsiadów o lokatorach są kluczowe.",
-   "praktyka": "Przy zgłoszeniu zewnętrznym zawsze zapytaj, czy ktoś jest w budynku, i potwierdź to na miejscu. Jako inspektor dbaj o strefę wolną od roślin palnych przy budynkach.",
-   "tematy": [
-    "przyczyny pożarów",
-    "poszukiwanie"
-   ],
-   "powiazane": [
-    "Przyczyny pożarów",
-    "Odległości"
-   ],
-   "zrodla": [
-    [
-     "Fire Engineering",
-     "https://www.fireengineering.com/firefighting/woman-dies-after-burning-tree-set-ca-house-on-fire/"
-    ]
-   ]
   }
  ],
  "faktmit": [
@@ -3070,6 +3130,11 @@
  ],
  "czywiesz": [
   {
+   "tekst": "W Seattle strażacy uwolnili z windy towarowej dwie osoby, które utknęły w ślepym szybie przy piątym piętrze. Najbliższy dostęp był na 16. piętrze, około 120 stóp wyżej. Ratownicy zjechali na linach, zapięli poszkodowanych w uprzęże i wciągnęli ich na górę.",
+   "zrodlo": "Firefighter Nation",
+   "link": "https://www.firefighternation.com/firerescue/seattle-wa-firefighters-rescue-two-from-downtown-high-rise-elevator/"
+  },
+  {
    "tekst": "W Bochni kamery zakładu zarejestrowały o 1.54 błyski i wyładowania elektryczne w rejonie rozdzielni, a zgłoszenie do straży wpłynęło o 1.58. Według biegłych to może potwierdzać hipotezę o zwarciu. Pożar trwał potem 79 godzin i objął 5500 m kw.",
    "zrodlo": "Remiza.pl",
    "link": "https://remiza.pl/pozar-contimax-bochnia-przyczyna-ustalenia-bieglych/"
@@ -3133,39 +3198,9 @@
   {
    "tekst": "W Lynn (USA) kobieta ratowała się z piętra, skacząc z okna na drabinę przystawioną przez sąsiada, i uderzyła strażaka, który po nią szedł. Na elewacji domu wisiał znak ostrzegawczy dla ekip. Warto pokazać na szkoleniu, że ratownik musi widzieć także samodzielną ewakuację z zewnątrz.",
    "zrodlo": "https://www.firefighterclosecalls.com/hoarder-house-fire-injures-firefighter-two-occupants-lynn-ma/"
-  },
-  {
-   "tekst": "W pożarze w Southington (USA) strażacy słyszeli uwięzionego mężczyznę, ale gęsty dym nie pozwolił wejść do jego pokoju. Zamknięte drzwi i czujki dają cenne minuty - to dobry przykład na szkolenia.",
-   "zrodlo": "https://www.fireengineering.com/firefighting/dispatch-recordings-capture-attempts-to-save-man-killed-in-ct-fire/"
   }
  ],
  "terminy": [
-  {
-   "data": "2026-12-31",
-   "tytul": "Oznakowanie punktów schronienia",
-   "opis": "Szkoły, urzędy i inne budynki wskazane jako punkty schronienia muszą mieć tabliczki: niebieski trójkąt na pomarańczowym tle i zieloną tabliczkę „PUNKT SCHRONIENIA”.",
-   "zrodla": [
-    [
-     "Dz.U. 2026 poz. 1276",
-     "https://eli.gov.pl/eli/DU/2026/1276/ogl/pol/pdf"
-    ]
-   ],
-   "wiecej": "Punkt schronienia to miejsce, w którym ludzie mogą przeczekać zagrożenie, np. piwnica szkoły czy urzędu. Listę punktów ustala się na podstawie ustawy o ochronie ludności i obronie cywilnej (art. 84a). Wzór oznakowania jest w załączniku 1a do rozporządzenia o ochronie ppoż. budynków. Na inspekcji: zapytaj, czy budynek jest na liście i czy ma tabliczki.",
-   "opowiedz": "Punkt schronienia to miejsce, w którym ludzie mogą się na chwilę ukryć, na przykład piwnica szkoły. Jeśli straż wyznaczyła taki punkt w budynku, trzeba go oznakować. Na ścianie wisi niebieski trójkąt na pomarańczowym tle, a pod nim zielona tabliczka z napisem. Na drzwiach są mniejsze naklejki. Punkty wyznaczone przed 30 września 2026 r. muszą mieć oznakowanie najpóźniej 31 grudnia 2026 r."
-  },
-  {
-   "data": "2026-12-31",
-   "tytul": "Fotowoltaika w większych budynkach niemieszkalnych",
-   "opis": "Nowe warunki techniczne wymagają paneli lub kolektorów słonecznych w budynkach niemieszkalnych: nowych powyżej 250 m² i użytkowanych powyżej 500 m² przy większym remoncie.",
-   "wiecej": "Chodzi o § 358 ust. 2 i 4. W budynku użytkowanym obowiązek powstaje dopiero przy robotach, które wymagają pozwolenia na budowę, albo przy robotach z art. 5 ust. 2b Prawa budowlanego. Wymóg stosuje się tylko wtedy, gdy jest to możliwe technicznie i zwróci się w ciągu 15 lat. Budynki mieszkalne dostały termin do 31.12.2029.",
-   "zrodla": [
-    [
-     "Dz.U. 2026 poz. 1579",
-     "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001579"
-    ]
-   ],
-   "opowiedz": "Od 31 grudnia 2026 r. nowe sklepy, szkoły, biura i inne budynki niemieszkalne powyżej 250 m² mają mieć panele albo kolektory słoneczne. Istniejące powyżej 500 m² dostają ten obowiązek dopiero przy większym remoncie. Jeśli się to technicznie nie da albo nie zwróci w 15 lat, wymogu nie ma. Dla straży oznacza to więcej budynków z panelami na dachu."
-  },
   {
    "data": "2027-01-07",
    "tytul": "Najem krótkoterminowy: nowe zasady, opinia ppoż.",
@@ -3339,6 +3374,16 @@
   }
  ],
  "pytania": [
+  {
+   "p": "Co zapisano po pożarze klubu w Legnicy o ewakuacji 400 osób?",
+   "o": "Według policji ewakuowano około 400 osób i nikt nie został ranny. Pożar nie był przypadkowy, 33-latek ma usłyszeć zarzut sprowadzenia niebezpieczeństwa dla wielu osób.",
+   "data": "2027-01-01"
+  },
+  {
+   "p": "Dlaczego po fajerwerkach pali się tyle śmietników i balkonów?",
+   "o": "Tlące się resztki i opakowania zapalają odpady i przedmioty na balkonach. Remiza.pl opisała takie zgłoszenia z pierwszej godziny 2027 roku. Zużyte fajerwerki warto zalać wodą.",
+   "data": "2027-01-01"
+  },
   {
    "p": "Co mówią biegli o przyczynie pożaru w Bochni i czemu to ważne dla hal?",
    "o": "Najbardziej prawdopodobne jest zwarcie instalacji przy rozdzielni, a monitoring pokazał wyładowania cztery minuty przed zgłoszeniem. Stąd pytania o oddzielenie rozdzielni od hali i wykrywanie pożaru.",
@@ -3638,16 +3683,6 @@
    "p": "Co zrobić po usłyszeniu zapachu gazu w budynku?",
    "o": "Nie włączać światła ani urządzeń elektrycznych, otworzyć okna, wyjść i zadzwonić pod 112 z bezpiecznego miejsca.",
    "data": "2026-12-02"
-  },
-  {
-   "p": "Czy auta elektryczne palą się częściej niż spalinowe?",
-   "o": "Wg danych straży za 9 miesięcy 2026: 44 pożary BEV (0,264 na tys. aut, -25,8 proc. r/r) wobec ponad 7400 pożarów aut spalinowych. Ale pożar BEV trwa średnio 3 h 5 min.",
-   "data": "2026-12-01"
-  },
-  {
-   "p": "Co robić, gdy w pożarze butle z propanem odpuszczają przez zawory?",
-   "o": "Chłodzić wodą z bezpiecznej odległości i trzymać ludzi poza osią zaworów. Dopiero potem gasić - jak w Coventry (CT).",
-   "data": "2026-12-01"
   }
  ],
  "raporty": [
@@ -4311,22 +4346,26 @@
   }
  ],
  "akcja_miesiaca": {
-  "id": "2026-11-22-trzcianka-pozar-domu",
+  "id": "2026-12-25-bochnia-contimax",
   "miesiac": "Grudzień 2026",
   "analiza": [
-   "Najcięższa polska akcja listopada pod względem ofiar: w nocy z 21 na 22 listopada 2026 w Trzciance ogień objął dom w zabudowie szeregowej. Zgłoszenie wpłynęło po godzinie 1. Zagrożone były sąsiednie domy, a w kulminacji gasiło 13 zastępów.",
-   "Strażacy mieli informację, że w środku mogą być trzy osoby, ale intensywność pożaru nie pozwoliła dotrzeć do wnętrza. Po opanowaniu ognia znaleziono ciała trzech osób - 59-letniej kobiety, 63-letniego mężczyzny i 12-letniego chłopca. Według mediów to dziadkowie i wnuk.",
-   "Przyczyna nie została podana w źródle - to informacja prasowa, nie ustalenia śledztwa, więc nie wyciągamy wniosków o przyczynie. Wnioski dotyczą tego, co się powtarza w takich zdarzeniach: nocny pożar, rozwinięty ogień i bardzo mało czasu na reakcję."
+   "Najdłuższa polska akcja grudnia: pożar hali Contimax w Bochni. Zgłoszenie wpłynęło 25 grudnia o 1.58, a działania zakończono 28 grudnia o 9.35. Akcja trwała 79 godzin. Ogniem objęto 5500 m kw. hali, obroniono kolejne 3500 m kw.",
+   "W akcji wzięło udział 836 strażaków PSP i OSP oraz 298 pojazdów z dziewięciu powiatów. Gaszenie utrudniał zbiornik z około 30 tys. litrów oleju, więc do wnętrza wprowadzono robota gaśniczego. Teren podzielono na cztery odcinki bojowe, używano dronów i kamer termowizyjnych, a mobilne laboratorium badało powietrze.",
+   "Według biegłych, cytowanych przez Remiza.pl, najbardziej prawdopodobną przyczyną jest zwarcie instalacji przy rozdzielni. Monitoring zarejestrował wyładowania o 1.54, cztery minuty przed zgłoszeniem. To hipoteza biegłych, śledztwo trwa."
   ],
   "wnioski": [
-   "Czujki dymu na każdej kondygnacji i w drodze ewakuacji dają czas, którego w nocy nie ma.",
-   "Każdy domownik, także dziecko, powinien znać plan wyjścia i wiedzieć, że drzwi zamknięte do pokoju z pożarem spowalniają ogień i dym.",
-   "W zabudowie szeregowej pożar szybko zagraża sąsiadom - przy ocenie ryzyka liczy się przenoszenie ognia przez dach i ściany działowe."
+   "Rozdzielnie i transformatory warto oddzielać od hal i obejmować wykrywaniem pożaru, bo wczesne minuty decydują o skali.",
+   "Podział na strefy pożarowe pozwolił obronić 3500 m kw. obiektu.",
+   "Przy dużych halach straż potrzebuje planu zakładu, dojazdów i wody na wielogodzinną akcję."
   ],
   "zrodla": [
    [
-    "Strazacki.pl",
-    "https://strazacki.pl/akcje/tragiczny-pozar-w-trzciance-zginely-trzy-osoby/"
+    "Remiza.pl - Koniec akcji w Bochni",
+    "https://remiza.pl/koniec-akcji-gasniczej-w-bochni-w-akcji-setki-strazakow/"
+   ],
+   [
+    "Remiza.pl - Przyczyna pożaru",
+    "https://remiza.pl/pozar-contimax-bochnia-przyczyna-ustalenia-bieglych/"
    ]
   ]
  },
