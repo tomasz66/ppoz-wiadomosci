@@ -1,6 +1,123 @@
 {
- "aktualizacja": "2027-01-01T13:05+00:00",
+ "aktualizacja": "2027-01-02T05:07+00:00",
  "wpisy": [
+  {
+   "zrodlo": "Fire Engineering",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "NYC Truck Explosion Injures at Least Eight",
+   "link": "https://www.fireengineering.com/fire-safety/nyc-truck-explosion-injures-eight/",
+   "data": "2027-01-02T00:27+00:00",
+   "opis": "A propan stove used inside a parked NYC box truck caused an accidental explosion that injured eight, damaged nearby buildings, and prompted police and fire department response."
+  },
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Pożar hali magazynowej w powiecie ostródzkim. Trwa akcja gaśnicza",
+   "link": "https://remiza.pl/pozar-hali-magazynowej-ryn-powiat-ostrodzki/",
+   "data": "2027-01-01T18:39+00:00",
+   "opis": "Strażacy prowadzą działania gaśnicze w miejscowości Ryn w powiecie ostródzkim. Państwowa Straż Pożarna przekazała pierwsze informacje."
+  },
+  {
+   "zrodlo": "Fire Apparatus Magazine",
+   "kraj": "USA",
+   "typ": "sprzet",
+   "tytul": "Kansas City (MO) Installs Its First Safe Haven Baby Box for Mothers and Babies in Crisis",
+   "link": "https://www.fireapparatusmagazine.com/the-fire-station/kansas-city-mo-installs-its-first-safe-haven-baby-box-for-mothers-and-babies-in-crisis/",
+   "data": "2027-01-01T17:10+00:00",
+   "opis": "Safe Haven Baby Boxes provide a safe, anonymous way for parents to surrender newborns without legal risk. Installed in 27 states, they aim to protect infants and support parents in crisis."
+  },
+  {
+   "zrodlo": "Firefighter Nation",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "DeSoto (TX) Firefighter Killed in New Year’s Eve Rollover Crash",
+   "link": "https://www.firefighternation.com/fire-leadership/desoto-tx-firefighter-killed-in-new-years-eve-rollover-crash/",
+   "data": "2027-01-01T16:56+00:00",
+   "opis": "DeSoto firefighter Tyrus Poe was killed in an off-duty car crash early Thursday in Dallas after his vehicle hit a guardrail and concrete barrier, and Dallas police are investigating."
+  },
+  {
+   "zrodlo": "Fire Law Blog",
+   "kraj": "USA",
+   "typ": "prawo",
+   "tytul": "2026 Fire Law Roundup Annual Review",
+   "link": "https://firelawblog.com/2027/01/01/2026-fire-law-roundup-annual-review/",
+   "data": "2027-01-01T16:52+00:00",
+   "opis": "In this Annual Review of Fire Law Roundup for 2026, Brad and Curt discuss their most important, most interesting and YCMTSU cases of the past year."
+  },
+  {
+   "zrodlo": "Firefighter Nation",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "Tulare County (CA) Fire Captain, 49, Killed in the Line of Duty, Officials Say",
+   "link": "https://www.firefighternation.com/fire-leadership/tulare-county-ca-fire-captain-49-killed-in-the-line-of-duty-officials-say/",
+   "data": "2027-01-01T16:38+00:00",
+   "opis": "A 49-year-old Tulare County fire captain, Jose Helo, died in the line of duty after responding to a house fire in Badger. The fire is under investigation."
+  },
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Strażacy PSP i OSP. Co nas czeka w 2027 roku?",
+   "link": "https://remiza.pl/strazacy-psp-osp-2027/",
+   "data": "2027-01-01T15:40+00:00",
+   "opis": "PSP skończy 35 lat. W planach jest 1700 nowych etatów i blisko 498 mln zł na budowy i remonty. W czerwcu IFRE-EXPO, jesienią wybory w Związku OSP RP."
+  },
+  {
+   "zrodlo": "Fire Engineering",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "NH House Fire Kills One, Injures Another",
+   "link": "https://www.fireengineering.com/firefighting/nh-house-fire-kills-one-injures-another/",
+   "data": "2027-01-01T15:40+00:00",
+   "opis": "A fire in Langdon, NH, killed a woman and hospitalized a man. The home was destroyed. Authorities say the fire appeared accidental and continue investigating."
+  },
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Wybuch butli z gazem w bloku. Wśród rannych strażak OSP",
+   "link": "https://remiza.pl/wybuch-butli-z-gazem-w-bloku-wsrod-rannych-strazak-osp/",
+   "data": "2027-01-01T15:30+00:00",
+   "opis": "W Nowy Rok w Kaźmierzu doszło do wybuchu butli z gazem i pożaru mieszkania. Poszkodowanych zostało pięć osób, w tym strażak OSP Kaźmierz."
+  },
+  {
+   "zrodlo": "Fire Engineering",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "TX Firefighters Battle Multi-Alarm Fire at Commercial Building",
+   "link": "https://www.fireengineering.com/firefighting/tx-firefighters-battle-multi-alarm-fire-at-commercial-building/",
+   "data": "2027-01-01T15:30+00:00",
+   "opis": "Fort Worth firefighters battled a multi-alarm fire at Pulliam Pools on Southwest Boulevard, with no injuries reported; the cause is under investigation by fire officials."
+  },
+  {
+   "zrodlo": "Fire Engineering",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "Federal Investigation Underway After Fire from Charging Device Burns United Passenger",
+   "link": "https://www.fireengineering.com/fire-safety/federal-investigation-underway-after-fire-from-charging-device-burns-united-passenger/",
+   "data": "2027-01-01T14:29+00:00",
+   "opis": "Federal authorities are investigating a fire caused by a personal electronic charging device on a United Airlines flight at O’Hare Airport, injuring one passenger who was hospitalized."
+  },
+  {
+   "zrodlo": "Fire Engineering",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "Fire Training Ideas: January 2027 Drill Calendar",
+   "link": "https://www.fireengineering.com/firefighter-training/fire-training-ideas-january-2027-drill-calendar/",
+   "data": "2027-01-01T14:06+00:00",
+   "opis": "Check out some training drill ideas from Mike Ciampo, including tabletop drills and down firefighter removal evolutions."
+  },
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Więcej zdarzeń i większe straty. KM PSP Tychy podsumowała 2026 rok",
+   "link": "https://remiza.pl/tychy-interwencje-strazy-pozarnej-podsumowanie-2026/",
+   "data": "2027-01-01T13:38+00:00",
+   "opis": "Komenda Miejska PSP w Tychach podsumowała 2026 rok. Wzrosła liczba interwencji strażaków oraz wartość strat materialnych."
+  },
   {
    "zrodlo": "Remiza.pl",
    "kraj": "PL",
@@ -20,6 +137,42 @@
    "opis": "Od 1 stycznia 2027 roku wygasło czasowe zwolnienie z obowiązku wystawiania e-faktur dla najmniejszych podatników. OSP odbierają faktury w Krajowym Systemie e-Faktur już od lutego ubiegłego roku. Co powinien wiedzieć skarbnik jednostki? Przygotowaliśmy praktycz"
   },
   {
+   "zrodlo": "Firefighter Close Calls",
+   "kraj": "USA",
+   "typ": "akcje",
+   "tytul": "TWO FIREFIGHTERS INJURED AT BARN FIRE - MASSACHUSETTS",
+   "link": "https://www.firefighterclosecalls.com/two-firefighters-injured-at-barn-fire-massachusetts/",
+   "data": "2027-01-01T12:00+00:00",
+   "opis": "WILLIAMSTOWN, Mass. — Two firefighters were injured in a barn fire in Williamstown Wednesday afternoon. Crews responded at about 1:20 p.m. for reports of a tractor on fire in a barn at Fairfield’s Dairy Farm on Green River Road, Williamstown Fire Department Ch"
+  },
+  {
+   "zrodlo": "Firefighter Close Calls",
+   "kraj": "USA",
+   "typ": "akcje",
+   "tytul": "TWO FIREFIGHTERS INJURED AT NYE FIREWORKS SHOW - CANADA",
+   "link": "https://www.firefighterclosecalls.com/two-firefighters-injured-at-nye-fireworks-show-canada/",
+   "data": "2027-01-01T12:00+00:00",
+   "opis": "Two firefighters who were helping set off fireworks during the New Year's Eve fireworks show in Black’s Harbour, N.B., have been treated and released from hospital. The incident happened Thursday evening when there was a \"small explosion\" about 15 minutes into"
+  },
+  {
+   "zrodlo": "Firefighter Close Calls",
+   "kraj": "USA",
+   "typ": "akcje",
+   "tytul": "UPDATE: FIREFIGHTER RETURNS HOME AFTER CARDIAC ARREST - PENNSLYVANIA",
+   "link": "https://www.firefighterclosecalls.com/update-firefighter-returns-home-after-cardiac-arrest-pennslyvania/",
+   "data": "2027-01-01T12:00+00:00",
+   "opis": "LANSDOWNE, Pa. - A Delaware County firefighter is out of the hospital after suffering a medical emergency on the way to a building fire. Lansdowne Fire Company says Dan Byrnes, a 30-year veteran of the department, went into cardiac arrest Monday while driving "
+  },
+  {
+   "zrodlo": "Firefighter Close Calls",
+   "kraj": "USA",
+   "typ": "akcje",
+   "tytul": "7 YEARS OF FIREFIGHTER / FIREFIGHTING TIPS To Start Off 2027, Probies Too (The Secret List)",
+   "link": "https://www.firefighterclosecalls.com/7-years-of-firefighter-firefighting-tips-to-start-off-2027-probies-too-the-secre/",
+   "data": "2027-01-01T12:00+00:00",
+   "opis": "(Scroll Down For Information About The New, Free FFCC/TSL APP) All, First, attached is access to the complete book of FDNY 2026 Tips* files: ***LINK HERE*** 2026 TIPS FILE: FDNY-2026-Tips-Complete-Book.pdf Sincere thanks to Chief JohnD at FDNY Training & Safet"
+  },
+  {
    "zrodlo": "Remiza.pl",
    "kraj": "PL",
    "typ": "akcje",
@@ -27,6 +180,15 @@
    "link": "https://remiza.pl/imgw-ostrzega-przed-silnym-wiatrem-w-gorach-porywy-do-170-km-h/",
    "data": "2027-01-01T11:56+00:00",
    "opis": "IMGW wydał ostrzeżenia przed silnym wiatrem na południu Polski. W powiecie tatrzańskim obowiązywać będzie alert najwyższego, trzeciego stopnia."
+  },
+  {
+   "zrodlo": "Fire Engineering",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "More Line, Fewer Boots: Rethinking Wet Lines as a Force Multiplier",
+   "link": "https://www.fireengineering.com/firefighting/wildland-firefighting/more-line-fewer-boots-rethinking-wet-lines-as-a-force-multiplier/",
+   "data": "2027-01-01T11:34+00:00",
+   "opis": "The Containment ConnectorTM system enables rapid fireline control with fewer firefighters by creating a continuous water saturation wall over hundreds to thousands of feet using a single pump and standard hoses, addressing manpower shortages and enhancing fire"
   },
   {
    "zrodlo": "Remiza.pl",
@@ -47,13 +209,13 @@
    "opis": "In opdracht van Brandweer Nederland publiceert het NIPV jaarlijks het dashboard Kerncijfers Nieuwjaarsincidenten. Dit dashboard geeft een landelijk beeld van gemelde brandweerincidenten die tijdens de jaarwisseling in Nederland hebben plaatsgevonden en geregis"
   },
   {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Blisko tysiąc pożarów. Strażacy podsumowali sylwestrową noc",
-   "link": "https://remiza.pl/strazacy-podsumowali-sylwestra-2026-2027/",
-   "data": "2027-01-01T10:10+00:00",
-   "opis": "Ponad 1400 interwencji strażaków w sylwestrową noc i noworoczny poranek. PSP odnotowała 989 pożarów i 314 miejscowych zagrożeń."
+   "zrodlo": "Fire Engineering",
+   "kraj": "USA",
+   "typ": "taktyka",
+   "tytul": "Rethinking the Post-Fire Decontamination Routine for Turnout Gear",
+   "link": "https://www.fireengineering.com/firefighting-equipment/fire-ppe/rethinking-the-post-fire-decontamination-routine-for-turnout-gear/",
+   "data": "2027-01-01T10:23+00:00",
+   "opis": "Turnout gear decon starts with preliminary exposure reduction on the fireground and continues at the station."
   },
   {
    "zrodlo": "Firefighter Nation",
@@ -65,15 +227,6 @@
    "opis": "By Stephen Zachar I started in the fire service on September 8, 2000. I&#8217;m a third-generation Memphis firefighter. The job was in my family long before it was mine. I&#8217;ve worked as a firefighter, a paramedic, and now a lieutenant. Since joining the M"
   },
   {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Chwilę po północy strażacy mają pełne ręce roboty",
-   "link": "https://remiza.pl/chwile-po-polnocy-strazacy-maja-pelne-rece-roboty/",
-   "data": "2027-01-01T00:04+00:00",
-   "opis": "Ledwo rozpoczął się 2027 rok, a strażacy w wielu miejscach w Polsce już prowadzą działania."
-  },
-  {
    "zrodlo": "Fire Law Blog",
    "kraj": "USA",
    "typ": "prawo",
@@ -81,15 +234,6 @@
    "link": "https://firelawblog.com/2026/12/31/federal-judge-blocks-conditions-placed-on-afg-and-safer-grants-in-washington-state/",
    "data": "2026-12-31T22:25+00:00",
    "opis": "A federal judge in Washington State has granted a preliminary injunction prohibiting the Trump Administration from imposing certain conditions on federal grant funding, including grants under the Assistance to Firefighters Grant (AFG) and Staffing for Adequate"
-  },
-  {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Remiza nie ma godzin pracy. 365 dni z życia redakcji",
-   "link": "https://remiza.pl/remiza-nie-ma-godzin-pracy-365-dni-z-zycia-redakcji/",
-   "data": "2026-12-31T18:27+00:00",
-   "opis": "18 maja 2006 roku Remiza oficjalnie rozpoczęła swoją działalność, choć prace nad portalem i sama jego historia zaczęły się już wcześniej. Dzisiaj, po ponad dwudziestu latach, chciałbym opowiedzieć Wam trochę o tym, jak wygląda nasza praca od kuchni. Tego nie o"
   },
   {
    "zrodlo": "Fire Apparatus Magazine",
@@ -137,15 +281,6 @@
    "opis": "A two-alarm fire at a Dracut home sent two residents to the hospital with burns and smoke inhalation; the cause remains under investigation by local and state fire authorities."
   },
   {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Sylwester w Berlinie i Brukseli. Strażacy z eskortą policji",
-   "link": "https://remiza.pl/sylwester-w-berlinie-i-brukseli-strazacy-z-eskorta-policji/",
-   "data": "2026-12-31T16:03+00:00",
-   "opis": "Berlin i Bruksela przygotowują się do nocy sylwestrowej 2026/2027. Straż pożarna zwiększa gotowość, a policja będzie chronić ratowników."
-  },
-  {
    "zrodlo": "Akademia Pożarnicza",
    "kraj": "PL",
    "typ": "badania",
@@ -153,15 +288,6 @@
    "link": "https://apoz.edu.pl/rok-2026-w-akademii-pozarniczej/",
    "data": "2026-12-31T15:53+00:00",
    "opis": "Rok 2026 w Akademii Pożarniczej! Rok ważnych wydarzeń, międzynarodowej współpracy oraz pracy na rzecz bezpieczeństwa. Tworzyli go nasi studenci mundurowi i cywilni, kadra oraz pracownicy cywilni. Kształcimy przyszłych oficerów Państwowej Straży Pożarnej oraz s"
-  },
-  {
-   "zrodlo": "Fire Engineering",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "One Dead Following Christmas Eve House Fire in KY",
-   "link": "https://www.fireengineering.com/firefighting/one-dead-following-christmas-eve-house-fire-in-ky/",
-   "data": "2026-12-31T15:53+00:00",
-   "opis": "A male occupant injured in a Christmas Eve duplex fire in Owensboro, KY, was rescued by a neighbor but later died. The fire’s cause remains under investigation."
   },
   {
    "zrodlo": "Firefighter Close Calls",
@@ -227,15 +353,6 @@
    "opis": "Two men have died following a house fire in Gainsborough, Lincolnshire, on Christmas Day, with three people arrested as police continue to investigate the circumstances. Lincolnshire Police said officers were alerted to a fire at a property on King Street shor"
   },
   {
-   "zrodlo": "Fire Engineering",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "Drawn by Fire: Best Calling in the World",
-   "link": "https://www.fireengineering.com/firefighting/drawn-by-fire-best-calling-in-the-world/",
-   "data": "2026-12-31T10:37+00:00",
-   "opis": "\"Firefighter\" is more than a job or a title; it’s a commitment to something bigger than ourselves."
-  },
-  {
    "zrodlo": "Fire & Safety Journal Americas",
    "kraj": "Świat",
    "typ": "technologie",
@@ -299,51 +416,6 @@
    "opis": "Cal Fire San Diego chief Tony Mecham was arrested in Temecula on suspicion of DUI and later charged with two misdemeanors. It is unclear whether he is on leave or under internal review."
   },
   {
-   "zrodlo": "Fire Engineering",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "Child Dies After MD House Fire",
-   "link": "https://www.fireengineering.com/firefighting/child-dies-after-md-house-fire/",
-   "data": "2026-12-30T16:29+00:00",
-   "opis": "A child died from injuries in a Sunday house fire in Woodsboro, MD. The fire began in the living room and is under investigation as accidental. Smoke alarm function is unclear."
-  },
-  {
-   "zrodlo": "Firefighter Close Calls",
-   "kraj": "USA",
-   "typ": "akcje",
-   "tytul": "Indiana bill could add cancer screenings, coverage for firefighters",
-   "link": "https://www.firefighterclosecalls.com/indiana-bill-could-add-cancer-screenings-coverage-for-firefighters/",
-   "data": "2026-12-30T16:12+00:00",
-   "opis": "NEWBURGH, Ind. (WFIE) – A bill filed ahead of Indiana’s 2027 General Assembly could provide cancer screenings and insurance coverage for career firefighters. Senate Bill 62, filed by Sen. Crider, would create a statewide occupational health program with annual"
-  },
-  {
-   "zrodlo": "Fire Engineering",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "23-Year-Old Woman Killed in AL House Fire",
-   "link": "https://www.fireengineering.com/firefighting/23-year-old-woman-killed-in-al-house-fire/",
-   "data": "2026-12-30T15:43+00:00",
-   "opis": "Authorities identified Hannah Leighann Seals, 23, as the woman who died in a Jefferson County house fire. The cause remains undetermined due to extensive damage and collapse."
-  },
-  {
-   "zrodlo": "Firefighter Close Calls",
-   "kraj": "USA",
-   "typ": "akcje",
-   "tytul": "FIRE APPARATUS INVOLVED IN RESPONDING CRASH – INDIANAPOLIS, INDIANA",
-   "link": "https://www.firefighterclosecalls.com/fire-apparatus-involved-in-responding-crash-indianapolis-indiana/",
-   "data": "2026-12-30T15:40+00:00",
-   "opis": "INDIANAPOLIS — A firetruck crashed with an SUV while en route to a house fire on the north side of Indianapolis Tuesday morning. Around 11:30 a.m., IMPD officers responded to a report of a crash involving a fire truck and an SUV in the 3400 block of North Illi"
-  },
-  {
-   "zrodlo": "Firefighter Close Calls",
-   "kraj": "USA",
-   "typ": "akcje",
-   "tytul": "FIREFIGHTER CODES WHILE DRIVING – DELAWARE",
-   "link": "https://www.firefighterclosecalls.com/firefighter-codes-while-driving-delaware/",
-   "data": "2026-12-30T15:34+00:00",
-   "opis": "4 Firefighters on Engine 19 were responding to a building fire on Hirst Avenue in East Lansdowne, Pennsylvania, yesterday around 1245 hours when the driver—a veteran Firefighter with over 30 years of experience—suffered a severe cardiac episode. The apparatus "
-  },
-  {
    "zrodlo": "CNBOP-PIB",
    "kraj": "PL",
    "typ": "badania",
@@ -353,15 +425,6 @@
    "opis": ""
   },
   {
-   "zrodlo": "Firefighter Close Calls",
-   "kraj": "USA",
-   "typ": "akcje",
-   "tytul": "FIREFIGHTER CODES DRIVING, The Secret List New App (The Secret List)",
-   "link": "https://www.firefighterclosecalls.com/firefighter-codes-driving-the-secret-list-new-app-the-secret-list/",
-   "data": "2026-12-30T13:40+00:00",
-   "opis": "All, 4 Firefighters on Engine 19 were responding to a building fire on Hirst Avenue in East Lansdowne, Pennsylvania, yesterday around 1245 hours when the driver—a veteran Firefighter with over 30 years of experience—suffered a severe cardiac episode. The appar"
-  },
-  {
    "zrodlo": "Fire & Safety Journal Americas",
    "kraj": "Świat",
    "typ": "technologie",
@@ -369,69 +432,6 @@
    "link": "https://fireandsafetyjournalamericas.com/conaf-wildfire-prevention/",
    "data": "2026-12-30T09:00+00:00",
    "opis": "Chile&#8217;s National Forestry Corporation (CONAF) is deploying crews through its Emergency Employment Program (PEE) to reduce wildfire risks in rural communities, including the commune of Cobquecura. The work forms part of a wider wildfire prevention plan ru"
-  },
-  {
-   "zrodlo": "Fire Engineering",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "Building Construction and Fireground Tactics: Residential, Commercial, and High-Rise Operations",
-   "link": "https://www.fireengineering.com/fire-safety/building-construction/building-construction-and-fireground-tactics-residential-commercial-and-high-rise-operations/",
-   "data": "2026-12-30T05:20+00:00",
-   "opis": "The Talkin' Tactics team discusses the challenges associated with different building types and how firefighters and company officers can prepare for them."
-  },
-  {
-   "zrodlo": "Fire Law Blog",
-   "kraj": "USA",
-   "typ": "prawo",
-   "tytul": "FDNY EMS Captain Fined $5,000 for Using Ambulance to Transport Family to Cruise Ship",
-   "link": "https://firelawblog.com/2026/12/29/fdny-ems-captain-fined-5000-for-using-ambulance-to-transport-family-to-cruise-ship/",
-   "data": "2026-12-30T00:15+00:00",
-   "opis": "An FDNY EMS captain has agreed to pay a fine equaling twelve days’ pay after directing a subordinate to transport him, his family and their luggage to a cruise ship terminal in a department ambulance. The captain also authorized four hours of overtime for the "
-  },
-  {
-   "zrodlo": "Fire Apparatus Magazine",
-   "kraj": "USA",
-   "typ": "sprzet",
-   "tytul": "Mount Holly (PA) Council Allocates Less Than Half What Fire Company Requested",
-   "link": "https://www.fireapparatusmagazine.com/news/news-feed/mount-holly-pa-council-allocates-less-than-half-what-fire-company-requested/",
-   "data": "2026-12-29T17:21+00:00",
-   "opis": "Mount Holly Springs Borough Council allocated $35,000 to Citizen’s Fire Co. #1 for 2026 fire tax funds, citing increased workmen’s comp costs and budget issues with combined station expenses."
-  },
-  {
-   "zrodlo": "Firefighter Nation",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "Groton City (CT) Fire Department to Boost Manpower",
-   "link": "https://www.firefighternation.com/fire-leadership/groton-city-ct-fire-department-to-boost-manpower/",
-   "data": "2026-12-29T17:09+00:00",
-   "opis": "Groton is adding two firefighters and hiring a third to raise staffing from 15 to 18, after a fatal apartment fire renewed calls for stronger response levels."
-  },
-  {
-   "zrodlo": "Firefighter Nation",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "Kansas City (MO) Firefighter’s Puzzling Disease Caused Years of Pain. How He Lives with It",
-   "link": "https://www.firefighternation.com/health-wellness/kansas-city-mo-firefighters-puzzling-disease-caused-years-of-pain-how-he-lives-with-it/",
-   "data": "2026-12-29T16:55+00:00",
-   "opis": "Alpha-gal syndrome, a tick-linked allergy growing more common in Missouri and across the U.S., has upended Kansas City Fire Capt. Kevin McMahon’s diet and work."
-  },
-  {
-   "zrodlo": "Fire Engineering",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "Eight Displaced After Naugatuck Condo Fire Prompts Crews to Return Hours Later",
-   "link": "https://www.fireengineering.com/firefighting/eight-displaced-after-naugatuck-condo-fire-prompts-crews-to-return-hours-later/",
-   "data": "2026-12-29T15:47+00:00",
-   "opis": "A fire in an eight-unit Naugatuck condo displaced residents and required firefighters to respond twice due to attic smoke, causing extra damage; one firefighter was injured but is OK."
-  },
-  {
-   "zrodlo": "Fire Engineering",
-   "kraj": "USA",
-   "typ": "taktyka",
-   "tytul": "Two Dead, One Critically Injured in LA House Fire",
-   "link": "https://www.fireengineering.com/firefighting/two-dead-one-critically-injured-in-la-house-fire/",
-   "data": "2026-12-29T15:37+00:00",
-   "opis": "A two-alarm house fire on Atkinson Street in Baton Rouge left two people dead and one critically injured. The State Fire Marshal is investigating the cause."
   },
   {
    "zrodlo": "Przegląd Pożarniczy (KG PSP)",
@@ -508,6 +508,7 @@
  ],
  "bledy": [
   "Strazacki.pl: HTTPError",
-  "Safety & Fire Technology (CNBOP): URLError"
+  "Safety & Fire Technology (CNBOP): URLError",
+  "Pożarnik (YouTube): HTTPError"
  ]
 }

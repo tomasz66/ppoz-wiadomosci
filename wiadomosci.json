@@ -1,6 +1,122 @@
 {
- "aktualizacja": "2027-01-01",
+ "aktualizacja": "2027-01-02",
  "wydarzenia": [
+  {
+   "id": "2027-01-01-kazmierz-butla-blok",
+   "data": "2027-01-01",
+   "kraj": "Polska",
+   "etykieta": "MEDIA",
+   "naglowek": "KAŹMIERZ - BUTLA W BLOKU",
+   "tytul": "Kaźmierz: wybuch butli z gazem i pożar mieszkania w bloku, pięć osób poszkodowanych, w tym druh OSP",
+   "zajawka": "W Nowy Rok w bloku w Kaźmierzu (Wielkopolska) wybuchła butla z gazem. Ranny jest też strażak OSP. Przyczyny jeszcze nie ustalono.",
+   "tresc": [
+    "Zgłoszenie wpłynęło o 10.37 do Stanowiska Kierowania KP PSP w Szamotułach: pożar w budynku wielorodzinnym przy ulicy Nowowiejskiej. Na miejsce pojechały zastępy PSP i OSP, zespoły ratownictwa medycznego oraz śmigłowiec LPR. Z budynku ewakuowano 13 osób.",
+    "Poszkodowanych zostało czterech mieszkańców i druh OSP Kaźmierz. Dwie osoby mają oparzenia, dwie zatruły się gazami pożarowymi, strażak doznał urazu nogi. Dwie osoby są ciężko ranne. Ogień objął około 50 m2 mieszkania, strażacy nie dopuścili do przejścia na sąsiednie lokale. Pracowało 12 zastępów. Nadzór budowlany nie pozwolił na razie wrócić mieszkańcom do budynku.",
+    "Według Remiza.pl nie wiadomo, czy wybuch butli spowodował pożar, czy nastąpił już po jego wybuchu. Okoliczności ustala policja."
+   ],
+   "wniosek": "Butla z gazem w mieszkaniu to ryzyko także dla ratowników. Wybuch może nastąpić, gdy ogień już trwa.",
+   "praktyka": "Przy kontroli pytaj, czy w lokalach i piwnicach są butle z gazem, gdzie stoją i czy ratownik dowie się o nich przy dojeździe. Do udokumentowania w instrukcji: zakaz składowania butli w piwnicach i na klatkach.",
+   "tematy": [
+    "butla",
+    "wybuch",
+    "OSP"
+   ],
+   "powiazane": [
+    "Butle LPG",
+    "Obowiązki właściciela"
+   ],
+   "zrodla": [
+    [
+     "Remiza.pl - Wybuch butli z gazem w bloku",
+     "https://remiza.pl/wybuch-butli-z-gazem-w-bloku-wsrod-rannych-strazak-osp/"
+    ]
+   ]
+  },
+  {
+   "id": "2027-01-01-nyc-ciezarowka-propan",
+   "data": "2027-01-01",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "NOWY JORK - WYBUCH W CIĘŻARÓWCE",
+   "tytul": "Nowy Jork: kuchenka na propan w ciężarówce, wybuch wysadził ściany i dach, co najmniej ośmiu rannych",
+   "zajawka": "Na ulicy East Village w Manhattanie wybuchła ciężarówka z kuchenką na propan w części ładunkowej. W pięciu sąsiednich budynkach wypadły szyby.",
+   "tresc": [
+    "Według AP wybuch nastąpił w piątek krótko po 11.30. Policja NYPD podała, że to wypadek, bez oznak złych zamiarów. Osobę obsługującą kuchenkę zatrzymano. Wybuch rozerwał ściany i dach części ładunkowej.",
+    "Zastępca naczelnika FDNY David Simms powiedział, że rannych jest co najmniej ośmiu: pięciu trafiło do szpitali, dwóch jest ciężko rannych, dwóch średnio, czterech lekko. Straż dojechała w ciągu czterech minut. Inspektorzy nadzoru budowlanego sprawdzali sąsiednie budynki, w pięciu wypadły szyby."
+   ],
+   "wniosek": "Otwarty ogień i propan w zamkniętej przestrzeni to gotowy wybuch. Gaz gromadzi się szybko, a zapłon wystarczy jeden.",
+   "praktyka": "Podczas szkoleń pokazuj, że kuchenki i grzejniki gazowe nie należą do kontenerów, przyczep, garaży i pomieszczeń bez wentylacji. Przy kontroli obiektów gastronomicznych i budów sprawdzaj, gdzie stoją butle i czy jest wentylacja.",
+   "tematy": [
+    "propan",
+    "wybuch"
+   ],
+   "powiazane": [
+    "Propan-butan",
+    "Strefy Ex i wybuch",
+    "Butle LPG"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering (AP) - NYC Truck Explosion Injures at Least Eight",
+     "https://www.fireengineering.com/fire-safety/nyc-truck-explosion-injures-eight/"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-29-ohare-ladowarka-samolot",
+   "data": "2026-12-31",
+   "kraj": "USA",
+   "etykieta": "MEDIA",
+   "naglowek": "O'HARE - URZĄDZENIE DO ŁADOWANIA",
+   "tytul": "Chicago O'Hare: pożar urządzenia do ładowania w samolocie przed startem, pasażer z oparzeniami, wszczęto postępowanie NTSB",
+   "zajawka": "We wtorek 29 grudnia w samolocie United zapalił się przenośny ładowalny sprzęt elektroniczny. Pasażer trafił do szpitala z oparzeniami.",
+   "tresc": [
+    "Według Chicago Tribune (za Fire Engineering) urządzenie zapaliło się na pokładzie samolotu United Airlines, lot 2496, który czekał na start na lotnisku O'Hare. Na pokładzie było 162 pasażerów i sześciu członków załogi. Załoga, jak podała linia, szybko opanowała urządzenie. Ranny pasażer trafił do szpitala w stanie określonym jako dobry. Policja zakwalifikowała zdarzenie jako niekryminalne.",
+    "Postępowanie wszczęła amerykańska Krajowa Rada Bezpieczeństwa Transportu (NTSB), która zapowiedziała wstępny raport w ciągu 30 dni. Rodzaju urządzenia ani przyczyny pożaru nie podano."
+   ],
+   "wniosek": "Urządzenie z baterią litową może zapalić się w dowolnym miejscu, także w pełnym samolocie. Liczy się szybka reakcja i wiedza, co robić.",
+   "praktyka": "Na szkoleniach przypomnij: zapalone urządzenie z baterią litową zalewa się dużą ilością wody albo innej niepalnej cieczy, nie przykrywa się kocem. Nie używaj urządzeń uszkodzonych lub spuchniętych, nie ładuj ich bez nadzoru.",
+   "tematy": [
+    "baterie litowe",
+    "samolot"
+   ],
+   "powiazane": [
+    "Akumulatory i baterie"
+   ],
+   "zrodla": [
+    [
+     "Fire Engineering - Federal Investigation Underway After Fire from Charging Device Burns United Passenger",
+     "https://www.fireengineering.com/fire-safety/federal-investigation-underway-after-fire-from-charging-device-burns-united-passenger/"
+    ]
+   ]
+  },
+  {
+   "id": "2027-01-01-tychy-podsumowanie-2026",
+   "data": "2027-01-01",
+   "kraj": "Polska",
+   "etykieta": "MEDIA",
+   "naglowek": "TYCHY - PODSUMOWANIE 2026",
+   "tytul": "Tychy: 2630 interwencji w 2026 roku, mniej pożarów, ale straty wyższe o ponad 62 procent",
+   "zajawka": "KM PSP Tychy podsumowała rok. Pożarów było mniej, ale straty materialne wzrosły z 13,41 do 21,76 mln zł.",
+   "tresc": [
+    "Według Remiza.pl (za KM PSP Tychy) w 2026 roku odnotowano 2630 interwencji, o 201 więcej niż w 2025 (wzrost o 8,3 procent). Było 366 pożarów (rok wcześniej 382), 1971 miejscowych zagrożeń (blisko 75 procent interwencji) i 293 fałszywe alarmy.",
+    "W zdarzeniach zginęło 73 osoby (rok wcześniej 70), a 220 zostało rannych (243). Straty wyniosły 21,76 mln zł wobec 13,41 mln zł w 2025 roku."
+   ],
+   "wniosek": "Pożarów mniej, ale każdy groźniejszy finansowo. Większość wyjazdów to nie pożary, tylko miejscowe zagrożenia.",
+   "praktyka": "Jeśli pracujesz dla obiektów w mieście, użyj takich danych na szkoleniach: większość zdarzeń to nie pożary, a straty rosną nawet przy mniejszej liczbie pożarów.",
+   "tematy": [
+    "statystyki"
+   ],
+   "powiazane": [
+    "Przyczyny pożarów"
+   ],
+   "zrodla": [
+    [
+     "Remiza.pl - KM PSP Tychy podsumowała 2026 rok",
+     "https://remiza.pl/tychy-interwencje-strazy-pozarnej-podsumowanie-2026/"
+    ]
+   ]
+  },
   {
    "id": "2027-01-01-legnica-podpalenie-klubu",
    "data": "2026-12-31",
@@ -2658,132 +2774,6 @@
      "https://www.fireengineering.com/fire-safety/wa-refinery-fined-for-serious-lapses-after-explosion-injured-seven/"
     ]
    ]
-  },
-  {
-   "id": "2026-12-04-oakland-ghost-ship-10lat",
-   "data": "2026-12-02",
-   "kraj": "USA",
-   "etykieta": "MEDIA",
-   "naglowek": "OAKLAND - GHOST SHIP 10 LAT PÓŹNIEJ",
-   "tytul": "10 lat po Ghost Ship: miasto nadal szuka zagrożonych magazynów głównie po zgłoszeniach",
-   "zajawka": "2 grudnia 2016 w przerobionym magazynie w Oakland zginęło 36 osób. Dziesięć lat później pytanie brzmi: czy takie miejsca są już bezpieczne?",
-   "tresc": [
-    "Pożar Ghost Ship wybuchł 2 grudnia 2016 r. w przerobionym magazynie w Oakland w Kalifornii. Zginęło 36 osób, w tym uczestnicy imprezy na drugim piętrze.",
-    "Z artykułu wynika, że miasto po tragedii obiecało uczynić takie lokale bezpieczniejszymi i pozwolić ludziom w nich mieszkać, gdy da się to robić bezpiecznie. Według urzędników straż i nadzór budowlany wciąż w dużej mierze polegają na zgłoszeniach, a dane z inspekcji wymieniają i spotykają się co dwa tygodnie. Straż wskazała 33 obiekty o wysokim priorytecie.",
-    "Przykład: dawna fabryka Shadetree, w której mieszka 30 osób. Przez dwa lata mieszkańcy sami robili obchody co pół godziny: sprawdzali wyjścia i wodą z mydłem szukali nieszczelności na zaworach butli z propanem. Architekt szacuje, że do wymiany jest 24 z 28 klatek schodowych, a remont może kosztować ok. 10 mln dolarów."
-   ],
-   "wniosek": "Obiekty przerobione na mieszkania lub lokale bez zmiany sposobu użytkowania to klasyczna pułapka. Same zgłoszenia nie wystarczą - potrzebny jest aktywny rejestr takich miejsc.",
-   "praktyka": "Przy kontroli sprawdź, czy rzeczywisty sposób użytkowania zgadza się z dokumentacją. Pytaj o drugą drogę ewakuacji i o ludzi, którzy tam faktycznie nocują lub bywają.",
-   "tematy": [
-    "Ghost Ship",
-    "ewakuacja",
-    "zmiana sposobu użytkowania"
-   ],
-   "powiazane": [
-    "Ewakuacja",
-    "Kontrole i mandaty",
-    "Obowiązki właściciela"
-   ],
-   "zrodla": [
-    [
-     "Fire Engineering (TNS)",
-     "https://www.fireengineering.com/firefighting/after-the-ghost-ship-fire-oakland-ca-promised-safer-buildings-what-changed-in-10-years/"
-    ]
-   ]
-  },
-  {
-   "id": "2026-12-04-southington-dym-sypialnia",
-   "data": "2026-12-02",
-   "kraj": "USA",
-   "etykieta": "MEDIA",
-   "naglowek": "SOUTHINGTON (CT) - OFIARA W SYPIALNI",
-   "tytul": "Słychać go, ale nie da się wejść: śmierć w zadymionej sypialni i spór o czas dojazdu",
-   "zajawka": "Mężczyzna zginął w pożarze domu w Connecticut. Nagrania łączności pokazują walkę z gęstym dymem. Związkowcy krytykują czas reakcji.",
-   "tresc": [
-    "W nocy z 1 na 2 grudnia, ok. 0:41, straż w Southington dostała zgłoszenie o osobie uwięzionej w parterowym domu. Pierwsi na miejscu byli policjanci, ale gęsty dym i ogień zmusiły ich do odwrotu.",
-    "Z nagrań łączności: słychać było mężczyznę, ale nie dało się dostać do pokoju z powodu dymu. Ratownicy weszli przez okno i próbowali nakłonić go do wyczołgania się. Pierwszy zastęp zameldował się ok. 8 minut po zadysponowaniu, co zgadza się z informacją straży. Dwie inne osoby uciekły z domu.",
-    "Według biegłego lekarza mężczyzna (60+) zmarł od wdychania dymu i oparzeń, a śmierć uznano za wypadek. Szef związku zawodowego strażaków krytykuje czas oczekiwania. Okoliczności i przyczyna nie są jeszcze znane, trwa dochodzenie."
-   ],
-   "wniosek": "Gdy w domu jest osoba z ograniczoną sprawnością, o życiu decydują minuty i to, czy ktoś ją wyprowadzi przed dymem.",
-   "praktyka": "W szkoleniach podkreślaj: zamknięte drzwi do pokoju spowalniają dym, czujki ostrzegają wcześnie, a osoby niesamodzielne potrzebują planu wyjścia.",
-   "tematy": [
-    "dym",
-    "osoby niesamodzielne",
-    "czujki"
-   ],
-   "powiazane": [
-    "Czujki i SSP",
-    "Ewakuacja",
-    "Przyczyny pożarów"
-   ],
-   "zrodla": [
-    [
-     "Fire Engineering (CT Insider)",
-     "https://www.fireengineering.com/firefighting/dispatch-recordings-capture-attempts-to-save-man-killed-in-ct-fire/"
-    ]
-   ]
-  },
-  {
-   "id": "2026-12-03-hamburg-baugrube-gaz",
-   "data": "2026-12-02",
-   "kraj": "Niemcy",
-   "etykieta": "MEDIA",
-   "naglowek": "HAMBURG - GAZ I PRĄD W WYKOPIE",
-   "tytul": "Uszkodzony gazociąg i kabel w wykopie: 3-metrowe płomienie przy domu, bez prądu 4000 gospodarstw",
-   "zajawka": "Przy robotach ziemnych w Hamburgu ktoś uszkodził gazociąg i linię energetyczną. Iskry zapaliły gaz. Strażacy nie mogli gasić od razu.",
-   "tresc": [
-    "W środę rano w hamburskiej dzielnicy Alsterdorf robotnicy uszkodzili w wykopie gazociąg i kabel elektryczny. Iskry i ulatniający się gaz dały stożkowe płomienie do 3 metrów wysokości. Do najbliższego budynku mieszkalnego było około 3 metrów.",
-    "Bezpośrednie gaszenie na początku nie wchodziło w grę - przy płonącym gazie i uszkodzonym kablu. Strażacy zabezpieczyli otoczenie prądem wody, chronili budynek wodą, a policja ewakuowała sąsiedni dom. Kluczowe było odcięcie gazu: odkopali rurę z dwóch stron, a gazownicy zamknęli ją uszczelką. Gdy gaz przestał wypływać, ogień zgasł.",
-    "Efekt uboczny: bez prądu zostało ok. 4000 gospodarstw i 346 firm, na zasilanie awaryjne przeszły m.in. komenda policji i hamburska jednostka ratowniczo-gaśnicza. Akcja trwała ok. 4 godziny, zaangażowano ok. 45 osób. Przyczyna uszkodzenia nie jest jeszcze ustalona, policja prowadzi dochodzenie."
-   ],
-   "wniosek": "Płonącego gazu z uszkodzonej sieci zwykle się nie gasi - odcina się dopływ. Najpierw zabezpieczenie otoczenia i ochrona sąsiednich obiektów.",
-   "praktyka": "Przy robotach ziemnych sprawdź, czy wykonawca ma aktualne mapy uzbrojenia i wytyczone sieci. Dla zdarzeń z gazem miej w planie kontakt do dyspozytora gazowniczego i miejsce zaworów odcinających.",
-   "tematy": [
-    "gaz",
-    "roboty ziemne",
-    "prąd"
-   ],
-   "powiazane": [
-    "Gaz ziemny (metan)",
-    "Prace niebezpieczne",
-    "Elektryka i PWP"
-   ],
-   "zrodla": [
-    [
-     "Feuerwehr-Magazin",
-     "https://www.feuerwehrmagazin.de/nachrichten/baugrubenbrand-feuerwache-muss-auf-notstrom-umstellen-146164"
-    ]
-   ]
-  },
-  {
-   "id": "2026-12-03-ford-czad-katalizator",
-   "data": "2026-12-02",
-   "kraj": "USA",
-   "etykieta": "MEDIA",
-   "naglowek": "CZAD W SAMOCHODZIE",
-   "tytul": "Ford wzywa 704 tys. aut: pęknięty katalizator może wpuszczać czad do kabiny",
-   "zajawka": "Spaliny z tlenkiem węgla mogą dostawać się do wnętrza, zwłaszcza na biegu jałowym. Producent zna dwa możliwe zgony.",
-   "tresc": [
-    "Ford wycofuje w USA ponad 704 tys. samochodów: Escape z lat 2020-2022 i Bronco Sport z lat 2021-2024 z silnikami 1.5 l. Według amerykańskiego urzędu NHTSA część katalizatora może pęknąć, a spaliny zawierające tlenek węgla mogą wtedy przedostawać się do kabiny - szczególnie na biegu jałowym.",
-    "Ford zna dwa przypadki zgonów, które mogą mieć związek z usterką, oraz pojedyncze zgłoszenia bólu głowy, zawrotów, mdłości i omdleń. Firma radzi nie pozwalać silnikowi pracować w zamkniętym garażu i od razu jechać do serwisu, gdy w aucie czuć spaliny, rośnie hałas wydechu albo świeci kontrolka silnika.",
-    "Listy do właścicieli mają wyjść 11 grudnia, a naprawa ma być dostępna w sierpniu 2027. To akcja serwisowa w USA - dotyczy konkretnych modeli."
-   ],
-   "wniosek": "Czad to nie tylko piecyk i kominek. Silnik pracujący w garażu albo uszkodzony wydech to też źródło.",
-   "praktyka": "W szkoleniach dodaj punkt o garażach i parkingach: nie rozgrzewamy silnika przy zamkniętej bramie. Przy pierwszych objawach (ból głowy, senność) - na świeże powietrze i wezwanie pomocy.",
-   "tematy": [
-    "czad",
-    "pojazdy"
-   ],
-   "powiazane": [
-    "Tlenek węgla (czad)",
-    "Garaże"
-   ],
-   "zrodla": [
-    [
-     "Fire Engineering (AP)",
-     "https://www.fireengineering.com/news/ford-recalling-more-than-704k-vehicles-carbon-monoxide-leak/"
-    ]
-   ]
   }
  ],
  "faktmit": [
@@ -3130,6 +3120,11 @@
  ],
  "czywiesz": [
   {
+   "tekst": "Ustawa o Państwowej Straży Pożarnej została uchwalona 24 sierpnia 1991 roku i weszła w życie 1 stycznia 1992 roku, czyli dokładnie 35 lat temu. Formację zorganizowano w sześć miesięcy, a za dzień powstania PSP uznaje się 1 lipca 1992 roku. Pierwszym Komendantem Głównym został Feliks Dela.",
+   "zrodlo": "Remiza.pl",
+   "link": "https://remiza.pl/35-lat-temu-weszla-w-zycie-ustawa-o-panstwowej-strazy-pozarnej/"
+  },
+  {
    "tekst": "W Seattle strażacy uwolnili z windy towarowej dwie osoby, które utknęły w ślepym szybie przy piątym piętrze. Najbliższy dostęp był na 16. piętrze, około 120 stóp wyżej. Ratownicy zjechali na linach, zapięli poszkodowanych w uprzęże i wciągnęli ich na górę.",
    "zrodlo": "Firefighter Nation",
    "link": "https://www.firefighternation.com/firerescue/seattle-wa-firefighters-rescue-two-from-downtown-high-rise-elevator/"
@@ -3194,10 +3189,6 @@
   {
    "tekst": "W Bad Wildbad strażacy wynieśli z palącego się campingu siedem butli z gazem, z których część już się odgazowywała. Mróz minus 7 stopni zamieniał wodę w lód na drogach.",
    "zrodlo": "https://www.feuerwehrmagazin.de/nachrichten/feuerwehr-birgt-sieben-gasflaschen-bei-campingplatzbrand-146253"
-  },
-  {
-   "tekst": "W Lynn (USA) kobieta ratowała się z piętra, skacząc z okna na drabinę przystawioną przez sąsiada, i uderzyła strażaka, który po nią szedł. Na elewacji domu wisiał znak ostrzegawczy dla ekip. Warto pokazać na szkoleniu, że ratownik musi widzieć także samodzielną ewakuację z zewnątrz.",
-   "zrodlo": "https://www.firefighterclosecalls.com/hoarder-house-fire-injures-firefighter-two-occupants-lynn-ma/"
   }
  ],
  "terminy": [
@@ -3281,6 +3272,17 @@
  ],
  "obserwuje": [
   {
+   "tytul": "United 2496 (O'Hare) - urządzenie do ładowania",
+   "stan": "NTSB wszczęła postępowanie po pożarze przenośnego urządzenia do ładowania na pokładzie. Wstępny raport zapowiedziano w ciągu 30 dni. Rodzaju urządzenia i przyczyny nie podano.",
+   "ostatnio": "2026-12-31",
+   "zrodla": [
+    [
+     "Fire Engineering",
+     "https://www.fireengineering.com/fire-safety/federal-investigation-underway-after-fire-from-charging-device-burns-united-passenger/"
+    ]
+   ]
+  },
+  {
    "tytul": "Bochnia (Contimax) - przyczyna pożaru",
    "stan": "Biegli wskazali jako najbardziej prawdopodobną zwarcie instalacji elektrycznej przy rozdzielni, nie wykluczono udziału gryzoni. Śledztwo prowadzi Prokuratura Rejonowa w Bochni, ustalenia nie są ostateczne.",
    "ostatnio": "2026-12-30",
@@ -3360,20 +3362,19 @@
      "https://www.fireengineering.com/firefighting/fdny-seven-firefighters-injured-in-three-alarm-house-fire/"
     ]
    ]
-  },
-  {
-   "tytul": "Kehl - pięć ofiar w mieszkaniu (CO)",
-   "stan": "Pięć osób nie żyje, dwoje dzieci w stanie krytycznym. Źródło czadu nieustalone - badają policja, LKA i biegły.",
-   "ostatnio": "2026-11-26",
-   "zrodla": [
-    [
-     "Feuerwehr-Magazin",
-     "https://www.feuerwehrmagazin.de/nachrichten/fuenf-tote-in-wohnung-co-warnmelder-loesen-bereits-bei-tueroeffnung-aus-146034"
-    ]
-   ]
   }
  ],
  "pytania": [
+  {
+   "p": "Co wiadomo o wybuchu butli w bloku w Kaźmierzu?",
+   "o": "W Nowy Rok pięć osób zostało poszkodowanych, w tym druh OSP. Ewakuowano 13 osób. Nie ustalono jeszcze, czy wybuch spowodował pożar, czy nastąpił po jego wybuchu.",
+   "data": "2027-01-02"
+  },
+  {
+   "p": "Co spowodowało wybuch ciężarówki w Nowym Jorku?",
+   "o": "Według policji NYPD kuchenka na propan używana w części ładunkowej zaparkowanej ciężarówki. Rannych co najmniej ośmiu.",
+   "data": "2027-01-02"
+  },
   {
    "p": "Co zapisano po pożarze klubu w Legnicy o ewakuacji 400 osób?",
    "o": "Według policji ewakuowano około 400 osób i nikt nie został ranny. Pożar nie był przypadkowy, 33-latek ma usłyszeć zarzut sprowadzenia niebezpieczeństwa dla wielu osób.",
@@ -3673,16 +3674,6 @@
    "p": "Czy czad może pochodzić z samochodu stojącego w garażu?",
    "o": "Tak. Silnik na biegu jałowym lub uszkodzony wydech wytwarza tlenek węgla. Nie rozgrzewaj silnika w zamkniętym garażu.",
    "data": "2026-12-03"
-  },
-  {
-   "p": "Jak powinno wyglądać bezpieczne ładowanie akumulatora e-roweru?",
-   "o": "Sprzęt z certyfikatem, oryginalna ładowarka, odłączenie po naładowaniu i żadnego ładowania bez nadzoru - zwłaszcza w nocy i w garażu.",
-   "data": "2026-12-02"
-  },
-  {
-   "p": "Co zrobić po usłyszeniu zapachu gazu w budynku?",
-   "o": "Nie włączać światła ani urządzeń elektrycznych, otworzyć okna, wyjść i zadzwonić pod 112 z bezpiecznego miejsca.",
-   "data": "2026-12-02"
   }
  ],
  "raporty": [
