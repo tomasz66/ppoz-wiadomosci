@@ -1,6 +1,42 @@
 {
- "aktualizacja": "2027-01-02T05:07+00:00",
+ "aktualizacja": "2027-01-02T11:42+00:00",
  "wpisy": [
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Nadciągają intensywne opady śniegu. Trudne dni na południu Polski",
+   "link": "https://remiza.pl/intensywne-opady-sniegu-poludnie-polski-styczen-2027/",
+   "data": "2027-01-02T11:06+00:00",
+   "opis": "Najbliższe dni mogą przynieść intensywne opady śniegu na południu Polski. Prognozy wskazują na ryzyko utrudnień i szkód materialnych."
+  },
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Pożar budynku magazynowego w Bielsku Podlaskim",
+   "link": "https://remiza.pl/pozar-budynku-magazynowego-bielsk-podlaski/",
+   "data": "2027-01-02T09:59+00:00",
+   "opis": "Strażacy interweniowali przy pożarze budynku magazynowego w Bielsku Podlaskim. Działania gaśnicze utrudniał porywisty wiatr."
+  },
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Pożar ugaszony, zagrożenie pozostaje. Co strażacy wynoszą ze strefy pożaru?",
+   "link": "https://remiza.pl/pozar-ugaszony-zagrozenie-pozostaje-co-strazacy-wynosza-ze-strefy-pozaru/",
+   "data": "2027-01-02T08:57+00:00",
+   "opis": "Pożar został ugaszony, ale zagrożenie dla strażaków nie znika. Tomasz Krasowski z Decontex Polska opowiada o higienie operacyjnej, dekontaminacji odzieży i rozwiązaniach, które mogą poprawić bezpieczeństwo ratowników PSP i OSP."
+  },
+  {
+   "zrodlo": "Remiza.pl",
+   "kraj": "PL",
+   "typ": "akcje",
+   "tytul": "Halny spustoszył Podhale. Ponad 500 zdarzeń",
+   "link": "https://remiza.pl/halny-spustoszyl-podhale-ponad-500-zdarzen/",
+   "data": "2027-01-02T07:41+00:00",
+   "opis": "Halny spustoszył Zakopane i okoliczne miejscowości. Ponad 500 zdarzeń, uszkodzone dachy i powalone drzewa. Strażacy od wielu godzin usuwają skutki wichury."
+  },
   {
    "zrodlo": "Fire Engineering",
    "kraj": "USA",
@@ -119,24 +155,6 @@
    "opis": "Komenda Miejska PSP w Tychach podsumowała 2026 rok. Wzrosła liczba interwencji strażaków oraz wartość strat materialnych."
   },
   {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "Fire Truck Show jednak się odbędzie! W lipcu znów spotkamy się w Główczycach",
-   "link": "https://remiza.pl/fire-truck-show-jednak-sie-odbedzie-w-lipcu-znow-spotkamy-sie-w-glowczycach/",
-   "data": "2027-01-01T12:50+00:00",
-   "opis": "Trudno było sobie życzyć lepszej wiadomości na początek 2027 roku. Organizatorzy Fire Truck Show zapowiedzieli XVII edycję Międzynarodowego Zlotu Pojazdów Pożarniczych. Odbędzie się ona od 2 do 4 lipca w Główczycach koło Dobrodzienia na Opolszczyźnie. Jeszcze "
-  },
-  {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "KSeF w OSP. Co od nowego roku musi wiedzieć skarbnik jednostki?",
-   "link": "https://remiza.pl/ksef-w-osp-co-od-nowego-roku-musi-wiedziec-skarbnik-jednostki/",
-   "data": "2027-01-01T12:13+00:00",
-   "opis": "Od 1 stycznia 2027 roku wygasło czasowe zwolnienie z obowiązku wystawiania e-faktur dla najmniejszych podatników. OSP odbierają faktury w Krajowym Systemie e-Faktur już od lutego ubiegłego roku. Co powinien wiedzieć skarbnik jednostki? Przygotowaliśmy praktycz"
-  },
-  {
    "zrodlo": "Firefighter Close Calls",
    "kraj": "USA",
    "typ": "akcje",
@@ -144,15 +162,6 @@
    "link": "https://www.firefighterclosecalls.com/two-firefighters-injured-at-barn-fire-massachusetts/",
    "data": "2027-01-01T12:00+00:00",
    "opis": "WILLIAMSTOWN, Mass. — Two firefighters were injured in a barn fire in Williamstown Wednesday afternoon. Crews responded at about 1:20 p.m. for reports of a tractor on fire in a barn at Fairfield’s Dairy Farm on Green River Road, Williamstown Fire Department Ch"
-  },
-  {
-   "zrodlo": "Firefighter Close Calls",
-   "kraj": "USA",
-   "typ": "akcje",
-   "tytul": "TWO FIREFIGHTERS INJURED AT NYE FIREWORKS SHOW - CANADA",
-   "link": "https://www.firefighterclosecalls.com/two-firefighters-injured-at-nye-fireworks-show-canada/",
-   "data": "2027-01-01T12:00+00:00",
-   "opis": "Two firefighters who were helping set off fireworks during the New Year's Eve fireworks show in Black’s Harbour, N.B., have been treated and released from hospital. The incident happened Thursday evening when there was a \"small explosion\" about 15 minutes into"
   },
   {
    "zrodlo": "Firefighter Close Calls",
@@ -173,13 +182,13 @@
    "opis": "(Scroll Down For Information About The New, Free FFCC/TSL APP) All, First, attached is access to the complete book of FDNY 2026 Tips* files: ***LINK HERE*** 2026 TIPS FILE: FDNY-2026-Tips-Complete-Book.pdf Sincere thanks to Chief JohnD at FDNY Training & Safet"
   },
   {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
+   "zrodlo": "Firefighter Close Calls",
+   "kraj": "USA",
    "typ": "akcje",
-   "tytul": "IMGW ostrzega przed silnym wiatrem. W górach porywy do 170 km/h",
-   "link": "https://remiza.pl/imgw-ostrzega-przed-silnym-wiatrem-w-gorach-porywy-do-170-km-h/",
-   "data": "2027-01-01T11:56+00:00",
-   "opis": "IMGW wydał ostrzeżenia przed silnym wiatrem na południu Polski. W powiecie tatrzańskim obowiązywać będzie alert najwyższego, trzeciego stopnia."
+   "tytul": "TWO FIREFIGHTERS INJURED AT NYE FIREWORKS SHOW - CANADA",
+   "link": "https://www.firefighterclosecalls.com/two-firefighters-injured-at-nye-fireworks-show-canada/",
+   "data": "2027-01-01T12:00+00:00",
+   "opis": "Two firefighters who were helping set off fireworks during the New Year's Eve fireworks show in Black’s Harbour, N.B., have been treated and released from hospital. The incident happened Thursday evening when there was a \"small explosion\" about 15 minutes into"
   },
   {
    "zrodlo": "Fire Engineering",
@@ -189,15 +198,6 @@
    "link": "https://www.fireengineering.com/firefighting/wildland-firefighting/more-line-fewer-boots-rethinking-wet-lines-as-a-force-multiplier/",
    "data": "2027-01-01T11:34+00:00",
    "opis": "The Containment ConnectorTM system enables rapid fireline control with fewer firefighters by creating a continuous water saturation wall over hundreds to thousands of feet using a single pump and standard hoses, addressing manpower shortages and enhancing fire"
-  },
-  {
-   "zrodlo": "Remiza.pl",
-   "kraj": "PL",
-   "typ": "akcje",
-   "tytul": "35 lat temu weszła w życie ustawa o Państwowej Straży Pożarnej",
-   "link": "https://remiza.pl/35-lat-temu-weszla-w-zycie-ustawa-o-panstwowej-strazy-pozarnej/",
-   "data": "2027-01-01T11:31+00:00",
-   "opis": "1 stycznia 1992 roku weszła w życie ustawa o Państwowej Straży Pożarnej. Mija 35 lat od rozpoczęcia historycznej reformy polskiego pożarnictwa."
   },
   {
    "zrodlo": "NIPV - holenderski instytut bezpieczeństwa",
@@ -425,15 +425,6 @@
    "opis": ""
   },
   {
-   "zrodlo": "Fire & Safety Journal Americas",
-   "kraj": "Świat",
-   "typ": "technologie",
-   "tytul": "CONAF deploys 700 workers for wildfire prevention across Chile’s Ñuble Region",
-   "link": "https://fireandsafetyjournalamericas.com/conaf-wildfire-prevention/",
-   "data": "2026-12-30T09:00+00:00",
-   "opis": "Chile&#8217;s National Forestry Corporation (CONAF) is deploying crews through its Emergency Employment Program (PEE) to reduce wildfire risks in rural communities, including the commune of Cobquecura. The work forms part of a wider wildfire prevention plan ru"
-  },
-  {
    "zrodlo": "Przegląd Pożarniczy (KG PSP)",
    "kraj": "PL",
    "typ": "wiedza",
@@ -508,7 +499,6 @@
  ],
  "bledy": [
   "Strazacki.pl: HTTPError",
-  "Safety & Fire Technology (CNBOP): URLError",
-  "Pożarnik (YouTube): HTTPError"
+  "Safety & Fire Technology (CNBOP): URLError"
  ]
 }
